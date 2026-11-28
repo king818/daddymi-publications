@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**704 public videos** · 148 replaced/private versions · Come, Follow Me 2026: 285 · Daily Motivational: 13 · Daily Verse · Neville Readings: 341 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**716 public videos** · 148 replaced/private versions · Come, Follow Me 2026: 285 · Daily Motivational: 13 · Daily Verse · Neville Readings: 353 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（144）
@@ -300,10 +300,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/HYBj9c6Z5EU)<br><sub>2026 Week 45 | God Goes to the Exiles | Ezekiel</sub> | Short (hook) | Come, Follow Me 2026 (English) | Archived · 777370cb | Live | `HYBj9c6Z5EU` |
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/oCqZeKxPCdE)<br><sub>2026 Week 45 | A Heart of Flesh, Not Stone | Ezekiel</sub> | Short (funnel) | Come, Follow Me 2026 (English) | Archived · f18bffbe | Live | `oCqZeKxPCdE` |
 
-## 每日經文 · Neville 解讀 — 中文（132）
+## 每日經文 · Neville 解讀 — 中文（135）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-11-28 | [2026-11-28 · 約翰一書 4:11](https://youtu.be/NkXU1415J0c)<br><sub>每日經文 2026-11-28 · Neville 解讀｜約翰一書 4:11 親愛的弟兄啊，上帝既是這樣愛我們，我們也當彼此相愛</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 2abe5ebd | 已發布 | `NkXU1415J0c` |
+| 2026-11-28 | [2026-11-28 · 約翰一書 4:11](https://www.youtube.com/shorts/9YuHy1HqZEE)<br><sub>每日經文 2026-11-28｜約翰一書 4:11 愛不是還債，是源頭的流溢</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 2abe5ebd | 已發布 | `9YuHy1HqZEE` |
+| 2026-11-28 | [2026-11-28 · 約翰一書 4:11](https://www.youtube.com/shorts/sPzdhbllwhY)<br><sub>每日經文 2026-11-28｜約翰一書 4:11 今天，你願意從「已經被愛」出發，去愛哪一個人？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 2abe5ebd | 已發布 | `sPzdhbllwhY` |
 | 2026-11-27 | [2026-11-27 · 詩篇 100:4](https://youtu.be/2xJYe2Z3iqs)<br><sub>每日經文 2026-11-27 · Neville 解讀｜詩篇 100:4 當稱謝進入他的門，當讚美進入他的院</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 389a9d63 | 已發布 | `2xJYe2Z3iqs` |
 | 2026-11-27 | [2026-11-27 · 詩篇 100:4](https://www.youtube.com/shorts/75WJFMFWcZw)<br><sub>每日經文 2026-11-27｜詩篇 100:4 感謝是進入的路，不是進入之後的回禮</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 389a9d63 | 已發布 | `75WJFMFWcZw` |
 | 2026-11-27 | [2026-11-27 · 詩篇 100:4](https://www.youtube.com/shorts/cwEhPWWj5xY)<br><sub>每日經文 2026-11-27｜詩篇 100:4 今天，你願意先為什麼事獻上感謝？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 389a9d63 | 已發布 | `cwEhPWWj5xY` |
@@ -437,10 +440,19 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/pvP-BoX9vN0)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜聖經是你自己意識的自傳</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 1f8daa60 | 已發布 | `pvP-BoX9vN0` |
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/zMRz5A8ZLyg)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜你不是等著被組裝的人</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d7f07ddb | 已發布 | `zMRz5A8ZLyg` |
 
-## Daily Verse · Neville Readings — English (209)
+## Daily Verse · Neville Readings — English (218)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-11-28 | [2026-11-28 · 1 John 4:11](https://youtu.be/hw6dCT1JaLs)<br><sub>Daily Verse 2026-11-28 · 1 John 4:11 | Love Is Not a Debt — It Is the Overflow of the Source</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · c4e78693 | Live | `hw6dCT1JaLs` |
+| 2026-11-28 | [2026-11-28 · 1 John 4:11](https://www.youtube.com/shorts/RhLpWAPlX9k)<br><sub>Daily Verse 2026-11-28 | 1 John 4:11 Love Is Not a Debt</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · c4e78693 | Live | `RhLpWAPlX9k` |
+| 2026-11-28 | [2026-11-28 · 1 John 4:11](https://www.youtube.com/shorts/KYvnlQ198W8)<br><sub>Daily Verse 2026-11-28 | 1 John 4:11 Who Will You Love From Being Loved First?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · c4e78693 | Live | `KYvnlQ198W8` |
+| 2026-11-28 | [2026-11-28 · 1 John 4:11](https://youtu.be/_ShcWOudIt8)<br><sub>毎日の聖句 2026-11-28 · ネヴィル解読｜ヨハネの手紙第一 4:11 神がこのようにわたしたちを愛して下さった</sub> | Long | 毎日の聖句 · 日本語 | Archived · 230e6d02 | Live | `_ShcWOudIt8` |
+| 2026-11-28 | [2026-11-28 · 1 John 4:11](https://www.youtube.com/shorts/0dJxb_jU8mA)<br><sub>毎日の聖句 2026-11-28｜ヨハネの手紙第一 4:11 愛は返済ではなく、源からのあふれ</sub> | Short (short-hook) | 毎日の聖句 · 日本語 | Archived · 230e6d02 | Live | `0dJxb_jU8mA` |
+| 2026-11-28 | [2026-11-28 · 1 John 4:11](https://www.youtube.com/shorts/1TeWUD1Y6Bg)<br><sub>毎日の聖句 2026-11-28｜ヨハネの手紙第一 4:11 今日、すでに愛されている者として誰を愛しますか</sub> | Short (short-funnel) | 毎日の聖句 · 日本語 | Archived · 230e6d02 | Live | `1TeWUD1Y6Bg` |
+| 2026-11-28 | [2026-11-28 · 1 John 4:11](https://youtu.be/GUoSZ0s7l44)<br><sub>매일의 말씀 2026-11-28 · 네빌 해설｜요한일서 4:11 하나님이 이같이 우리를 사랑하셨은즉</sub> | Long | 매일의 말씀 · 한국어 | Archived · de173935 | Live | `GUoSZ0s7l44` |
+| 2026-11-28 | [2026-11-28 · 1 John 4:11](https://www.youtube.com/shorts/6_Xts2RtlTI)<br><sub>매일의 말씀 2026-11-28｜요한일서 4:11 사랑은 빚 갚기가 아니라 근원의 넘침입니다</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Archived · de173935 | Live | `6_Xts2RtlTI` |
+| 2026-11-28 | [2026-11-28 · 1 John 4:11](https://www.youtube.com/shorts/g0Tk38_wz-E)<br><sub>매일의 말씀 2026-11-28｜요한일서 4:11 오늘, 이미 사랑받는 사람으로서 누구를 사랑하겠습니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Archived · de173935 | Live | `g0Tk38_wz-E` |
 | 2026-11-27 | [2026-11-27 · Psalm 100:4](https://youtu.be/RzHZ1VVKv6M)<br><sub>Daily Verse 2026-11-27 · Psalm 100:4 | Enter Into His Gates with Thanksgiving</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 469923a7 | Live | `RzHZ1VVKv6M` |
 | 2026-11-27 | [2026-11-27 · Psalm 100:4](https://www.youtube.com/shorts/ttcES30-lqQ)<br><sub>Daily Verse 2026-11-27 | Psalm 100:4 Thanksgiving Is the Way In</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 469923a7 | Live | `ttcES30-lqQ` |
 | 2026-11-27 | [2026-11-27 · Psalm 100:4](https://www.youtube.com/shorts/2wlgOmV8xx8)<br><sub>Daily Verse 2026-11-27 | Psalm 100:4 What Will You Thank God for Before You See It?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 469923a7 | Live | `2wlgOmV8xx8` |
