@@ -8632,6 +8632,150 @@ publications:
   playlist: 매일의 말씀 · 한국어
   archive_note: de173935-5fcf-40c3-91b0-7cb22c76e933
   status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Jeremiah 29:11
+  language: zh
+  type: Long
+  title: '每日經文 2026-11-26 · Neville 解讀｜耶利米書 29:11 耶和華說：我知道我向你們所懷的意念是賜平安的意念'
+  published: '2026-11-28'
+  url: https://youtu.be/fOcQzDQMmKA
+  native_id: fOcQzDQMmKA
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: ee4001a7-5433-4288-8615-e330abee49a3
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Jeremiah 29:11
+  language: zh
+  type: Short (short-hook)
+  title: '每日經文 2026-11-26｜耶利米書 29:11 末後已經定了，指望不是空想 #Shorts'
+  published: '2026-11-28'
+  url: https://www.youtube.com/shorts/IbvnbHmVc9g
+  native_id: IbvnbHmVc9g
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: ee4001a7-5433-4288-8615-e330abee49a3
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Jeremiah 29:11
+  language: zh
+  type: Short (short-funnel)
+  title: '每日經文 2026-11-26｜耶利米書 29:11 今天，你的生命裡哪一個領域仍然像巴比倫？ #Shorts'
+  published: '2026-11-28'
+  url: https://www.youtube.com/shorts/BRHfn8myisI
+  native_id: BRHfn8myisI
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: ee4001a7-5433-4288-8615-e330abee49a3
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Jeremiah 29:11
+  language: en
+  type: Long
+  title: 'Daily Verse 2026-11-26 · Jeremiah 29:11 | An Expected End: Hope Is Not Wishful Thinking'
+  published: '2026-11-28'
+  url: https://youtu.be/fqxHRphZ9xk
+  native_id: fqxHRphZ9xk
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 2278c3a5-6a69-41f0-80de-ed51cb213094
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Jeremiah 29:11
+  language: en
+  type: Short (short-hook)
+  title: 'Daily Verse 2026-11-26 | Jeremiah 29:11 An Expected End #Shorts'
+  published: '2026-11-28'
+  url: 
+  native_id: 
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 2278c3a5-6a69-41f0-80de-ed51cb213094
+  status: Held — not uploaded (To Do #91 API-demo vehicle)
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Jeremiah 29:11
+  language: en
+  type: Short (short-funnel)
+  title: 'Daily Verse 2026-11-26 | Jeremiah 29:11 Which Area of Your Life Still Looks Like Babylon? #Shorts'
+  published: '2026-11-28'
+  url: https://www.youtube.com/shorts/5wVG-UX2__U
+  native_id: 5wVG-UX2__U
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 2278c3a5-6a69-41f0-80de-ed51cb213094
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Jeremiah 29:11
+  language: ja
+  type: Long
+  title: '毎日の聖句 2026-11-26 · ネヴィル解読｜エレミヤ書 29:11 主は言われる、わたしがあなたがたに対していだいている計画はわたしが知っている'
+  published: '2026-11-28'
+  url: https://youtu.be/etr5e1oDTac
+  native_id: etr5e1oDTac
+  playlist: 毎日の聖句 · 日本語
+  archive_note: afc9e663-4915-4eef-99de-c09358f4bd54
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Jeremiah 29:11
+  language: ja
+  type: Short (short-hook)
+  title: '毎日の聖句 2026-11-26｜エレミヤ書 29:11 終わりは既に定められ、希望は空想ではない #Shorts'
+  published: '2026-11-28'
+  url: https://www.youtube.com/shorts/lWzieJmyjNM
+  native_id: lWzieJmyjNM
+  playlist: 毎日の聖句 · 日本語
+  archive_note: afc9e663-4915-4eef-99de-c09358f4bd54
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Jeremiah 29:11
+  language: ja
+  type: Short (short-funnel)
+  title: '毎日の聖句 2026-11-26｜エレミヤ書 29:11 今日、あなたの人生でまだバビロンのような領域はどこですか #Shorts'
+  published: '2026-11-28'
+  url: https://www.youtube.com/shorts/v5e7T0RTad8
+  native_id: v5e7T0RTad8
+  playlist: 毎日の聖句 · 日本語
+  archive_note: afc9e663-4915-4eef-99de-c09358f4bd54
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Jeremiah 29:11
+  language: ko
+  type: Long
+  title: '매일의 말씀 2026-11-26 · 네빌 해설｜예레미야 29:11 여호와의 말씀이니라 너희를 향한 나의 생각을 내가 아나니'
+  published: '2026-11-28'
+  url: https://youtu.be/LFzkCT3sLgw
+  native_id: LFzkCT3sLgw
+  playlist: 매일의 말씀 · 한국어
+  archive_note: bc90a6d3-72d7-4aba-9575-28cbbcd21d2f
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Jeremiah 29:11
+  language: ko
+  type: Short (short-hook)
+  title: '매일의 말씀 2026-11-26｜예레미야 29:11 마지막은 이미 정해졌고, 소망은 공상이 아닙니다 #Shorts'
+  published: '2026-11-28'
+  url: https://www.youtube.com/shorts/DaMqUtxCnd8
+  native_id: DaMqUtxCnd8
+  playlist: 매일의 말씀 · 한국어
+  archive_note: bc90a6d3-72d7-4aba-9575-28cbbcd21d2f
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Jeremiah 29:11
+  language: ko
+  type: Short (short-funnel)
+  title: '매일의 말씀 2026-11-26｜예레미야 29:11 오늘, 당신의 삶에서 아직 바벨론 같은 영역은 어디입니까 #Shorts'
+  published: '2026-11-28'
+  url: https://www.youtube.com/shorts/f9Rws2OEphU
+  native_id: f9Rws2OEphU
+  playlist: 매일의 말씀 · 한국어
+  archive_note: bc90a6d3-72d7-4aba-9575-28cbbcd21d2f
+  status: Public
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026
