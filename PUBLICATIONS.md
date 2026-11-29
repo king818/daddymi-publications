@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**728 public videos** · 148 replaced/private versions · Come, Follow Me 2026: 285 · Daily Motivational: 13 · Daily Verse · Neville Readings: 365 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**740 public videos** · 148 replaced/private versions · Come, Follow Me 2026: 285 · Daily Motivational: 13 · Daily Verse · Neville Readings: 377 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（144）
@@ -300,10 +300,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/HYBj9c6Z5EU)<br><sub>2026 Week 45 | God Goes to the Exiles | Ezekiel</sub> | Short (hook) | Come, Follow Me 2026 (English) | Archived · 777370cb | Live | `HYBj9c6Z5EU` |
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/oCqZeKxPCdE)<br><sub>2026 Week 45 | A Heart of Flesh, Not Stone | Ezekiel</sub> | Short (funnel) | Come, Follow Me 2026 (English) | Archived · f18bffbe | Live | `oCqZeKxPCdE` |
 
-## 每日經文 · Neville 解讀 — 中文（138）
+## 每日經文 · Neville 解讀 — 中文（141）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | [2026-11-29 · 以賽亞書 40:3](https://youtu.be/LAHsbDL2ZNc)<br><sub>每日經文 2026-11-29 · Neville 解讀｜以賽亞書 40:3 有人聲喊着說：在曠野預備耶和華的路</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4b6f0e69 | 已發布 | `LAHsbDL2ZNc` |
+| 2026-11-29 | [2026-11-29 · 以賽亞書 40:3](https://www.youtube.com/shorts/gWPRYw2FM4U)<br><sub>每日經文 2026-11-29｜以賽亞書 40:3 路不是等來的，是在心裡修直的</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4b6f0e69 | 已發布 | `gWPRYw2FM4U` |
+| 2026-11-29 | [2026-11-29 · 以賽亞書 40:3](https://www.youtube.com/shorts/CAqvhofNXkA)<br><sub>每日經文 2026-11-29｜以賽亞書 40:3 今天，你的曠野是哪一個？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4b6f0e69 | 已發布 | `CAqvhofNXkA` |
 | 2026-11-28 | [2026-11-28 · 約翰一書 4:11](https://youtu.be/NkXU1415J0c)<br><sub>每日經文 2026-11-28 · Neville 解讀｜約翰一書 4:11 親愛的弟兄啊，上帝既是這樣愛我們，我們也當彼此相愛</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 2abe5ebd | 已發布 | `NkXU1415J0c` |
 | 2026-11-28 | [2026-11-28 · 約翰一書 4:11](https://www.youtube.com/shorts/9YuHy1HqZEE)<br><sub>每日經文 2026-11-28｜約翰一書 4:11 愛不是還債，是源頭的流溢</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 2abe5ebd | 已發布 | `9YuHy1HqZEE` |
 | 2026-11-28 | [2026-11-28 · 約翰一書 4:11](https://www.youtube.com/shorts/sPzdhbllwhY)<br><sub>每日經文 2026-11-28｜約翰一書 4:11 今天，你願意從「已經被愛」出發，去愛哪一個人？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 2abe5ebd | 已發布 | `sPzdhbllwhY` |
@@ -443,10 +446,19 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/pvP-BoX9vN0)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜聖經是你自己意識的自傳</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 1f8daa60 | 已發布 | `pvP-BoX9vN0` |
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/zMRz5A8ZLyg)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜你不是等著被組裝的人</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d7f07ddb | 已發布 | `zMRz5A8ZLyg` |
 
-## Daily Verse · Neville Readings — English (227)
+## Daily Verse · Neville Readings — English (236)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | [2026-11-29 · Isaiah 40:3](https://youtu.be/wqxYg6dwDEI)<br><sub>Daily Verse 2026-11-29 · Isaiah 40:3 | The Road Is Not Waited For — It Is Made Straight Within</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 0fea8471 | Live | `wqxYg6dwDEI` |
+| 2026-11-29 | [2026-11-29 · Isaiah 40:3](https://www.youtube.com/shorts/jgMe6DrQeLs)<br><sub>Daily Verse 2026-11-29 | Isaiah 40:3 The Road Is Made Straight Within</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 0fea8471 | Live | `jgMe6DrQeLs` |
+| 2026-11-29 | [2026-11-29 · Isaiah 40:3](https://www.youtube.com/shorts/EmK-2RMFXYc)<br><sub>Daily Verse 2026-11-29 | Isaiah 40:3 What Is Your Wilderness Today?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 0fea8471 | Live | `EmK-2RMFXYc` |
+| 2026-11-29 | [2026-11-29 · Isaiah 40:3](https://youtu.be/vfAPS3n6y14)<br><sub>毎日の聖句 2026-11-29 · ネヴィル解読｜イザヤ書 40:3 呼ばわる者の声がする、「荒野に主の道を備え</sub> | Long | 毎日の聖句 · 日本語 | Archived · 8cc933a2 | Live | `vfAPS3n6y14` |
+| 2026-11-29 | [2026-11-29 · Isaiah 40:3](https://www.youtube.com/shorts/WGCz972q3PU)<br><sub>毎日の聖句 2026-11-29｜イザヤ書 40:3 道は待つものではなく、心の中で整えるもの</sub> | Short (short-hook) | 毎日の聖句 · 日本語 | Archived · 8cc933a2 | Live | `WGCz972q3PU` |
+| 2026-11-29 | [2026-11-29 · Isaiah 40:3](https://www.youtube.com/shorts/J6Di_It2dJk)<br><sub>毎日の聖句 2026-11-29｜イザヤ書 40:3 今日、あなたの荒野は何ですか</sub> | Short (short-funnel) | 毎日の聖句 · 日本語 | Archived · 8cc933a2 | Live | `J6Di_It2dJk` |
+| 2026-11-29 | [2026-11-29 · Isaiah 40:3](https://youtu.be/mz4AeppXegw)<br><sub>매일의 말씀 2026-11-29 · 네빌 해설｜이사야 40장 3절 외치는 자의 소리여 이르되 너희는 광야에서</sub> | Long | 매일의 말씀 · 한국어 | Archived · ad6cfc5b | Live | `mz4AeppXegw` |
+| 2026-11-29 | [2026-11-29 · Isaiah 40:3](https://www.youtube.com/shorts/p7xSuK75q4Y)<br><sub>매일의 말씀 2026-11-29｜이사야 40장 3절 길은 기다리는 것이 아니라 마음속에서 곧게 닦는 것입니다</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Archived · ad6cfc5b | Live | `p7xSuK75q4Y` |
+| 2026-11-29 | [2026-11-29 · Isaiah 40:3](https://www.youtube.com/shorts/RRy7y8jcCwI)<br><sub>매일의 말씀 2026-11-29｜이사야 40장 3절 오늘, 여러분의 광야는 무엇입니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Archived · ad6cfc5b | Live | `RRy7y8jcCwI` |
 | 2026-11-28 | [2026-11-28 · 1 John 4:11](https://youtu.be/hw6dCT1JaLs)<br><sub>Daily Verse 2026-11-28 · 1 John 4:11 | Love Is Not a Debt — It Is the Overflow of the Source</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · c4e78693 | Live | `hw6dCT1JaLs` |
 | 2026-11-28 | [2026-11-28 · 1 John 4:11](https://www.youtube.com/shorts/RhLpWAPlX9k)<br><sub>Daily Verse 2026-11-28 | 1 John 4:11 Love Is Not a Debt</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · c4e78693 | Live | `RhLpWAPlX9k` |
 | 2026-11-28 | [2026-11-28 · 1 John 4:11](https://www.youtube.com/shorts/KYvnlQ198W8)<br><sub>Daily Verse 2026-11-28 | 1 John 4:11 Who Will You Love From Being Loved First?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · c4e78693 | Live | `KYvnlQ198W8` |
