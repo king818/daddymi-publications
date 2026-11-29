@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<noscript><style>.stage-intro{display:none !important;}</style></noscript>
 <link rel="canonical" href="https://daddymi777.com/zanguang/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="《讚光篇》·《今生有幸與光同行》— 敬贈本尊道宋七力先生">
@@ -70,9 +71,87 @@
     .poem{font-size:17.5px;}
     .stanza p{font-size:16.5px;}
   }
+  /* ===== Stage opening intro (CSS-driven; JS only enhances) ===== */
+  .stage-intro{
+    position:fixed; inset:0; z-index:999; overflow:hidden;
+    background:#04160f;
+    animation:intro-out .6s ease 2.55s forwards;
+  }
+  .stage-light{
+    position:absolute; inset:0;
+    background:radial-gradient(ellipse 58% 64% at 50% 46%, rgba(255,216,124,.96) 0%, rgba(240,190,80,.55) 34%, rgba(160,110,40,.18) 58%, rgba(0,0,0,0) 78%);
+    opacity:.16; transform:scale(.55);
+    animation:light-in 2s ease .45s forwards;
+  }
+  .curtain{
+    position:absolute; top:0; bottom:0; width:52%;
+    background:
+      repeating-linear-gradient(90deg, #0a3524 0 26px, #07271b 26px 44px, #0d4030 44px 70px),
+      linear-gradient(180deg,#0d4530,#06231a);
+    box-shadow:inset 0 -70px 60px -30px rgba(0,0,0,.55);
+    will-change:transform;
+  }
+  .curtain.left{left:0; border-right:3px solid rgba(217,180,91,.85); animation:curtain-l 2.1s cubic-bezier(.66,0,.24,1) .45s forwards;}
+  .curtain.right{right:0; border-left:3px solid rgba(217,180,91,.85); animation:curtain-r 2.1s cubic-bezier(.66,0,.24,1) .45s forwards;}
+  .curtain::after{
+    content:""; position:absolute; left:0; right:0; bottom:0; height:14px;
+    background:repeating-linear-gradient(90deg, rgba(217,180,91,.7) 0 3px, rgba(217,180,91,0) 3px 12px);
+    opacity:.45;
+  }
+  .stage-seam{
+    position:absolute; top:0; bottom:0; left:50%; width:3px; transform:translateX(-50%); z-index:2;
+    background:linear-gradient(180deg, rgba(255,220,140,0), rgba(255,220,140,.9) 30%, rgba(255,220,140,.9) 70%, rgba(255,220,140,0));
+    filter:blur(1px);
+    animation:seam-out .5s ease .55s forwards;
+  }
+  .valance{
+    position:absolute; top:0; left:0; right:0; height:56px; z-index:3;
+    background:linear-gradient(180deg,#0f4c36 0%, #093626 78%, #072a1e 100%);
+    border-bottom:2px solid rgba(217,180,91,.8);
+    box-shadow:0 10px 24px rgba(0,0,0,.35);
+  }
+  .stage-title{
+    position:absolute; inset:0; z-index:4;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    color:var(--gold); text-align:center;
+    animation:title-out .7s ease 1.05s forwards;
+  }
+  .stage-title .t1{font-size:34px; font-weight:700; letter-spacing:.28em; text-indent:.28em;}
+  .stage-title .t2{font-size:13px; letter-spacing:.42em; text-indent:.42em; margin-top:12px; color:var(--ivory-dim);}
+  .stage-hint{
+    position:absolute; bottom:26px; left:0; right:0; z-index:4; text-align:center;
+    color:var(--ivory-dim); font-size:13px; letter-spacing:.3em; text-indent:.3em;
+    animation:hint-pulse 1.6s ease-in-out infinite;
+  }
+  .stage-intro.done{
+    animation:none; opacity:0; visibility:hidden; pointer-events:none;
+    transition:opacity .3s ease, visibility 0s linear .3s;
+  }
+  @keyframes curtain-l{to{transform:translateX(-104%);}}
+  @keyframes curtain-r{to{transform:translateX(104%);}}
+  @keyframes light-in{to{opacity:1; transform:scale(1);}}
+  @keyframes title-out{to{opacity:0; transform:translateY(-8px);}}
+  @keyframes seam-out{to{opacity:0;}}
+  @keyframes intro-out{to{opacity:0; visibility:hidden; pointer-events:none;}}
+  @keyframes hint-pulse{0%,100%{opacity:.45;}50%{opacity:.95;}}
+  @media (prefers-reduced-motion: reduce){
+    .stage-intro{display:none !important;}
+  }
 </style>
 </head>
 <body>
+<div class="stage-intro" aria-hidden="true">
+  <div class="stage-light"></div>
+  <div class="curtain left"></div>
+  <div class="curtain right"></div>
+  <div class="stage-seam"></div>
+  <div class="valance"></div>
+  <div class="stage-title">
+    <div class="t1">讚光篇</div>
+    <div class="t2">敬贈之作</div>
+  </div>
+  <div class="stage-hint">輕觸任意處進入</div>
+</div>
 <div class="sitehead"><a href="https://daddymi777.com/"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"><span>米老爸 DADDY MI</span></a></div>
 <div class="wrap">
   <header>
@@ -191,5 +270,25 @@
     <p>© 2026 米老爸 Daddy Mi</p>
   </footer>
 </div>
+<script>
+(function(){
+  var intro=document.querySelector('.stage-intro');
+  if(!intro) return;
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    intro.parentNode.removeChild(intro); return;
+  }
+  var done=false;
+  function finish(){
+    if(done) return; done=true;
+    intro.classList.add('done');
+    document.documentElement.style.overflow='';
+    setTimeout(function(){ if(intro.parentNode) intro.parentNode.removeChild(intro); },380);
+  }
+  document.documentElement.style.overflow='hidden';
+  intro.addEventListener('click', finish);
+  intro.addEventListener('touchstart', finish, {passive:true});
+  setTimeout(finish, 3400);
+})();
+</script>
 </body>
 </html>
