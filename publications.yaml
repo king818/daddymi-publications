@@ -10871,6 +10871,23 @@ replaced_or_private:
   qc: gates quotations 10/10 READ as printed (Ex 15:1-2 verbatim); final 1265.834 s, -16.91 LUFS, yuv420p bt709 limited; API read-back verify ALL OK 2026-11-29
   locations: YouTube (above); Evernote archive note fbbe79a6-9b0a-4b85-aa96-bfd5cc8eaa37 (ZIP cfm-2026-week16-en.zip, MD5 8fd79f28946f2bb7773e3a625031e477); Google Drive Lesson 16/en cfm-bf16-en-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-16-red-sea
 
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 22 — Judges
+  language: en
+  type: Long
+  title: 'CFM 2026 Week 22 (May 25–31) | The Lord Raised Up a Deliverer · Judges 2–4; 6–8; 13–16'
+  published: '2026-11-29'
+  url: https://youtu.be/lc5ELsiuQ-A
+  native_id: lc5ELsiuQ-A
+  playlist: Come Follow Me 2026 (English)
+  archive_note: 574df1cd-9c77-476c-b29c-f7ff27aa5f29
+  status: Live
+  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
+  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
+  qc: gates quotations 6/6 READ, one AI-disclosure block excised; final 1385.130 s, -16.89 LUFS, yuv420p bt709 limited; API read-back verify ALL OK 2026-11-29
+  locations: YouTube (above); Evernote archive note 574df1cd-9c77-476c-b29c-f7ff27aa5f29 (ZIP cfm-2026-week22-en.zip, MD5 bb20bc5387746a601e6508fdd3e0d8c5); Google Drive Lesson 22/en cfm-bf22-en-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-22-judges
+
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
   reason: The 2026-11-19 packs lane published Lessons 23 ZH, 23 EN and 24 ZH (9 pieces) and then hit the exhausted generic quota pool (403 quotaExceeded on a captions list call during the Lesson 24 ZH finalize verify) and stopped per protocol. Not yet uploaded — Lesson 24 EN, Lesson 30 ZH, Lesson 30 EN, and the EN sets of Lessons 25–29 (8 sets, 24 pieces; all upload-packs authored and builder-verified 2026-11-19). Also pending — the pinned comment on the Lesson 24 ZH long R6UD0txPBK4, the post-reset read-back verify of the two Lesson 24 ZH Shorts, and the Evernote archive notes for Lessons 23 ZH, 23 EN and 24 ZH.
