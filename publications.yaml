@@ -10820,6 +10820,23 @@ replaced_or_private:
   qc: gates quotations 6/6 READ; final 1344.661 s, -16.66 LUFS, yuv420p bt709 limited; dual captions zh-Hant/zh-Hans; API read-back verify ALL OK 2026-11-29
   locations: YouTube (above); Evernote archive note 3d17e6d3-e06d-450c-a7ba-a1787ac30eb6 (ZIP cfm-2026-week17-zh.zip, MD5 feb431402d4c3ff4f644ad9cd91719f1); Google Drive Lesson 17/zh cfm-bf17-zh-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-17-ten-commandments
 
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 21 — Joshua
+  language: zh
+  type: Long
+  title: 來跟隨我 2026 第21週（5月18日–24日）｜你當剛強壯膽 · 約書亞記 1–8；23–24
+  published: '2026-11-29'
+  url: https://youtu.be/lZS9xo8FStk
+  native_id: lZS9xo8FStk
+  playlist: 來跟隨我 2026（中文）
+  archive_note: 8b9bea7f-3b48-4835-b855-211649ebec25
+  status: Live
+  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
+  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
+  qc: gates quotations 6/6 READ; final 1458.559 s, -16.50 LUFS, yuv420p bt709 limited; dual captions zh-Hant/zh-Hans; API read-back verify ALL OK 2026-11-29
+  locations: YouTube (above); Evernote archive note 8b9bea7f-3b48-4835-b855-211649ebec25 (ZIP cfm-2026-week21-zh.zip, MD5 f74fff37d7fe7b660798425fd3b04edb); Google Drive Lesson 21/zh cfm-bf21-zh-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-21-joshua
+
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
   reason: The 2026-11-19 packs lane published Lessons 23 ZH, 23 EN and 24 ZH (9 pieces) and then hit the exhausted generic quota pool (403 quotaExceeded on a captions list call during the Lesson 24 ZH finalize verify) and stopped per protocol. Not yet uploaded — Lesson 24 EN, Lesson 30 ZH, Lesson 30 EN, and the EN sets of Lessons 25–29 (8 sets, 24 pieces; all upload-packs authored and builder-verified 2026-11-19). Also pending — the pinned comment on the Lesson 24 ZH long R6UD0txPBK4, the post-reset read-back verify of the two Lesson 24 ZH Shorts, and the Evernote archive notes for Lessons 23 ZH, 23 EN and 24 ZH.
