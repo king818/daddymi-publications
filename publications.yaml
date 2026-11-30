@@ -10770,6 +10770,39 @@ replaced_or_private:
   qc: measured brightness mean luma 114.9, min 53.7, dark 0/14 PASS
   locations: YouTube (above); Evernote archive note 42cdd257-d326-4e0d-b15d-4c10d1a41ee1 (zip contains en-funnel.mp4); VM run folder final/shorts/en-funnel.mp4 (MD5 de86c7e0647a1ce4ee56ace15b097323)
 
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 9 — Isaac
+  language: zh
+  type: Long
+  title: 來跟隨我 2026 第9週（2月23日–3月1日）｜耶和華豈有難成的事嗎？ · 創世記 18–23
+  published: '2026-11-29'
+  url: https://youtu.be/xBBqDCsa8-Y
+  native_id: xBBqDCsa8-Y
+  playlist: 來跟隨我 2026（中文）
+  archive_note: d016a322-cdc4-4cf0-893d-84ba2cc7eb02
+  status: Live
+  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
+  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
+  qc: quotation gate 12/12 PASS (addendum); API read-back verify ALL OK 2026-11-29
+  locations: YouTube (above); Evernote archive note d016a322-cdc4-4cf0-893d-84ba2cc7eb02 (ZIP cfm-2026-week09-zh.zip, MD5 37fd1778e7ed43264f5233f53a2593d5); VM run folder 2026-11-01-cfm-backfill-09-isaac; mini ~/cfm-bf09 (retained)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 9 — Isaac
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2026 Week 9 (Feb 23–Mar 1) | Is Any Thing Too Hard for the Lord? — Genesis 18–23'
+  published: '2026-11-29'
+  url: https://youtu.be/4h59NpMlnLU
+  native_id: 4h59NpMlnLU
+  playlist: Come Follow Me 2026 (English)
+  archive_note: e4769fe0-90c9-4767-b846-6147d0450076
+  status: Live
+  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
+  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
+  qc: gates G2 zero names, G4 quotations 17/17 READ; final 1074.431 s, -16.87 LUFS, yuv420p bt709 limited; API read-back verify ALL OK 2026-11-29
+  locations: YouTube (above); Evernote archive note e4769fe0-90c9-4767-b846-6147d0450076 (ZIP cfm-2026-week09-en.zip, MD5 7a7d03e736e5fd99c58d8854cdc9e2c9); Google Drive Lesson 09/en cfm-bf09-en-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-09-isaac; mini ~/cfm-bf09 (retained)
+
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
   reason: The 2026-11-19 packs lane published Lessons 23 ZH, 23 EN and 24 ZH (9 pieces) and then hit the exhausted generic quota pool (403 quotaExceeded on a captions list call during the Lesson 24 ZH finalize verify) and stopped per protocol. Not yet uploaded — Lesson 24 EN, Lesson 30 ZH, Lesson 30 EN, and the EN sets of Lessons 25–29 (8 sets, 24 pieces; all upload-packs authored and builder-verified 2026-11-19). Also pending — the pinned comment on the Lesson 24 ZH long R6UD0txPBK4, the post-reset read-back verify of the two Lesson 24 ZH Shorts, and the Evernote archive notes for Lessons 23 ZH, 23 EN and 24 ZH.

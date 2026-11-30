@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**740 public videos** · 148 replaced/private versions · Come, Follow Me 2026: 285 · Daily Motivational: 13 · Daily Verse · Neville Readings: 377 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**740 public videos** · 150 replaced/private versions · Come, Follow Me 2026: 285 · Daily Motivational: 13 · Daily Verse · Neville Readings: 377 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（144）
@@ -830,15 +830,16 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## Replaced / Private versions (148)
+## Replaced / Private versions (150)
 
 Same productions, kept for the record — not public.
 
 
-### 已取代 / Private · 來跟隨我 2026 — 中文（23）
+### 已取代 / Private · 來跟隨我 2026 — 中文（24）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | [第 9 週 · 耶和華豈有難成的事嗎？](https://youtu.be/xBBqDCsa8-Y)<br><sub>來跟隨我 2026 第9週（2月23日–3月1日）｜耶和華豈有難成的事嗎？ · 創世記 18–23</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · d016a322 | 已發布 | `xBBqDCsa8-Y` |
 | 2026-11-26 | [第 43 週 · 我未將你造在腹中，我已曉得你](https://youtu.be/LCDNFjjBmcg)<br><sub>來跟隨我 2026 第43週（10月19日–10月25日）｜我未將你造在腹中，我已曉得你 · 耶利米書 1–3；7；16–18；20</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · e4e2cd02 | 已發布 | `LCDNFjjBmcg` |
 | 2026-11-26 | [第 43 週 · 離棄活水泉源，鑿破裂的池子](https://youtu.be/dQBlDbiKEW4)<br><sub>2026 第43週｜離棄活水泉源，鑿破裂的池子</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · e4e2cd02 | 已發布 | `dQBlDbiKEW4` |
 | 2026-11-26 | [第 43 週 · 每天回到活水——七天操練](https://youtu.be/e6gl4WpFTEg)<br><sub>2026 第43週｜每天回到活水——七天操練</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · e4e2cd02 | 已發布 | `e6gl4WpFTEg` |
@@ -863,10 +864,11 @@ Same productions, kept for the record — not public.
 | 2026-10-31 | [第 45 週 · 我必將新靈放在你們裡面·以西結書](https://youtu.be/M6DCRkuU8SU)<br><sub>來跟隨我 2026 第45週（11月2日–8日）｜我必將新靈放在你們裡面·以西結書</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · 383b7ee1 | Private | `M6DCRkuU8SU` |
 | 2026-10-31 | [第 44 週 · 我必使哀哭變為歡樂](https://youtu.be/qB2wYXHaaPg)<br><sub>來跟隨我 2026 第44週（10月26日–11月1日）｜我必使哀哭變為歡樂 · 耶利米書</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · 4327f78b | Private · 已被取代 | `qB2wYXHaaPg` |
 
-### 已取代 / Private · Come, Follow Me 2026 — English (22)
+### 已取代 / Private · Come, Follow Me 2026 — English (23)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | [Week 9 · Isaac](https://youtu.be/4h59NpMlnLU)<br><sub>Come, Follow Me 2026 Week 9 (Feb 23–Mar 1) | Is Any Thing Too Hard for the Lord? — Genesis 18–23</sub> | Long | Come Follow Me 2026 (English) | Archived · e4769fe0 | Live | `4h59NpMlnLU` |
 | 2026-11-26 | [Week 43 · Jeremiah 1–3; 7; 16–18; 20](https://youtu.be/z2gv7Gtm0lE)<br><sub>Come, Follow Me Week 43 | Before I Formed Thee in the Belly I Knew Thee — Jeremiah 1–3; 7; 16–18; 20</sub> | Long | Come Follow Me 2026 (English) | Archived · 30ce5b2c | Live | `z2gv7Gtm0lE` |
 | 2026-11-26 | [Week 43 · Jeremiah 1–3; 7; 16–18; 20](https://youtu.be/IgG0DA426Is)<br><sub>2026 Week 43 | Broken Cisterns That Can Hold No Water</sub> | Short (hook) | Come Follow Me 2026 (English) | Archived · 30ce5b2c | Live | `IgG0DA426Is` |
 | 2026-11-26 | [Week 43 · Jeremiah 1–3; 7; 16–18; 20](https://youtu.be/vjMVGJx7VbA)<br><sub>2026 Week 43 | Return to the Living Water — A Seven-Day Practice</sub> | Short (funnel) | Come Follow Me 2026 (English) | Archived · 30ce5b2c | Live | `vjMVGJx7VbA` |
