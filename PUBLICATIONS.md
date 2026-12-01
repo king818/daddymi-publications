@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**740 public videos** · 155 replaced/private versions · Come, Follow Me 2026: 285 · Daily Motivational: 13 · Daily Verse · Neville Readings: 377 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**746 public videos** · 155 replaced/private versions · Come, Follow Me 2026: 285 · Come, Follow Me 2027: 6 · Daily Motivational: 13 · Daily Verse · Neville Readings: 377 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（144）
@@ -829,6 +829,22 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | ["할 수 없다" — 그는 "할 수 있다"고 들었습니다 | Lives of Light Ep.1](https://www.youtube.com/shorts/R90dnisrmo4) | Short | Daily Motivational | Not archived yet | Live | `R90dnisrmo4` |
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
+
+## Come, Follow Me 2027 — 中文（3）
+
+| 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
+|---|---|---|---|---|---|---|
+| 2026-12-01 | [來跟隨我 2027 第1週（12月28日–1月3日）｜情願照你的話成就在我身上 · 馬太福音 1；路加福音 1](https://youtu.be/e5BTGp_2lwA) | 長集 | 來跟隨我 2027（中文） | 已存档 · df99fe2d | 已發布 | `e5BTGp_2lwA` |
+| 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d8e22ea3 | 已發布 | `1eZ8GVTDUx0` |
+| 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 22e70fa6 | 已發布 | `pewC5CwTBhI` |
+
+## Come, Follow Me 2027 — English (3)
+
+| 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
+|---|---|---|---|---|---|---|
+| 2026-12-01 | [Come, Follow Me 2027 Week 1 (Dec 28–Jan 3) | Be It unto Me According to Thy Word — Matthew 1; Luke 1](https://youtu.be/ognW2JNHimo) | Long | Come, Follow Me 2027 (English) | Archived · feacc967 | Live | `ognW2JNHimo` |
+| 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 98581128 | Live | `3fy28MYXJh4` |
+| 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 0b744cd5 | Live | `bC5PpC4utKY` |
 
 ## Replaced / Private versions (155)
 

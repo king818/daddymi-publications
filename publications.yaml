@@ -8920,6 +8920,108 @@ publications:
   playlist: 매일의 말씀 · 한국어
   archive_note: ad6cfc5b-cf73-4639-a439-d488e5be38f1
   status: Public
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第1週（12月28日–1月3日）｜情願照你的話成就在我身上 · 馬太福音 1；路加福音 1'
+  published: '2026-12-01'
+  url: https://youtu.be/e5BTGp_2lwA
+  native_id: e5BTGp_2lwA
+  playlist: 來跟隨我 2027（中文）
+  archive_note: df99fe2d-ce77-4b82-83f7-e07d1a2d6048
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (transcription)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS (14/14 pinned quotations read; fixed closing carried once by frozen outro); BGM verify 7/7 windows −8.00 dB; final 1151.661 s, −16.38 LUFS / TP −1.12, yuv420p bt709 limited, measured brightness mean YAVG 76.93 PASS; API read-back verify ALL-OK 2026-12-01
+  locations: YouTube (above); Evernote archive note df99fe2d-ce77-4b82-83f7-e07d1a2d6048 (Gospel notebook, ZIP cfm2027-w01-zh-long.zip MD5 1c10e625bd62da5f57ceb41a57f36f88 — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: zh
+  type: Short (hook)
+  title: '2027 第1週｜在神凡事都能——馬利亞的那句回應 #Shorts'
+  published: '2026-12-01'
+  url: https://youtu.be/1eZ8GVTDUx0
+  native_id: 1eZ8GVTDUx0
+  playlist: 來跟隨我 2027（中文）
+  archive_note: d8e22ea3-260f-4769-9c67-48c1db31b3d4
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1043…1051; Shorts build (concat + burned captions); BGM −10 dB
+  qc: contact sheet PASS (≥1 fps visual read); freeze scan max identical-frame run 0.5 s; brightness mean YAVG 44.61–55.55 across the Shorts set PASS; BGM −10.01…−10.02 dB; API read-back verify ALL-OK 2026-12-01
+  locations: YouTube (above); Evernote archive note d8e22ea3-260f-4769-9c67-48c1db31b3d4 (Gospel notebook, ZIP cfm2027-w01-zh-hook.zip MD5 641d1959cf36207dbbb1af3572df2a93, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-zh-hook.mp4 (MD5 d94f908f80f164bcbef7f1f686e1b4a5)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: zh
+  type: Short (funnel)
+  title: '2027 第1週｜等了那麼久，神真的聽見了嗎？ #Shorts'
+  published: '2026-12-01'
+  url: https://youtu.be/pewC5CwTBhI
+  native_id: pewC5CwTBhI
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 22e70fa6-c414-443e-9c77-a90622111b9a
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1043…1051; Shorts build (concat + burned captions); BGM −10 dB
+  qc: contact sheet PASS (≥1 fps visual read); freeze scan max identical-frame run 0.5 s; brightness mean YAVG 44.61–55.55 across the Shorts set PASS; BGM −10.01…−10.02 dB; API read-back verify ALL-OK 2026-12-01
+  locations: YouTube (above); Evernote archive note 22e70fa6-c414-443e-9c77-a90622111b9a (Gospel notebook, ZIP cfm2027-w01-zh-funnel.zip MD5 420eadf85a81a40657a5db8b6fa1d567, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-zh-funnel.mp4 (MD5 a30ea6ce19a7b707514e2651979f85ce)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 1 (Dec 28–Jan 3) | Be It unto Me According to Thy Word — Matthew 1; Luke 1'
+  published: '2026-12-01'
+  url: https://youtu.be/ognW2JNHimo
+  native_id: ognW2JNHimo
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: feacc967-6997-4ee1-8ac5-b00cce6c9f2b
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts, EN final re-encode) + greentea8 (transcription)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS (14/14 pinned quotations read; front AI self-disclosure block excised at splice); BGM verify 7/7 windows −8.00 dB; first final encode interrupted (no moov atom) — re-encoded on M1 mini from verified inputs; final 1323.221 s, −17.15 LUFS / TP −1.12, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 79.72 PASS; API read-back verify ALL-OK 2026-12-01
+  locations: YouTube (above); Evernote archive note feacc967-6997-4ee1-8ac5-b00cce6c9f2b (Video Artifacts notebook, ZIP cfm2027-w01-en-long.zip MD5 c80e0b41d80b06fda2d5e88b7aabf4a6 — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: en
+  type: Short (hook)
+  title: '2027 Week 1 | With God Nothing Shall Be Impossible #Shorts'
+  published: '2026-12-01'
+  url: https://youtu.be/3fy28MYXJh4
+  native_id: 3fy28MYXJh4
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 98581128-13eb-4f35-8ada-1484aca019d5
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1043…1051; Shorts build (concat + burned captions); BGM −10 dB
+  qc: contact sheet PASS (≥1 fps visual read); freeze scan max identical-frame run 0.5 s; brightness mean YAVG 44.61–55.55 across the Shorts set PASS; BGM −10.01…−10.02 dB; API read-back verify ALL-OK 2026-12-01
+  locations: YouTube (above); Evernote archive note 98581128-13eb-4f35-8ada-1484aca019d5 (Video Artifacts notebook, ZIP cfm2027-w01-en-hook.zip MD5 a1509c0503721817173e2f1d46ddc2f0, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-en-hook.mp4 (MD5 61c6ec1bb58a2438d4efc3bb682da116)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 1 | When the Answer Takes a Lifetime #Shorts'
+  published: '2026-12-01'
+  url: https://youtu.be/bC5PpC4utKY
+  native_id: bC5PpC4utKY
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 0b744cd5-6d70-47e1-8ac4-dfab78a9b5f1
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1043…1051; Shorts build (concat + burned captions); BGM −10 dB
+  qc: contact sheet PASS (≥1 fps visual read); freeze scan max identical-frame run 0.5 s; brightness mean YAVG 44.61–55.55 across the Shorts set PASS; BGM −10.01…−10.02 dB; API read-back verify ALL-OK 2026-12-01
+  locations: YouTube (above); Evernote archive note 0b744cd5-6d70-47e1-8ac4-dfab78a9b5f1 (Video Artifacts notebook, ZIP cfm2027-w01-en-funnel.zip MD5 9f0137f3371938297cade7a22722cc93, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-en-funnel.mp4 (MD5 a65975540744be6112ae8b4423bc2bd1)
+
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026
