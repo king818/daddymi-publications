@@ -84,7 +84,7 @@
            color:var(--muted);font-size:14.5px;line-height:1.85}
   .fo-msg{margin-top:14px;text-align:center;color:var(--muted);font-size:14px;line-height:1.8;
           border:1px dashed var(--hairline);border-radius:10px;padding:16px 12px}
-  .lyrbox{max-height:46vh;overflow-y:auto;padding:6px 2px;scroll-behavior:smooth}
+  .lyrbox{max-height:46vh;overflow-y:auto;padding:6px 2px}
   .lyrbox .line{cursor:pointer}
   .lyrbox .line.past{opacity:.48}
   .lyrbox .line.next{color:var(--ink)}
@@ -410,21 +410,33 @@
       for (var i = 0; i < w.cues.length; i++){ if (w.cues[i] != null && w.cues[i] <= t) ans = i; }
       return ans;
     }
+    function centerTarget(i){
+      var boxRect = w.box.getBoundingClientRect();
+      var lineRect = w.lines[i].getBoundingClientRect();
+      return w.box.scrollTop + (lineRect.top - boxRect.top) - (w.box.clientHeight - lineRect.height) / 2;
+    }
+    function follow(i){
+      // Self-healing follow, checked on every sync (rAF tick + timeupdate):
+      // if the active line is not centred, centre it with an instant
+      // scrollTop set. A one-shot smooth scrollTo can be silently dropped
+      // by the browser (seen in the wild: box froze mid-song, no JS error);
+      // an instant set cannot be dropped, and any missed pass is retried
+      // on the next frame instead of never.
+      if (i < 0 || !w.lines[i] || Date.now() <= w.holdUntil) return;
+      var target = Math.max(0, centerTarget(i));
+      if (Math.abs(w.box.scrollTop - target) > 2) { w.box.scrollTop = target; }
+    }
     function sync(){
       var i = idxAt(w.audio.currentTime);
-      if (i === w.cur) return;
-      w.cur = i;
-      for (var j = 0; j < w.lines.length; j++) {
-        w.lines[j].classList.toggle('past', j < i);
-        w.lines[j].classList.toggle('on', j === i);
-        w.lines[j].classList.toggle('next', j === i + 1);
+      if (i !== w.cur) {
+        w.cur = i;
+        for (var j = 0; j < w.lines.length; j++) {
+          w.lines[j].classList.toggle('past', j < i);
+          w.lines[j].classList.toggle('on', j === i);
+          w.lines[j].classList.toggle('next', j === i + 1);
+        }
       }
-      if (i >= 0 && w.lines[i] && Date.now() > w.holdUntil) {
-        var boxRect = w.box.getBoundingClientRect();
-        var lineRect = w.lines[i].getBoundingClientRect();
-        var target = w.box.scrollTop + (lineRect.top - boxRect.top) - (w.box.clientHeight - lineRect.height) / 2;
-        w.box.scrollTo({ top: Math.max(0, target), behavior: 'smooth' });
-      }
+      follow(i);
     }
     w.audio.addEventListener('play', function () {
       wraps.forEach(function (o) { if (o !== w && !o.audio.paused) o.audio.pause(); });
@@ -441,8 +453,10 @@
     w._sync = sync;
   });
   (function tick() {
-    wraps.forEach(function (w) { if (!w.audio.paused && !w.audio.ended) w._sync(); });
     requestAnimationFrame(tick);
+    wraps.forEach(function (w) {
+      if (!w.audio.paused && !w.audio.ended) { try { w._sync(); } catch (e) {} }
+    });
   })();
 })();
 </script>
