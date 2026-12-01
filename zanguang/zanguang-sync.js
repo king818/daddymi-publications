@@ -1,11 +1,16 @@
 /* Moving lyrics — shared by all five /zanguang/ locales.
-   While Take 1 or Take 2 plays, the sung line is highlighted and the lyric
-   frame glides so the current line stays centred (boss 2026-11-29, reversing
-   the earlier highlight-only plan). Timing comes from zanguang-timing.js
-   (window.ZG_TIMING, generated from zanguang-lyric-timing.json); each take
-   uses its own timing map. Pause / seek keep highlight and scroll in sync.
+   While Take 1, Take 2 or Take 3 plays, the sung line is highlighted and
+   the lyric frame glides so the current line stays centred (boss
+   2026-11-29). Timing comes from zanguang-timing.js (window.ZG_TIMING,
+   generated from zanguang-lyric-timing.json); each take uses its own
+   timing map. Pause / seek keep highlight and scroll in sync.
    A manual scroll inside the lyric frame suspends following for a few
-   seconds so the page never fights the reader. */
+   seconds so the page never fights the reader.
+   2026-11-30 fix: centreRow() previously used el.offsetTop, which is
+   measured from the document (no positioned ancestor), so the scroll
+   target overshot by the whole page height above the lyric frame and
+   the frame pinned to its end — lyrics never appeared to move. It now
+   measures with getBoundingClientRect() relative to the frame itself. */
 (function(){
   var T=window.ZG_TIMING;
   if(!T || !T.lines) return;
@@ -18,7 +23,8 @@
   });
   var audios=[
     {el:document.getElementById('audio-take1'), key:'take1'},
-    {el:document.getElementById('audio-take2'), key:'take2'}
+    {el:document.getElementById('audio-take2'), key:'take2'},
+    {el:document.getElementById('audio-take3'), key:'take3'}
   ].filter(function(a){ return !!a.el; });
   if(!audios.length) return;
 
@@ -48,7 +54,9 @@
   }
 
   function centreRow(el){
-    var target=el.offsetTop - box.clientHeight/2 + el.clientHeight/2;
+    var br=box.getBoundingClientRect();
+    var er=el.getBoundingClientRect();
+    var target=box.scrollTop + (er.top - br.top) - box.clientHeight/2 + el.clientHeight/2;
     if(target<0) target=0;
     box.scrollTo({top:target, behavior:'smooth'});
   }

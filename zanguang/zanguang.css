@@ -86,3 +86,23 @@ footer .langbar{padding-top:6px;}
   .poem{font-size:17.5px;}
   .lrow .lmain{font-size:19px;}
 }
+
+
+/* ===== 2026-11-30: visible language pills, take voting, demoted video block ===== */
+.langbar{gap:8px; padding:16px 10px 2px; font-size:15.5px;}
+.langbar a{color:var(--ivory); border:1.5px solid rgba(217,180,91,.5); border-radius:999px; padding:8px 16px; min-height:0; background:rgba(217,180,91,.06);}
+.langbar a:hover{color:#ffe9a8; border-color:var(--gold);}
+.langbar a[aria-current="page"]{color:#ffe9a8; border-color:var(--gold); background:rgba(217,180,91,.2); font-weight:700;}
+footer .langbar{padding-top:10px;}
+.stage-lang{position:absolute; left:0; right:0; bottom:5.5%; z-index:6; padding:0 10px;}
+.stage-lang a{background:rgba(4,22,15,.55);}
+.voterow{display:flex; align-items:center; justify-content:center; gap:12px; margin:4px auto 16px;}
+.votebtn{cursor:pointer; padding:8px 20px; border-radius:999px; border:1.5px solid var(--gold); background:rgba(217,180,91,.12); color:#ffe9a8; font-size:15px; letter-spacing:.05em; font-family:inherit;}
+.votebtn:hover{background:rgba(217,180,91,.25);}
+.votebtn[disabled]{opacity:.55; cursor:default;}
+.votebtn.voted{background:rgba(217,180,91,.32);}
+.votecount{color:var(--ivory-dim); font-size:14.5px;}
+.votedeadline{text-align:center; color:var(--gold); font-size:14.5px; margin:2px auto 8px; letter-spacing:.08em;}
+section.videobottom{margin-top:36px; opacity:.88;}
+section.videobottom h2{font-size:17px;}
+section.videobottom .mvnote{font-size:13.5px;}

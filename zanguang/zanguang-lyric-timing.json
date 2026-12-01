@@ -51,7 +51,32 @@
    "max_uncertainty_s": 1.5,
    "mean_match": 0.789
   },
-  "note": "Uncertainty is an estimate from per-line ASR match ratio (word anchors ±0.3s; proper-name/garbled lines position-bracketed between neighbouring anchors). Take2 first vocal measured 13.6s by word timestamps (PRODUCTION-RECORD says ~20.7s — word-level evidence wins; flagged for the parent)."
+  "note": "Uncertainty is an estimate from per-line ASR match ratio (word anchors ±0.3s; proper-name/garbled lines position-bracketed between neighbouring anchors). Take2 first vocal measured 13.6s by word timestamps (PRODUCTION-RECORD says ~20.7s — word-level evidence wins; flagged for the parent).",
+  "take3": {
+   "file": "zanguang-take3-master.wav",
+   "seed": 48,
+   "duration": 272.24,
+   "method": "faster-whisper-small no-VAD segment timestamps (Take 3 QC pass) + opencc-folded global char alignment, line-order constrained; segment-internal times interpolated, low-match lines position-bracketed",
+   "worst_lines": [
+    {
+     "line_id": "L16",
+     "match": 0.375,
+     "uncertainty_s": 1.5
+    },
+    {
+     "line_id": "L45",
+     "match": 0.429,
+     "uncertainty_s": 1.5
+    },
+    {
+     "line_id": "L04",
+     "match": 0.444,
+     "uncertainty_s": 1.5
+    }
+   ],
+   "max_uncertainty_s": 1.5,
+   "mean_match": 0.764
+  }
  },
  "lines": [
   {
@@ -69,6 +94,12 @@
     "end": 18.22,
     "match": 0.75,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 16.44,
+    "end": 22.56,
+    "match": 0.75,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -86,6 +117,12 @@
     "end": 24.94,
     "match": 0.75,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 23.31,
+    "end": 27.69,
+    "match": 0.875,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -103,6 +140,12 @@
     "end": 31.66,
     "match": 0.111,
     "uncertainty_s": 1.5
+   },
+   "take3": {
+    "start": 28.39,
+    "end": 34.61,
+    "match": 0.889,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -120,6 +163,12 @@
     "end": 37.94,
     "match": 0.556,
     "uncertainty_s": 0.6
+   },
+   "take3": {
+    "start": 35.44,
+    "end": 42.53,
+    "match": 0.444,
+    "uncertainty_s": 1.5
    }
   },
   {
@@ -137,6 +186,12 @@
     "end": 44.38,
     "match": 0.889,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 43.39,
+    "end": 49.61,
+    "match": 0.889,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -153,6 +208,12 @@
     "start": 46.9,
     "end": 51.22,
     "match": 0.5,
+    "uncertainty_s": 0.6
+   },
+   "take3": {
+    "start": 50.31,
+    "end": 54.69,
+    "match": 1.0,
     "uncertainty_s": 0.6
    }
   },
@@ -171,6 +232,12 @@
     "end": 58.36,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 56.3,
+    "end": 61.7,
+    "match": 1.0,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -188,6 +255,12 @@
     "end": 64.42,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 62.39,
+    "end": 68.61,
+    "match": 1.0,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -205,6 +278,12 @@
     "end": 69.86,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 69.19,
+    "end": 71.62,
+    "match": 0.625,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -222,6 +301,12 @@
     "end": 72.44,
     "match": 0.75,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 72.19,
+    "end": 74.81,
+    "match": 0.875,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -239,6 +324,12 @@
     "end": 76.48,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 75.25,
+    "end": 78.75,
+    "match": 1.0,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -256,6 +347,12 @@
     "end": 79.76,
     "match": 0.778,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 79.17,
+    "end": 81.83,
+    "match": 0.889,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -273,6 +370,12 @@
     "end": 83.2,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 82.19,
+    "end": 84.66,
+    "match": 0.625,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -290,6 +393,12 @@
     "end": 85.98,
     "match": 0.875,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 85.25,
+    "end": 89.0,
+    "match": 0.875,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -307,6 +416,12 @@
     "end": 89.88,
     "match": 0.625,
     "uncertainty_s": 0.6
+   },
+   "take3": {
+    "start": 89.0,
+    "end": 92.75,
+    "match": 0.75,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -324,6 +439,12 @@
     "end": 94.38,
     "match": 0.75,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 93.44,
+    "end": 100.0,
+    "match": 0.375,
+    "uncertainty_s": 1.5
    }
   },
   {
@@ -341,6 +462,12 @@
     "end": 104.78,
     "match": 0.75,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 100.0,
+    "end": 106.56,
+    "match": 0.75,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -358,6 +485,12 @@
     "end": 110.92,
     "match": 0.75,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 107.31,
+    "end": 111.69,
+    "match": 1.0,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -375,6 +508,12 @@
     "end": 117.7,
     "match": 0.556,
     "uncertainty_s": 0.6
+   },
+   "take3": {
+    "start": 112.39,
+    "end": 117.86,
+    "match": 0.556,
+    "uncertainty_s": 1.5
    }
   },
   {
@@ -392,6 +531,12 @@
     "end": 124.1,
     "match": 0.778,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 119.44,
+    "end": 126.56,
+    "match": 0.556,
+    "uncertainty_s": 1.5
    }
   },
   {
@@ -409,6 +554,12 @@
     "end": 130.76,
     "match": 0.875,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 127.44,
+    "end": 133.56,
+    "match": 0.875,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -426,6 +577,12 @@
     "end": 137.96,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 134.34,
+    "end": 139.62,
+    "match": 0.875,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -443,6 +600,12 @@
     "end": 144.82,
     "match": 0.778,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 140.33,
+    "end": 145.67,
+    "match": 0.667,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -460,6 +623,12 @@
     "end": 151.26,
     "match": 0.778,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 146.33,
+    "end": 151.67,
+    "match": 0.778,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -477,6 +646,12 @@
     "end": 156.4,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 152.19,
+    "end": 154.62,
+    "match": 0.625,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -494,6 +669,12 @@
     "end": 159.18,
     "match": 0.75,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 155.19,
+    "end": 157.81,
+    "match": 0.875,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -511,6 +692,12 @@
     "end": 163.1,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 158.25,
+    "end": 161.75,
+    "match": 1.0,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -528,6 +715,12 @@
     "end": 166.58,
     "match": 0.778,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 162.17,
+    "end": 164.83,
+    "match": 0.889,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -545,6 +738,12 @@
     "end": 169.78,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 165.19,
+    "end": 167.66,
+    "match": 0.625,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -562,6 +761,12 @@
     "end": 172.58,
     "match": 0.875,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 168.25,
+    "end": 172.0,
+    "match": 0.875,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -579,6 +784,12 @@
     "end": 176.4,
     "match": 0.625,
     "uncertainty_s": 0.6
+   },
+   "take3": {
+    "start": 172.0,
+    "end": 175.75,
+    "match": 0.75,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -596,6 +807,12 @@
     "end": 180.98,
     "match": 0.75,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 176.44,
+    "end": 182.52,
+    "match": 0.5,
+    "uncertainty_s": 1.5
    }
   },
   {
@@ -613,6 +830,12 @@
     "end": 187.64,
     "match": 0.8,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 183.35,
+    "end": 189.64,
+    "match": 0.7,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -630,6 +853,12 @@
     "end": 195.1,
     "match": 0.778,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 190.33,
+    "end": 194.72,
+    "match": 0.556,
+    "uncertainty_s": 1.5
    }
   },
   {
@@ -647,6 +876,12 @@
     "end": 201.34,
     "match": 0.75,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 196.44,
+    "end": 202.56,
+    "match": 0.75,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -664,6 +899,12 @@
     "end": 207.8,
     "match": 0.75,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 203.31,
+    "end": 207.69,
+    "match": 1.0,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -681,6 +922,12 @@
     "end": 213.14,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 208.19,
+    "end": 210.66,
+    "match": 0.625,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -698,6 +945,12 @@
     "end": 216.12,
     "match": 0.75,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 211.25,
+    "end": 214.75,
+    "match": 0.875,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -715,6 +968,12 @@
     "end": 219.96,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 215.19,
+    "end": 217.81,
+    "match": 1.0,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -732,6 +991,12 @@
     "end": 223.28,
     "match": 0.778,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 218.22,
+    "end": 221.78,
+    "match": 0.889,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -749,6 +1014,12 @@
     "end": 226.56,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 222.19,
+    "end": 224.66,
+    "match": 0.625,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -766,6 +1037,12 @@
     "end": 229.42,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 225.25,
+    "end": 228.47,
+    "match": 0.625,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -783,6 +1060,12 @@
     "end": 233.1,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 229.19,
+    "end": 231.81,
+    "match": 0.875,
+    "uncertainty_s": 0.6
    }
   },
   {
@@ -800,6 +1083,12 @@
     "end": 238.28,
     "match": 0.625,
     "uncertainty_s": 0.6
+   },
+   "take3": {
+    "start": 232.44,
+    "end": 239.59,
+    "match": 0.625,
+    "uncertainty_s": 1.0
    }
   },
   {
@@ -817,6 +1106,12 @@
     "end": 243.88,
     "match": 0.429,
     "uncertainty_s": 1.0
+   },
+   "take3": {
+    "start": 239.59,
+    "end": 245.5,
+    "match": 0.429,
+    "uncertainty_s": 1.5
    }
   },
   {
@@ -834,6 +1129,12 @@
     "end": 247.06,
     "match": 0.286,
     "uncertainty_s": 1.0
+   },
+   "take3": {
+    "start": 246.5,
+    "end": 252.5,
+    "match": 0.571,
+    "uncertainty_s": 1.5
    }
   },
   {
@@ -851,6 +1152,12 @@
     "end": 249.96,
     "match": 0.571,
     "uncertainty_s": 0.6
+   },
+   "take3": {
+    "start": 253.5,
+    "end": 259.44,
+    "match": 0.571,
+    "uncertainty_s": 1.5
    }
   },
   {
@@ -868,6 +1175,12 @@
     "end": 256.3,
     "match": 1.0,
     "uncertainty_s": 0.3
+   },
+   "take3": {
+    "start": 260.38,
+    "end": 265.62,
+    "match": 0.875,
+    "uncertainty_s": 0.6
    }
   }
  ]
