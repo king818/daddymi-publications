@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**746 public videos** · 155 replaced/private versions · Come, Follow Me 2026: 285 · Come, Follow Me 2027: 6 · Daily Motivational: 13 · Daily Verse · Neville Readings: 377 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**758 public videos** · 155 replaced/private versions · Come, Follow Me 2026: 285 · Come, Follow Me 2027: 6 · Daily Motivational: 13 · Daily Verse · Neville Readings: 389 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（144）
@@ -300,10 +300,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/HYBj9c6Z5EU)<br><sub>2026 Week 45 | God Goes to the Exiles | Ezekiel</sub> | Short (hook) | Come, Follow Me 2026 (English) | Archived · 777370cb | Live | `HYBj9c6Z5EU` |
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/oCqZeKxPCdE)<br><sub>2026 Week 45 | A Heart of Flesh, Not Stone | Ezekiel</sub> | Short (funnel) | Come, Follow Me 2026 (English) | Archived · f18bffbe | Live | `oCqZeKxPCdE` |
 
-## 每日經文 · Neville 解讀 — 中文（141）
+## 每日經文 · Neville 解讀 — 中文（144）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | [2026-11-30 · 詩篇 33:5](https://youtu.be/1OCRlzkaE4A)<br><sub>每日經文 2026-11-30 · Neville 解讀｜詩篇 33:5 遍地滿了耶和華的慈愛</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 32c21dd6 | 已發布 | `1OCRlzkaE4A` |
+| 2026-11-30 | [2026-11-30 · 詩篇 33:5](https://www.youtube.com/shorts/UDBNo--Q3aM)<br><sub>每日經文 2026-11-30｜詩篇 33:5 遍地已經滿了</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 32c21dd6 | 已發布 | `UDBNo--Q3aM` |
+| 2026-11-30 | [2026-11-30 · 詩篇 33:5](https://www.youtube.com/shorts/yG8yP9ILCOo)<br><sub>每日經文 2026-11-30｜詩篇 33:5 今天，你願意在哪一處看見「已經滿了」？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 32c21dd6 | 已發布 | `yG8yP9ILCOo` |
 | 2026-11-29 | [2026-11-29 · 以賽亞書 40:3](https://youtu.be/LAHsbDL2ZNc)<br><sub>每日經文 2026-11-29 · Neville 解讀｜以賽亞書 40:3 有人聲喊着說：在曠野預備耶和華的路</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4b6f0e69 | 已發布 | `LAHsbDL2ZNc` |
 | 2026-11-29 | [2026-11-29 · 以賽亞書 40:3](https://www.youtube.com/shorts/gWPRYw2FM4U)<br><sub>每日經文 2026-11-29｜以賽亞書 40:3 路不是等來的，是在心裡修直的</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4b6f0e69 | 已發布 | `gWPRYw2FM4U` |
 | 2026-11-29 | [2026-11-29 · 以賽亞書 40:3](https://www.youtube.com/shorts/CAqvhofNXkA)<br><sub>每日經文 2026-11-29｜以賽亞書 40:3 今天，你的曠野是哪一個？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4b6f0e69 | 已發布 | `CAqvhofNXkA` |
@@ -446,10 +449,19 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/pvP-BoX9vN0)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜聖經是你自己意識的自傳</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 1f8daa60 | 已發布 | `pvP-BoX9vN0` |
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/zMRz5A8ZLyg)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜你不是等著被組裝的人</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d7f07ddb | 已發布 | `zMRz5A8ZLyg` |
 
-## Daily Verse · Neville Readings — English (236)
+## Daily Verse · Neville Readings — English (245)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | [2026-11-30 · Psalm 33:5](https://youtu.be/8sRiE97VPk8)<br><sub>Daily Verse 2026-11-30 · Psalm 33:5 | The Earth Is Full of the Goodness of the LORD</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · fa9f2b0f | Live | `8sRiE97VPk8` |
+| 2026-11-30 | [2026-11-30 · Psalm 33:5](https://www.youtube.com/shorts/oh3qKcMNgs4)<br><sub>Daily Verse 2026-11-30 | Psalm 33:5 The Earth Is Already Full</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · fa9f2b0f | Live | `oh3qKcMNgs4` |
+| 2026-11-30 | [2026-11-30 · Psalm 33:5](https://www.youtube.com/shorts/9kDllSyvjNQ)<br><sub>Daily Verse 2026-11-30 | Psalm 33:5 Where Will You See Fullness Today?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · fa9f2b0f | Live | `9kDllSyvjNQ` |
+| 2026-11-30 | [2026-11-30 · Psalm 33:5](https://youtu.be/HzytvvzEurk)<br><sub>毎日の聖句 2026-11-30 · ネヴィル解読｜詩篇 33:5 地は主のいつくしみで満ちている</sub> | Long | 毎日の聖句 · 日本語 | Archived · 66ce79cd | Live | `HzytvvzEurk` |
+| 2026-11-30 | [2026-11-30 · Psalm 33:5](https://www.youtube.com/shorts/ufpv30ROOpI)<br><sub>毎日の聖句 2026-11-30｜詩篇 33:5 地はすでに満ちている</sub> | Short (short-hook) | 毎日の聖句 · 日本語 | Archived · 66ce79cd | Live | `ufpv30ROOpI` |
+| 2026-11-30 | [2026-11-30 · Psalm 33:5](https://www.youtube.com/shorts/Jl00UaZD9Aw)<br><sub>毎日の聖句 2026-11-30｜詩篇 33:5 今日、どの領域で「すでに満ちている」を見ますか</sub> | Short (short-funnel) | 毎日の聖句 · 日本語 | Archived · 66ce79cd | Live | `Jl00UaZD9Aw` |
+| 2026-11-30 | [2026-11-30 · Psalm 33:5](https://youtu.be/7V5GEUMxKx0)<br><sub>매일의 말씀 2026-11-30 · 네빌 해설｜시편 33:5 세상에는 여호와의 인자하심이 충만하도다</sub> | Long | 매일의 말씀 · 한국어 | Archived · 46cac5d6 | Live | `7V5GEUMxKx0` |
+| 2026-11-30 | [2026-11-30 · Psalm 33:5](https://www.youtube.com/shorts/1WRuO02gV2c)<br><sub>매일의 말씀 2026-11-30｜시편 33:5 세상은 이미 충만합니다</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Archived · 46cac5d6 | Live | `1WRuO02gV2c` |
+| 2026-11-30 | [2026-11-30 · Psalm 33:5](https://www.youtube.com/shorts/s011sKofH10)<br><sub>매일의 말씀 2026-11-30｜시편 33:5 오늘, 어느 영역에서 「이미 충만함」을 보시겠습니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Archived · 46cac5d6 | Live | `s011sKofH10` |
 | 2026-11-29 | [2026-11-29 · Isaiah 40:3](https://youtu.be/wqxYg6dwDEI)<br><sub>Daily Verse 2026-11-29 · Isaiah 40:3 | The Road Is Not Waited For — It Is Made Straight Within</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 0fea8471 | Live | `wqxYg6dwDEI` |
 | 2026-11-29 | [2026-11-29 · Isaiah 40:3](https://www.youtube.com/shorts/jgMe6DrQeLs)<br><sub>Daily Verse 2026-11-29 | Isaiah 40:3 The Road Is Made Straight Within</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 0fea8471 | Live | `jgMe6DrQeLs` |
 | 2026-11-29 | [2026-11-29 · Isaiah 40:3](https://www.youtube.com/shorts/EmK-2RMFXYc)<br><sub>Daily Verse 2026-11-29 | Isaiah 40:3 What Is Your Wilderness Today?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 0fea8471 | Live | `EmK-2RMFXYc` |

@@ -9022,6 +9022,151 @@ publications:
   qc: contact sheet PASS (≥1 fps visual read); freeze scan max identical-frame run 0.5 s; brightness mean YAVG 44.61–55.55 across the Shorts set PASS; BGM −10.01…−10.02 dB; API read-back verify ALL-OK 2026-12-01
   locations: YouTube (above); Evernote archive note 0b744cd5-6d70-47e1-8ac4-dfab78a9b5f1 (Video Artifacts notebook, ZIP cfm2027-w01-en-funnel.zip MD5 9f0137f3371938297cade7a22722cc93, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-en-funnel.mp4 (MD5 a65975540744be6112ae8b4423bc2bd1)
 
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Psalm 33:5
+  language: zh
+  type: Long
+  title: '每日經文 2026-11-30 · Neville 解讀｜詩篇 33:5 遍地滿了耶和華的慈愛'
+  published: '2026-11-30'
+  url: https://youtu.be/1OCRlzkaE4A
+  native_id: 1OCRlzkaE4A
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: 32c21dd6-9cc8-4d09-ba1f-86ec3cf3a006
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Psalm 33:5
+  language: zh
+  type: Short (short-hook)
+  title: '每日經文 2026-11-30｜詩篇 33:5 遍地已經滿了 #Shorts'
+  published: '2026-11-30'
+  url: https://www.youtube.com/shorts/UDBNo--Q3aM
+  native_id: UDBNo--Q3aM
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: 32c21dd6-9cc8-4d09-ba1f-86ec3cf3a006
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Psalm 33:5
+  language: zh
+  type: Short (short-funnel)
+  title: '每日經文 2026-11-30｜詩篇 33:5 今天，你願意在哪一處看見「已經滿了」？ #Shorts'
+  published: '2026-11-30'
+  url: https://www.youtube.com/shorts/yG8yP9ILCOo
+  native_id: yG8yP9ILCOo
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: 32c21dd6-9cc8-4d09-ba1f-86ec3cf3a006
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Psalm 33:5
+  language: en
+  type: Long
+  title: 'Daily Verse 2026-11-30 · Psalm 33:5 | The Earth Is Full of the Goodness of the LORD'
+  published: '2026-11-30'
+  url: https://youtu.be/8sRiE97VPk8
+  native_id: 8sRiE97VPk8
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: fa9f2b0f-65c1-4548-8160-72e6d268f4a1
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Psalm 33:5
+  language: en
+  type: Short (short-hook)
+  title: 'Daily Verse 2026-11-30 | Psalm 33:5 The Earth Is Already Full #Shorts'
+  published: '2026-11-30'
+  url: https://www.youtube.com/shorts/oh3qKcMNgs4
+  native_id: oh3qKcMNgs4
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: fa9f2b0f-65c1-4548-8160-72e6d268f4a1
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Psalm 33:5
+  language: en
+  type: Short (short-funnel)
+  title: 'Daily Verse 2026-11-30 | Psalm 33:5 Where Will You See Fullness Today? #Shorts'
+  published: '2026-11-30'
+  url: https://www.youtube.com/shorts/9kDllSyvjNQ
+  native_id: 9kDllSyvjNQ
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: fa9f2b0f-65c1-4548-8160-72e6d268f4a1
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Psalm 33:5
+  language: ja
+  type: Long
+  title: '毎日の聖句 2026-11-30 · ネヴィル解読｜詩篇 33:5 地は主のいつくしみで満ちている'
+  published: '2026-11-30'
+  url: https://youtu.be/HzytvvzEurk
+  native_id: HzytvvzEurk
+  playlist: 毎日の聖句 · 日本語
+  archive_note: 66ce79cd-cb94-4d6d-820f-fc268a35ee77
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Psalm 33:5
+  language: ja
+  type: Short (short-hook)
+  title: '毎日の聖句 2026-11-30｜詩篇 33:5 地はすでに満ちている #Shorts'
+  published: '2026-11-30'
+  url: https://www.youtube.com/shorts/ufpv30ROOpI
+  native_id: ufpv30ROOpI
+  playlist: 毎日の聖句 · 日本語
+  archive_note: 66ce79cd-cb94-4d6d-820f-fc268a35ee77
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Psalm 33:5
+  language: ja
+  type: Short (short-funnel)
+  title: '毎日の聖句 2026-11-30｜詩篇 33:5 今日、どの領域で「すでに満ちている」を見ますか #Shorts'
+  published: '2026-11-30'
+  url: https://www.youtube.com/shorts/Jl00UaZD9Aw
+  native_id: Jl00UaZD9Aw
+  playlist: 毎日の聖句 · 日本語
+  archive_note: 66ce79cd-cb94-4d6d-820f-fc268a35ee77
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Psalm 33:5
+  language: ko
+  type: Long
+  title: '매일의 말씀 2026-11-30 · 네빌 해설｜시편 33:5 세상에는 여호와의 인자하심이 충만하도다'
+  published: '2026-11-30'
+  url: https://youtu.be/7V5GEUMxKx0
+  native_id: 7V5GEUMxKx0
+  playlist: 매일의 말씀 · 한국어
+  archive_note: 46cac5d6-c19d-4dd6-9928-329f6c6f2e0e
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Psalm 33:5
+  language: ko
+  type: Short (short-hook)
+  title: '매일의 말씀 2026-11-30｜시편 33:5 세상은 이미 충만합니다 #Shorts'
+  published: '2026-11-30'
+  url: https://www.youtube.com/shorts/1WRuO02gV2c
+  native_id: 1WRuO02gV2c
+  playlist: 매일의 말씀 · 한국어
+  archive_note: 46cac5d6-c19d-4dd6-9928-329f6c6f2e0e
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Psalm 33:5
+  language: ko
+  type: Short (short-funnel)
+  title: '매일의 말씀 2026-11-30｜시편 33:5 오늘, 어느 영역에서 「이미 충만함」을 보시겠습니까 #Shorts'
+  published: '2026-11-30'
+  url: https://www.youtube.com/shorts/s011sKofH10
+  native_id: s011sKofH10
+  playlist: 매일의 말씀 · 한국어
+  archive_note: 46cac5d6-c19d-4dd6-9928-329f6c6f2e0e
+  status: Public
+
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026
