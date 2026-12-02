@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**758 public videos** · 155 replaced/private versions · Come, Follow Me 2026: 285 · Come, Follow Me 2027: 6 · Daily Motivational: 13 · Daily Verse · Neville Readings: 389 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**764 public videos** · 167 replaced/private versions · Come, Follow Me 2026: 285 · Come, Follow Me 2027: 12 · Daily Motivational: 13 · Daily Verse · Neville Readings: 389 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（144）
@@ -842,23 +842,29 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## Come, Follow Me 2027 — 中文（3）
+## Come, Follow Me 2027 — 中文（6）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | [來跟隨我 2027 第2週（1月4日–10日）｜我們特來拜祂 · 馬太福音 2；路加福音 2](https://youtu.be/jET1E6Djovo) | 長集 | 來跟隨我 2027（中文） | 已存档 · 095316f5 | 已發布 | `jET1E6Djovo` |
+| 2026-12-02 | [2027 第2週｜博士走了多遠的路，只為敬拜祂？](https://youtu.be/N4hKItNK8VI) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 7b4a1a1f | 已發布 | `N4hKItNK8VI` |
+| 2026-12-02 | [2027 第2週｜像耶穌一樣，在四個方面一起成長](https://youtu.be/cfnuJcN6q50) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 7a39b517 | 已發布 | `cfnuJcN6q50` |
 | 2026-12-01 | [來跟隨我 2027 第1週（12月28日–1月3日）｜情願照你的話成就在我身上 · 馬太福音 1；路加福音 1](https://youtu.be/e5BTGp_2lwA) | 長集 | 來跟隨我 2027（中文） | 已存档 · df99fe2d | 已發布 | `e5BTGp_2lwA` |
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d8e22ea3 | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 22e70fa6 | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (3)
+## Come, Follow Me 2027 — English (6)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | [Come, Follow Me 2027 Week 2 (Jan 4–10) | We Have Come to Worship Him — Matthew 2; Luke 2](https://youtu.be/8mh9Gl57HCs) | Long | Come, Follow Me 2027 (English) | Archived · a528bba3 | Live | `8mh9Gl57HCs` |
+| 2026-12-02 | [2027 Week 2 | How Far Would You Travel to Worship Him?](https://youtu.be/82wejUHMnrk) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 38aceb59 | Live | `82wejUHMnrk` |
+| 2026-12-02 | [2027 Week 2 | Growing in Wisdom and Stature](https://youtu.be/ogIlw_QpP9I) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · b59c6eb5 | Live | `ogIlw_QpP9I` |
 | 2026-12-01 | [Come, Follow Me 2027 Week 1 (Dec 28–Jan 3) | Be It unto Me According to Thy Word — Matthew 1; Luke 1](https://youtu.be/ognW2JNHimo) | Long | Come, Follow Me 2027 (English) | Archived · feacc967 | Live | `ognW2JNHimo` |
 | 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 98581128 | Live | `3fy28MYXJh4` |
 | 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 0b744cd5 | Live | `bC5PpC4utKY` |
 
-## Replaced / Private versions (155)
+## Replaced / Private versions (167)
 
 Same productions, kept for the record — not public.
 
@@ -925,10 +931,13 @@ Same productions, kept for the record — not public.
 | 2026-10-31 | [Week 45 · Ezekiel](https://youtu.be/JzzgF_aBsJI)<br><sub>Come, Follow Me 2026 Week 45 (Nov 2–8) | A New Spirit Will I Put within You · Ezekiel</sub> | Long | Come, Follow Me 2026 (English) | Archived · ad4308cb | Private | `JzzgF_aBsJI` |
 | 2026-10-31 | [Week 44 · Jeremiah](https://youtu.be/yxyH7p0gs0Y)<br><sub>Come, Follow Me 2026 Week 44 (Oct 26–Nov 1) | I Will Turn Their Mourning into Joy · Jeremiah</sub> | Long | Come, Follow Me 2026 (English) | Archived · 77aeaa26 | Private · replaced | `yxyH7p0gs0Y` |
 
-### 已取代 / Private · 每日經文 · Neville 解讀 — 中文（37）
+### 已取代 / Private · 每日經文 · Neville 解讀 — 中文（40）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://youtu.be/HDFxNcbVV2w)<br><sub>每日經文 2026-12-01 · Neville 解讀｜使徒行傳 20:35 施比受更為有福——從豐盛中給予</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `HDFxNcbVV2w` |
+| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://www.youtube.com/shorts/CFZtJKJArD0)<br><sub>每日經文 2026-12-01｜使徒行傳 20:35 施比受更為有福</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `CFZtJKJArD0` |
+| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://www.youtube.com/shorts/6j2zr9eXn9w)<br><sub>每日經文 2026-12-01｜使徒行傳 20:35 今天，你願意在哪一處先從豐盛裡給出一次？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `6j2zr9eXn9w` |
 | 2026-11-22 | [2026-11-21 · 約翰福音 15:13](https://youtu.be/goOe8esIfbw)<br><sub>每日經文 2026-11-21 · Neville 解讀｜約翰福音 15:13 人為朋友捨命——沒有比這更大的愛</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 87687c50 | 已發布 | `goOe8esIfbw` |
 | 2026-11-22 | [2026-11-21 · 約翰福音 15:13](https://www.youtube.com/shorts/HAKI1qF_uYc)<br><sub>每日經文 2026-11-21｜約翰福音 15:13 人為朋友捨命</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 87687c50 | 已發布 | `HAKI1qF_uYc` |
 | 2026-11-22 | [2026-11-21 · 約翰福音 15:13](https://www.youtube.com/shorts/cEYXpedfYNs)<br><sub>每日經文 2026-11-21｜約翰福音 15:13 你願意先為哪一位朋友放下舊看法？</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 87687c50 | 已發布 | `cEYXpedfYNs` |
@@ -967,10 +976,19 @@ Same productions, kept for the record — not public.
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://youtu.be/y6zIFPvCCuc)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17 · 聖經都是神所默示的</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · a1f4dcfc | Private · 已被取代 | `y6zIFPvCCuc` |
 | 2026-10-31 | [2026-10-29 · 歌羅西書 1:13](https://youtu.be/CqrH_GpoY1E)<br><sub>每日經文 2026-10-29｜歌羅西書 1:13 — 脫離黑暗的權勢，遷入愛子的國</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4a7ccd48 | Private · 已被取代 | `CqrH_GpoY1E` |
 
-### 已取代 / Private · Daily Verse · Neville Readings — English (44)
+### 已取代 / Private · Daily Verse · Neville Readings — English (53)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://youtu.be/RkUoiD3JDw8)<br><sub>Daily Verse 2026-12-01 · Acts 20:35 | More Blessed to Give — Giving from Abundance</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 3f968d99 | Live | `RkUoiD3JDw8` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/eU-6Hq8sSBw)<br><sub>Daily Verse 2026-12-01 | Acts 20:35 More Blessed to Give</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 3f968d99 | Live | `eU-6Hq8sSBw` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/G5ckeJE6LPI)<br><sub>Daily Verse 2026-12-01 | Acts 20:35 Where Will You Give First, From Abundance?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 3f968d99 | Live | `G5ckeJE6LPI` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://youtu.be/_NRF7AB1RQc)<br><sub>毎日の聖句 2026-12-01 · ネヴィル解読｜使徒行伝 20:35 受けるよりも与える方が、さいわいである</sub> | Long | 毎日の聖句 · 日本語 | Archived · bcfad26a | Live | `_NRF7AB1RQc` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/oXPvIWEsMXM)<br><sub>毎日の聖句 2026-12-01｜使徒行伝 20:35 与えることは、すでに持っていることのしるし</sub> | Short (short-hook) | 毎日の聖句 · 日本語 | Archived · bcfad26a | Live | `oXPvIWEsMXM` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/5dgzK06ffi4)<br><sub>毎日の聖句 2026-12-01｜使徒行伝 20:35 今日、どの領域でまず与えますか</sub> | Short (short-funnel) | 毎日の聖句 · 日本語 | Archived · bcfad26a | Live | `5dgzK06ffi4` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://youtu.be/YJR0n_KCT-4)<br><sub>매일의 말씀 2026-12-01 · 네빌 해설｜사도행전 20:35 주는 것이 받는 것보다 복이 있다</sub> | Long | 매일의 말씀 · 한국어 | Archived · ef38b713 | Live | `YJR0n_KCT-4` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/V6jXeqZR_l8)<br><sub>매일의 말씀 2026-12-01｜사도행전 20:35 베풂은 이미 가지고 있다는 표지</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Archived · ef38b713 | Live | `V6jXeqZR_l8` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/xzduh1z5DEg)<br><sub>매일의 말씀 2026-12-01｜사도행전 20:35 오늘, 어느 영역에서 먼저 베푸시겠습니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Archived · ef38b713 | Live | `xzduh1z5DEg` |
 | 2026-11-22 | [2026-11-21 · John 15:13](https://youtu.be/yh551gtZdcM)<br><sub>毎日の聖句 2026-11-21 · ネヴィル解読｜ヨハネによる福音書 15:13 友のために命を捨てる——これより大きな愛はない</sub> | Long | 毎日の聖句 · 日本語 | Archived · 8a674011 | Live | `yh551gtZdcM` |
 | 2026-11-22 | [2026-11-21 · John 15:13](https://www.youtube.com/shorts/NfXdBdbxOTo)<br><sub>毎日の聖句 2026-11-21｜ヨハネによる福音書 15:13 友のために命を捨てる</sub> | Short (hook) | 毎日の聖句 · 日本語 | Archived · 8a674011 | Live | `NfXdBdbxOTo` |
 | 2026-11-22 | [2026-11-21 · John 15:13](https://www.youtube.com/shorts/w7M8jyWVblo)<br><sub>毎日の聖句 2026-11-21｜ヨハネによる福音書 15:13 どの友のために古い見方を手放しますか</sub> | Short (funnel) | 毎日の聖句 · 日本語 | Archived · 8a674011 | Live | `w7M8jyWVblo` |

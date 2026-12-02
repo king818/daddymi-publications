@@ -9023,6 +9023,108 @@ publications:
   locations: YouTube (above); Evernote archive note 0b744cd5-6d70-47e1-8ac4-dfab78a9b5f1 (Video Artifacts notebook, ZIP cfm2027-w01-en-funnel.zip MD5 9f0137f3371938297cade7a22722cc93, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-en-funnel.mp4 (MD5 a65975540744be6112ae8b4423bc2bd1)
 
 - platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 2 — Matthew 2; Luke 2
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第2週（1月4日–10日）｜我們特來拜祂 · 馬太福音 2；路加福音 2'
+  published: '2026-12-02'
+  url: https://youtu.be/jET1E6Djovo
+  native_id: jET1E6Djovo
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 095316f5-8243-440a-8154-6fb8faae74c9
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (transcription, splice verification)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS-with-splice-cuts (G1–G4; splice master re-verified on greentea8 PASS); BGM verify 7/7 windows −8.01…−8.02 dB; final 1352.426 s, −16.56 LUFS / TP −1.12, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 65.87 PASS with flag (night-scene image set, approved 14/14); API read-back verify ALL-OK 2026-12-02
+  locations: YouTube (above); Evernote archive note 095316f5-8243-440a-8154-6fb8faae74c9 (Gospel notebook, ZIP cfm2027-w02-zh-long.zip MD5 5a09681b2789e0b1a0461e2a296980bf — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 2 — Matthew 2; Luke 2
+  language: zh
+  type: Short (hook)
+  title: '2027 第2週｜博士走了多遠的路，只為敬拜祂？ #Shorts'
+  published: '2026-12-02'
+  url: https://youtu.be/N4hKItNK8VI
+  native_id: N4hKItNK8VI
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 7b4a1a1f-3b6d-4b31-9d46-cd95bfd8a06c
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1073…1078; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); full decode 0 errors; freeze scan max identical-frame run 0.033 s; brightness mean YAVG 56.25 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-02
+  locations: YouTube (above); Evernote archive note 7b4a1a1f-3b6d-4b31-9d46-cd95bfd8a06c (Gospel notebook, ZIP cfm2027-w02-zh-hook.zip MD5 b6337661dc31d8d12748d3954e361af2, contains finished video); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02/finals/cfm-2027-w02-zh-hook.mp4 (MD5 d25e46d66a053f903bf2b2448d397d86)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 2 — Matthew 2; Luke 2
+  language: zh
+  type: Short (funnel)
+  title: '2027 第2週｜像耶穌一樣，在四個方面一起成長 #Shorts'
+  published: '2026-12-02'
+  url: https://youtu.be/cfnuJcN6q50
+  native_id: cfnuJcN6q50
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 7a39b517-e571-4a2e-9ba3-107850770b3d
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1073…1078; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); full decode 0 errors; freeze scan max identical-frame run 0.033 s; brightness mean YAVG 42.98 (lamplight night-reading clip, recorded as measured); BGM −10.01 dB; API read-back verify ALL-OK 2026-12-02
+  locations: YouTube (above); Evernote archive note 7a39b517-e571-4a2e-9ba3-107850770b3d (Gospel notebook, ZIP cfm2027-w02-zh-funnel.zip MD5 c8c553c99bc57208fb6b3ba73ad164f2, contains finished video); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02/finals/cfm-2027-w02-zh-funnel.mp4 (MD5 c7020211bf3a6e00eb9d11c3617fbc3f)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 2 — Matthew 2; Luke 2
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 2 (Jan 4–10) | We Have Come to Worship Him — Matthew 2; Luke 2'
+  published: '2026-12-02'
+  url: https://youtu.be/8mh9Gl57HCs
+  native_id: 8mh9Gl57HCs
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: a528bba3-6ef3-4ed3-a2e2-8b6918f37204
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (transcription, splice verification)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS-with-splice-cuts (G1–G4; internal AI self-disclosure block excised at splice; splice master re-verified on greentea8 PASS); BGM verify 7/7 windows −8.00…−8.02 dB; final 1303.850 s, −17.08 LUFS / TP −1.12, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 68.35 PASS with flag (night-scene image set, approved 14/14); API read-back verify ALL-OK 2026-12-02
+  locations: YouTube (above); Evernote archive note a528bba3-6ef3-4ed3-a2e2-8b6918f37204 (Video Artifacts notebook, ZIP cfm2027-w02-en-long.zip MD5 35cdaa8bbe5735108fd447a3ab4676bc — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 2 — Matthew 2; Luke 2
+  language: en
+  type: Short (hook)
+  title: '2027 Week 2 | How Far Would You Travel to Worship Him? #Shorts'
+  published: '2026-12-02'
+  url: https://youtu.be/82wejUHMnrk
+  native_id: 82wejUHMnrk
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 38aceb59-a69e-48b1-b6c6-af10a4f82a9a
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1073…1078; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); full decode 0 errors; freeze scan max identical-frame run 0.033 s; brightness mean YAVG 57.85 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-02
+  locations: YouTube (above); Evernote archive note 38aceb59-a69e-48b1-b6c6-af10a4f82a9a (Video Artifacts notebook, ZIP cfm2027-w02-en-hook.zip MD5 08f32b38c9ffafc25a7c0fabaddd4246, contains finished video); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02/finals/cfm-2027-w02-en-hook.mp4 (MD5 cbc38914d90d1cfc805573ce87239d0e)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 2 — Matthew 2; Luke 2
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 2 | Growing in Wisdom and Stature #Shorts'
+  published: '2026-12-02'
+  url: https://youtu.be/ogIlw_QpP9I
+  native_id: ogIlw_QpP9I
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: b59c6eb5-afcc-49d3-bf5c-af84941e9869
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1073…1078; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); full decode 0 errors; freeze scan max identical-frame run 0.033 s; brightness mean YAVG 46.09 (lamplight night-reading clip, recorded as measured); BGM −10.01 dB; API read-back verify ALL-OK 2026-12-02
+  locations: YouTube (above); Evernote archive note b59c6eb5-afcc-49d3-bf5c-af84941e9869 (Video Artifacts notebook, ZIP cfm2027-w02-en-funnel.zip MD5 77bee82215c7a7cd42b4722d0065c959, contains finished video); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02/finals/cfm-2027-w02-en-funnel.mp4 (MD5 575d437f0a7b4b1c21598f7ce65c53d9)
+
+- platform: YouTube
   series: Daily Verse · Neville Readings
   topic: Psalm 33:5
   language: zh
