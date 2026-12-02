@@ -11135,6 +11135,150 @@ replaced_or_private:
   qc: gates quotations 6/6 READ, one AI-disclosure block excised; final 1385.130 s, -16.89 LUFS, yuv420p bt709 limited; API read-back verify ALL OK 2026-11-29
   locations: YouTube (above); Evernote archive note 574df1cd-9c77-476c-b29c-f7ff27aa5f29 (ZIP cfm-2026-week22-en.zip, MD5 bb20bc5387746a601e6508fdd3e0d8c5); Google Drive Lesson 22/en cfm-bf22-en-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-22-judges
 
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: zh
+  type: Long
+  title: '每日經文 2026-12-01 · Neville 解讀｜使徒行傳 20:35 施比受更為有福——從豐盛中給予'
+  published: '2026-12-01'
+  url: https://youtu.be/HDFxNcbVV2w
+  native_id: HDFxNcbVV2w
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: c720a385-a414-4971-bb0f-e2c82ff1d312
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: zh
+  type: Short (short-hook)
+  title: '每日經文 2026-12-01｜使徒行傳 20:35 施比受更為有福 #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/CFZtJKJArD0
+  native_id: CFZtJKJArD0
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: c720a385-a414-4971-bb0f-e2c82ff1d312
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: zh
+  type: Short (short-funnel)
+  title: '每日經文 2026-12-01｜使徒行傳 20:35 今天，你願意在哪一處先從豐盛裡給出一次？ #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/6j2zr9eXn9w
+  native_id: 6j2zr9eXn9w
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: c720a385-a414-4971-bb0f-e2c82ff1d312
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: en
+  type: Long
+  title: 'Daily Verse 2026-12-01 · Acts 20:35 | More Blessed to Give — Giving from Abundance'
+  published: '2026-12-01'
+  url: https://youtu.be/RkUoiD3JDw8
+  native_id: RkUoiD3JDw8
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 3f968d99-1714-4cf9-8d18-1840dd1e6354
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: en
+  type: Short (short-hook)
+  title: 'Daily Verse 2026-12-01 | Acts 20:35 More Blessed to Give #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/eU-6Hq8sSBw
+  native_id: eU-6Hq8sSBw
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 3f968d99-1714-4cf9-8d18-1840dd1e6354
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: en
+  type: Short (short-funnel)
+  title: 'Daily Verse 2026-12-01 | Acts 20:35 Where Will You Give First, From Abundance? #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/G5ckeJE6LPI
+  native_id: G5ckeJE6LPI
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 3f968d99-1714-4cf9-8d18-1840dd1e6354
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: ja
+  type: Long
+  title: '毎日の聖句 2026-12-01 · ネヴィル解読｜使徒行伝 20:35 受けるよりも与える方が、さいわいである'
+  published: '2026-12-01'
+  url: https://youtu.be/_NRF7AB1RQc
+  native_id: _NRF7AB1RQc
+  playlist: 毎日の聖句 · 日本語
+  archive_note: bcfad26a-5bb5-404a-96cc-0b9d9e4788ee
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: ja
+  type: Short (short-hook)
+  title: '毎日の聖句 2026-12-01｜使徒行伝 20:35 与えることは、すでに持っていることのしるし #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/oXPvIWEsMXM
+  native_id: oXPvIWEsMXM
+  playlist: 毎日の聖句 · 日本語
+  archive_note: bcfad26a-5bb5-404a-96cc-0b9d9e4788ee
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: ja
+  type: Short (short-funnel)
+  title: '毎日の聖句 2026-12-01｜使徒行伝 20:35 今日、どの領域でまず与えますか #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/5dgzK06ffi4
+  native_id: 5dgzK06ffi4
+  playlist: 毎日の聖句 · 日本語
+  archive_note: bcfad26a-5bb5-404a-96cc-0b9d9e4788ee
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: ko
+  type: Long
+  title: '매일의 말씀 2026-12-01 · 네빌 해설｜사도행전 20:35 주는 것이 받는 것보다 복이 있다'
+  published: '2026-12-01'
+  url: https://youtu.be/YJR0n_KCT-4
+  native_id: YJR0n_KCT-4
+  playlist: 매일의 말씀 · 한국어
+  archive_note: ef38b713-fb1c-4772-9240-e997e5228207
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: ko
+  type: Short (short-hook)
+  title: '매일의 말씀 2026-12-01｜사도행전 20:35 베풂은 이미 가지고 있다는 표지 #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/V6jXeqZR_l8
+  native_id: V6jXeqZR_l8
+  playlist: 매일의 말씀 · 한국어
+  archive_note: ef38b713-fb1c-4772-9240-e997e5228207
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: ko
+  type: Short (short-funnel)
+  title: '매일의 말씀 2026-12-01｜사도행전 20:35 오늘, 어느 영역에서 먼저 베푸시겠습니까 #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/xzduh1z5DEg
+  native_id: xzduh1z5DEg
+  playlist: 매일의 말씀 · 한국어
+  archive_note: ef38b713-fb1c-4772-9240-e997e5228207
+  status: Public
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
   reason: The 2026-11-19 packs lane published Lessons 23 ZH, 23 EN and 24 ZH (9 pieces) and then hit the exhausted generic quota pool (403 quotaExceeded on a captions list call during the Lesson 24 ZH finalize verify) and stopped per protocol. Not yet uploaded — Lesson 24 EN, Lesson 30 ZH, Lesson 30 EN, and the EN sets of Lessons 25–29 (8 sets, 24 pieces; all upload-packs authored and builder-verified 2026-11-19). Also pending — the pinned comment on the Lesson 24 ZH long R6UD0txPBK4, the post-reset read-back verify of the two Lesson 24 ZH Shorts, and the Evernote archive notes for Lessons 23 ZH, 23 EN and 24 ZH.
