@@ -26,24 +26,24 @@ html[lang="zh-Hans"] body{font-family:"Noto Serif SC","Songti SC","STSong","SimS
 html[lang="ja"] body{font-family:"Hiragino Mincho ProN","YuMincho","Noto Serif JP",Georgia,serif;}
 html[lang="ko"] body{font-family:"Nanum Myeongjo","Noto Serif KR","Apple SD Gothic Neo",Georgia,serif;}
 .wrap{max-width:640px; margin:0 auto; padding:0 20px 64px;}
-.sitehead{max-width:640px; margin:0 auto; padding:18px 20px 0; display:flex; align-items:center; gap:8px; color:var(--star-silver);}
+.sitehead{max-width:640px; margin:0 auto; padding:12px 20px 0; display:flex; align-items:center; gap:8px; color:var(--star-silver);}
 .sitehead img{width:28px; height:28px;}
 .sitehead span{font-size:13px; letter-spacing:.22em;}
-.langbar{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; padding:16px 10px 2px; font-size:15.5px;}
-.langbar a{color:var(--moon); text-decoration:none; border:1.5px solid rgba(168,128,58,.55); border-radius:999px; padding:8px 16px; display:inline-flex; align-items:center; background:rgba(232,182,76,.05);}
+.langbar{display:flex; flex-wrap:wrap; gap:6px; justify-content:center; padding:10px 4px 0; font-size:14px;}
+.langbar a{color:var(--moon); text-decoration:none; border:1.5px solid rgba(168,128,58,.55); border-radius:999px; padding:6px 10px; display:inline-flex; align-items:center; background:rgba(232,182,76,.05);}
 .langbar a:hover{color:var(--light-warm); border-color:var(--gold-warm);}
 .langbar a[aria-current="page"]{color:var(--light-warm); border-color:var(--gold-warm); background:rgba(232,182,76,.18); font-weight:700;}
-header{padding:26px 0 6px; text-align:center;}
+header{padding:12px 0 4px; text-align:center;}
 .kicker{letter-spacing:.34em; font-size:13px; color:var(--gold-warm); text-indent:.34em;}
-h1{font-size:34px; line-height:1.3; margin:16px 0 8px; font-weight:700; color:var(--light-warm);}
+h1{font-size:34px; line-height:1.22; margin:10px 0 2px; font-weight:700; color:var(--light-warm);}
 /* static gold skyline: one fine gold horizon line with a soft glow */
-.rule{width:min(440px,84%); height:1px; margin:24px auto 0;
+.rule{width:min(440px,84%); height:1px; margin:10px auto 0;
   background:linear-gradient(90deg, rgba(168,128,58,0), var(--gold-old) 22%, var(--gold-warm) 50%, var(--gold-old) 78%, rgba(168,128,58,0));
   box-shadow:0 0 14px rgba(232,182,76,.45);}
 section{
   background:linear-gradient(180deg, var(--night-indigo), #0C1226);
   border:1px solid var(--line); border-radius:var(--radius);
-  padding:30px 30px 26px; margin-top:28px;
+  padding:18px 30px 24px; margin-top:16px;
 }
 h2{font-size:21px; color:var(--gold-warm); margin-bottom:14px; text-align:center; letter-spacing:.06em; font-weight:700;}
 h2 .songname{display:block; font-size:23px; margin-top:4px;}
@@ -55,8 +55,9 @@ section.dedication-sec h2{color:var(--amber-deep);}
 .dedication .blessing{text-align:center; color:var(--amber-deep); margin-top:18px;}
 .sign{margin-top:1.5em; text-align:right; color:var(--amber-deep); font-size:15.5px; line-height:1.7;}
 .players{text-align:center;}
-.songnote{text-align:center; color:var(--star-silver); font-size:15px; margin-top:18px;}
-.players audio{display:block; width:100%; max-width:520px; margin:12px auto 4px;}
+.songnote{text-align:center; color:var(--star-silver); font-size:15px; margin-top:10px;}
+.players audio{display:block; width:100%; max-width:520px; margin:8px auto 2px;}
+.players .loop-btn{margin:4px 0 0;}
 .mvnote,.cardnote{text-align:center; color:var(--fog); font-size:15px;}
 /* Take voting */
 .voterow{display:flex; align-items:center; justify-content:center; gap:12px; margin:4px auto 16px;}
@@ -67,13 +68,13 @@ section.dedication-sec h2{color:var(--amber-deep);}
 .votecount{color:var(--fog); font-size:14.5px;}
 .votedeadline{text-align:center; color:var(--gold-warm); font-size:14.5px; margin:2px auto 8px; letter-spacing:.08em;}
 /* Lyrics header row: label + persistent auto-follow toggle */
-.followrow{display:flex; align-items:center; justify-content:space-between; gap:12px; margin:20px 2px 4px;}
+.followrow{display:flex; align-items:center; justify-content:space-between; gap:12px; margin:8px 2px 0;}
 .follow-label{font-size:15px; letter-spacing:.24em; color:var(--gold-warm); font-weight:700;}
 .followbtn{cursor:pointer; padding:7px 16px; border-radius:999px; border:1.5px solid var(--gold-old); background:rgba(232,182,76,.1); color:var(--gold-champagne); font-size:13.5px; letter-spacing:.05em; font-family:inherit; min-height:44px;}
 .followbtn[aria-pressed="false"]{opacity:.55; border-color:var(--fog); color:var(--fog); background:transparent;}
 /* ===== Moving lyrics frame ===== */
 .lyrics{
-  max-height:52vh; overflow-y:auto; padding:10px 6px;
+  max-height:52vh; overflow-y:auto; padding:2px 6px 6px;
   scroll-behavior:smooth; -webkit-overflow-scrolling:touch;
   mask-image:linear-gradient(180deg,transparent 0,#000 36px,#000 calc(100% - 36px),transparent 100%);
   -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 36px,#000 calc(100% - 36px),transparent 100%);
@@ -92,7 +93,7 @@ section.dedication-sec h2{color:var(--amber-deep);}
 .lyrics [data-section="SEC-6"] h3.sec::before{background:var(--light-warm);}
 .lyrics [data-section="SEC-7"] h3.sec::before{background:var(--sky);}
 .lrow{padding:5px 8px; border-radius:8px; text-align:center; transition:background .45s ease;}
-.lrow .lmain{margin:0; font-size:20px; line-height:1.8; color:var(--moon); transition:color .45s ease, text-shadow .45s ease;}
+.lrow .lmain{margin:0; font-size:20px; line-height:1.65; color:var(--moon); transition:color .45s ease, text-shadow .45s ease;}
 .lrow .lsub{margin:0; font-size:16px; line-height:1.5; color:var(--fog);}
 .lrow.active{background:rgba(232,182,76,.13);}
 .lrow.active .lmain{color:var(--light-warm); text-shadow:0 0 18px rgba(232,182,76,.55);}
@@ -113,10 +114,13 @@ footer p{margin:4px 0;}
 footer .langbar{padding-top:10px;}
 @media (max-width:520px){
   h1{font-size:32px;}
-  section{padding:24px 20px 20px;}
+  section{padding:20px 20px 18px;}
   .lrow .lmain{font-size:19px;}
 }
 @media (prefers-reduced-motion: reduce){
   .lyrics{scroll-behavior:auto;}
   .lrow{transition:none;}
 }
+
+/* Long Latin title: slightly smaller H1 so the first-screen rule holds */
+html[lang="en"] h1{font-size:28px; line-height:1.2;}
