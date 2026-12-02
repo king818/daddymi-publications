@@ -291,10 +291,10 @@ MX005_PATH = {"zh-hans": "/music/mx005/", "zh-hant": "/music/mx005/tc/",
 # as a homepage_teaser derivative of the master take. Covers are
 # each song's own share image. dur = displayed teaser length (s).
 PREVIEW_SONGS = [
-    {"no": "01", "cover": "/gospel-wisdom/theme-zh/share-v2.jpg",
+    {"no": "01", "cover": "/gospel-wisdom/theme-zh/share-v3.jpg",
      "teaser": "/assets/teasers/theme-zh-teaser.mp3", "dur": 41,
      "page": "/gospel-wisdom/theme-zh/"},
-    {"no": "02", "cover": "/gospel-wisdom/theme-en/share-v2.jpg",
+    {"no": "02", "cover": "/gospel-wisdom/theme-en/share-v3.jpg",
      "teaser": "/assets/teasers/theme-en-teaser.mp3", "dur": 43,
      "page": "/gospel-wisdom/theme-en/"},
     {"no": "03", "cover": "/gospel-wisdom/dian-deng/share-s5a.jpg",
