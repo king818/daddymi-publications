@@ -1,16 +1,13 @@
-/* Moving lyrics — shared by all five /zanguang/ locales.
-   While Take 1, Take 2 or Take 3 plays, the sung line is highlighted and
-   the lyric frame glides so the current line stays centred (boss
-   2026-11-29). Timing comes from zanguang-timing.js (window.ZG_TIMING,
-   generated from zanguang-lyric-timing.json); each take uses its own
-   timing map. Pause / seek keep highlight and scroll in sync.
-   A manual scroll inside the lyric frame suspends following for a few
-   seconds so the page never fights the reader.
-   2026-11-30 fix: centreRow() previously used el.offsetTop, which is
-   measured from the document (no positioned ancestor), so the scroll
-   target overshot by the whole page height above the lyric frame and
-   the frame pinned to its end — lyrics never appeared to move. It now
-   measures with getBoundingClientRect() relative to the frame itself. */
+/* Moving lyrics — shared by all five locales of this song page.
+   While any take plays, the sung line is highlighted and the lyric frame
+   glides so the current line stays centred; each take uses its own
+   timing map (window.ZG_TIMING). Pause and seek keep the highlight in
+   sync. A manual scroll inside the lyric frame suspends following for
+   about four seconds so the page never fights the reader. A persistent
+   on-screen toggle lets the reader switch auto-follow off (highlight
+   continues; the frame no longer scrolls) — the choice is remembered
+   on this device. If a standard-quality audio file fails to load, the
+   player falls back once to the low-bandwidth file named in data-low. */
 (function(){
   var T=window.ZG_TIMING;
   if(!T || !T.lines) return;
@@ -28,13 +25,50 @@
   ].filter(function(a){ return !!a.el; });
   if(!audios.length) return;
 
+  var reduceMotion=false;
+  try{ reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
+
+  /* Auto-follow toggle (persisted on this device; default on). */
+  var followOn=true;
+  try{ followOn=localStorage.getItem('zg-follow')!=='0'; }catch(e){}
+  var toggles=document.querySelectorAll('[data-follow-toggle]');
+  function paintToggles(){
+    toggles.forEach(function(b){
+      b.setAttribute('aria-pressed', followOn?'true':'false');
+      b.textContent=followOn?b.getAttribute('data-label-on'):b.getAttribute('data-label-off');
+    });
+  }
+  toggles.forEach(function(b){
+    b.addEventListener('click', function(){
+      followOn=!followOn;
+      try{ localStorage.setItem('zg-follow', followOn?'1':'0'); }catch(e){}
+      paintToggles();
+    });
+  });
+  paintToggles();
+
+  /* Low-bandwidth fallback: one swap per player, position preserved. */
+  audios.forEach(function(a){
+    var low=a.el.getAttribute('data-low');
+    if(!low) return;
+    a.el.addEventListener('error', function(){
+      if(a.el.getAttribute('data-fb-done')) return;
+      a.el.setAttribute('data-fb-done','1');
+      var t=a.el.currentTime||0, wasPaused=a.el.paused;
+      a.el.src=low;
+      a.el.load();
+      try{ a.el.currentTime=t; }catch(e){}
+      if(!wasPaused){ var p=a.el.play(); if(p&&p.catch) p.catch(function(){}); }
+    });
+  });
+
   var active=null;      /* {el, key} currently playing */
   var currentLine=null; /* line_id currently highlighted */
   var followSuspendedUntil=0;
 
   box.addEventListener('wheel', suspend, {passive:true});
   box.addEventListener('touchstart', suspend, {passive:true});
-  function suspend(){ followSuspendedUntil=Date.now()+6000; }
+  function suspend(){ followSuspendedUntil=Date.now()+4000; }
 
   function lineAt(key, t){
     var lines=T.lines, lo=0, hi=lines.length-1, found=null;
@@ -58,7 +92,7 @@
     var er=el.getBoundingClientRect();
     var target=box.scrollTop + (er.top - br.top) - box.clientHeight/2 + el.clientHeight/2;
     if(target<0) target=0;
-    box.scrollTo({top:target, behavior:'smooth'});
+    box.scrollTo({top:target, behavior:reduceMotion?'auto':'smooth'});
   }
 
   function update(){
@@ -70,7 +104,7 @@
     currentLine=id;
     if(id && rows[id]){
       rows[id].classList.add('active');
-      if(Date.now()>=followSuspendedUntil) centreRow(rows[id]);
+      if(followOn && Date.now()>=followSuspendedUntil) centreRow(rows[id]);
     }
   }
 

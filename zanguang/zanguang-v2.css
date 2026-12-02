@@ -1,0 +1,122 @@
+/* Zanguang song page — shared styles, all five locales.
+   Design tokens (approved design resolution): deep-night indigo surfaces,
+   antique/warm gold lines, warm-light white current lyric line, ivory
+   dedication surface. Column max 640px; H1 32-36px; lyrics 20px;
+   section headings 14px warm gold, letter-spacing .3em; touch >=44px. */
+:root{
+  --night:#080B1C; --night-indigo:#10172C; --sea:#202E49; --dusk:#2B2350;
+  --gold-old:#A8803A; --gold-warm:#E8B64C; --gold-champagne:#F4DDA6;
+  --light-warm:#FFF1D0; --moon:#F3EEE2; --ivory:#F6F0E6;
+  --fog:#A9A6B8; --ink:#292B34; --amber-deep:#76542F;
+  --star-silver:#CFD8EA; --star-blue:#8FA8D8;
+  --rose:#F2C6CF; --rose-dawn:#E7A3A0; --teal:#2F6F66; --sky:#9CC3E0;
+  --line:rgba(168,128,58,.42); --radius:14px;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{
+  font-family:"Noto Serif TC","Songti TC","STSong","PMingLiU",Georgia,serif;
+  background:
+    radial-gradient(ellipse 92% 430px at 50% -50px, rgba(232,182,76,.17), rgba(232,182,76,0) 70%),
+    var(--night);
+  background-color:var(--night);
+  color:var(--moon); line-height:1.85; -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+html[lang="zh-Hans"] body{font-family:"Noto Serif SC","Songti SC","STSong","SimSun",Georgia,serif;}
+html[lang="ja"] body{font-family:"Hiragino Mincho ProN","YuMincho","Noto Serif JP",Georgia,serif;}
+html[lang="ko"] body{font-family:"Nanum Myeongjo","Noto Serif KR","Apple SD Gothic Neo",Georgia,serif;}
+.wrap{max-width:640px; margin:0 auto; padding:0 20px 64px;}
+.sitehead{max-width:640px; margin:0 auto; padding:18px 20px 0; display:flex; align-items:center; gap:8px; color:var(--star-silver);}
+.sitehead img{width:28px; height:28px;}
+.sitehead span{font-size:13px; letter-spacing:.22em;}
+.langbar{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; padding:16px 10px 2px; font-size:15.5px;}
+.langbar a{color:var(--moon); text-decoration:none; border:1.5px solid rgba(168,128,58,.55); border-radius:999px; padding:8px 16px; display:inline-flex; align-items:center; background:rgba(232,182,76,.05);}
+.langbar a:hover{color:var(--light-warm); border-color:var(--gold-warm);}
+.langbar a[aria-current="page"]{color:var(--light-warm); border-color:var(--gold-warm); background:rgba(232,182,76,.18); font-weight:700;}
+header{padding:26px 0 6px; text-align:center;}
+.kicker{letter-spacing:.34em; font-size:13px; color:var(--gold-warm); text-indent:.34em;}
+h1{font-size:34px; line-height:1.3; margin:16px 0 8px; font-weight:700; color:var(--light-warm);}
+/* static gold skyline: one fine gold horizon line with a soft glow */
+.rule{width:min(440px,84%); height:1px; margin:24px auto 0;
+  background:linear-gradient(90deg, rgba(168,128,58,0), var(--gold-old) 22%, var(--gold-warm) 50%, var(--gold-old) 78%, rgba(168,128,58,0));
+  box-shadow:0 0 14px rgba(232,182,76,.45);}
+section{
+  background:linear-gradient(180deg, var(--night-indigo), #0C1226);
+  border:1px solid var(--line); border-radius:var(--radius);
+  padding:30px 30px 26px; margin-top:28px;
+}
+h2{font-size:21px; color:var(--gold-warm); margin-bottom:14px; text-align:center; letter-spacing:.06em; font-weight:700;}
+h2 .songname{display:block; font-size:23px; margin-top:4px;}
+p{margin:8px 0;}
+/* Dedication: ivory paper surface, ink text, deep-amber accents */
+section.dedication-sec{background:var(--ivory); border-color:rgba(118,84,47,.45); color:var(--ink);}
+section.dedication-sec h2{color:var(--amber-deep);}
+.dedication{font-size:16.5px; color:var(--ink); text-align:justify;}
+.dedication .blessing{text-align:center; color:var(--amber-deep); margin-top:18px;}
+.sign{margin-top:1.5em; text-align:right; color:var(--amber-deep); font-size:15.5px; line-height:1.7;}
+.players{text-align:center;}
+.songnote{text-align:center; color:var(--star-silver); font-size:15px; margin-top:18px;}
+.players audio{display:block; width:100%; max-width:520px; margin:12px auto 4px;}
+.mvnote,.cardnote{text-align:center; color:var(--fog); font-size:15px;}
+/* Take voting */
+.voterow{display:flex; align-items:center; justify-content:center; gap:12px; margin:4px auto 16px;}
+.votebtn{cursor:pointer; padding:8px 20px; border-radius:999px; border:1.5px solid var(--gold-warm); background:rgba(232,182,76,.12); color:var(--light-warm); font-size:15px; letter-spacing:.05em; font-family:inherit;}
+.votebtn:hover{background:rgba(232,182,76,.25);}
+.votebtn[disabled]{opacity:.55; cursor:default;}
+.votebtn.voted{background:rgba(232,182,76,.32);}
+.votecount{color:var(--fog); font-size:14.5px;}
+.votedeadline{text-align:center; color:var(--gold-warm); font-size:14.5px; margin:2px auto 8px; letter-spacing:.08em;}
+/* Lyrics header row: label + persistent auto-follow toggle */
+.followrow{display:flex; align-items:center; justify-content:space-between; gap:12px; margin:20px 2px 4px;}
+.follow-label{font-size:15px; letter-spacing:.24em; color:var(--gold-warm); font-weight:700;}
+.followbtn{cursor:pointer; padding:7px 16px; border-radius:999px; border:1.5px solid var(--gold-old); background:rgba(232,182,76,.1); color:var(--gold-champagne); font-size:13.5px; letter-spacing:.05em; font-family:inherit; min-height:44px;}
+.followbtn[aria-pressed="false"]{opacity:.55; border-color:var(--fog); color:var(--fog); background:transparent;}
+/* ===== Moving lyrics frame ===== */
+.lyrics{
+  max-height:52vh; overflow-y:auto; padding:10px 6px;
+  scroll-behavior:smooth; -webkit-overflow-scrolling:touch;
+  mask-image:linear-gradient(180deg,transparent 0,#000 36px,#000 calc(100% - 36px),transparent 100%);
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 36px,#000 calc(100% - 36px),transparent 100%);
+}
+.lyrics h3.sec{
+  text-align:center; font-size:14px; letter-spacing:.3em; text-indent:.3em;
+  color:var(--gold-warm); font-weight:700; margin:22px 0 .8em;
+}
+.lyrics h3.sec:first-child{margin-top:6px;}
+.lyrics h3.sec::before{content:""; display:inline-block; width:6px; height:6px; border-radius:50%; margin-right:12px; vertical-align:2px; background:var(--gold-warm);}
+.lyrics [data-section="SEC-1"] h3.sec::before{background:var(--star-blue);}
+.lyrics [data-section="SEC-2"] h3.sec::before{background:var(--gold-warm);}
+.lyrics [data-section="SEC-3"] h3.sec::before{background:var(--rose);}
+.lyrics [data-section="SEC-4"] h3.sec::before{background:var(--rose-dawn);}
+.lyrics [data-section="SEC-5"] h3.sec::before{background:var(--teal);}
+.lyrics [data-section="SEC-6"] h3.sec::before{background:var(--light-warm);}
+.lyrics [data-section="SEC-7"] h3.sec::before{background:var(--sky);}
+.lrow{padding:5px 8px; border-radius:8px; text-align:center; transition:background .45s ease;}
+.lrow .lmain{margin:0; font-size:20px; line-height:1.8; color:var(--moon); transition:color .45s ease, text-shadow .45s ease;}
+.lrow .lsub{margin:0; font-size:16px; line-height:1.5; color:var(--fog);}
+.lrow.active{background:rgba(232,182,76,.13);}
+.lrow.active .lmain{color:var(--light-warm); text-shadow:0 0 18px rgba(232,182,76,.55);}
+.sec-chorus .lmain{color:var(--gold-champagne);}
+.sec-chorus{background:rgba(232,182,76,.05); border-radius:10px;}
+.coda-mark{text-align:center; color:var(--gold-warm); font-size:15px; margin:26px 0 0; letter-spacing:.6em; text-indent:.6em;}
+/* Production credits at the end of the song section */
+.songcredits{margin-top:26px; padding-top:20px; border-top:1px solid var(--line); text-align:center;}
+.songcredits p{margin:4px 0; font-size:16px; letter-spacing:.08em; color:var(--gold-champagne); font-weight:600;}
+.credits{font-size:15px; color:var(--star-silver); text-align:center;}
+.credits p{margin:5px 0;}
+/* Single quiet line at the very bottom of the page */
+.inspiration{text-align:center; color:var(--fog); font-size:13.5px; margin:34px 0 0; letter-spacing:.06em;}
+footer{text-align:center; padding:38px 0 6px; color:var(--fog); font-size:14.5px;}
+.footmark{margin:0 0 12px;}
+.footmark img{width:46px; height:46px;}
+footer p{margin:4px 0;}
+footer .langbar{padding-top:10px;}
+@media (max-width:520px){
+  h1{font-size:32px;}
+  section{padding:24px 20px 20px;}
+  .lrow .lmain{font-size:19px;}
+}
+@media (prefers-reduced-motion: reduce){
+  .lyrics{scroll-behavior:auto;}
+  .lrow{transition:none;}
+}
