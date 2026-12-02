@@ -1,4 +1,4 @@
-/* Zanguang song page — shared styles, all five locales.
+/* Zanguang song page — shared styles, all five locales. (v4: ending polish — sign-off block, framed slots, closing rule.)
    Design tokens (approved design resolution): deep-night indigo surfaces,
    antique/warm gold lines, warm-light white current lyric line, ivory
    dedication surface. Column max 640px; H1 32-36px; lyrics 20px;
@@ -53,12 +53,17 @@ section.dedication-sec{background:var(--ivory); border-color:rgba(118,84,47,.45)
 section.dedication-sec h2{color:var(--amber-deep);}
 .dedication{font-size:16.5px; color:var(--ink); text-align:justify;}
 .dedication .blessing{text-align:center; color:var(--amber-deep); margin-top:18px;}
-.sign{margin-top:1.5em; text-align:right; color:var(--amber-deep); font-size:15.5px; line-height:1.7;}
+.sign{margin-top:2em; padding-top:1.15em; border-top:1px solid rgba(118,84,47,.38); text-align:right; color:var(--amber-deep); font-size:15.5px; line-height:1.75;}
+.sign .signyr{display:inline-block; margin-top:.3em; font-size:13.5px; letter-spacing:.42em; color:rgba(118,84,47,.88);}
 .players{text-align:center;}
 .songnote{text-align:center; color:var(--star-silver); font-size:15px; margin-top:10px;}
 .players audio{display:block; width:100%; max-width:520px; margin:8px auto 2px;}
 .players .loop-btn{margin:4px 0 0;}
 .mvnote,.cardnote{text-align:center; color:var(--fog); font-size:15px;}
+/* Ending placeholders: framed reserved slots, not bare empty boxes */
+.slotframe{border:1.5px dashed rgba(168,128,58,.55); border-radius:12px; padding:28px 18px 24px; text-align:center; background:rgba(232,182,76,.04);}
+.slotframe .slotstar{color:var(--gold-warm); font-size:14px; letter-spacing:.6em; text-indent:.6em; margin:0 0 10px;}
+.slotframe p{margin:6px 0;}
 /* Take voting */
 .voterow{display:flex; align-items:center; justify-content:center; gap:12px; margin:4px auto 16px;}
 .votebtn{cursor:pointer; padding:8px 20px; border-radius:999px; border:1.5px solid var(--gold-warm); background:rgba(232,182,76,.12); color:var(--light-warm); font-size:15px; letter-spacing:.05em; font-family:inherit;}
@@ -103,10 +108,11 @@ section.dedication-sec h2{color:var(--amber-deep);}
 /* Production credits at the end of the song section */
 .songcredits{margin-top:26px; padding-top:20px; border-top:1px solid var(--line); text-align:center;}
 .songcredits p{margin:4px 0; font-size:16px; letter-spacing:.08em; color:var(--gold-champagne); font-weight:600;}
-.credits{font-size:15px; color:var(--star-silver); text-align:center;}
+.credits{font-size:15px; color:var(--star-silver); text-align:center; letter-spacing:.05em; line-height:1.9;}
 .credits p{margin:5px 0;}
 /* Single quiet line at the very bottom of the page */
-.inspiration{text-align:center; color:var(--fog); font-size:13.5px; margin:34px 0 0; letter-spacing:.06em;}
+.inspiration{text-align:center; color:var(--fog); font-size:13.5px; margin:46px 0 0; letter-spacing:.14em;}
+.inspiration::before{content:""; display:block; width:132px; height:1px; margin:0 auto 24px; background:linear-gradient(90deg, rgba(168,128,58,0), var(--gold-old) 30%, var(--gold-warm) 50%, var(--gold-old) 70%, rgba(168,128,58,0)); box-shadow:0 0 10px rgba(232,182,76,.35);}
 footer{text-align:center; padding:38px 0 6px; color:var(--fog); font-size:14.5px;}
 .footmark{margin:0 0 12px;}
 .footmark img{width:46px; height:46px;}
