@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**764 public videos** · 167 replaced/private versions · Come, Follow Me 2026: 285 · Come, Follow Me 2027: 12 · Daily Motivational: 13 · Daily Verse · Neville Readings: 389 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**770 public videos** · 167 replaced/private versions · Come, Follow Me 2026: 285 · Come, Follow Me 2027: 18 · Daily Motivational: 13 · Daily Verse · Neville Readings: 389 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（144）
@@ -842,10 +842,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## Come, Follow Me 2027 — 中文（6）
+## Come, Follow Me 2027 — 中文（9）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | [來跟隨我 2027 第3週（1月11日–17日）｜我們遇見彌賽亞了 · 約翰福音 1](https://youtu.be/RguqvCm64r4) | 長集 | 來跟隨我 2027（中文） | 已存档 · 220d9cbd | 已發布 | `RguqvCm64r4` |
+| 2026-12-03 | [2027 第3週｜看哪，神的羔羊，除去世人罪孽的](https://youtu.be/qiKuwHJF09c) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 40c818e0 | 已發布 | `qiKuwHJF09c` |
+| 2026-12-03 | [2027 第3週｜這週，邀請一個人「來看」](https://youtu.be/S6igDQbFX0Y) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 2d41c057 | 已發布 | `S6igDQbFX0Y` |
 | 2026-12-02 | [來跟隨我 2027 第2週（1月4日–10日）｜我們特來拜祂 · 馬太福音 2；路加福音 2](https://youtu.be/jET1E6Djovo) | 長集 | 來跟隨我 2027（中文） | 已存档 · 095316f5 | 已發布 | `jET1E6Djovo` |
 | 2026-12-02 | [2027 第2週｜博士走了多遠的路，只為敬拜祂？](https://youtu.be/N4hKItNK8VI) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 7b4a1a1f | 已發布 | `N4hKItNK8VI` |
 | 2026-12-02 | [2027 第2週｜像耶穌一樣，在四個方面一起成長](https://youtu.be/cfnuJcN6q50) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 7a39b517 | 已發布 | `cfnuJcN6q50` |
@@ -853,10 +856,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d8e22ea3 | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 22e70fa6 | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (6)
+## Come, Follow Me 2027 — English (9)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | [Come, Follow Me 2027 Week 3 (Jan 11–17) | We Have Found the Messiah — John 1](https://youtu.be/JuydPB33ywg) | Long | Come, Follow Me 2027 (English) | Archived · a4241353 | Live | `JuydPB33ywg` |
+| 2026-12-03 | [2027 Week 3 | Behold the Lamb of God](https://youtu.be/FNqki3BL83w) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 818cfe85 | Live | `FNqki3BL83w` |
+| 2026-12-03 | [2027 Week 3 | Invite One Person to Come and See](https://youtu.be/GQ7xYO0mw4g) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 7d03ffb5 | Live | `GQ7xYO0mw4g` |
 | 2026-12-02 | [Come, Follow Me 2027 Week 2 (Jan 4–10) | We Have Come to Worship Him — Matthew 2; Luke 2](https://youtu.be/8mh9Gl57HCs) | Long | Come, Follow Me 2027 (English) | Archived · a528bba3 | Live | `8mh9Gl57HCs` |
 | 2026-12-02 | [2027 Week 2 | How Far Would You Travel to Worship Him?](https://youtu.be/82wejUHMnrk) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 38aceb59 | Live | `82wejUHMnrk` |
 | 2026-12-02 | [2027 Week 2 | Growing in Wisdom and Stature](https://youtu.be/ogIlw_QpP9I) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · b59c6eb5 | Live | `ogIlw_QpP9I` |

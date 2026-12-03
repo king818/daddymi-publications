@@ -9125,6 +9125,108 @@ publications:
   locations: YouTube (above); Evernote archive note b59c6eb5-afcc-49d3-bf5c-af84941e9869 (Video Artifacts notebook, ZIP cfm2027-w02-en-funnel.zip MD5 77bee82215c7a7cd42b4722d0065c959, contains finished video); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02/finals/cfm-2027-w02-en-funnel.mp4 (MD5 575d437f0a7b4b1c21598f7ce65c53d9)
 
 - platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 3 — John 1
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第3週（1月11日–17日）｜我們遇見彌賽亞了 · 約翰福音 1'
+  published: '2026-12-03'
+  url: https://youtu.be/RguqvCm64r4
+  native_id: RguqvCm64r4
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 220d9cbd-5ea3-4430-bfb1-b3ed50eba17f
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (transcription, splice verification)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS-with-splice-cuts (G1–G4; splice master re-verified on greentea8 PASS); BGM verify 7/7 windows −8.01…−8.02 dB; final 1480.333 s, −16.67 LUFS / TP −1.12, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 103.07 PASS; API read-back verify ALL-OK 2026-12-03
+  locations: YouTube (above); Evernote archive note 220d9cbd-5ea3-4430-bfb1-b3ed50eba17f (Gospel notebook, ZIP cfm2027-w03-zh-long.zip MD5 56c00e1f1f6050e87dc4edceef1470c5 — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-03-cfm-2027-week-03
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 3 — John 1
+  language: zh
+  type: Short (hook)
+  title: '2027 第3週｜看哪，神的羔羊，除去世人罪孽的 #Shorts'
+  published: '2026-12-03'
+  url: https://youtu.be/qiKuwHJF09c
+  native_id: qiKuwHJF09c
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 40c818e0-3e4d-4a38-805d-539a4ea0ab19
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1093…1098; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); full decode 0 errors; no ≥0.5 s freeze in narration; brightness mean YAVG 76.92 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-03
+  locations: YouTube (above); Evernote archive note 40c818e0-3e4d-4a38-805d-539a4ea0ab19 (Gospel notebook, ZIP cfm2027-w03-zh-hook.zip MD5 5107ef3b6c6dfdaad46f9ea27498edd7, contains finished video); VM run folder podcast-runs/2026-12-03-cfm-2027-week-03/finals/cfm-2027-w03-zh-hook.mp4 (MD5 ac453d6d22831b5a70029b1b622473e0)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 3 — John 1
+  language: zh
+  type: Short (funnel)
+  title: '2027 第3週｜這週，邀請一個人「來看」 #Shorts'
+  published: '2026-12-03'
+  url: https://youtu.be/S6igDQbFX0Y
+  native_id: S6igDQbFX0Y
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 2d41c057-c02a-47d5-b632-9e3b8c8ea7d7
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1093…1098; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); full decode 0 errors; no ≥0.5 s freeze in narration; brightness mean YAVG 54.33 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-03
+  locations: YouTube (above); Evernote archive note 2d41c057-c02a-47d5-b632-9e3b8c8ea7d7 (Gospel notebook, ZIP cfm2027-w03-zh-funnel.zip MD5 4f8e60ecfcee1f4862689499e39a511b, contains finished video); VM run folder podcast-runs/2026-12-03-cfm-2027-week-03/finals/cfm-2027-w03-zh-funnel.mp4 (MD5 71d95bfb90024a0f7816056a2e98b68d)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 3 — John 1
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 3 (Jan 11–17) | We Have Found the Messiah — John 1'
+  published: '2026-12-03'
+  url: https://youtu.be/JuydPB33ywg
+  native_id: JuydPB33ywg
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: a4241353-0cfd-4aa8-a88a-9a75698648a4
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (transcription, splice verification)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS-with-splice-cuts (G1–G4; internal AI self-disclosure block excised at splice; splice master re-verified on greentea8 PASS); BGM verify 7/7 windows −8.01…−8.02 dB; final 1326.767 s, −17.16 LUFS / TP −1.12, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 103.10 PASS; API read-back verify ALL-OK 2026-12-03. Note — first upload attempt died mid-transfer (RemoteDisconnected) leaving a P0D zombie J5wmOvcmySw, deleted via API and verified gone before this successful upload — no duplicate.
+  locations: YouTube (above); Evernote archive note a4241353-0cfd-4aa8-a88a-9a75698648a4 (Video Artifacts notebook, ZIP cfm2027-w03-en-long.zip MD5 fb375f5c0389362aa770553eaa45be80 — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-03-cfm-2027-week-03
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 3 — John 1
+  language: en
+  type: Short (hook)
+  title: '2027 Week 3 | Behold the Lamb of God #Shorts'
+  published: '2026-12-03'
+  url: https://youtu.be/FNqki3BL83w
+  native_id: FNqki3BL83w
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 818cfe85-0821-430a-afcd-09cfd2c5be11
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1093…1098; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); full decode 0 errors; no ≥0.5 s freeze in narration; brightness mean YAVG 77.87 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-03
+  locations: YouTube (above); Evernote archive note 818cfe85-0821-430a-afcd-09cfd2c5be11 (Video Artifacts notebook, ZIP cfm2027-w03-en-hook.zip MD5 63715ce6ada5c0d22706a549ed3b80ed, contains finished video); VM run folder podcast-runs/2026-12-03-cfm-2027-week-03/finals/cfm-2027-w03-en-hook.mp4 (MD5 7559b2c77e33fe55c60b276195c760de)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 3 — John 1
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 3 | Invite One Person to Come and See #Shorts'
+  published: '2026-12-03'
+  url: https://youtu.be/GQ7xYO0mw4g
+  native_id: GQ7xYO0mw4g
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 7d03ffb5-ab92-4b5a-afd3-cb24368e648e
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1093…1098; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); full decode 0 errors; no ≥0.5 s freeze in narration; brightness mean YAVG 55.46 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-03
+  locations: YouTube (above); Evernote archive note 7d03ffb5-ab92-4b5a-afd3-cb24368e648e (Video Artifacts notebook, ZIP cfm2027-w03-en-funnel.zip MD5 adaac5318f0bc135f39dca8adc4c7d2a, contains finished video); VM run folder podcast-runs/2026-12-03-cfm-2027-week-03/finals/cfm-2027-w03-en-funnel.mp4 (MD5 87b7011e417bd03f849548550148dbbd)
+
+- platform: YouTube
   series: Daily Verse · Neville Readings
   topic: Psalm 33:5
   language: zh
