@@ -2,25 +2,37 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**770 public videos** · 167 replaced/private versions · Come, Follow Me 2026: 285 · Come, Follow Me 2027: 18 · Daily Motivational: 13 · Daily Verse · Neville Readings: 389 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**827 public videos** · 109 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 18 · Daily Motivational: 13 · Daily Verse · Neville Readings: 421 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
-## 來跟隨我 2026 — 中文（144）
+## 來跟隨我 2026 — 中文（156）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | [第 9 週 · 耶和華豈有難成的事嗎？](https://youtu.be/xBBqDCsa8-Y)<br><sub>來跟隨我 2026 第9週（2月23日–3月1日）｜耶和華豈有難成的事嗎？ · 創世記 18–23</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · d016a322 | 已發布 | `xBBqDCsa8-Y` |
+| 2026-11-29 | [第 17 週 · 凡耶和華所說的，我們都要遵行](https://youtu.be/lW0OV9Mouu4)<br><sub>來跟隨我 2026 第17週（4月20日–26日）｜凡耶和華所說的，我們都要遵行 · 出埃及記 19–20；24；31–34</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · 3d17e6d3 | 已發布 | `lW0OV9Mouu4` |
+| 2026-11-29 | [第 21 週 · 你當剛強壯膽](https://youtu.be/lZS9xo8FStk)<br><sub>來跟隨我 2026 第21週（5月18日–24日）｜你當剛強壯膽 · 約書亞記 1–8；23–24</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · 8b9bea7f | 已發布 | `lZS9xo8FStk` |
 | 2026-11-26 | [第 39 週 · 奇妙又奇妙的事](https://youtu.be/sbG-t6HJwcI)<br><sub>來跟隨我 2026 第39週（9月21日–27日）｜奇妙又奇妙的事 · 以賽亞書</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · f73dab3a | 已發布 | `sbG-t6HJwcI` |
 | 2026-11-26 | [第 39 週 · 祂要行奇妙又奇妙的事](https://youtu.be/Mx0RJevjwHg)<br><sub>2026 第39週｜祂要行奇妙又奇妙的事</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · f73dab3a | 已發布 | `Mx0RJevjwHg` |
 | 2026-11-26 | [第 39 週 · 放下倚靠，單單回轉——七天操練](https://youtu.be/RHkusVVsMPs)<br><sub>2026 第39週｜放下倚靠，單單回轉——七天操練</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · f73dab3a | 已發布 | `RHkusVVsMPs` |
 | 2026-11-26 | [第 40 週 · 你們要安慰……我的百姓](https://youtu.be/zIzVQD5APcI)<br><sub>來跟隨我 2026 第40週（9月28日–10月4日）｜你們要安慰……我的百姓 · 以賽亞書</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · b3945d7d | 已發布 | `zIzVQD5APcI` |
 | 2026-11-26 | [第 40 週 · 那等候耶和華的必重新得力](https://youtu.be/SffBt939XnI)<br><sub>2026 第40週｜那等候耶和華的必重新得力</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · b3945d7d | 已發布 | `SffBt939XnI` |
 | 2026-11-26 | [第 40 週 · 在等候中記念祂的同在——七天操練](https://youtu.be/EF93o4RuxJU)<br><sub>2026 第40週｜在等候中記念祂的同在——七天操練</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · b3945d7d | 已發布 | `EF93o4RuxJU` |
+| 2026-11-26 | [第 43 週 · 我未將你造在腹中，我已曉得你](https://youtu.be/LCDNFjjBmcg)<br><sub>來跟隨我 2026 第43週（10月19日–10月25日）｜我未將你造在腹中，我已曉得你 · 耶利米書 1–3；7；16–18；20</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · e4e2cd02 | 已發布 | `LCDNFjjBmcg` |
+| 2026-11-26 | [第 43 週 · 離棄活水泉源，鑿破裂的池子](https://youtu.be/dQBlDbiKEW4)<br><sub>2026 第43週｜離棄活水泉源，鑿破裂的池子</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · e4e2cd02 | 已發布 | `dQBlDbiKEW4` |
+| 2026-11-26 | [第 43 週 · 每天回到活水——七天操練](https://youtu.be/e6gl4WpFTEg)<br><sub>2026 第43週｜每天回到活水——七天操練</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · e4e2cd02 | 已發布 | `e6gl4WpFTEg` |
 | 2026-11-25 | [第 34 週 · 耶和華是我的牧者](https://youtu.be/AydnTNtskhg)<br><sub>來跟隨我 2026 第34週（8月17日–23日）｜耶和華是我的牧者 · 詩篇</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · f813997c | 已發布 | `AydnTNtskhg` |
 | 2026-11-25 | [第 34 週 · 耶和華是我的牧者，我必不致缺乏](https://youtu.be/I04Xkb8fI68)<br><sub>2026 第34週｜耶和華是我的牧者，我必不致缺乏</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · f813997c | 已發布 | `I04Xkb8fI68` |
 | 2026-11-25 | [第 34 週 · 還沒走出幽谷，也可以有平安](https://youtu.be/zE58WMXneBA)<br><sub>2026 第34週｜還沒走出幽谷，也可以有平安</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · f813997c | 已發布 | `zE58WMXneBA` |
 | 2026-11-25 | [第 38 週 · 神是我的拯救](https://youtu.be/wh-jChkG7wI)<br><sub>來跟隨我 2026 第38週（9月14日–20日）｜神是我的拯救 · 以賽亞書</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · 353c178d | 已發布 | `wh-jChkG7wI` |
 | 2026-11-25 | [第 38 週 · 神是我的拯救，我要倚靠他，並不懼怕](https://youtu.be/fTevMAulpBk)<br><sub>2026 第38週｜神是我的拯救，我要倚靠他，並不懼怕</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · 353c178d | 已發布 | `fTevMAulpBk` |
 | 2026-11-25 | [第 38 週 · 傾聽與回應——七天操練](https://youtu.be/8quk9TCBWao)<br><sub>2026 第38週｜傾聽與回應——七天操練</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · 353c178d | 已發布 | `8quk9TCBWao` |
+| 2026-11-25 | [第 42 週 · 必有一位救贖主來到錫安](https://youtu.be/p8WJAjwBTTo)<br><sub>來跟隨我 2026 第42週（10月12日–18日）｜必有一位救贖主來到錫安 · 以賽亞書</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · ef600796 | 已發布 | `p8WJAjwBTTo` |
+| 2026-11-25 | [第 42 週 · 鬆開凶惡的繩，折斷一切的軛](https://youtu.be/C8ZGQD-7NM4)<br><sub>2026 第42週｜鬆開凶惡的繩，折斷一切的軛</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · ef600796 | 已發布 | `C8ZGQD-7NM4` |
+| 2026-11-25 | [第 42 週 · 每天鬆開一個軛——七天操練](https://youtu.be/Q3i5ILW11Gc)<br><sub>2026 第42週｜每天鬆開一個軛——七天操練</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · ef600796 | 已發布 | `Q3i5ILW11Gc` |
+| 2026-11-25 | [第 41 週 · 他誠然擔當我們的憂患](https://youtu.be/71Y27F9t5DM)<br><sub>來跟隨我 2026 第41週（10月5日–11日）｜他誠然擔當我們的憂患 · 以賽亞書</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · a4ab0c1c | 已發布 | `71Y27F9t5DM` |
+| 2026-11-25 | [第 41 週 · 祂誠然擔當我們的憂患](https://youtu.be/XKVkhVuBadw)<br><sub>2026 第41週｜祂誠然擔當我們的憂患</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · a4ab0c1c | 已發布 | `XKVkhVuBadw` |
+| 2026-11-25 | [第 41 週 · 先領受平安，再從平安裡活——七天操練](https://youtu.be/swnTzcahtE4)<br><sub>2026 第41週｜先領受平安，再從平安裡活——七天操練</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · a4ab0c1c | 已發布 | `swnTzcahtE4` |
 | 2026-11-24 | [第 35 週 · 我要述說他為我所行的事](https://youtu.be/wxoA85C06_c)<br><sub>來跟隨我 2026 第35週（8月24日–30日）｜我要述說他為我所行的事 · 詩篇</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · 020d5b50 | 已發布 | `wxoA85C06_c` |
 | 2026-11-24 | [第 35 週 · 求你為我造清潔的心](https://youtu.be/PC3oXkYvtAc)<br><sub>2026 第35週｜求你為我造清潔的心</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · 020d5b50 | 已發布 | `PC3oXkYvtAc` |
 | 2026-11-24 | [第 35 週 · 每天述說一件神為我所行的事](https://youtu.be/VQC_18qJuCU)<br><sub>2026 第35週｜每天述說一件神為我所行的事</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · 020d5b50 | 已發布 | `VQC_18qJuCU` |
@@ -154,16 +166,23 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [第 45 週 · 神到流亡之地找你｜以西結書](https://www.youtube.com/shorts/Tk8jNm_BPrc)<br><sub>2026 第45週｜神到流亡之地找你｜以西結書</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · dbaae7fa | 已發布 | `Tk8jNm_BPrc` |
 | 2026-10-31 | [第 45 週 · 除掉石心，賜給你們肉心｜以西結書](https://www.youtube.com/shorts/Rspv2DcNX_s)<br><sub>2026 第45週｜除掉石心，賜給你們肉心｜以西結書</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · f9a717b1 | 已發布 | `Rspv2DcNX_s` |
 
-## Come, Follow Me 2026 — English (141)
+## Come, Follow Me 2026 — English (154)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | [Week 9 · Isaac](https://youtu.be/4h59NpMlnLU)<br><sub>Come, Follow Me 2026 Week 9 (Feb 23–Mar 1) | Is Any Thing Too Hard for the Lord? — Genesis 18–23</sub> | Long | Come Follow Me 2026 (English) | Archived · e4769fe0 | Live | `4h59NpMlnLU` |
+| 2026-11-29 | [Week 20 · Deuteronomy](https://youtu.be/tMCkzz5S2tM)<br><sub>CFM 2026 Week 20 (May 11–17) | Beware Lest Thou Forget the Lord · Deuteronomy 6–8; 15; 18; 29–30; 34</sub> | Long | Come Follow Me 2026 (English) | Archived · 3beed501 | Live | `tMCkzz5S2tM` |
+| 2026-11-29 | [Week 16 · Red Sea](https://youtu.be/gHARaWvDqPM)<br><sub>CFM 2026 Week 16 (Apr 13–19) | Stand Still, and See the Salvation of the Lord — Exodus 14–18</sub> | Long | Come Follow Me 2026 (English) | Archived · fbbe79a6 | Live | `gHARaWvDqPM` |
+| 2026-11-29 | [Week 22 · Judges](https://youtu.be/lc5ELsiuQ-A)<br><sub>CFM 2026 Week 22 (May 25–31) | The Lord Raised Up a Deliverer · Judges 2–4; 6–8; 13–16</sub> | Long | Come Follow Me 2026 (English) | Archived · 574df1cd | Live | `lc5ELsiuQ-A` |
 | 2026-11-26 | [Week 39 · Isaiah 13–14; 22; 24–30; 35](https://youtu.be/XMogOEGzl24)<br><sub>Come, Follow Me 2026 Week 39 (September 21–27) | A Marvellous Work and a Wonder — Isaiah</sub> | Long | Come Follow Me 2026 (English) | Archived · d694d763 | Live | `XMogOEGzl24` |
 | 2026-11-26 | [Week 39 · Isaiah 13–14; 22; 24–30; 35](https://youtu.be/T-HcGge09Gc)<br><sub>2026 Week 39 | A Marvellous Work and a Wonder</sub> | Short (hook) | Come Follow Me 2026 (English) | Archived · d694d763 | Live | `T-HcGge09Gc` |
 | 2026-11-26 | [Week 39 · Isaiah 13–14; 22; 24–30; 35](https://youtu.be/CE3RQoa9Gy0)<br><sub>2026 Week 39 | Lay Aside, Turn Back — A Seven-Day Practice</sub> | Short (funnel) | Come Follow Me 2026 (English) | Archived · d694d763 | Live | `CE3RQoa9Gy0` |
 | 2026-11-26 | [Week 40 · Isaiah 40–49](https://youtu.be/Fpvd9yEp8EM)<br><sub>Come, Follow Me 2026 Week 40 (September 28–October 4) | Comfort Ye My People — Isaiah</sub> | Long | Come Follow Me 2026 (English) | Archived · b52159c0 | Live | `Fpvd9yEp8EM` |
 | 2026-11-26 | [Week 40 · Isaiah 40–49](https://youtu.be/5QlGsdo-Xv4)<br><sub>2026 Week 40 | They That Wait Upon the Lord</sub> | Short (hook) | Come Follow Me 2026 (English) | Archived · b52159c0 | Live | `5QlGsdo-Xv4` |
 | 2026-11-26 | [Week 40 · Isaiah 40–49](https://youtu.be/7m62b00NmxI)<br><sub>2026 Week 40 | Remembering His Presence — A Seven-Day Practice</sub> | Short (funnel) | Come Follow Me 2026 (English) | Archived · b52159c0 | Live | `7m62b00NmxI` |
+| 2026-11-26 | [Week 43 · Jeremiah 1–3; 7; 16–18; 20](https://youtu.be/z2gv7Gtm0lE)<br><sub>Come, Follow Me Week 43 | Before I Formed Thee in the Belly I Knew Thee — Jeremiah 1–3; 7; 16–18; 20</sub> | Long | Come Follow Me 2026 (English) | Archived · 30ce5b2c | Live | `z2gv7Gtm0lE` |
+| 2026-11-26 | [Week 43 · Jeremiah 1–3; 7; 16–18; 20](https://youtu.be/IgG0DA426Is)<br><sub>2026 Week 43 | Broken Cisterns That Can Hold No Water</sub> | Short (hook) | Come Follow Me 2026 (English) | Archived · 30ce5b2c | Live | `IgG0DA426Is` |
+| 2026-11-26 | [Week 43 · Jeremiah 1–3; 7; 16–18; 20](https://youtu.be/vjMVGJx7VbA)<br><sub>2026 Week 43 | Return to the Living Water — A Seven-Day Practice</sub> | Short (funnel) | Come Follow Me 2026 (English) | Archived · 30ce5b2c | Live | `vjMVGJx7VbA` |
 | 2026-11-25 | [Week 34 · Psalms 1–2; 8; 19–33; 40; 46](https://youtu.be/Pk4nW_IFQUw)<br><sub>Come, Follow Me 2026 Week 34 (August 17–23) | The LORD Is My Shepherd — Psalms</sub> | Long | Come Follow Me 2026 (English) | Archived · bd4908d2 | Live | `Pk4nW_IFQUw` |
 | 2026-11-25 | [Week 34 · Psalms 1–2; 8; 19–33; 40; 46](https://youtu.be/3ORFNs7GidA)<br><sub>2026 Week 34 | The LORD Is My Shepherd; I Shall Not Want</sub> | Short (hook) | Come Follow Me 2026 (English) | Archived · bd4908d2 | Live | `3ORFNs7GidA` |
 | 2026-11-25 | [Week 34 · Psalms 1–2; 8; 19–33; 40; 46](https://youtu.be/KKk9gIuC2Ao)<br><sub>2026 Week 34 | Peace Before You Leave the Valley — A Seven-Day Practice</sub> | Short (funnel) | Come Follow Me 2026 (English) | Archived · bd4908d2 | Live | `KKk9gIuC2Ao` |
@@ -173,6 +192,12 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-25 | [Week 38 · Isaiah 1–12](https://youtu.be/HYCgRbdGFWQ)<br><sub>Come, Follow Me 2026 Week 38 (September 14–20) | God Is My Salvation — Isaiah 1–12</sub> | Long | Come Follow Me 2026 (English) | Archived · 1c2d4523 | Live | `HYCgRbdGFWQ` |
 | 2026-11-25 | [Week 38 · Isaiah 1–12](https://youtu.be/gsIeutj8nCI)<br><sub>2026 Week 38 | God Is My Salvation — I Will Trust and Not Be Afraid</sub> | Short (hook) | Come Follow Me 2026 (English) | Archived · 1c2d4523 | Live | `gsIeutj8nCI` |
 | 2026-11-25 | [Week 38 · Isaiah 1–12](https://youtu.be/S-QDnxKhGII)<br><sub>2026 Week 38 | Listening and Responding — A Seven-Day Practice</sub> | Short (funnel) | Come Follow Me 2026 (English) | Archived · 1c2d4523 | Live | `S-QDnxKhGII` |
+| 2026-11-25 | [Week 42 · Isaiah 58–66](https://youtu.be/d0Zu4T3BARI)<br><sub>Come, Follow Me 2026 Week 42 (Oct 12–18) | The Redeemer Shall Come to Zion — Isaiah</sub> | Long | Come Follow Me 2026 (English) | Archived · 627bc609 | Live | `d0Zu4T3BARI` |
+| 2026-11-25 | [Week 42 · Isaiah 58–66](https://youtu.be/ukQsZTwIGBE)<br><sub>2026 Week 42 | Loose the Bands, Break Every Yoke</sub> | Short (hook) | Come Follow Me 2026 (English) | Archived · 627bc609 | Live | `ukQsZTwIGBE` |
+| 2026-11-25 | [Week 42 · Isaiah 58–66](https://youtu.be/-6RvqiJBvyU)<br><sub>2026 Week 42 | Lighten One Burden Each Day — A Seven-Day Practice</sub> | Short (funnel) | Come Follow Me 2026 (English) | Archived · 627bc609 | Live | `-6RvqiJBvyU` |
+| 2026-11-25 | [Week 41 · Isaiah 50–57](https://youtu.be/VYBxPgOHUw0)<br><sub>Come, Follow Me 2026 Week 41 (October 5–11) | He Hath Borne Our Griefs — Isaiah</sub> | Long | Come Follow Me 2026 (English) | Archived · 42cdd257 | Live | `VYBxPgOHUw0` |
+| 2026-11-25 | [Week 41 · Isaiah 50–57](https://youtu.be/KM1MQOFbG1Y)<br><sub>2026 Week 41 | He Hath Borne Our Griefs</sub> | Short (hook) | Come Follow Me 2026 (English) | Archived · 42cdd257 | Live | `KM1MQOFbG1Y` |
+| 2026-11-25 | [Week 41 · Isaiah 50–57](https://youtu.be/ryd99RPMI1I)<br><sub>2026 Week 41 | Receive Peace First — A Seven-Day Practice</sub> | Short (funnel) | Come Follow Me 2026 (English) | Archived · 42cdd257 | Live | `ryd99RPMI1I` |
 | 2026-11-24 | [Week 35 · Psalms 49–51; 61–66; 69–72; 77–78; 85–86](https://youtu.be/SFo9JmSnoh0)<br><sub>Come, Follow Me 2026 Week 35 (August 24–30) | I Will Declare What He Hath Done for My Soul — Psalms</sub> | Long | Come Follow Me 2026 (English) | Archived · f6ec4b58 | Live | `SFo9JmSnoh0` |
 | 2026-11-24 | [Week 35 · Psalms 49–51; 61–66; 69–72; 77–78; 85–86](https://youtu.be/igb4InHYfTM)<br><sub>2026 Week 35 | Create in Me a Clean Heart, O God</sub> | Short (hook) | Come Follow Me 2026 (English) | Archived · f6ec4b58 | Live | `igb4InHYfTM` |
 | 2026-11-24 | [Week 35 · Psalms 49–51; 61–66; 69–72; 77–78; 85–86](https://youtu.be/alpipPhMod0)<br><sub>2026 Week 35 | Tell One Thing God Has Done — A Seven-Day Practice</sub> | Short (funnel) | Come Follow Me 2026 (English) | Archived · f6ec4b58 | Live | `alpipPhMod0` |
@@ -300,10 +325,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/HYBj9c6Z5EU)<br><sub>2026 Week 45 | God Goes to the Exiles | Ezekiel</sub> | Short (hook) | Come, Follow Me 2026 (English) | Archived · 777370cb | Live | `HYBj9c6Z5EU` |
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/oCqZeKxPCdE)<br><sub>2026 Week 45 | A Heart of Flesh, Not Stone | Ezekiel</sub> | Short (funnel) | Come, Follow Me 2026 (English) | Archived · f18bffbe | Live | `oCqZeKxPCdE` |
 
-## 每日經文 · Neville 解讀 — 中文（144）
+## 每日經文 · Neville 解讀 — 中文（153）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://youtu.be/HDFxNcbVV2w)<br><sub>每日經文 2026-12-01 · Neville 解讀｜使徒行傳 20:35 施比受更為有福——從豐盛中給予</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `HDFxNcbVV2w` |
+| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://www.youtube.com/shorts/CFZtJKJArD0)<br><sub>每日經文 2026-12-01｜使徒行傳 20:35 施比受更為有福</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `CFZtJKJArD0` |
+| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://www.youtube.com/shorts/6j2zr9eXn9w)<br><sub>每日經文 2026-12-01｜使徒行傳 20:35 今天，你願意在哪一處先從豐盛裡給出一次？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `6j2zr9eXn9w` |
 | 2026-11-30 | [2026-11-30 · 詩篇 33:5](https://youtu.be/1OCRlzkaE4A)<br><sub>每日經文 2026-11-30 · Neville 解讀｜詩篇 33:5 遍地滿了耶和華的慈愛</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 32c21dd6 | 已發布 | `1OCRlzkaE4A` |
 | 2026-11-30 | [2026-11-30 · 詩篇 33:5](https://www.youtube.com/shorts/UDBNo--Q3aM)<br><sub>每日經文 2026-11-30｜詩篇 33:5 遍地已經滿了</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 32c21dd6 | 已發布 | `UDBNo--Q3aM` |
 | 2026-11-30 | [2026-11-30 · 詩篇 33:5](https://www.youtube.com/shorts/yG8yP9ILCOo)<br><sub>每日經文 2026-11-30｜詩篇 33:5 今天，你願意在哪一處看見「已經滿了」？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 32c21dd6 | 已發布 | `yG8yP9ILCOo` |
@@ -330,6 +358,12 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-23 | [2026-11-23 · 羅馬書 15:4](https://youtu.be/pE8drfsfXus)<br><sub>每日經文 2026-11-23 · Neville 解讀｜羅馬書 15:4 從前所寫的聖經都是為教訓我們寫的</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d068187a | 已發布 | `pE8drfsfXus` |
 | 2026-11-23 | [2026-11-23 · 羅馬書 15:4](https://www.youtube.com/shorts/EvZ2teYQ5gM)<br><sub>每日經文 2026-11-23｜羅馬書 15:4 從前所寫的都是為教訓我們寫的</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d068187a | 已發布 | `EvZ2teYQ5gM` |
 | 2026-11-23 | [2026-11-23 · 羅馬書 15:4](https://www.youtube.com/shorts/cdaiRie-b5I)<br><sub>每日經文 2026-11-23｜羅馬書 15:4 盼望從哪裡來？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d068187a | 已發布 | `cdaiRie-b5I` |
+| 2026-11-22 | [2026-11-21 · 約翰福音 15:13](https://youtu.be/goOe8esIfbw)<br><sub>每日經文 2026-11-21 · Neville 解讀｜約翰福音 15:13 人為朋友捨命——沒有比這更大的愛</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 87687c50 | 已發布 | `goOe8esIfbw` |
+| 2026-11-22 | [2026-11-21 · 約翰福音 15:13](https://www.youtube.com/shorts/HAKI1qF_uYc)<br><sub>每日經文 2026-11-21｜約翰福音 15:13 人為朋友捨命</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 87687c50 | 已發布 | `HAKI1qF_uYc` |
+| 2026-11-22 | [2026-11-21 · 約翰福音 15:13](https://www.youtube.com/shorts/cEYXpedfYNs)<br><sub>每日經文 2026-11-21｜約翰福音 15:13 你願意先為哪一位朋友放下舊看法？</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 87687c50 | 已發布 | `cEYXpedfYNs` |
+| 2026-11-22 | [2026-11-22 · 以弗所書 6:12](https://youtu.be/wI0XuLaOOZs)<br><sub>每日經文 2026-11-22 · Neville 解讀｜以弗所書 6:12 我們並不是與屬血氣的爭戰</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 5636917e | 已發布 | `wI0XuLaOOZs` |
+| 2026-11-22 | [2026-11-22 · 以弗所書 6:12](https://www.youtube.com/shorts/7-LLwqwt-5I)<br><sub>每日經文 2026-11-22｜以弗所書 6:12 並不是與屬血氣的爭戰</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 5636917e | 已發布 | `7-LLwqwt-5I` |
+| 2026-11-22 | [2026-11-22 · 以弗所書 6:12](https://www.youtube.com/shorts/o3OoZr4tuw8)<br><sub>每日經文 2026-11-22｜以弗所書 6:12 你真正的對手是誰？</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 5636917e | 已發布 | `o3OoZr4tuw8` |
 | 2026-11-21 | [2026-11-19 · 以賽亞書 40:8](https://youtu.be/ZBaPz4t8Eac)<br><sub>每日經文 2026-11-19 · Neville 解讀｜以賽亞書 40:8 草枯花凋，祂的話永遠立定</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 8aca8b10 | 已發布 | `ZBaPz4t8Eac` |
 | 2026-11-21 | [2026-11-19 · 以賽亞書 40:8](https://www.youtube.com/shorts/tOOe9_J4tiI)<br><sub>每日經文 2026-11-19｜以賽亞書 40:8 草枯花凋，祂的話永遠立定</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 8aca8b10 | 已發布 | `tOOe9_J4tiI` |
 | 2026-11-21 | [2026-11-19 · 以賽亞書 40:8](https://www.youtube.com/shorts/FSbJTRUJ314)<br><sub>每日經文 2026-11-19｜以賽亞書 40:8 今天你要站在哪一句祂的話上？</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 8aca8b10 | 已發布 | `FSbJTRUJ314` |
@@ -449,10 +483,19 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/pvP-BoX9vN0)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜聖經是你自己意識的自傳</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 1f8daa60 | 已發布 | `pvP-BoX9vN0` |
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/zMRz5A8ZLyg)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜你不是等著被組裝的人</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d7f07ddb | 已發布 | `zMRz5A8ZLyg` |
 
-## Daily Verse · Neville Readings — English (245)
+## Daily Verse · Neville Readings — English (268)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://youtu.be/RkUoiD3JDw8)<br><sub>Daily Verse 2026-12-01 · Acts 20:35 | More Blessed to Give — Giving from Abundance</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 3f968d99 | Live | `RkUoiD3JDw8` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/eU-6Hq8sSBw)<br><sub>Daily Verse 2026-12-01 | Acts 20:35 More Blessed to Give</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 3f968d99 | Live | `eU-6Hq8sSBw` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/G5ckeJE6LPI)<br><sub>Daily Verse 2026-12-01 | Acts 20:35 Where Will You Give First, From Abundance?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 3f968d99 | Live | `G5ckeJE6LPI` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://youtu.be/_NRF7AB1RQc)<br><sub>毎日の聖句 2026-12-01 · ネヴィル解読｜使徒行伝 20:35 受けるよりも与える方が、さいわいである</sub> | Long | 毎日の聖句 · 日本語 | Archived · bcfad26a | Live | `_NRF7AB1RQc` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/oXPvIWEsMXM)<br><sub>毎日の聖句 2026-12-01｜使徒行伝 20:35 与えることは、すでに持っていることのしるし</sub> | Short (short-hook) | 毎日の聖句 · 日本語 | Archived · bcfad26a | Live | `oXPvIWEsMXM` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/5dgzK06ffi4)<br><sub>毎日の聖句 2026-12-01｜使徒行伝 20:35 今日、どの領域でまず与えますか</sub> | Short (short-funnel) | 毎日の聖句 · 日本語 | Archived · bcfad26a | Live | `5dgzK06ffi4` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://youtu.be/YJR0n_KCT-4)<br><sub>매일의 말씀 2026-12-01 · 네빌 해설｜사도행전 20:35 주는 것이 받는 것보다 복이 있다</sub> | Long | 매일의 말씀 · 한국어 | Archived · ef38b713 | Live | `YJR0n_KCT-4` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/V6jXeqZR_l8)<br><sub>매일의 말씀 2026-12-01｜사도행전 20:35 베풂은 이미 가지고 있다는 표지</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Archived · ef38b713 | Live | `V6jXeqZR_l8` |
+| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/xzduh1z5DEg)<br><sub>매일의 말씀 2026-12-01｜사도행전 20:35 오늘, 어느 영역에서 먼저 베푸시겠습니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Archived · ef38b713 | Live | `xzduh1z5DEg` |
 | 2026-11-30 | [2026-11-30 · Psalm 33:5](https://youtu.be/8sRiE97VPk8)<br><sub>Daily Verse 2026-11-30 · Psalm 33:5 | The Earth Is Full of the Goodness of the LORD</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · fa9f2b0f | Live | `8sRiE97VPk8` |
 | 2026-11-30 | [2026-11-30 · Psalm 33:5](https://www.youtube.com/shorts/oh3qKcMNgs4)<br><sub>Daily Verse 2026-11-30 | Psalm 33:5 The Earth Is Already Full</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · fa9f2b0f | Live | `oh3qKcMNgs4` |
 | 2026-11-30 | [2026-11-30 · Psalm 33:5](https://www.youtube.com/shorts/9kDllSyvjNQ)<br><sub>Daily Verse 2026-11-30 | Psalm 33:5 Where Will You See Fullness Today?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · fa9f2b0f | Live | `9kDllSyvjNQ` |
@@ -481,7 +524,6 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-28 | [2026-11-28 · 1 John 4:11](https://www.youtube.com/shorts/6_Xts2RtlTI)<br><sub>매일의 말씀 2026-11-28｜요한일서 4:11 사랑은 빚 갚기가 아니라 근원의 넘침입니다</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Archived · de173935 | Live | `6_Xts2RtlTI` |
 | 2026-11-28 | [2026-11-28 · 1 John 4:11](https://www.youtube.com/shorts/g0Tk38_wz-E)<br><sub>매일의 말씀 2026-11-28｜요한일서 4:11 오늘, 이미 사랑받는 사람으로서 누구를 사랑하겠습니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Archived · de173935 | Live | `g0Tk38_wz-E` |
 | 2026-11-28 | [2026-11-26 · Jeremiah 29:11](https://youtu.be/fqxHRphZ9xk)<br><sub>Daily Verse 2026-11-26 · Jeremiah 29:11 | An Expected End: Hope Is Not Wishful Thinking</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 2278c3a5 | Live | `fqxHRphZ9xk` |
-| 2026-11-28 | 2026-11-26 · Jeremiah 29:11<br><sub>Daily Verse 2026-11-26 | Jeremiah 29:11 An Expected End</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 2278c3a5 | Held | `None` |
 | 2026-11-28 | [2026-11-26 · Jeremiah 29:11](https://www.youtube.com/shorts/5wVG-UX2__U)<br><sub>Daily Verse 2026-11-26 | Jeremiah 29:11 Which Area of Your Life Still Looks Like Babylon?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 2278c3a5 | Live | `5wVG-UX2__U` |
 | 2026-11-28 | [2026-11-26 · Jeremiah 29:11](https://youtu.be/etr5e1oDTac)<br><sub>毎日の聖句 2026-11-26 · ネヴィル解読｜エレミヤ書 29:11 主は言われる、わたしがあなたがたに対していだいている計画はわたしが知っている</sub> | Long | 毎日の聖句 · 日本語 | Archived · afc9e663 | Live | `etr5e1oDTac` |
 | 2026-11-28 | [2026-11-26 · Jeremiah 29:11](https://www.youtube.com/shorts/lWzieJmyjNM)<br><sub>毎日の聖句 2026-11-26｜エレミヤ書 29:11 終わりは既に定められ、希望は空想ではない</sub> | Short (short-hook) | 毎日の聖句 · 日本語 | Archived · afc9e663 | Live | `lWzieJmyjNM` |
@@ -529,6 +571,21 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-23 | [2026-11-23 · Romans 15:4](https://youtu.be/TPt5X_JqkGs)<br><sub>매일의 말씀 2026-11-23 · 네빌 해설｜로마서 15:4 전에 기록된 바는 우리의 교훈을 위하여 기록된 것이니</sub> | Long | 매일의 말씀 · 한국어 | Archived · 73910708 | Live | `TPt5X_JqkGs` |
 | 2026-11-23 | [2026-11-23 · Romans 15:4](https://www.youtube.com/shorts/35HkJ4vaFgM)<br><sub>매일의 말씀 2026-11-23｜로마서 15:4 우리의 교훈을 위하여 기록된 것이니</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Archived · 73910708 | Live | `35HkJ4vaFgM` |
 | 2026-11-23 | [2026-11-23 · Romans 15:4](https://www.youtube.com/shorts/qhofmxxkVbM)<br><sub>매일의 말씀 2026-11-23｜로마서 15:4 소망은 어디에서 옵니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Archived · 73910708 | Live | `qhofmxxkVbM` |
+| 2026-11-22 | [2026-11-21 · John 15:13](https://youtu.be/yh551gtZdcM)<br><sub>毎日の聖句 2026-11-21 · ネヴィル解読｜ヨハネによる福音書 15:13 友のために命を捨てる——これより大きな愛はない</sub> | Long | 毎日の聖句 · 日本語 | Archived · 8a674011 | Live | `yh551gtZdcM` |
+| 2026-11-22 | [2026-11-21 · John 15:13](https://www.youtube.com/shorts/NfXdBdbxOTo)<br><sub>毎日の聖句 2026-11-21｜ヨハネによる福音書 15:13 友のために命を捨てる</sub> | Short (hook) | 毎日の聖句 · 日本語 | Archived · 8a674011 | Live | `NfXdBdbxOTo` |
+| 2026-11-22 | [2026-11-21 · John 15:13](https://www.youtube.com/shorts/w7M8jyWVblo)<br><sub>毎日の聖句 2026-11-21｜ヨハネによる福音書 15:13 どの友のために古い見方を手放しますか</sub> | Short (funnel) | 毎日の聖句 · 日本語 | Archived · 8a674011 | Live | `w7M8jyWVblo` |
+| 2026-11-22 | [2026-11-21 · John 15:13](https://youtu.be/9pXD2d_hLvU)<br><sub>매일의 말씀 2026-11-21 · 네빌 해설｜요한복음 15:13 친구를 위하여 목숨을 버리면 이보다 더 큰 사랑이 없나니</sub> | Long | 매일의 말씀 · 한국어 | Archived · 3fc7fbb3 | Live | `9pXD2d_hLvU` |
+| 2026-11-22 | [2026-11-21 · John 15:13](https://www.youtube.com/shorts/yvDXe333VOM)<br><sub>매일의 말씀 2026-11-21｜요한복음 15:13 친구를 위하여 목숨을 버리면</sub> | Short (hook) | 매일의 말씀 · 한국어 | Archived · 3fc7fbb3 | Live | `yvDXe333VOM` |
+| 2026-11-22 | [2026-11-21 · John 15:13](https://www.youtube.com/shorts/qvF1EgoooIk)<br><sub>매일의 말씀 2026-11-21｜요한복음 15:13 어떤 친구를 위해 옛 관점을 내려놓겠습니까</sub> | Short (funnel) | 매일의 말씀 · 한국어 | Archived · 3fc7fbb3 | Live | `qvF1EgoooIk` |
+| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://youtu.be/0i0ZbsDSSc8)<br><sub>Daily Verse 2026-11-22 · Ephesians 6:12 | We Wrestle Not Against Flesh and Blood</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · a3f67ae0 | Live | `0i0ZbsDSSc8` |
+| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://www.youtube.com/shorts/kV_fn0VdKlQ)<br><sub>Daily Verse 2026-11-22 | Ephesians 6:12 We Wrestle Not Against Flesh and Blood</sub> | Short (hook) | Daily Verse · Neville Readings 2026 (English) | Archived · a3f67ae0 | Live | `kV_fn0VdKlQ` |
+| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://www.youtube.com/shorts/Ib0B2viQqDc)<br><sub>Daily Verse 2026-11-22 | Ephesians 6:12 Who Is Your Real Opponent?</sub> | Short (funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · a3f67ae0 | Live | `Ib0B2viQqDc` |
+| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://youtu.be/UVAC2Lnz6RU)<br><sub>毎日の聖句 2026-11-22 · ネヴィル解読｜エペソ人への手紙 6:12 わたしたちの戦いは血肉に対するものではない</sub> | Long | 毎日の聖句 · 日本語 | Archived · efd9db1c | Live | `UVAC2Lnz6RU` |
+| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://www.youtube.com/shorts/A8AcfDj-ipk)<br><sub>毎日の聖句 2026-11-22｜エペソ人への手紙 6:12 血肉に対するものではない</sub> | Short (hook) | 毎日の聖句 · 日本語 | Archived · efd9db1c | Live | `A8AcfDj-ipk` |
+| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://www.youtube.com/shorts/E8uRoXTGneM)<br><sub>毎日の聖句 2026-11-22｜エペソ人への手紙 6:12 本当の相手は誰ですか</sub> | Short (funnel) | 毎日の聖句 · 日本語 | Archived · efd9db1c | Live | `E8uRoXTGneM` |
+| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://youtu.be/Y4gBwvIseR8)<br><sub>매일의 말씀 2026-11-22 · 네빌 해설｜에베소서 6:12 우리의 씨름은 혈과 육을 상대하는 것이 아니요</sub> | Long | 매일의 말씀 · 한국어 | Archived · 13f17747 | Live | `Y4gBwvIseR8` |
+| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://www.youtube.com/shorts/AWB-8SNZE5E)<br><sub>매일의 말씀 2026-11-22｜에베소서 6:12 혈과 육을 상대하는 것이 아니요</sub> | Short (hook) | 매일의 말씀 · 한국어 | Archived · 13f17747 | Live | `AWB-8SNZE5E` |
+| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://www.youtube.com/shorts/olwC0Pbn1nc)<br><sub>매일의 말씀 2026-11-22｜에베소서 6:12 당신의 진짜 상대는 누구입니까</sub> | Short (funnel) | 매일의 말씀 · 한국어 | Archived · 13f17747 | Live | `olwC0Pbn1nc` |
 | 2026-11-21 | [2026-11-19 · Isaiah 40:8](https://youtu.be/jrxxsFb0jgU)<br><sub>Daily Verse 2026-11-19 · Isaiah 40:8 | The Word Stands Forever</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 8bf7d19b | Live | `jrxxsFb0jgU` |
 | 2026-11-21 | [2026-11-19 · Isaiah 40:8](https://www.youtube.com/shorts/sZVEGU1Kj6E)<br><sub>Daily Verse 2026-11-19 | Isaiah 40:8 The Word Stands Forever</sub> | Short (hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 8bf7d19b | Live | `sZVEGU1Kj6E` |
 | 2026-11-21 | [2026-11-19 · Isaiah 40:8](https://www.youtube.com/shorts/9rsQyZs81oY)<br><sub>Daily Verse 2026-11-19 | Isaiah 40:8 Which of His Words Will You Stand On Today?</sub> | Short (funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 8bf7d19b | Live | `9rsQyZs81oY` |
@@ -870,27 +927,15 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 98581128 | Live | `3fy28MYXJh4` |
 | 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 0b744cd5 | Live | `bC5PpC4utKY` |
 
-## Replaced / Private versions (167)
+## Replaced / Private versions (109)
 
 Same productions, kept for the record — not public.
 
 
-### 已取代 / Private · 來跟隨我 2026 — 中文（26）
+### 已取代 / Private · 來跟隨我 2026 — 中文（14）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
-| 2026-11-29 | [第 9 週 · 耶和華豈有難成的事嗎？](https://youtu.be/xBBqDCsa8-Y)<br><sub>來跟隨我 2026 第9週（2月23日–3月1日）｜耶和華豈有難成的事嗎？ · 創世記 18–23</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · d016a322 | 已發布 | `xBBqDCsa8-Y` |
-| 2026-11-29 | [第 17 週 · 凡耶和華所說的，我們都要遵行](https://youtu.be/lW0OV9Mouu4)<br><sub>來跟隨我 2026 第17週（4月20日–26日）｜凡耶和華所說的，我們都要遵行 · 出埃及記 19–20；24；31–34</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · 3d17e6d3 | 已發布 | `lW0OV9Mouu4` |
-| 2026-11-29 | [第 21 週 · 你當剛強壯膽](https://youtu.be/lZS9xo8FStk)<br><sub>來跟隨我 2026 第21週（5月18日–24日）｜你當剛強壯膽 · 約書亞記 1–8；23–24</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · 8b9bea7f | 已發布 | `lZS9xo8FStk` |
-| 2026-11-26 | [第 43 週 · 我未將你造在腹中，我已曉得你](https://youtu.be/LCDNFjjBmcg)<br><sub>來跟隨我 2026 第43週（10月19日–10月25日）｜我未將你造在腹中，我已曉得你 · 耶利米書 1–3；7；16–18；20</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · e4e2cd02 | 已發布 | `LCDNFjjBmcg` |
-| 2026-11-26 | [第 43 週 · 離棄活水泉源，鑿破裂的池子](https://youtu.be/dQBlDbiKEW4)<br><sub>2026 第43週｜離棄活水泉源，鑿破裂的池子</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · e4e2cd02 | 已發布 | `dQBlDbiKEW4` |
-| 2026-11-26 | [第 43 週 · 每天回到活水——七天操練](https://youtu.be/e6gl4WpFTEg)<br><sub>2026 第43週｜每天回到活水——七天操練</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · e4e2cd02 | 已發布 | `e6gl4WpFTEg` |
-| 2026-11-25 | [第 42 週 · 必有一位救贖主來到錫安](https://youtu.be/p8WJAjwBTTo)<br><sub>來跟隨我 2026 第42週（10月12日–18日）｜必有一位救贖主來到錫安 · 以賽亞書</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · ef600796 | 已發布 | `p8WJAjwBTTo` |
-| 2026-11-25 | [第 42 週 · 鬆開凶惡的繩，折斷一切的軛](https://youtu.be/C8ZGQD-7NM4)<br><sub>2026 第42週｜鬆開凶惡的繩，折斷一切的軛</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · ef600796 | 已發布 | `C8ZGQD-7NM4` |
-| 2026-11-25 | [第 42 週 · 每天鬆開一個軛——七天操練](https://youtu.be/Q3i5ILW11Gc)<br><sub>2026 第42週｜每天鬆開一個軛——七天操練</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · ef600796 | 已發布 | `Q3i5ILW11Gc` |
-| 2026-11-25 | [第 41 週 · 他誠然擔當我們的憂患](https://youtu.be/71Y27F9t5DM)<br><sub>來跟隨我 2026 第41週（10月5日–11日）｜他誠然擔當我們的憂患 · 以賽亞書</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · a4ab0c1c | 已發布 | `71Y27F9t5DM` |
-| 2026-11-25 | [第 41 週 · 祂誠然擔當我們的憂患](https://youtu.be/XKVkhVuBadw)<br><sub>2026 第41週｜祂誠然擔當我們的憂患</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 已存档 · a4ab0c1c | 已發布 | `XKVkhVuBadw` |
-| 2026-11-25 | [第 41 週 · 先領受平安，再從平安裡活——七天操練](https://youtu.be/swnTzcahtE4)<br><sub>2026 第41週｜先領受平安，再從平安裡活——七天操練</sub> | Short · 導入 | 來跟隨我 2026（中文） | 已存档 · a4ab0c1c | 已發布 | `swnTzcahtE4` |
 | 2026-11-18 | [第 27 週 · 若耶和華是神，就當順從耶和華](https://youtu.be/CjCmi_Dr9U8)<br><sub>來跟隨我 2026 第27週（6月29日–7月5日）｜若耶和華是神，就當順從耶和華 · 列王紀上 12–13；17–22</sub> | 長集 | 來跟隨我 2026（中文） | 待存档 | Private | `CjCmi_Dr9U8` |
 | 2026-11-16 | [第 25 週 · 爭戰的勝敗全在乎耶和華](https://youtu.be/Y4sW6JFQRxo)<br><sub>來跟隨我 2026 第25週（6月15日–21日）｜爭戰的勝敗全在乎耶和華 · 撒母耳記上 17–18；24–26；撒母耳記下 5–7</sub> | 長集 | 來跟隨我 2026（中文） | 待存档 | Private | `Y4sW6JFQRxo` |
 | 2026-11-03 | [第 3 週 · 地是空虛混沌，祂說：要有光](https://youtu.be/G0UH51vPj9s)<br><sub>2026 第3週｜地是空虛混沌，祂說：要有光</sub> | Short · 鉤子 | 來跟隨我 2026（中文） | 待存档 | Private · 重複上傳 | `G0UH51vPj9s` |
@@ -906,23 +951,10 @@ Same productions, kept for the record — not public.
 | 2026-10-31 | [第 45 週 · 我必將新靈放在你們裡面·以西結書](https://youtu.be/M6DCRkuU8SU)<br><sub>來跟隨我 2026 第45週（11月2日–8日）｜我必將新靈放在你們裡面·以西結書</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · 383b7ee1 | Private | `M6DCRkuU8SU` |
 | 2026-10-31 | [第 44 週 · 我必使哀哭變為歡樂](https://youtu.be/qB2wYXHaaPg)<br><sub>來跟隨我 2026 第44週（10月26日–11月1日）｜我必使哀哭變為歡樂 · 耶利米書</sub> | 長集 | 來跟隨我 2026（中文） | 已存档 · 4327f78b | Private · 已被取代 | `qB2wYXHaaPg` |
 
-### 已取代 / Private · Come, Follow Me 2026 — English (26)
+### 已取代 / Private · Come, Follow Me 2026 — English (13)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
-| 2026-11-29 | [Week 9 · Isaac](https://youtu.be/4h59NpMlnLU)<br><sub>Come, Follow Me 2026 Week 9 (Feb 23–Mar 1) | Is Any Thing Too Hard for the Lord? — Genesis 18–23</sub> | Long | Come Follow Me 2026 (English) | Archived · e4769fe0 | Live | `4h59NpMlnLU` |
-| 2026-11-29 | [Week 20 · Deuteronomy](https://youtu.be/tMCkzz5S2tM)<br><sub>CFM 2026 Week 20 (May 11–17) | Beware Lest Thou Forget the Lord · Deuteronomy 6–8; 15; 18; 29–30; 34</sub> | Long | Come Follow Me 2026 (English) | Archived · 3beed501 | Live | `tMCkzz5S2tM` |
-| 2026-11-29 | [Week 16 · Red Sea](https://youtu.be/gHARaWvDqPM)<br><sub>CFM 2026 Week 16 (Apr 13–19) | Stand Still, and See the Salvation of the Lord — Exodus 14–18</sub> | Long | Come Follow Me 2026 (English) | Archived · fbbe79a6 | Live | `gHARaWvDqPM` |
-| 2026-11-29 | [Week 22 · Judges](https://youtu.be/lc5ELsiuQ-A)<br><sub>CFM 2026 Week 22 (May 25–31) | The Lord Raised Up a Deliverer · Judges 2–4; 6–8; 13–16</sub> | Long | Come Follow Me 2026 (English) | Archived · 574df1cd | Live | `lc5ELsiuQ-A` |
-| 2026-11-26 | [Week 43 · Jeremiah 1–3; 7; 16–18; 20](https://youtu.be/z2gv7Gtm0lE)<br><sub>Come, Follow Me Week 43 | Before I Formed Thee in the Belly I Knew Thee — Jeremiah 1–3; 7; 16–18; 20</sub> | Long | Come Follow Me 2026 (English) | Archived · 30ce5b2c | Live | `z2gv7Gtm0lE` |
-| 2026-11-26 | [Week 43 · Jeremiah 1–3; 7; 16–18; 20](https://youtu.be/IgG0DA426Is)<br><sub>2026 Week 43 | Broken Cisterns That Can Hold No Water</sub> | Short (hook) | Come Follow Me 2026 (English) | Archived · 30ce5b2c | Live | `IgG0DA426Is` |
-| 2026-11-26 | [Week 43 · Jeremiah 1–3; 7; 16–18; 20](https://youtu.be/vjMVGJx7VbA)<br><sub>2026 Week 43 | Return to the Living Water — A Seven-Day Practice</sub> | Short (funnel) | Come Follow Me 2026 (English) | Archived · 30ce5b2c | Live | `vjMVGJx7VbA` |
-| 2026-11-25 | [Week 42 · Isaiah 58–66](https://youtu.be/d0Zu4T3BARI)<br><sub>Come, Follow Me 2026 Week 42 (Oct 12–18) | The Redeemer Shall Come to Zion — Isaiah</sub> | Long | Come Follow Me 2026 (English) | Archived · 627bc609 | Live | `d0Zu4T3BARI` |
-| 2026-11-25 | [Week 42 · Isaiah 58–66](https://youtu.be/ukQsZTwIGBE)<br><sub>2026 Week 42 | Loose the Bands, Break Every Yoke</sub> | Short (hook) | Come Follow Me 2026 (English) | Archived · 627bc609 | Live | `ukQsZTwIGBE` |
-| 2026-11-25 | [Week 42 · Isaiah 58–66](https://youtu.be/-6RvqiJBvyU)<br><sub>2026 Week 42 | Lighten One Burden Each Day — A Seven-Day Practice</sub> | Short (funnel) | Come Follow Me 2026 (English) | Archived · 627bc609 | Live | `-6RvqiJBvyU` |
-| 2026-11-25 | [Week 41 · Isaiah 50–57](https://youtu.be/VYBxPgOHUw0)<br><sub>Come, Follow Me 2026 Week 41 (October 5–11) | He Hath Borne Our Griefs — Isaiah</sub> | Long | Come Follow Me 2026 (English) | Archived · 42cdd257 | Live | `VYBxPgOHUw0` |
-| 2026-11-25 | [Week 41 · Isaiah 50–57](https://youtu.be/KM1MQOFbG1Y)<br><sub>2026 Week 41 | He Hath Borne Our Griefs</sub> | Short (hook) | Come Follow Me 2026 (English) | Archived · 42cdd257 | Live | `KM1MQOFbG1Y` |
-| 2026-11-25 | [Week 41 · Isaiah 50–57](https://youtu.be/ryd99RPMI1I)<br><sub>2026 Week 41 | Receive Peace First — A Seven-Day Practice</sub> | Short (funnel) | Come Follow Me 2026 (English) | Archived · 42cdd257 | Live | `ryd99RPMI1I` |
 | 2026-11-10 | [Week 47 · Hosea & Joel](https://youtu.be/9lkAkN75zgg)<br><sub>Come, Follow Me 2026 Week 47 (Nov 16–22) | I Will Love Them Freely · Hosea; Joel</sub> | Long | Come, Follow Me 2026 (English) | Not archived yet | Private | `9lkAkN75zgg` |
 | 2026-11-03 | [Week 3 · In the Beginning God Created the Heaven and the Earth](https://youtu.be/jm8k2-wFzuU)<br><sub>Come, Follow Me 2026 Week 3 (Jan 12–18) | In the Beginning God Created the Heaven and the Earth</sub> | Long | Come, Follow Me 2026 (English) | Archived · 6d543f2e | Private | `jm8k2-wFzuU` |
 | 2026-11-03 | [Week 3 · In the Beginning God Created the Heaven and the Earth](https://youtu.be/dYm8oUBPmrw)<br><sub>2026 Week 3 | "Let There Be Light" — God's First Word to Chaos</sub> | Short (hook) | Come, Follow Me 2026 (English) | Not archived yet | Private · duplicate | `dYm8oUBPmrw` |
@@ -937,19 +969,10 @@ Same productions, kept for the record — not public.
 | 2026-10-31 | [Week 45 · Ezekiel](https://youtu.be/JzzgF_aBsJI)<br><sub>Come, Follow Me 2026 Week 45 (Nov 2–8) | A New Spirit Will I Put within You · Ezekiel</sub> | Long | Come, Follow Me 2026 (English) | Archived · ad4308cb | Private | `JzzgF_aBsJI` |
 | 2026-10-31 | [Week 44 · Jeremiah](https://youtu.be/yxyH7p0gs0Y)<br><sub>Come, Follow Me 2026 Week 44 (Oct 26–Nov 1) | I Will Turn Their Mourning into Joy · Jeremiah</sub> | Long | Come, Follow Me 2026 (English) | Archived · 77aeaa26 | Private · replaced | `yxyH7p0gs0Y` |
 
-### 已取代 / Private · 每日經文 · Neville 解讀 — 中文（40）
+### 已取代 / Private · 每日經文 · Neville 解讀 — 中文（31）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
-| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://youtu.be/HDFxNcbVV2w)<br><sub>每日經文 2026-12-01 · Neville 解讀｜使徒行傳 20:35 施比受更為有福——從豐盛中給予</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `HDFxNcbVV2w` |
-| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://www.youtube.com/shorts/CFZtJKJArD0)<br><sub>每日經文 2026-12-01｜使徒行傳 20:35 施比受更為有福</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `CFZtJKJArD0` |
-| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://www.youtube.com/shorts/6j2zr9eXn9w)<br><sub>每日經文 2026-12-01｜使徒行傳 20:35 今天，你願意在哪一處先從豐盛裡給出一次？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `6j2zr9eXn9w` |
-| 2026-11-22 | [2026-11-21 · 約翰福音 15:13](https://youtu.be/goOe8esIfbw)<br><sub>每日經文 2026-11-21 · Neville 解讀｜約翰福音 15:13 人為朋友捨命——沒有比這更大的愛</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 87687c50 | 已發布 | `goOe8esIfbw` |
-| 2026-11-22 | [2026-11-21 · 約翰福音 15:13](https://www.youtube.com/shorts/HAKI1qF_uYc)<br><sub>每日經文 2026-11-21｜約翰福音 15:13 人為朋友捨命</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 87687c50 | 已發布 | `HAKI1qF_uYc` |
-| 2026-11-22 | [2026-11-21 · 約翰福音 15:13](https://www.youtube.com/shorts/cEYXpedfYNs)<br><sub>每日經文 2026-11-21｜約翰福音 15:13 你願意先為哪一位朋友放下舊看法？</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 87687c50 | 已發布 | `cEYXpedfYNs` |
-| 2026-11-22 | [2026-11-22 · 以弗所書 6:12](https://youtu.be/wI0XuLaOOZs)<br><sub>每日經文 2026-11-22 · Neville 解讀｜以弗所書 6:12 我們並不是與屬血氣的爭戰</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 5636917e | 已發布 | `wI0XuLaOOZs` |
-| 2026-11-22 | [2026-11-22 · 以弗所書 6:12](https://www.youtube.com/shorts/7-LLwqwt-5I)<br><sub>每日經文 2026-11-22｜以弗所書 6:12 並不是與屬血氣的爭戰</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 5636917e | 已發布 | `7-LLwqwt-5I` |
-| 2026-11-22 | [2026-11-22 · 以弗所書 6:12](https://www.youtube.com/shorts/o3OoZr4tuw8)<br><sub>每日經文 2026-11-22｜以弗所書 6:12 你真正的對手是誰？</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 5636917e | 已發布 | `o3OoZr4tuw8` |
 | 2026-11-13 | [2026-11-14 · 詩篇 139:10](https://youtu.be/2wu6ckRFzcc)<br><sub>每日經文 2026-11-14 · Neville 解讀｜詩篇 139:10 即使在那裡，祂的手仍然扶持我</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | Private · 重複上傳 | `2wu6ckRFzcc` |
 | 2026-11-13 | [2026-11-14 · 詩篇 139:10](https://youtu.be/Fbhq9Uq1dX0)<br><sub>每日經文 2026-11-14 · Neville 解讀｜詩篇 139:10 即使在那裡，祂的手仍然扶持我</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | Private · 重複上傳 | `Fbhq9Uq1dX0` |
 | 2026-11-06 | [2026-11-03 · 詩篇 119:11](https://youtu.be/uDl-ul3x5PM)<br><sub>每日經文 2026-11-03 · Neville 解讀｜詩篇 119:11 把話藏在心裏——先立容器，再種下應許</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d1658cf7 | Private | `uDl-ul3x5PM` |
@@ -982,34 +1005,10 @@ Same productions, kept for the record — not public.
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://youtu.be/y6zIFPvCCuc)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17 · 聖經都是神所默示的</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · a1f4dcfc | Private · 已被取代 | `y6zIFPvCCuc` |
 | 2026-10-31 | [2026-10-29 · 歌羅西書 1:13](https://youtu.be/CqrH_GpoY1E)<br><sub>每日經文 2026-10-29｜歌羅西書 1:13 — 脫離黑暗的權勢，遷入愛子的國</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4a7ccd48 | Private · 已被取代 | `CqrH_GpoY1E` |
 
-### 已取代 / Private · Daily Verse · Neville Readings — English (53)
+### 已取代 / Private · Daily Verse · Neville Readings — English (29)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
-| 2026-12-01 | [2026-12-01 · Acts 20:35](https://youtu.be/RkUoiD3JDw8)<br><sub>Daily Verse 2026-12-01 · Acts 20:35 | More Blessed to Give — Giving from Abundance</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 3f968d99 | Live | `RkUoiD3JDw8` |
-| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/eU-6Hq8sSBw)<br><sub>Daily Verse 2026-12-01 | Acts 20:35 More Blessed to Give</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 3f968d99 | Live | `eU-6Hq8sSBw` |
-| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/G5ckeJE6LPI)<br><sub>Daily Verse 2026-12-01 | Acts 20:35 Where Will You Give First, From Abundance?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 3f968d99 | Live | `G5ckeJE6LPI` |
-| 2026-12-01 | [2026-12-01 · Acts 20:35](https://youtu.be/_NRF7AB1RQc)<br><sub>毎日の聖句 2026-12-01 · ネヴィル解読｜使徒行伝 20:35 受けるよりも与える方が、さいわいである</sub> | Long | 毎日の聖句 · 日本語 | Archived · bcfad26a | Live | `_NRF7AB1RQc` |
-| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/oXPvIWEsMXM)<br><sub>毎日の聖句 2026-12-01｜使徒行伝 20:35 与えることは、すでに持っていることのしるし</sub> | Short (short-hook) | 毎日の聖句 · 日本語 | Archived · bcfad26a | Live | `oXPvIWEsMXM` |
-| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/5dgzK06ffi4)<br><sub>毎日の聖句 2026-12-01｜使徒行伝 20:35 今日、どの領域でまず与えますか</sub> | Short (short-funnel) | 毎日の聖句 · 日本語 | Archived · bcfad26a | Live | `5dgzK06ffi4` |
-| 2026-12-01 | [2026-12-01 · Acts 20:35](https://youtu.be/YJR0n_KCT-4)<br><sub>매일의 말씀 2026-12-01 · 네빌 해설｜사도행전 20:35 주는 것이 받는 것보다 복이 있다</sub> | Long | 매일의 말씀 · 한국어 | Archived · ef38b713 | Live | `YJR0n_KCT-4` |
-| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/V6jXeqZR_l8)<br><sub>매일의 말씀 2026-12-01｜사도행전 20:35 베풂은 이미 가지고 있다는 표지</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Archived · ef38b713 | Live | `V6jXeqZR_l8` |
-| 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/xzduh1z5DEg)<br><sub>매일의 말씀 2026-12-01｜사도행전 20:35 오늘, 어느 영역에서 먼저 베푸시겠습니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Archived · ef38b713 | Live | `xzduh1z5DEg` |
-| 2026-11-22 | [2026-11-21 · John 15:13](https://youtu.be/yh551gtZdcM)<br><sub>毎日の聖句 2026-11-21 · ネヴィル解読｜ヨハネによる福音書 15:13 友のために命を捨てる——これより大きな愛はない</sub> | Long | 毎日の聖句 · 日本語 | Archived · 8a674011 | Live | `yh551gtZdcM` |
-| 2026-11-22 | [2026-11-21 · John 15:13](https://www.youtube.com/shorts/NfXdBdbxOTo)<br><sub>毎日の聖句 2026-11-21｜ヨハネによる福音書 15:13 友のために命を捨てる</sub> | Short (hook) | 毎日の聖句 · 日本語 | Archived · 8a674011 | Live | `NfXdBdbxOTo` |
-| 2026-11-22 | [2026-11-21 · John 15:13](https://www.youtube.com/shorts/w7M8jyWVblo)<br><sub>毎日の聖句 2026-11-21｜ヨハネによる福音書 15:13 どの友のために古い見方を手放しますか</sub> | Short (funnel) | 毎日の聖句 · 日本語 | Archived · 8a674011 | Live | `w7M8jyWVblo` |
-| 2026-11-22 | [2026-11-21 · John 15:13](https://youtu.be/9pXD2d_hLvU)<br><sub>매일의 말씀 2026-11-21 · 네빌 해설｜요한복음 15:13 친구를 위하여 목숨을 버리면 이보다 더 큰 사랑이 없나니</sub> | Long | 매일의 말씀 · 한국어 | Archived · 3fc7fbb3 | Live | `9pXD2d_hLvU` |
-| 2026-11-22 | [2026-11-21 · John 15:13](https://www.youtube.com/shorts/yvDXe333VOM)<br><sub>매일의 말씀 2026-11-21｜요한복음 15:13 친구를 위하여 목숨을 버리면</sub> | Short (hook) | 매일의 말씀 · 한국어 | Archived · 3fc7fbb3 | Live | `yvDXe333VOM` |
-| 2026-11-22 | [2026-11-21 · John 15:13](https://www.youtube.com/shorts/qvF1EgoooIk)<br><sub>매일의 말씀 2026-11-21｜요한복음 15:13 어떤 친구를 위해 옛 관점을 내려놓겠습니까</sub> | Short (funnel) | 매일의 말씀 · 한국어 | Archived · 3fc7fbb3 | Live | `qvF1EgoooIk` |
-| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://youtu.be/0i0ZbsDSSc8)<br><sub>Daily Verse 2026-11-22 · Ephesians 6:12 | We Wrestle Not Against Flesh and Blood</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · a3f67ae0 | Live | `0i0ZbsDSSc8` |
-| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://www.youtube.com/shorts/kV_fn0VdKlQ)<br><sub>Daily Verse 2026-11-22 | Ephesians 6:12 We Wrestle Not Against Flesh and Blood</sub> | Short (hook) | Daily Verse · Neville Readings 2026 (English) | Archived · a3f67ae0 | Live | `kV_fn0VdKlQ` |
-| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://www.youtube.com/shorts/Ib0B2viQqDc)<br><sub>Daily Verse 2026-11-22 | Ephesians 6:12 Who Is Your Real Opponent?</sub> | Short (funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · a3f67ae0 | Live | `Ib0B2viQqDc` |
-| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://youtu.be/UVAC2Lnz6RU)<br><sub>毎日の聖句 2026-11-22 · ネヴィル解読｜エペソ人への手紙 6:12 わたしたちの戦いは血肉に対するものではない</sub> | Long | 毎日の聖句 · 日本語 | Archived · efd9db1c | Live | `UVAC2Lnz6RU` |
-| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://www.youtube.com/shorts/A8AcfDj-ipk)<br><sub>毎日の聖句 2026-11-22｜エペソ人への手紙 6:12 血肉に対するものではない</sub> | Short (hook) | 毎日の聖句 · 日本語 | Archived · efd9db1c | Live | `A8AcfDj-ipk` |
-| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://www.youtube.com/shorts/E8uRoXTGneM)<br><sub>毎日の聖句 2026-11-22｜エペソ人への手紙 6:12 本当の相手は誰ですか</sub> | Short (funnel) | 毎日の聖句 · 日本語 | Archived · efd9db1c | Live | `E8uRoXTGneM` |
-| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://youtu.be/Y4gBwvIseR8)<br><sub>매일의 말씀 2026-11-22 · 네빌 해설｜에베소서 6:12 우리의 씨름은 혈과 육을 상대하는 것이 아니요</sub> | Long | 매일의 말씀 · 한국어 | Archived · 13f17747 | Live | `Y4gBwvIseR8` |
-| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://www.youtube.com/shorts/AWB-8SNZE5E)<br><sub>매일의 말씀 2026-11-22｜에베소서 6:12 혈과 육을 상대하는 것이 아니요</sub> | Short (hook) | 매일의 말씀 · 한국어 | Archived · 13f17747 | Live | `AWB-8SNZE5E` |
-| 2026-11-22 | [2026-11-22 · Ephesians 6:12](https://www.youtube.com/shorts/olwC0Pbn1nc)<br><sub>매일의 말씀 2026-11-22｜에베소서 6:12 당신의 진짜 상대는 누구입니까</sub> | Short (funnel) | 매일의 말씀 · 한국어 | Archived · 13f17747 | Live | `olwC0Pbn1nc` |
 | 2026-11-06 | [2026-11-03 · Psalm 119:11](https://youtu.be/ZxDDrz5VfU0)<br><sub>Daily Verse 2026-11-03 · Psalm 119:11 | Hiding the Word in the Heart</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 9f4ddc4b | Private | `ZxDDrz5VfU0` |
 | 2026-11-06 | [2026-10-30 · Psalm 139:23](https://youtu.be/NuBxnp5J2qk)<br><sub>Daily Verse · 2026-10-30 | Psalm 139:23 — Search Me, O God: Praying from the End</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 98beab2c | Private | `NuBxnp5J2qk` |
 | 2026-11-05 | [2026-11-05 · Psalm 24:1](https://youtu.be/x_dwA1zNGLQ)<br><sub>Daily Verse 2026-11-05 · Psalm 24:1 | The Earth Is the LORD's — From Chasing Lack to Fullness</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 88356cff | Private · replaced | `x_dwA1zNGLQ` |
@@ -1102,3 +1101,4 @@ Same productions, kept for the record — not public.
 - **Library sync audit additions (2026-11-19) — Evernote archive notes not yet created for the newly registered rows** — The 2026-11-19 boss-directed library sync audit registered 131 publications rows and 5 replaced/private rows from a live YouTube API read-back; those rows carry no archive_note yet, so the index shows them as 待存檔 until backfilled. Next: Build/append the Video Artifacts and Gospel archive notes for the newly registered episodes (Daily Verse John 14:27 and Psalm 119:114 sets, CFM swap-repair longs, the 2026-11-13 – 2026-11-19 prayer sets) and backfill archive_note GUIDs on the rows.
 - **Daily Motivational pilot-001 Isaiah 40:31 (1 video, published 2026-11-19) — Evernote archive note missing** — New content line registered at publish time; archive note not yet created, archive_note left empty deliberately. Next: Create the archive note for mWTY6CMdKPc, then backfill the archive_note GUID here.
 - **Lives of Light Ep.1 Arnold Shorts S1-S3 (12 videos, published 2026-11-26) — Evernote archive notes not yet created** — Registered 2026-11-26 at publish time; the Video Artifacts archive notes for the Arnold episode (longs + Shorts) have not been built yet, so archive_note is absent on the twelve Shorts rows (and on the Ep.1 long rows), deliberately. Next: Build the Video Artifacts archive note(s) for Lives of Light Ep.1 (4 longs + 12 Shorts), verify landed, then backfill archive_note GUIDs on all Ep.1 rows.
+- **Daily Verse Jeremiah 29:11 EN hook Short (2026-11-26 episode) — held, never uploaded** — Registered in publications with no URL or video ID and status 'Held — not uploaded (To Do #91 API-demo vehicle)'; the episode's other 11 pieces were published Public on 2026-11-28. Episode archive note 2278c3a5-6a69-41f0-80de-ed51cb213094 covers the published set. Moved out of the public list on 2026-12-03 so the index no longer counts an un-uploaded video among public videos. Next: Upload the EN hook Short and register it as a publication, or formally close the gap.

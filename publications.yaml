@@ -8684,18 +8684,6 @@ publications:
   series: Daily Verse · Neville Readings
   topic: Jeremiah 29:11
   language: en
-  type: Short (short-hook)
-  title: 'Daily Verse 2026-11-26 | Jeremiah 29:11 An Expected End #Shorts'
-  published: '2026-11-28'
-  url: 
-  native_id: 
-  playlist: Daily Verse · Neville Readings 2026 (English)
-  archive_note: 2278c3a5-6a69-41f0-80de-ed51cb213094
-  status: Held — not uploaded (To Do #91 API-demo vehicle)
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Jeremiah 29:11
-  language: en
   type: Short (short-funnel)
   title: 'Daily Verse 2026-11-26 | Jeremiah 29:11 Which Area of Your Life Still Looks Like Babylon? #Shorts'
   published: '2026-11-28'
@@ -9369,6 +9357,803 @@ publications:
   native_id: s011sKofH10
   playlist: 매일의 말씀 · 한국어
   archive_note: 46cac5d6-c19d-4dd6-9928-329f6c6f2e0e
+  status: Public
+
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: John 15:13
+  language: zh
+  type: Long
+  title: '每日經文 2026-11-21 · Neville 解讀｜約翰福音 15:13 人為朋友捨命——沒有比這更大的愛'
+  published: '2026-11-22'
+  url: https://youtu.be/goOe8esIfbw
+  native_id: goOe8esIfbw
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: 87687c50-a380-4edb-9ea7-070aa909e402
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: John 15:13
+  language: zh
+  type: Short (hook)
+  title: '每日經文 2026-11-21｜約翰福音 15:13 人為朋友捨命 #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/HAKI1qF_uYc
+  native_id: HAKI1qF_uYc
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: 87687c50-a380-4edb-9ea7-070aa909e402
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: John 15:13
+  language: zh
+  type: Short (funnel)
+  title: '每日經文 2026-11-21｜約翰福音 15:13 你願意先為哪一位朋友放下舊看法？ #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/cEYXpedfYNs
+  native_id: cEYXpedfYNs
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: 87687c50-a380-4edb-9ea7-070aa909e402
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: John 15:13
+  language: ja
+  type: Long
+  title: '毎日の聖句 2026-11-21 · ネヴィル解読｜ヨハネによる福音書 15:13 友のために命を捨てる——これより大きな愛はない'
+  published: '2026-11-22'
+  url: https://youtu.be/yh551gtZdcM
+  native_id: yh551gtZdcM
+  playlist: 毎日の聖句 · 日本語
+  archive_note: 8a674011-24d0-4da0-a6ab-65f5f61c3940
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: John 15:13
+  language: ja
+  type: Short (hook)
+  title: '毎日の聖句 2026-11-21｜ヨハネによる福音書 15:13 友のために命を捨てる #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/NfXdBdbxOTo
+  native_id: NfXdBdbxOTo
+  playlist: 毎日の聖句 · 日本語
+  archive_note: 8a674011-24d0-4da0-a6ab-65f5f61c3940
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: John 15:13
+  language: ja
+  type: Short (funnel)
+  title: '毎日の聖句 2026-11-21｜ヨハネによる福音書 15:13 どの友のために古い見方を手放しますか #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/w7M8jyWVblo
+  native_id: w7M8jyWVblo
+  playlist: 毎日の聖句 · 日本語
+  archive_note: 8a674011-24d0-4da0-a6ab-65f5f61c3940
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: John 15:13
+  language: ko
+  type: Long
+  title: '매일의 말씀 2026-11-21 · 네빌 해설｜요한복음 15:13 친구를 위하여 목숨을 버리면 이보다 더 큰 사랑이 없나니'
+  published: '2026-11-22'
+  url: https://youtu.be/9pXD2d_hLvU
+  native_id: 9pXD2d_hLvU
+  playlist: 매일의 말씀 · 한국어
+  archive_note: 3fc7fbb3-6ace-4ce1-9127-8904d35b9827
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: John 15:13
+  language: ko
+  type: Short (hook)
+  title: '매일의 말씀 2026-11-21｜요한복음 15:13 친구를 위하여 목숨을 버리면 #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/yvDXe333VOM
+  native_id: yvDXe333VOM
+  playlist: 매일의 말씀 · 한국어
+  archive_note: 3fc7fbb3-6ace-4ce1-9127-8904d35b9827
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: John 15:13
+  language: ko
+  type: Short (funnel)
+  title: '매일의 말씀 2026-11-21｜요한복음 15:13 어떤 친구를 위해 옛 관점을 내려놓겠습니까 #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/qvF1EgoooIk
+  native_id: qvF1EgoooIk
+  playlist: 매일의 말씀 · 한국어
+  archive_note: 3fc7fbb3-6ace-4ce1-9127-8904d35b9827
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Ephesians 6:12
+  language: zh
+  type: Long
+  title: '每日經文 2026-11-22 · Neville 解讀｜以弗所書 6:12 我們並不是與屬血氣的爭戰'
+  published: '2026-11-22'
+  url: https://youtu.be/wI0XuLaOOZs
+  native_id: wI0XuLaOOZs
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: 5636917e-2c90-4b44-bec7-4baf70bba142
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Ephesians 6:12
+  language: zh
+  type: Short (hook)
+  title: '每日經文 2026-11-22｜以弗所書 6:12 並不是與屬血氣的爭戰 #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/7-LLwqwt-5I
+  native_id: 7-LLwqwt-5I
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: 5636917e-2c90-4b44-bec7-4baf70bba142
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Ephesians 6:12
+  language: zh
+  type: Short (funnel)
+  title: '每日經文 2026-11-22｜以弗所書 6:12 你真正的對手是誰？ #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/o3OoZr4tuw8
+  native_id: o3OoZr4tuw8
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: 5636917e-2c90-4b44-bec7-4baf70bba142
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Ephesians 6:12
+  language: en
+  type: Long
+  title: 'Daily Verse 2026-11-22 · Ephesians 6:12 | We Wrestle Not Against Flesh and Blood'
+  published: '2026-11-22'
+  url: https://youtu.be/0i0ZbsDSSc8
+  native_id: 0i0ZbsDSSc8
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: a3f67ae0-d2b7-432e-b935-29b27782d778
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Ephesians 6:12
+  language: en
+  type: Short (hook)
+  title: 'Daily Verse 2026-11-22 | Ephesians 6:12 We Wrestle Not Against Flesh and Blood #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/kV_fn0VdKlQ
+  native_id: kV_fn0VdKlQ
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: a3f67ae0-d2b7-432e-b935-29b27782d778
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Ephesians 6:12
+  language: en
+  type: Short (funnel)
+  title: 'Daily Verse 2026-11-22 | Ephesians 6:12 Who Is Your Real Opponent? #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/Ib0B2viQqDc
+  native_id: Ib0B2viQqDc
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: a3f67ae0-d2b7-432e-b935-29b27782d778
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Ephesians 6:12
+  language: ja
+  type: Long
+  title: '毎日の聖句 2026-11-22 · ネヴィル解読｜エペソ人への手紙 6:12 わたしたちの戦いは血肉に対するものではない'
+  published: '2026-11-22'
+  url: https://youtu.be/UVAC2Lnz6RU
+  native_id: UVAC2Lnz6RU
+  playlist: 毎日の聖句 · 日本語
+  archive_note: efd9db1c-b007-4d34-a3a9-ab652cc75927
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Ephesians 6:12
+  language: ja
+  type: Short (hook)
+  title: '毎日の聖句 2026-11-22｜エペソ人への手紙 6:12 血肉に対するものではない #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/A8AcfDj-ipk
+  native_id: A8AcfDj-ipk
+  playlist: 毎日の聖句 · 日本語
+  archive_note: efd9db1c-b007-4d34-a3a9-ab652cc75927
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Ephesians 6:12
+  language: ja
+  type: Short (funnel)
+  title: '毎日の聖句 2026-11-22｜エペソ人への手紙 6:12 本当の相手は誰ですか #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/E8uRoXTGneM
+  native_id: E8uRoXTGneM
+  playlist: 毎日の聖句 · 日本語
+  archive_note: efd9db1c-b007-4d34-a3a9-ab652cc75927
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Ephesians 6:12
+  language: ko
+  type: Long
+  title: '매일의 말씀 2026-11-22 · 네빌 해설｜에베소서 6:12 우리의 씨름은 혈과 육을 상대하는 것이 아니요'
+  published: '2026-11-22'
+  url: https://youtu.be/Y4gBwvIseR8
+  native_id: Y4gBwvIseR8
+  playlist: 매일의 말씀 · 한국어
+  archive_note: 13f17747-9235-489a-aeb3-c5c0a532b326
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Ephesians 6:12
+  language: ko
+  type: Short (hook)
+  title: '매일의 말씀 2026-11-22｜에베소서 6:12 혈과 육을 상대하는 것이 아니요 #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/AWB-8SNZE5E
+  native_id: AWB-8SNZE5E
+  playlist: 매일의 말씀 · 한국어
+  archive_note: 13f17747-9235-489a-aeb3-c5c0a532b326
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Ephesians 6:12
+  language: ko
+  type: Short (funnel)
+  title: '매일의 말씀 2026-11-22｜에베소서 6:12 당신의 진짜 상대는 누구입니까 #Shorts'
+  published: '2026-11-22'
+  url: https://www.youtube.com/shorts/olwC0Pbn1nc
+  native_id: olwC0Pbn1nc
+  playlist: 매일의 말씀 · 한국어
+  archive_note: 13f17747-9235-489a-aeb3-c5c0a532b326
+  status: Public
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 43 — Jeremiah 1–3; 7; 16–18; 20
+  language: zh
+  type: Long
+  title: 來跟隨我 2026 第43週（10月19日–10月25日）｜我未將你造在腹中，我已曉得你 · 耶利米書 1–3；7；16–18；20
+  published: '2026-11-26'
+  url: https://youtu.be/LCDNFjjBmcg
+  native_id: LCDNFjjBmcg
+  playlist: 來跟隨我 2026（中文）
+  archive_note: e4e2cd02-8fcb-4252-afb2-5ee1c2d43e04
+  status: Live
+  machine: VM (upload) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (gates)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template schema-1; BGM001 mix −8 dB
+  qc: gates PASS both languages (EN front AI self-mention block splice-repaired; ZH fixed closing deduplicated); BGM verify PASS; measured brightness mean luma 71.9, min 44.6 PASS; full decode exit 0; AI disclosure set via API (update returned True ×6)
+  locations: YouTube (above); Google Drive master — 米老爸频道母带 Masters/Come Follow Me 2026/Lesson 43 — Jeremiah 1–3; 7; 16–18; 20/zh/cfm-bf43-zh-bgm.mp4 (file 15jI4QxiVagxiAVlZ-DEJ9aCWmN-Ol5Np, MD5 73e32a877e8b4b76d83f888110fb2097); Evernote archive note e4e2cd02-8fcb-4252-afb2-5ee1c2d43e04 (Gospel notebook, zip byte-verified); VM run folder podcast-runs/2026-11-01-cfm-backfill-43-jeremiah-call
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 43 — Jeremiah 1–3; 7; 16–18; 20
+  language: zh
+  type: Short (hook)
+  title: '2026 第43週｜離棄活水泉源，鑿破裂的池子'
+  published: '2026-11-26'
+  url: https://youtu.be/dQBlDbiKEW4
+  native_id: dQBlDbiKEW4
+  playlist: 來跟隨我 2026（中文）
+  archive_note: e4e2cd02-8fcb-4252-afb2-5ee1c2d43e04
+  status: Live
+  machine: M1 mini (Shorts build)
+  toolset: L31–L43 Shorts graph with gate fixes (foreground darkening removed; end-card darkening removed)
+  qc: measured brightness mean luma 80.2, min 40.7 PASS
+  locations: YouTube (above); Evernote archive note e4e2cd02-8fcb-4252-afb2-5ee1c2d43e04 (zip contains zh-hook.mp4); VM run folder final/shorts/zh-hook.mp4 (MD5 c9ea0894ccec0b32f4fbfa8866d064a2)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 43 — Jeremiah 1–3; 7; 16–18; 20
+  language: zh
+  type: Short (funnel)
+  title: '2026 第43週｜每天回到活水——七天操練'
+  published: '2026-11-26'
+  url: https://youtu.be/e6gl4WpFTEg
+  native_id: e6gl4WpFTEg
+  playlist: 來跟隨我 2026（中文）
+  archive_note: e4e2cd02-8fcb-4252-afb2-5ee1c2d43e04
+  status: Live
+  machine: M1 mini (Shorts build)
+  toolset: L31–L43 Shorts graph with gate fixes (foreground darkening removed; end-card darkening removed)
+  qc: measured brightness mean luma 87.4, min 40.7 PASS
+  locations: YouTube (above); Evernote archive note e4e2cd02-8fcb-4252-afb2-5ee1c2d43e04 (zip contains zh-funnel.mp4); VM run folder final/shorts/zh-funnel.mp4 (MD5 0b6a6a6fa710ea848e6a8ab8d6d81999)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 43 — Jeremiah 1–3; 7; 16–18; 20
+  language: en
+  type: Long
+  title: Come, Follow Me Week 43 | Before I Formed Thee in the Belly I Knew Thee — Jeremiah 1–3; 7; 16–18; 20
+  published: '2026-11-26'
+  url: https://youtu.be/z2gv7Gtm0lE
+  native_id: z2gv7Gtm0lE
+  playlist: Come Follow Me 2026 (English)
+  archive_note: 30ce5b2c-62b4-442a-b283-30fc953d6915
+  status: Live
+  machine: VM (upload) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (gates)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template schema-1; BGM001 mix −8 dB
+  qc: gates PASS both languages (EN front AI self-mention block splice-repaired; ZH fixed closing deduplicated); BGM verify PASS; measured brightness mean luma 75.6, min 60.2 PASS; full decode exit 0; AI disclosure set via API (update returned True ×6)
+  locations: YouTube (above); Google Drive master — 米老爸频道母带 Masters/Come Follow Me 2026/Lesson 43 — Jeremiah 1–3; 7; 16–18; 20/en/cfm-bf43-en-bgm.mp4 (file 11lToSKQYgur5_6YAdPf0g3Y0iEqEKBFY, MD5 a9a515ba307fc95dd73afb62da4bdcd6); Evernote archive note 30ce5b2c-62b4-442a-b283-30fc953d6915 (Video Artifacts notebook, zip byte-verified); VM run folder podcast-runs/2026-11-01-cfm-backfill-43-jeremiah-call
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 43 — Jeremiah 1–3; 7; 16–18; 20
+  language: en
+  type: Short (hook)
+  title: '2026 Week 43 | Broken Cisterns That Can Hold No Water'
+  published: '2026-11-26'
+  url: https://youtu.be/IgG0DA426Is
+  native_id: IgG0DA426Is
+  playlist: Come Follow Me 2026 (English)
+  archive_note: 30ce5b2c-62b4-442a-b283-30fc953d6915
+  status: Live
+  machine: M1 mini (Shorts build)
+  toolset: L31–L43 Shorts graph with gate fixes (foreground darkening removed; end-card darkening removed)
+  qc: measured brightness mean luma 78.9, min 40.6 PASS
+  locations: YouTube (above); Evernote archive note 30ce5b2c-62b4-442a-b283-30fc953d6915 (zip contains en-hook.mp4); VM run folder final/shorts/en-hook.mp4 (MD5 287323cd478c4fe11f13c1a7aefdd481)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 43 — Jeremiah 1–3; 7; 16–18; 20
+  language: en
+  type: Short (funnel)
+  title: '2026 Week 43 | Return to the Living Water — A Seven-Day Practice'
+  published: '2026-11-26'
+  url: https://youtu.be/vjMVGJx7VbA
+  native_id: vjMVGJx7VbA
+  playlist: Come Follow Me 2026 (English)
+  archive_note: 30ce5b2c-62b4-442a-b283-30fc953d6915
+  status: Live
+  machine: M1 mini (Shorts build)
+  toolset: L31–L43 Shorts graph with gate fixes (foreground darkening removed; end-card darkening removed)
+  qc: measured brightness mean luma 87.9, min 40.6 PASS
+  locations: YouTube (above); Evernote archive note 30ce5b2c-62b4-442a-b283-30fc953d6915 (zip contains en-funnel.mp4); VM run folder final/shorts/en-funnel.mp4 (MD5 e7048a39e18e92309afb5b6e0197cf1a)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 42 — Isaiah 58–66
+  language: zh
+  type: Long
+  title: 來跟隨我 2026 第42週（10月12日–18日）｜必有一位救贖主來到錫安 · 以賽亞書
+  published: '2026-11-25'
+  url: https://youtu.be/p8WJAjwBTTo
+  native_id: p8WJAjwBTTo
+  playlist: 來跟隨我 2026（中文）
+  archive_note: ef600796-a4f3-4d3f-aebe-a1c3285d7cd1
+  status: Live
+  machine: VM (upload) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (gates)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template schema-1; BGM001 mix −8 dB
+  qc: gates G2/G3/G4 PASS (6/6 quotations, t2s + retx-verified); master gate PASS; BGM verify 10/10 PASS; measured brightness mean luma 77.8, min 46.0, dark 0/14 PASS
+  locations: YouTube (above); Google Drive master — 米老爸频道母带 Masters/Come Follow Me 2026/Lesson 42 — Isaiah 58–66/zh/cfm-bf42-zh-bgm.mp4 (file 1mzDVc9dn-gu1MvSrdlLnqzo25HLY2_xb, MD5 7f6b880c60b4854a7de57c11832fbbdc); Evernote archive note ef600796-a4f3-4d3f-aebe-a1c3285d7cd1 (Gospel notebook, zip byte-verified); VM run folder podcast-runs/2026-11-01-cfm-backfill-42-isaiah-zion
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 42 — Isaiah 58–66
+  language: zh
+  type: Short (hook)
+  title: '2026 第42週｜鬆開凶惡的繩，折斷一切的軛'
+  published: '2026-11-25'
+  url: https://youtu.be/C8ZGQD-7NM4
+  native_id: C8ZGQD-7NM4
+  playlist: 來跟隨我 2026（中文）
+  archive_note: ef600796-a4f3-4d3f-aebe-a1c3285d7cd1
+  status: Live
+  machine: M1 mini (Shorts build)
+  toolset: L31 Shorts graph with L36 gate fixes ported (foreground darkening removed; end-card darkening removed — first build FAILED brightness, rebuilt PASS)
+  qc: measured brightness mean luma 94.7, min 53.8, dark 0/14 PASS
+  locations: YouTube (above); Evernote archive note ef600796-a4f3-4d3f-aebe-a1c3285d7cd1 (zip contains zh-hook.mp4); VM run folder final/shorts/zh-hook.mp4 (MD5 1e9ade4f7174692d470bc6e9d1089228)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 42 — Isaiah 58–66
+  language: zh
+  type: Short (funnel)
+  title: '2026 第42週｜每天鬆開一個軛——七天操練'
+  published: '2026-11-25'
+  url: https://youtu.be/Q3i5ILW11Gc
+  native_id: Q3i5ILW11Gc
+  playlist: 來跟隨我 2026（中文）
+  archive_note: ef600796-a4f3-4d3f-aebe-a1c3285d7cd1
+  status: Live
+  machine: M1 mini (Shorts build)
+  toolset: L31 Shorts graph with L36 gate fixes ported (foreground darkening removed; end-card darkening removed — first build FAILED brightness, rebuilt PASS)
+  qc: measured brightness mean luma 83.5, min 64.3, dark 0/14 PASS
+  locations: YouTube (above); Evernote archive note ef600796-a4f3-4d3f-aebe-a1c3285d7cd1 (zip contains zh-funnel.mp4); VM run folder final/shorts/zh-funnel.mp4 (MD5 ce77660e2f8d35cfb100fbdddac51600)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 42 — Isaiah 58–66
+  language: en
+  type: Long
+  title: Come, Follow Me 2026 Week 42 (Oct 12–18) | The Redeemer Shall Come to Zion — Isaiah
+  published: '2026-11-25'
+  url: https://youtu.be/d0Zu4T3BARI
+  native_id: d0Zu4T3BARI
+  playlist: Come Follow Me 2026 (English)
+  archive_note: 627bc609-4346-400e-8eee-baab299011dc
+  status: Live
+  machine: VM (upload) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (gates)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template schema-1; BGM001 mix −8 dB
+  qc: gates G2/G3/G4 PASS (6/6 quotations; Isa 60:19 + 61:1 tight-slice retx-verified; front-block identity defect splice-repaired); master gate PASS; BGM verify 10/10 PASS; measured brightness mean luma 76.8, min 47.7, dark 0/14 PASS
+  locations: YouTube (above); Google Drive master — 米老爸频道母带 Masters/Come Follow Me 2026/Lesson 42 — Isaiah 58–66/en/cfm-bf42-en-bgm.mp4 (file 10E2MOjlu22PL0Wyy6Vyi7Va-Pg1nK-Xb, MD5 7691eb4ced969537de53b2ac899866c4); Evernote archive note 627bc609-4346-400e-8eee-baab299011dc (Video Artifacts notebook, zip byte-verified); VM run folder podcast-runs/2026-11-01-cfm-backfill-42-isaiah-zion
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 42 — Isaiah 58–66
+  language: en
+  type: Short (hook)
+  title: '2026 Week 42 | Loose the Bands, Break Every Yoke'
+  published: '2026-11-25'
+  url: https://youtu.be/ukQsZTwIGBE
+  native_id: ukQsZTwIGBE
+  playlist: Come Follow Me 2026 (English)
+  archive_note: 627bc609-4346-400e-8eee-baab299011dc
+  status: Live
+  machine: M1 mini (Shorts build)
+  toolset: L31 Shorts graph with L36 gate fixes ported (foreground darkening removed; end-card darkening removed — first build FAILED brightness, rebuilt PASS)
+  qc: measured brightness mean luma 94.7, min 58.8, dark 0/14 PASS
+  locations: YouTube (above); Evernote archive note 627bc609-4346-400e-8eee-baab299011dc (zip contains en-hook.mp4); VM run folder final/shorts/en-hook.mp4 (MD5 4a383cba1aba9125c860f314cbad2296)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 42 — Isaiah 58–66
+  language: en
+  type: Short (funnel)
+  title: '2026 Week 42 | Lighten One Burden Each Day — A Seven-Day Practice'
+  published: '2026-11-25'
+  url: https://youtu.be/-6RvqiJBvyU
+  native_id: -6RvqiJBvyU
+  playlist: Come Follow Me 2026 (English)
+  archive_note: 627bc609-4346-400e-8eee-baab299011dc
+  status: Live
+  machine: M1 mini (Shorts build)
+  toolset: L31 Shorts graph with L36 gate fixes ported (foreground darkening removed; end-card darkening removed — first build FAILED brightness, rebuilt PASS)
+  qc: measured brightness mean luma 82.7, min 64.7, dark 0/14 PASS
+  locations: YouTube (above); Evernote archive note 627bc609-4346-400e-8eee-baab299011dc (zip contains en-funnel.mp4); VM run folder final/shorts/en-funnel.mp4 (MD5 1b4c67b7170d4c5079931dc91f0cecb4)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 41 — Isaiah 50–57
+  language: zh
+  type: Long
+  title: 來跟隨我 2026 第41週（10月5日–11日）｜他誠然擔當我們的憂患 · 以賽亞書
+  published: '2026-11-25'
+  url: https://youtu.be/71Y27F9t5DM
+  native_id: 71Y27F9t5DM
+  playlist: 來跟隨我 2026（中文）
+  archive_note: a4ab0c1c-208d-461b-8a75-2c0395099250
+  status: Live
+  machine: VM (upload) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (gates)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template schema-1; BGM001 mix −8 dB
+  qc: gates PASS (6/6 quotations verbatim, t2s + retx-verified); master gate PASS; BGM verify 10/10 PASS (chain verify crashed on missing bgm/tmp dir — re-run manually, all windows −8.01 dB); measured brightness mean luma 117.9, min 95.4, dark 0/14 PASS
+  locations: YouTube (above); Google Drive master — 米老爸频道母带 Masters/Come Follow Me 2026/Lesson 41 — Isaiah 50–57/zh/cfm-bf41-zh-bgm.mp4 (file 1CZI03zqWF7lpuGL0uSAbO5kQtS1B7o5P, MD5 8cf343aa7998ac273c67a02daa004c27); Evernote archive note a4ab0c1c-208d-461b-8a75-2c0395099250 (Gospel notebook, zip byte-verified); VM run folder podcast-runs/2026-11-01-cfm-backfill-41-isaiah-servant
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 41 — Isaiah 50–57
+  language: zh
+  type: Short (hook)
+  title: '2026 第41週｜祂誠然擔當我們的憂患'
+  published: '2026-11-25'
+  url: https://youtu.be/XKVkhVuBadw
+  native_id: XKVkhVuBadw
+  playlist: 來跟隨我 2026（中文）
+  archive_note: a4ab0c1c-208d-461b-8a75-2c0395099250
+  status: Live
+  machine: M1 mini (Shorts build)
+  toolset: L31 Shorts graph (legacy foreground darkening eq=-0.45 — first build FAILED brightness, removed per the L42 fix (eq=0.0), rebuilt PASS)
+  qc: measured brightness mean luma 139.6, min 53.8, dark 0/14 PASS
+  locations: YouTube (above); Evernote archive note a4ab0c1c-208d-461b-8a75-2c0395099250 (zip contains zh-hook.mp4); VM run folder final/shorts/zh-hook.mp4 (MD5 1ba296251155e636f034407066ca77bc)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 41 — Isaiah 50–57
+  language: zh
+  type: Short (funnel)
+  title: '2026 第41週｜先領受平安，再從平安裡活——七天操練'
+  published: '2026-11-25'
+  url: https://youtu.be/swnTzcahtE4
+  native_id: swnTzcahtE4
+  playlist: 來跟隨我 2026（中文）
+  archive_note: a4ab0c1c-208d-461b-8a75-2c0395099250
+  status: Live
+  machine: M1 mini (Shorts build)
+  toolset: L31 Shorts graph (legacy foreground darkening eq=-0.45 — first build FAILED brightness, removed per the L42 fix (eq=0.0), rebuilt PASS)
+  qc: measured brightness mean luma 114.4, min 53.8, dark 0/14 PASS
+  locations: YouTube (above); Evernote archive note a4ab0c1c-208d-461b-8a75-2c0395099250 (zip contains zh-funnel.mp4); VM run folder final/shorts/zh-funnel.mp4 (MD5 8ca08bf862158ca182ee86477abbeb85)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 41 — Isaiah 50–57
+  language: en
+  type: Long
+  title: Come, Follow Me 2026 Week 41 (October 5–11) | He Hath Borne Our Griefs — Isaiah
+  published: '2026-11-25'
+  url: https://youtu.be/VYBxPgOHUw0
+  native_id: VYBxPgOHUw0
+  playlist: Come Follow Me 2026 (English)
+  archive_note: 42cdd257-d326-4e0d-b15d-4c10d1a41ee1
+  status: Live
+  machine: VM (upload) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (gates)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template schema-1; BGM001 mix −8 dB
+  qc: gates PASS (6/6 quotations verbatim, retx-verified; body spoke the fixed closing twice — splice-repaired at body 1110.70 s, master carries it once; no front-block identity defect); master gate PASS; BGM verify 10/10 PASS (chain verify crashed on missing bgm/tmp dir — re-run manually, all windows −8.01 dB); measured brightness mean luma 120.6, min 96.2, dark 0/14 PASS
+  locations: YouTube (above); Google Drive master — 米老爸频道母带 Masters/Come Follow Me 2026/Lesson 41 — Isaiah 50–57/en/cfm-bf41-en-bgm.mp4 (file 1IlZmN6ikKDIeL2ErS7Y4mYDz2HR1YvIZ, MD5 079a91e9743cd09a8c6b8361f7a2d101); Evernote archive note 42cdd257-d326-4e0d-b15d-4c10d1a41ee1 (Video Artifacts notebook, zip byte-verified); VM run folder podcast-runs/2026-11-01-cfm-backfill-41-isaiah-servant
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 41 — Isaiah 50–57
+  language: en
+  type: Short (hook)
+  title: '2026 Week 41 | He Hath Borne Our Griefs'
+  published: '2026-11-25'
+  url: https://youtu.be/KM1MQOFbG1Y
+  native_id: KM1MQOFbG1Y
+  playlist: Come Follow Me 2026 (English)
+  archive_note: 42cdd257-d326-4e0d-b15d-4c10d1a41ee1
+  status: Live
+  machine: M1 mini (Shorts build)
+  toolset: L31 Shorts graph (legacy foreground darkening eq=-0.45 — first build FAILED brightness, removed per the L42 fix (eq=0.0), rebuilt PASS)
+  qc: measured brightness mean luma 139.7, min 53.7, dark 0/14 PASS
+  locations: YouTube (above); Evernote archive note 42cdd257-d326-4e0d-b15d-4c10d1a41ee1 (zip contains en-hook.mp4); VM run folder final/shorts/en-hook.mp4 (MD5 b3096ad59c5eee1fd1fc02b409190520)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 41 — Isaiah 50–57
+  language: en
+  type: Short (funnel)
+  title: '2026 Week 41 | Receive Peace First — A Seven-Day Practice'
+  published: '2026-11-25'
+  url: https://youtu.be/ryd99RPMI1I
+  native_id: ryd99RPMI1I
+  playlist: Come Follow Me 2026 (English)
+  archive_note: 42cdd257-d326-4e0d-b15d-4c10d1a41ee1
+  status: Live
+  machine: M1 mini (Shorts build)
+  toolset: L31 Shorts graph (legacy foreground darkening eq=-0.45 — first build FAILED brightness, removed per the L42 fix (eq=0.0), rebuilt PASS)
+  qc: measured brightness mean luma 114.9, min 53.7, dark 0/14 PASS
+  locations: YouTube (above); Evernote archive note 42cdd257-d326-4e0d-b15d-4c10d1a41ee1 (zip contains en-funnel.mp4); VM run folder final/shorts/en-funnel.mp4 (MD5 de86c7e0647a1ce4ee56ace15b097323)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 9 — Isaac
+  language: zh
+  type: Long
+  title: 來跟隨我 2026 第9週（2月23日–3月1日）｜耶和華豈有難成的事嗎？ · 創世記 18–23
+  published: '2026-11-29'
+  url: https://youtu.be/xBBqDCsa8-Y
+  native_id: xBBqDCsa8-Y
+  playlist: 來跟隨我 2026（中文）
+  archive_note: d016a322-cdc4-4cf0-893d-84ba2cc7eb02
+  status: Live
+  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
+  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
+  qc: quotation gate 12/12 PASS (addendum); API read-back verify ALL OK 2026-11-29
+  locations: YouTube (above); Evernote archive note d016a322-cdc4-4cf0-893d-84ba2cc7eb02 (ZIP cfm-2026-week09-zh.zip, MD5 37fd1778e7ed43264f5233f53a2593d5); VM run folder 2026-11-01-cfm-backfill-09-isaac; mini ~/cfm-bf09 (retained)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 9 — Isaac
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2026 Week 9 (Feb 23–Mar 1) | Is Any Thing Too Hard for the Lord? — Genesis 18–23'
+  published: '2026-11-29'
+  url: https://youtu.be/4h59NpMlnLU
+  native_id: 4h59NpMlnLU
+  playlist: Come Follow Me 2026 (English)
+  archive_note: e4769fe0-90c9-4767-b846-6147d0450076
+  status: Live
+  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
+  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
+  qc: gates G2 zero names, G4 quotations 17/17 READ; final 1074.431 s, -16.87 LUFS, yuv420p bt709 limited; API read-back verify ALL OK 2026-11-29
+  locations: YouTube (above); Evernote archive note e4769fe0-90c9-4767-b846-6147d0450076 (ZIP cfm-2026-week09-en.zip, MD5 7a7d03e736e5fd99c58d8854cdc9e2c9); Google Drive Lesson 09/en cfm-bf09-en-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-09-isaac; mini ~/cfm-bf09 (retained)
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 17 — Ten Commandments
+  language: zh
+  type: Long
+  title: 來跟隨我 2026 第17週（4月20日–26日）｜凡耶和華所說的，我們都要遵行 · 出埃及記 19–20；24；31–34
+  published: '2026-11-29'
+  url: https://youtu.be/lW0OV9Mouu4
+  native_id: lW0OV9Mouu4
+  playlist: 來跟隨我 2026（中文）
+  archive_note: 3d17e6d3-e06d-450c-a7ba-a1787ac30eb6
+  status: Live
+  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
+  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
+  qc: gates quotations 6/6 READ; final 1344.661 s, -16.66 LUFS, yuv420p bt709 limited; dual captions zh-Hant/zh-Hans; API read-back verify ALL OK 2026-11-29
+  locations: YouTube (above); Evernote archive note 3d17e6d3-e06d-450c-a7ba-a1787ac30eb6 (ZIP cfm-2026-week17-zh.zip, MD5 feb431402d4c3ff4f644ad9cd91719f1); Google Drive Lesson 17/zh cfm-bf17-zh-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-17-ten-commandments
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 21 — Joshua
+  language: zh
+  type: Long
+  title: 來跟隨我 2026 第21週（5月18日–24日）｜你當剛強壯膽 · 約書亞記 1–8；23–24
+  published: '2026-11-29'
+  url: https://youtu.be/lZS9xo8FStk
+  native_id: lZS9xo8FStk
+  playlist: 來跟隨我 2026（中文）
+  archive_note: 8b9bea7f-3b48-4835-b855-211649ebec25
+  status: Live
+  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
+  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
+  qc: gates quotations 6/6 READ; final 1458.559 s, -16.50 LUFS, yuv420p bt709 limited; dual captions zh-Hant/zh-Hans; API read-back verify ALL OK 2026-11-29
+  locations: YouTube (above); Evernote archive note 8b9bea7f-3b48-4835-b855-211649ebec25 (ZIP cfm-2026-week21-zh.zip, MD5 f74fff37d7fe7b660798425fd3b04edb); Google Drive Lesson 21/zh cfm-bf21-zh-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-21-joshua
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 20 — Deuteronomy
+  language: en
+  type: Long
+  title: 'CFM 2026 Week 20 (May 11–17) | Beware Lest Thou Forget the Lord · Deuteronomy 6–8; 15; 18; 29–30; 34'
+  published: '2026-11-29'
+  url: https://youtu.be/tMCkzz5S2tM
+  native_id: tMCkzz5S2tM
+  playlist: Come Follow Me 2026 (English)
+  archive_note: 3beed501-b269-4a6f-b849-f7b32516c1b7
+  status: Live
+  machine: M1 mini (Remotion render + mux), VM (gates/TTS/publish)
+  toolset: Route B verbatim Gemini TTS (Charon/Kore) + frozen segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
+  qc: route B after NotebookLM quotation-gate failure (6/9); TTS body verified 9/9 READ; final 698.090 s, -16.55 LUFS, yuv420p bt709 limited; API read-back verify ALL OK 2026-11-29
+  locations: YouTube (above); Evernote archive note 3beed501-b269-4a6f-b849-f7b32516c1b7 (ZIP cfm-2026-week20-en.zip, MD5 3e490324f5853b94f5da9e1f682c84a9); Google Drive Lesson 20/en cfm-bf20-en-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-20-deuteronomy
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 16 — Red Sea
+  language: en
+  type: Long
+  title: 'CFM 2026 Week 16 (Apr 13–19) | Stand Still, and See the Salvation of the Lord — Exodus 14–18'
+  published: '2026-11-29'
+  url: https://youtu.be/gHARaWvDqPM
+  native_id: gHARaWvDqPM
+  playlist: Come Follow Me 2026 (English)
+  archive_note: fbbe79a6-9b0a-4b85-aa96-bfd5cc8eaa37
+  status: Live
+  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
+  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
+  qc: gates quotations 10/10 READ as printed (Ex 15:1-2 verbatim); final 1265.834 s, -16.91 LUFS, yuv420p bt709 limited; API read-back verify ALL OK 2026-11-29
+  locations: YouTube (above); Evernote archive note fbbe79a6-9b0a-4b85-aa96-bfd5cc8eaa37 (ZIP cfm-2026-week16-en.zip, MD5 8fd79f28946f2bb7773e3a625031e477); Google Drive Lesson 16/en cfm-bf16-en-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-16-red-sea
+- platform: YouTube
+  series: Come, Follow Me 2026
+  topic: Lesson 22 — Judges
+  language: en
+  type: Long
+  title: 'CFM 2026 Week 22 (May 25–31) | The Lord Raised Up a Deliverer · Judges 2–4; 6–8; 13–16'
+  published: '2026-11-29'
+  url: https://youtu.be/lc5ELsiuQ-A
+  native_id: lc5ELsiuQ-A
+  playlist: Come Follow Me 2026 (English)
+  archive_note: 574df1cd-9c77-476c-b29c-f7ff27aa5f29
+  status: Live
+  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
+  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
+  qc: gates quotations 6/6 READ, one AI-disclosure block excised; final 1385.130 s, -16.89 LUFS, yuv420p bt709 limited; API read-back verify ALL OK 2026-11-29
+  locations: YouTube (above); Evernote archive note 574df1cd-9c77-476c-b29c-f7ff27aa5f29 (ZIP cfm-2026-week22-en.zip, MD5 bb20bc5387746a601e6508fdd3e0d8c5); Google Drive Lesson 22/en cfm-bf22-en-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-22-judges
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: zh
+  type: Long
+  title: '每日經文 2026-12-01 · Neville 解讀｜使徒行傳 20:35 施比受更為有福——從豐盛中給予'
+  published: '2026-12-01'
+  url: https://youtu.be/HDFxNcbVV2w
+  native_id: HDFxNcbVV2w
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: c720a385-a414-4971-bb0f-e2c82ff1d312
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: zh
+  type: Short (short-hook)
+  title: '每日經文 2026-12-01｜使徒行傳 20:35 施比受更為有福 #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/CFZtJKJArD0
+  native_id: CFZtJKJArD0
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: c720a385-a414-4971-bb0f-e2c82ff1d312
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: zh
+  type: Short (short-funnel)
+  title: '每日經文 2026-12-01｜使徒行傳 20:35 今天，你願意在哪一處先從豐盛裡給出一次？ #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/6j2zr9eXn9w
+  native_id: 6j2zr9eXn9w
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: c720a385-a414-4971-bb0f-e2c82ff1d312
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: en
+  type: Long
+  title: 'Daily Verse 2026-12-01 · Acts 20:35 | More Blessed to Give — Giving from Abundance'
+  published: '2026-12-01'
+  url: https://youtu.be/RkUoiD3JDw8
+  native_id: RkUoiD3JDw8
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 3f968d99-1714-4cf9-8d18-1840dd1e6354
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: en
+  type: Short (short-hook)
+  title: 'Daily Verse 2026-12-01 | Acts 20:35 More Blessed to Give #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/eU-6Hq8sSBw
+  native_id: eU-6Hq8sSBw
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 3f968d99-1714-4cf9-8d18-1840dd1e6354
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: en
+  type: Short (short-funnel)
+  title: 'Daily Verse 2026-12-01 | Acts 20:35 Where Will You Give First, From Abundance? #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/G5ckeJE6LPI
+  native_id: G5ckeJE6LPI
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 3f968d99-1714-4cf9-8d18-1840dd1e6354
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: ja
+  type: Long
+  title: '毎日の聖句 2026-12-01 · ネヴィル解読｜使徒行伝 20:35 受けるよりも与える方が、さいわいである'
+  published: '2026-12-01'
+  url: https://youtu.be/_NRF7AB1RQc
+  native_id: _NRF7AB1RQc
+  playlist: 毎日の聖句 · 日本語
+  archive_note: bcfad26a-5bb5-404a-96cc-0b9d9e4788ee
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: ja
+  type: Short (short-hook)
+  title: '毎日の聖句 2026-12-01｜使徒行伝 20:35 与えることは、すでに持っていることのしるし #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/oXPvIWEsMXM
+  native_id: oXPvIWEsMXM
+  playlist: 毎日の聖句 · 日本語
+  archive_note: bcfad26a-5bb5-404a-96cc-0b9d9e4788ee
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: ja
+  type: Short (short-funnel)
+  title: '毎日の聖句 2026-12-01｜使徒行伝 20:35 今日、どの領域でまず与えますか #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/5dgzK06ffi4
+  native_id: 5dgzK06ffi4
+  playlist: 毎日の聖句 · 日本語
+  archive_note: bcfad26a-5bb5-404a-96cc-0b9d9e4788ee
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: ko
+  type: Long
+  title: '매일의 말씀 2026-12-01 · 네빌 해설｜사도행전 20:35 주는 것이 받는 것보다 복이 있다'
+  published: '2026-12-01'
+  url: https://youtu.be/YJR0n_KCT-4
+  native_id: YJR0n_KCT-4
+  playlist: 매일의 말씀 · 한국어
+  archive_note: ef38b713-fb1c-4772-9240-e997e5228207
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: ko
+  type: Short (short-hook)
+  title: '매일의 말씀 2026-12-01｜사도행전 20:35 베풂은 이미 가지고 있다는 표지 #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/V6jXeqZR_l8
+  native_id: V6jXeqZR_l8
+  playlist: 매일의 말씀 · 한국어
+  archive_note: ef38b713-fb1c-4772-9240-e997e5228207
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Acts 20:35
+  language: ko
+  type: Short (short-funnel)
+  title: '매일의 말씀 2026-12-01｜사도행전 20:35 오늘, 어느 영역에서 먼저 베푸시겠습니까 #Shorts'
+  published: '2026-12-01'
+  url: https://www.youtube.com/shorts/xzduh1z5DEg
+  native_id: xzduh1z5DEg
+  playlist: 매일의 말씀 · 한국어
+  archive_note: ef38b713-fb1c-4772-9240-e997e5228207
   status: Public
 
 replaced_or_private:
@@ -10680,809 +11465,7 @@ replaced_or_private:
   native_id: htNjC_xlI2w
   playlist: 音樂錄影帶 MV
   status: Unlisted — private gift version for family, not public by design; registered 2026-11-19 (library sync audit)
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: John 15:13
-  language: zh
-  type: Long
-  title: '每日經文 2026-11-21 · Neville 解讀｜約翰福音 15:13 人為朋友捨命——沒有比這更大的愛'
-  published: '2026-11-22'
-  url: https://youtu.be/goOe8esIfbw
-  native_id: goOe8esIfbw
-  playlist: 每日經文 · Neville 解讀 2026（中文）
-  archive_note: 87687c50-a380-4edb-9ea7-070aa909e402
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: John 15:13
-  language: zh
-  type: Short (hook)
-  title: '每日經文 2026-11-21｜約翰福音 15:13 人為朋友捨命 #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/HAKI1qF_uYc
-  native_id: HAKI1qF_uYc
-  playlist: 每日經文 · Neville 解讀 2026（中文）
-  archive_note: 87687c50-a380-4edb-9ea7-070aa909e402
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: John 15:13
-  language: zh
-  type: Short (funnel)
-  title: '每日經文 2026-11-21｜約翰福音 15:13 你願意先為哪一位朋友放下舊看法？ #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/cEYXpedfYNs
-  native_id: cEYXpedfYNs
-  playlist: 每日經文 · Neville 解讀 2026（中文）
-  archive_note: 87687c50-a380-4edb-9ea7-070aa909e402
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: John 15:13
-  language: ja
-  type: Long
-  title: '毎日の聖句 2026-11-21 · ネヴィル解読｜ヨハネによる福音書 15:13 友のために命を捨てる——これより大きな愛はない'
-  published: '2026-11-22'
-  url: https://youtu.be/yh551gtZdcM
-  native_id: yh551gtZdcM
-  playlist: 毎日の聖句 · 日本語
-  archive_note: 8a674011-24d0-4da0-a6ab-65f5f61c3940
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: John 15:13
-  language: ja
-  type: Short (hook)
-  title: '毎日の聖句 2026-11-21｜ヨハネによる福音書 15:13 友のために命を捨てる #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/NfXdBdbxOTo
-  native_id: NfXdBdbxOTo
-  playlist: 毎日の聖句 · 日本語
-  archive_note: 8a674011-24d0-4da0-a6ab-65f5f61c3940
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: John 15:13
-  language: ja
-  type: Short (funnel)
-  title: '毎日の聖句 2026-11-21｜ヨハネによる福音書 15:13 どの友のために古い見方を手放しますか #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/w7M8jyWVblo
-  native_id: w7M8jyWVblo
-  playlist: 毎日の聖句 · 日本語
-  archive_note: 8a674011-24d0-4da0-a6ab-65f5f61c3940
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: John 15:13
-  language: ko
-  type: Long
-  title: '매일의 말씀 2026-11-21 · 네빌 해설｜요한복음 15:13 친구를 위하여 목숨을 버리면 이보다 더 큰 사랑이 없나니'
-  published: '2026-11-22'
-  url: https://youtu.be/9pXD2d_hLvU
-  native_id: 9pXD2d_hLvU
-  playlist: 매일의 말씀 · 한국어
-  archive_note: 3fc7fbb3-6ace-4ce1-9127-8904d35b9827
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: John 15:13
-  language: ko
-  type: Short (hook)
-  title: '매일의 말씀 2026-11-21｜요한복음 15:13 친구를 위하여 목숨을 버리면 #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/yvDXe333VOM
-  native_id: yvDXe333VOM
-  playlist: 매일의 말씀 · 한국어
-  archive_note: 3fc7fbb3-6ace-4ce1-9127-8904d35b9827
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: John 15:13
-  language: ko
-  type: Short (funnel)
-  title: '매일의 말씀 2026-11-21｜요한복음 15:13 어떤 친구를 위해 옛 관점을 내려놓겠습니까 #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/qvF1EgoooIk
-  native_id: qvF1EgoooIk
-  playlist: 매일의 말씀 · 한국어
-  archive_note: 3fc7fbb3-6ace-4ce1-9127-8904d35b9827
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Ephesians 6:12
-  language: zh
-  type: Long
-  title: '每日經文 2026-11-22 · Neville 解讀｜以弗所書 6:12 我們並不是與屬血氣的爭戰'
-  published: '2026-11-22'
-  url: https://youtu.be/wI0XuLaOOZs
-  native_id: wI0XuLaOOZs
-  playlist: 每日經文 · Neville 解讀 2026（中文）
-  archive_note: 5636917e-2c90-4b44-bec7-4baf70bba142
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Ephesians 6:12
-  language: zh
-  type: Short (hook)
-  title: '每日經文 2026-11-22｜以弗所書 6:12 並不是與屬血氣的爭戰 #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/7-LLwqwt-5I
-  native_id: 7-LLwqwt-5I
-  playlist: 每日經文 · Neville 解讀 2026（中文）
-  archive_note: 5636917e-2c90-4b44-bec7-4baf70bba142
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Ephesians 6:12
-  language: zh
-  type: Short (funnel)
-  title: '每日經文 2026-11-22｜以弗所書 6:12 你真正的對手是誰？ #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/o3OoZr4tuw8
-  native_id: o3OoZr4tuw8
-  playlist: 每日經文 · Neville 解讀 2026（中文）
-  archive_note: 5636917e-2c90-4b44-bec7-4baf70bba142
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Ephesians 6:12
-  language: en
-  type: Long
-  title: 'Daily Verse 2026-11-22 · Ephesians 6:12 | We Wrestle Not Against Flesh and Blood'
-  published: '2026-11-22'
-  url: https://youtu.be/0i0ZbsDSSc8
-  native_id: 0i0ZbsDSSc8
-  playlist: Daily Verse · Neville Readings 2026 (English)
-  archive_note: a3f67ae0-d2b7-432e-b935-29b27782d778
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Ephesians 6:12
-  language: en
-  type: Short (hook)
-  title: 'Daily Verse 2026-11-22 | Ephesians 6:12 We Wrestle Not Against Flesh and Blood #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/kV_fn0VdKlQ
-  native_id: kV_fn0VdKlQ
-  playlist: Daily Verse · Neville Readings 2026 (English)
-  archive_note: a3f67ae0-d2b7-432e-b935-29b27782d778
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Ephesians 6:12
-  language: en
-  type: Short (funnel)
-  title: 'Daily Verse 2026-11-22 | Ephesians 6:12 Who Is Your Real Opponent? #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/Ib0B2viQqDc
-  native_id: Ib0B2viQqDc
-  playlist: Daily Verse · Neville Readings 2026 (English)
-  archive_note: a3f67ae0-d2b7-432e-b935-29b27782d778
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Ephesians 6:12
-  language: ja
-  type: Long
-  title: '毎日の聖句 2026-11-22 · ネヴィル解読｜エペソ人への手紙 6:12 わたしたちの戦いは血肉に対するものではない'
-  published: '2026-11-22'
-  url: https://youtu.be/UVAC2Lnz6RU
-  native_id: UVAC2Lnz6RU
-  playlist: 毎日の聖句 · 日本語
-  archive_note: efd9db1c-b007-4d34-a3a9-ab652cc75927
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Ephesians 6:12
-  language: ja
-  type: Short (hook)
-  title: '毎日の聖句 2026-11-22｜エペソ人への手紙 6:12 血肉に対するものではない #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/A8AcfDj-ipk
-  native_id: A8AcfDj-ipk
-  playlist: 毎日の聖句 · 日本語
-  archive_note: efd9db1c-b007-4d34-a3a9-ab652cc75927
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Ephesians 6:12
-  language: ja
-  type: Short (funnel)
-  title: '毎日の聖句 2026-11-22｜エペソ人への手紙 6:12 本当の相手は誰ですか #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/E8uRoXTGneM
-  native_id: E8uRoXTGneM
-  playlist: 毎日の聖句 · 日本語
-  archive_note: efd9db1c-b007-4d34-a3a9-ab652cc75927
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Ephesians 6:12
-  language: ko
-  type: Long
-  title: '매일의 말씀 2026-11-22 · 네빌 해설｜에베소서 6:12 우리의 씨름은 혈과 육을 상대하는 것이 아니요'
-  published: '2026-11-22'
-  url: https://youtu.be/Y4gBwvIseR8
-  native_id: Y4gBwvIseR8
-  playlist: 매일의 말씀 · 한국어
-  archive_note: 13f17747-9235-489a-aeb3-c5c0a532b326
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Ephesians 6:12
-  language: ko
-  type: Short (hook)
-  title: '매일의 말씀 2026-11-22｜에베소서 6:12 혈과 육을 상대하는 것이 아니요 #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/AWB-8SNZE5E
-  native_id: AWB-8SNZE5E
-  playlist: 매일의 말씀 · 한국어
-  archive_note: 13f17747-9235-489a-aeb3-c5c0a532b326
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Ephesians 6:12
-  language: ko
-  type: Short (funnel)
-  title: '매일의 말씀 2026-11-22｜에베소서 6:12 당신의 진짜 상대는 누구입니까 #Shorts'
-  published: '2026-11-22'
-  url: https://www.youtube.com/shorts/olwC0Pbn1nc
-  native_id: olwC0Pbn1nc
-  playlist: 매일의 말씀 · 한국어
-  archive_note: 13f17747-9235-489a-aeb3-c5c0a532b326
-  status: Public
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 43 — Jeremiah 1–3; 7; 16–18; 20
-  language: zh
-  type: Long
-  title: 來跟隨我 2026 第43週（10月19日–10月25日）｜我未將你造在腹中，我已曉得你 · 耶利米書 1–3；7；16–18；20
-  published: '2026-11-26'
-  url: https://youtu.be/LCDNFjjBmcg
-  native_id: LCDNFjjBmcg
-  playlist: 來跟隨我 2026（中文）
-  archive_note: e4e2cd02-8fcb-4252-afb2-5ee1c2d43e04
-  status: Live
-  machine: VM (upload) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (gates)
-  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template schema-1; BGM001 mix −8 dB
-  qc: gates PASS both languages (EN front AI self-mention block splice-repaired; ZH fixed closing deduplicated); BGM verify PASS; measured brightness mean luma 71.9, min 44.6 PASS; full decode exit 0; AI disclosure set via API (update returned True ×6)
-  locations: YouTube (above); Google Drive master — 米老爸频道母带 Masters/Come Follow Me 2026/Lesson 43 — Jeremiah 1–3; 7; 16–18; 20/zh/cfm-bf43-zh-bgm.mp4 (file 15jI4QxiVagxiAVlZ-DEJ9aCWmN-Ol5Np, MD5 73e32a877e8b4b76d83f888110fb2097); Evernote archive note e4e2cd02-8fcb-4252-afb2-5ee1c2d43e04 (Gospel notebook, zip byte-verified); VM run folder podcast-runs/2026-11-01-cfm-backfill-43-jeremiah-call
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 43 — Jeremiah 1–3; 7; 16–18; 20
-  language: zh
-  type: Short (hook)
-  title: '2026 第43週｜離棄活水泉源，鑿破裂的池子'
-  published: '2026-11-26'
-  url: https://youtu.be/dQBlDbiKEW4
-  native_id: dQBlDbiKEW4
-  playlist: 來跟隨我 2026（中文）
-  archive_note: e4e2cd02-8fcb-4252-afb2-5ee1c2d43e04
-  status: Live
-  machine: M1 mini (Shorts build)
-  toolset: L31–L43 Shorts graph with gate fixes (foreground darkening removed; end-card darkening removed)
-  qc: measured brightness mean luma 80.2, min 40.7 PASS
-  locations: YouTube (above); Evernote archive note e4e2cd02-8fcb-4252-afb2-5ee1c2d43e04 (zip contains zh-hook.mp4); VM run folder final/shorts/zh-hook.mp4 (MD5 c9ea0894ccec0b32f4fbfa8866d064a2)
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 43 — Jeremiah 1–3; 7; 16–18; 20
-  language: zh
-  type: Short (funnel)
-  title: '2026 第43週｜每天回到活水——七天操練'
-  published: '2026-11-26'
-  url: https://youtu.be/e6gl4WpFTEg
-  native_id: e6gl4WpFTEg
-  playlist: 來跟隨我 2026（中文）
-  archive_note: e4e2cd02-8fcb-4252-afb2-5ee1c2d43e04
-  status: Live
-  machine: M1 mini (Shorts build)
-  toolset: L31–L43 Shorts graph with gate fixes (foreground darkening removed; end-card darkening removed)
-  qc: measured brightness mean luma 87.4, min 40.7 PASS
-  locations: YouTube (above); Evernote archive note e4e2cd02-8fcb-4252-afb2-5ee1c2d43e04 (zip contains zh-funnel.mp4); VM run folder final/shorts/zh-funnel.mp4 (MD5 0b6a6a6fa710ea848e6a8ab8d6d81999)
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 43 — Jeremiah 1–3; 7; 16–18; 20
-  language: en
-  type: Long
-  title: Come, Follow Me Week 43 | Before I Formed Thee in the Belly I Knew Thee — Jeremiah 1–3; 7; 16–18; 20
-  published: '2026-11-26'
-  url: https://youtu.be/z2gv7Gtm0lE
-  native_id: z2gv7Gtm0lE
-  playlist: Come Follow Me 2026 (English)
-  archive_note: 30ce5b2c-62b4-442a-b283-30fc953d6915
-  status: Live
-  machine: VM (upload) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (gates)
-  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template schema-1; BGM001 mix −8 dB
-  qc: gates PASS both languages (EN front AI self-mention block splice-repaired; ZH fixed closing deduplicated); BGM verify PASS; measured brightness mean luma 75.6, min 60.2 PASS; full decode exit 0; AI disclosure set via API (update returned True ×6)
-  locations: YouTube (above); Google Drive master — 米老爸频道母带 Masters/Come Follow Me 2026/Lesson 43 — Jeremiah 1–3; 7; 16–18; 20/en/cfm-bf43-en-bgm.mp4 (file 11lToSKQYgur5_6YAdPf0g3Y0iEqEKBFY, MD5 a9a515ba307fc95dd73afb62da4bdcd6); Evernote archive note 30ce5b2c-62b4-442a-b283-30fc953d6915 (Video Artifacts notebook, zip byte-verified); VM run folder podcast-runs/2026-11-01-cfm-backfill-43-jeremiah-call
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 43 — Jeremiah 1–3; 7; 16–18; 20
-  language: en
-  type: Short (hook)
-  title: '2026 Week 43 | Broken Cisterns That Can Hold No Water'
-  published: '2026-11-26'
-  url: https://youtu.be/IgG0DA426Is
-  native_id: IgG0DA426Is
-  playlist: Come Follow Me 2026 (English)
-  archive_note: 30ce5b2c-62b4-442a-b283-30fc953d6915
-  status: Live
-  machine: M1 mini (Shorts build)
-  toolset: L31–L43 Shorts graph with gate fixes (foreground darkening removed; end-card darkening removed)
-  qc: measured brightness mean luma 78.9, min 40.6 PASS
-  locations: YouTube (above); Evernote archive note 30ce5b2c-62b4-442a-b283-30fc953d6915 (zip contains en-hook.mp4); VM run folder final/shorts/en-hook.mp4 (MD5 287323cd478c4fe11f13c1a7aefdd481)
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 43 — Jeremiah 1–3; 7; 16–18; 20
-  language: en
-  type: Short (funnel)
-  title: '2026 Week 43 | Return to the Living Water — A Seven-Day Practice'
-  published: '2026-11-26'
-  url: https://youtu.be/vjMVGJx7VbA
-  native_id: vjMVGJx7VbA
-  playlist: Come Follow Me 2026 (English)
-  archive_note: 30ce5b2c-62b4-442a-b283-30fc953d6915
-  status: Live
-  machine: M1 mini (Shorts build)
-  toolset: L31–L43 Shorts graph with gate fixes (foreground darkening removed; end-card darkening removed)
-  qc: measured brightness mean luma 87.9, min 40.6 PASS
-  locations: YouTube (above); Evernote archive note 30ce5b2c-62b4-442a-b283-30fc953d6915 (zip contains en-funnel.mp4); VM run folder final/shorts/en-funnel.mp4 (MD5 e7048a39e18e92309afb5b6e0197cf1a)
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 42 — Isaiah 58–66
-  language: zh
-  type: Long
-  title: 來跟隨我 2026 第42週（10月12日–18日）｜必有一位救贖主來到錫安 · 以賽亞書
-  published: '2026-11-25'
-  url: https://youtu.be/p8WJAjwBTTo
-  native_id: p8WJAjwBTTo
-  playlist: 來跟隨我 2026（中文）
-  archive_note: ef600796-a4f3-4d3f-aebe-a1c3285d7cd1
-  status: Live
-  machine: VM (upload) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (gates)
-  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template schema-1; BGM001 mix −8 dB
-  qc: gates G2/G3/G4 PASS (6/6 quotations, t2s + retx-verified); master gate PASS; BGM verify 10/10 PASS; measured brightness mean luma 77.8, min 46.0, dark 0/14 PASS
-  locations: YouTube (above); Google Drive master — 米老爸频道母带 Masters/Come Follow Me 2026/Lesson 42 — Isaiah 58–66/zh/cfm-bf42-zh-bgm.mp4 (file 1mzDVc9dn-gu1MvSrdlLnqzo25HLY2_xb, MD5 7f6b880c60b4854a7de57c11832fbbdc); Evernote archive note ef600796-a4f3-4d3f-aebe-a1c3285d7cd1 (Gospel notebook, zip byte-verified); VM run folder podcast-runs/2026-11-01-cfm-backfill-42-isaiah-zion
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 42 — Isaiah 58–66
-  language: zh
-  type: Short (hook)
-  title: '2026 第42週｜鬆開凶惡的繩，折斷一切的軛'
-  published: '2026-11-25'
-  url: https://youtu.be/C8ZGQD-7NM4
-  native_id: C8ZGQD-7NM4
-  playlist: 來跟隨我 2026（中文）
-  archive_note: ef600796-a4f3-4d3f-aebe-a1c3285d7cd1
-  status: Live
-  machine: M1 mini (Shorts build)
-  toolset: L31 Shorts graph with L36 gate fixes ported (foreground darkening removed; end-card darkening removed — first build FAILED brightness, rebuilt PASS)
-  qc: measured brightness mean luma 94.7, min 53.8, dark 0/14 PASS
-  locations: YouTube (above); Evernote archive note ef600796-a4f3-4d3f-aebe-a1c3285d7cd1 (zip contains zh-hook.mp4); VM run folder final/shorts/zh-hook.mp4 (MD5 1e9ade4f7174692d470bc6e9d1089228)
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 42 — Isaiah 58–66
-  language: zh
-  type: Short (funnel)
-  title: '2026 第42週｜每天鬆開一個軛——七天操練'
-  published: '2026-11-25'
-  url: https://youtu.be/Q3i5ILW11Gc
-  native_id: Q3i5ILW11Gc
-  playlist: 來跟隨我 2026（中文）
-  archive_note: ef600796-a4f3-4d3f-aebe-a1c3285d7cd1
-  status: Live
-  machine: M1 mini (Shorts build)
-  toolset: L31 Shorts graph with L36 gate fixes ported (foreground darkening removed; end-card darkening removed — first build FAILED brightness, rebuilt PASS)
-  qc: measured brightness mean luma 83.5, min 64.3, dark 0/14 PASS
-  locations: YouTube (above); Evernote archive note ef600796-a4f3-4d3f-aebe-a1c3285d7cd1 (zip contains zh-funnel.mp4); VM run folder final/shorts/zh-funnel.mp4 (MD5 ce77660e2f8d35cfb100fbdddac51600)
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 42 — Isaiah 58–66
-  language: en
-  type: Long
-  title: Come, Follow Me 2026 Week 42 (Oct 12–18) | The Redeemer Shall Come to Zion — Isaiah
-  published: '2026-11-25'
-  url: https://youtu.be/d0Zu4T3BARI
-  native_id: d0Zu4T3BARI
-  playlist: Come Follow Me 2026 (English)
-  archive_note: 627bc609-4346-400e-8eee-baab299011dc
-  status: Live
-  machine: VM (upload) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (gates)
-  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template schema-1; BGM001 mix −8 dB
-  qc: gates G2/G3/G4 PASS (6/6 quotations; Isa 60:19 + 61:1 tight-slice retx-verified; front-block identity defect splice-repaired); master gate PASS; BGM verify 10/10 PASS; measured brightness mean luma 76.8, min 47.7, dark 0/14 PASS
-  locations: YouTube (above); Google Drive master — 米老爸频道母带 Masters/Come Follow Me 2026/Lesson 42 — Isaiah 58–66/en/cfm-bf42-en-bgm.mp4 (file 10E2MOjlu22PL0Wyy6Vyi7Va-Pg1nK-Xb, MD5 7691eb4ced969537de53b2ac899866c4); Evernote archive note 627bc609-4346-400e-8eee-baab299011dc (Video Artifacts notebook, zip byte-verified); VM run folder podcast-runs/2026-11-01-cfm-backfill-42-isaiah-zion
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 42 — Isaiah 58–66
-  language: en
-  type: Short (hook)
-  title: '2026 Week 42 | Loose the Bands, Break Every Yoke'
-  published: '2026-11-25'
-  url: https://youtu.be/ukQsZTwIGBE
-  native_id: ukQsZTwIGBE
-  playlist: Come Follow Me 2026 (English)
-  archive_note: 627bc609-4346-400e-8eee-baab299011dc
-  status: Live
-  machine: M1 mini (Shorts build)
-  toolset: L31 Shorts graph with L36 gate fixes ported (foreground darkening removed; end-card darkening removed — first build FAILED brightness, rebuilt PASS)
-  qc: measured brightness mean luma 94.7, min 58.8, dark 0/14 PASS
-  locations: YouTube (above); Evernote archive note 627bc609-4346-400e-8eee-baab299011dc (zip contains en-hook.mp4); VM run folder final/shorts/en-hook.mp4 (MD5 4a383cba1aba9125c860f314cbad2296)
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 42 — Isaiah 58–66
-  language: en
-  type: Short (funnel)
-  title: '2026 Week 42 | Lighten One Burden Each Day — A Seven-Day Practice'
-  published: '2026-11-25'
-  url: https://youtu.be/-6RvqiJBvyU
-  native_id: -6RvqiJBvyU
-  playlist: Come Follow Me 2026 (English)
-  archive_note: 627bc609-4346-400e-8eee-baab299011dc
-  status: Live
-  machine: M1 mini (Shorts build)
-  toolset: L31 Shorts graph with L36 gate fixes ported (foreground darkening removed; end-card darkening removed — first build FAILED brightness, rebuilt PASS)
-  qc: measured brightness mean luma 82.7, min 64.7, dark 0/14 PASS
-  locations: YouTube (above); Evernote archive note 627bc609-4346-400e-8eee-baab299011dc (zip contains en-funnel.mp4); VM run folder final/shorts/en-funnel.mp4 (MD5 1b4c67b7170d4c5079931dc91f0cecb4)
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 41 — Isaiah 50–57
-  language: zh
-  type: Long
-  title: 來跟隨我 2026 第41週（10月5日–11日）｜他誠然擔當我們的憂患 · 以賽亞書
-  published: '2026-11-25'
-  url: https://youtu.be/71Y27F9t5DM
-  native_id: 71Y27F9t5DM
-  playlist: 來跟隨我 2026（中文）
-  archive_note: a4ab0c1c-208d-461b-8a75-2c0395099250
-  status: Live
-  machine: VM (upload) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (gates)
-  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template schema-1; BGM001 mix −8 dB
-  qc: gates PASS (6/6 quotations verbatim, t2s + retx-verified); master gate PASS; BGM verify 10/10 PASS (chain verify crashed on missing bgm/tmp dir — re-run manually, all windows −8.01 dB); measured brightness mean luma 117.9, min 95.4, dark 0/14 PASS
-  locations: YouTube (above); Google Drive master — 米老爸频道母带 Masters/Come Follow Me 2026/Lesson 41 — Isaiah 50–57/zh/cfm-bf41-zh-bgm.mp4 (file 1CZI03zqWF7lpuGL0uSAbO5kQtS1B7o5P, MD5 8cf343aa7998ac273c67a02daa004c27); Evernote archive note a4ab0c1c-208d-461b-8a75-2c0395099250 (Gospel notebook, zip byte-verified); VM run folder podcast-runs/2026-11-01-cfm-backfill-41-isaiah-servant
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 41 — Isaiah 50–57
-  language: zh
-  type: Short (hook)
-  title: '2026 第41週｜祂誠然擔當我們的憂患'
-  published: '2026-11-25'
-  url: https://youtu.be/XKVkhVuBadw
-  native_id: XKVkhVuBadw
-  playlist: 來跟隨我 2026（中文）
-  archive_note: a4ab0c1c-208d-461b-8a75-2c0395099250
-  status: Live
-  machine: M1 mini (Shorts build)
-  toolset: L31 Shorts graph (legacy foreground darkening eq=-0.45 — first build FAILED brightness, removed per the L42 fix (eq=0.0), rebuilt PASS)
-  qc: measured brightness mean luma 139.6, min 53.8, dark 0/14 PASS
-  locations: YouTube (above); Evernote archive note a4ab0c1c-208d-461b-8a75-2c0395099250 (zip contains zh-hook.mp4); VM run folder final/shorts/zh-hook.mp4 (MD5 1ba296251155e636f034407066ca77bc)
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 41 — Isaiah 50–57
-  language: zh
-  type: Short (funnel)
-  title: '2026 第41週｜先領受平安，再從平安裡活——七天操練'
-  published: '2026-11-25'
-  url: https://youtu.be/swnTzcahtE4
-  native_id: swnTzcahtE4
-  playlist: 來跟隨我 2026（中文）
-  archive_note: a4ab0c1c-208d-461b-8a75-2c0395099250
-  status: Live
-  machine: M1 mini (Shorts build)
-  toolset: L31 Shorts graph (legacy foreground darkening eq=-0.45 — first build FAILED brightness, removed per the L42 fix (eq=0.0), rebuilt PASS)
-  qc: measured brightness mean luma 114.4, min 53.8, dark 0/14 PASS
-  locations: YouTube (above); Evernote archive note a4ab0c1c-208d-461b-8a75-2c0395099250 (zip contains zh-funnel.mp4); VM run folder final/shorts/zh-funnel.mp4 (MD5 8ca08bf862158ca182ee86477abbeb85)
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 41 — Isaiah 50–57
-  language: en
-  type: Long
-  title: Come, Follow Me 2026 Week 41 (October 5–11) | He Hath Borne Our Griefs — Isaiah
-  published: '2026-11-25'
-  url: https://youtu.be/VYBxPgOHUw0
-  native_id: VYBxPgOHUw0
-  playlist: Come Follow Me 2026 (English)
-  archive_note: 42cdd257-d326-4e0d-b15d-4c10d1a41ee1
-  status: Live
-  machine: VM (upload) + M1 mini (Remotion render, BGM, mux, Shorts) + greentea8 (gates)
-  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template schema-1; BGM001 mix −8 dB
-  qc: gates PASS (6/6 quotations verbatim, retx-verified; body spoke the fixed closing twice — splice-repaired at body 1110.70 s, master carries it once; no front-block identity defect); master gate PASS; BGM verify 10/10 PASS (chain verify crashed on missing bgm/tmp dir — re-run manually, all windows −8.01 dB); measured brightness mean luma 120.6, min 96.2, dark 0/14 PASS
-  locations: YouTube (above); Google Drive master — 米老爸频道母带 Masters/Come Follow Me 2026/Lesson 41 — Isaiah 50–57/en/cfm-bf41-en-bgm.mp4 (file 1IlZmN6ikKDIeL2ErS7Y4mYDz2HR1YvIZ, MD5 079a91e9743cd09a8c6b8361f7a2d101); Evernote archive note 42cdd257-d326-4e0d-b15d-4c10d1a41ee1 (Video Artifacts notebook, zip byte-verified); VM run folder podcast-runs/2026-11-01-cfm-backfill-41-isaiah-servant
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 41 — Isaiah 50–57
-  language: en
-  type: Short (hook)
-  title: '2026 Week 41 | He Hath Borne Our Griefs'
-  published: '2026-11-25'
-  url: https://youtu.be/KM1MQOFbG1Y
-  native_id: KM1MQOFbG1Y
-  playlist: Come Follow Me 2026 (English)
-  archive_note: 42cdd257-d326-4e0d-b15d-4c10d1a41ee1
-  status: Live
-  machine: M1 mini (Shorts build)
-  toolset: L31 Shorts graph (legacy foreground darkening eq=-0.45 — first build FAILED brightness, removed per the L42 fix (eq=0.0), rebuilt PASS)
-  qc: measured brightness mean luma 139.7, min 53.7, dark 0/14 PASS
-  locations: YouTube (above); Evernote archive note 42cdd257-d326-4e0d-b15d-4c10d1a41ee1 (zip contains en-hook.mp4); VM run folder final/shorts/en-hook.mp4 (MD5 b3096ad59c5eee1fd1fc02b409190520)
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 41 — Isaiah 50–57
-  language: en
-  type: Short (funnel)
-  title: '2026 Week 41 | Receive Peace First — A Seven-Day Practice'
-  published: '2026-11-25'
-  url: https://youtu.be/ryd99RPMI1I
-  native_id: ryd99RPMI1I
-  playlist: Come Follow Me 2026 (English)
-  archive_note: 42cdd257-d326-4e0d-b15d-4c10d1a41ee1
-  status: Live
-  machine: M1 mini (Shorts build)
-  toolset: L31 Shorts graph (legacy foreground darkening eq=-0.45 — first build FAILED brightness, removed per the L42 fix (eq=0.0), rebuilt PASS)
-  qc: measured brightness mean luma 114.9, min 53.7, dark 0/14 PASS
-  locations: YouTube (above); Evernote archive note 42cdd257-d326-4e0d-b15d-4c10d1a41ee1 (zip contains en-funnel.mp4); VM run folder final/shorts/en-funnel.mp4 (MD5 de86c7e0647a1ce4ee56ace15b097323)
 
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 9 — Isaac
-  language: zh
-  type: Long
-  title: 來跟隨我 2026 第9週（2月23日–3月1日）｜耶和華豈有難成的事嗎？ · 創世記 18–23
-  published: '2026-11-29'
-  url: https://youtu.be/xBBqDCsa8-Y
-  native_id: xBBqDCsa8-Y
-  playlist: 來跟隨我 2026（中文）
-  archive_note: d016a322-cdc4-4cf0-893d-84ba2cc7eb02
-  status: Live
-  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
-  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
-  qc: quotation gate 12/12 PASS (addendum); API read-back verify ALL OK 2026-11-29
-  locations: YouTube (above); Evernote archive note d016a322-cdc4-4cf0-893d-84ba2cc7eb02 (ZIP cfm-2026-week09-zh.zip, MD5 37fd1778e7ed43264f5233f53a2593d5); VM run folder 2026-11-01-cfm-backfill-09-isaac; mini ~/cfm-bf09 (retained)
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 9 — Isaac
-  language: en
-  type: Long
-  title: 'Come, Follow Me 2026 Week 9 (Feb 23–Mar 1) | Is Any Thing Too Hard for the Lord? — Genesis 18–23'
-  published: '2026-11-29'
-  url: https://youtu.be/4h59NpMlnLU
-  native_id: 4h59NpMlnLU
-  playlist: Come Follow Me 2026 (English)
-  archive_note: e4769fe0-90c9-4767-b846-6147d0450076
-  status: Live
-  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
-  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
-  qc: gates G2 zero names, G4 quotations 17/17 READ; final 1074.431 s, -16.87 LUFS, yuv420p bt709 limited; API read-back verify ALL OK 2026-11-29
-  locations: YouTube (above); Evernote archive note e4769fe0-90c9-4767-b846-6147d0450076 (ZIP cfm-2026-week09-en.zip, MD5 7a7d03e736e5fd99c58d8854cdc9e2c9); Google Drive Lesson 09/en cfm-bf09-en-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-09-isaac; mini ~/cfm-bf09 (retained)
-
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 17 — Ten Commandments
-  language: zh
-  type: Long
-  title: 來跟隨我 2026 第17週（4月20日–26日）｜凡耶和華所說的，我們都要遵行 · 出埃及記 19–20；24；31–34
-  published: '2026-11-29'
-  url: https://youtu.be/lW0OV9Mouu4
-  native_id: lW0OV9Mouu4
-  playlist: 來跟隨我 2026（中文）
-  archive_note: 3d17e6d3-e06d-450c-a7ba-a1787ac30eb6
-  status: Live
-  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
-  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
-  qc: gates quotations 6/6 READ; final 1344.661 s, -16.66 LUFS, yuv420p bt709 limited; dual captions zh-Hant/zh-Hans; API read-back verify ALL OK 2026-11-29
-  locations: YouTube (above); Evernote archive note 3d17e6d3-e06d-450c-a7ba-a1787ac30eb6 (ZIP cfm-2026-week17-zh.zip, MD5 feb431402d4c3ff4f644ad9cd91719f1); Google Drive Lesson 17/zh cfm-bf17-zh-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-17-ten-commandments
-
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 21 — Joshua
-  language: zh
-  type: Long
-  title: 來跟隨我 2026 第21週（5月18日–24日）｜你當剛強壯膽 · 約書亞記 1–8；23–24
-  published: '2026-11-29'
-  url: https://youtu.be/lZS9xo8FStk
-  native_id: lZS9xo8FStk
-  playlist: 來跟隨我 2026（中文）
-  archive_note: 8b9bea7f-3b48-4835-b855-211649ebec25
-  status: Live
-  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
-  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
-  qc: gates quotations 6/6 READ; final 1458.559 s, -16.50 LUFS, yuv420p bt709 limited; dual captions zh-Hant/zh-Hans; API read-back verify ALL OK 2026-11-29
-  locations: YouTube (above); Evernote archive note 8b9bea7f-3b48-4835-b855-211649ebec25 (ZIP cfm-2026-week21-zh.zip, MD5 f74fff37d7fe7b660798425fd3b04edb); Google Drive Lesson 21/zh cfm-bf21-zh-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-21-joshua
-
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 20 — Deuteronomy
-  language: en
-  type: Long
-  title: 'CFM 2026 Week 20 (May 11–17) | Beware Lest Thou Forget the Lord · Deuteronomy 6–8; 15; 18; 29–30; 34'
-  published: '2026-11-29'
-  url: https://youtu.be/tMCkzz5S2tM
-  native_id: tMCkzz5S2tM
-  playlist: Come Follow Me 2026 (English)
-  archive_note: 3beed501-b269-4a6f-b849-f7b32516c1b7
-  status: Live
-  machine: M1 mini (Remotion render + mux), VM (gates/TTS/publish)
-  toolset: Route B verbatim Gemini TTS (Charon/Kore) + frozen segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
-  qc: route B after NotebookLM quotation-gate failure (6/9); TTS body verified 9/9 READ; final 698.090 s, -16.55 LUFS, yuv420p bt709 limited; API read-back verify ALL OK 2026-11-29
-  locations: YouTube (above); Evernote archive note 3beed501-b269-4a6f-b849-f7b32516c1b7 (ZIP cfm-2026-week20-en.zip, MD5 3e490324f5853b94f5da9e1f682c84a9); Google Drive Lesson 20/en cfm-bf20-en-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-20-deuteronomy
-
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 16 — Red Sea
-  language: en
-  type: Long
-  title: 'CFM 2026 Week 16 (Apr 13–19) | Stand Still, and See the Salvation of the Lord — Exodus 14–18'
-  published: '2026-11-29'
-  url: https://youtu.be/gHARaWvDqPM
-  native_id: gHARaWvDqPM
-  playlist: Come Follow Me 2026 (English)
-  archive_note: fbbe79a6-9b0a-4b85-aa96-bfd5cc8eaa37
-  status: Live
-  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
-  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
-  qc: gates quotations 10/10 READ as printed (Ex 15:1-2 verbatim); final 1265.834 s, -16.91 LUFS, yuv420p bt709 limited; API read-back verify ALL OK 2026-11-29
-  locations: YouTube (above); Evernote archive note fbbe79a6-9b0a-4b85-aa96-bfd5cc8eaa37 (ZIP cfm-2026-week16-en.zip, MD5 8fd79f28946f2bb7773e3a625031e477); Google Drive Lesson 16/en cfm-bf16-en-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-16-red-sea
-
-- platform: YouTube
-  series: Come, Follow Me 2026
-  topic: Lesson 22 — Judges
-  language: en
-  type: Long
-  title: 'CFM 2026 Week 22 (May 25–31) | The Lord Raised Up a Deliverer · Judges 2–4; 6–8; 13–16'
-  published: '2026-11-29'
-  url: https://youtu.be/lc5ELsiuQ-A
-  native_id: lc5ELsiuQ-A
-  playlist: Come Follow Me 2026 (English)
-  archive_note: 574df1cd-9c77-476c-b29c-f7ff27aa5f29
-  status: Live
-  machine: M1 mini (Remotion render + mux), VM (gates/BGM/publish)
-  toolset: NotebookLM v2 body + frozen Gemini TTS segments (A+B splice), Remotion dv-template, mix_bgm (Gymnopedie No 1)
-  qc: gates quotations 6/6 READ, one AI-disclosure block excised; final 1385.130 s, -16.89 LUFS, yuv420p bt709 limited; API read-back verify ALL OK 2026-11-29
-  locations: YouTube (above); Evernote archive note 574df1cd-9c77-476c-b29c-f7ff27aa5f29 (ZIP cfm-2026-week22-en.zip, MD5 bb20bc5387746a601e6508fdd3e0d8c5); Google Drive Lesson 22/en cfm-bf22-en-bgm-v2.mp4; VM run folder 2026-11-01-cfm-backfill-22-judges
-
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Acts 20:35
-  language: zh
-  type: Long
-  title: '每日經文 2026-12-01 · Neville 解讀｜使徒行傳 20:35 施比受更為有福——從豐盛中給予'
-  published: '2026-12-01'
-  url: https://youtu.be/HDFxNcbVV2w
-  native_id: HDFxNcbVV2w
-  playlist: 每日經文 · Neville 解讀 2026（中文）
-  archive_note: c720a385-a414-4971-bb0f-e2c82ff1d312
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Acts 20:35
-  language: zh
-  type: Short (short-hook)
-  title: '每日經文 2026-12-01｜使徒行傳 20:35 施比受更為有福 #Shorts'
-  published: '2026-12-01'
-  url: https://www.youtube.com/shorts/CFZtJKJArD0
-  native_id: CFZtJKJArD0
-  playlist: 每日經文 · Neville 解讀 2026（中文）
-  archive_note: c720a385-a414-4971-bb0f-e2c82ff1d312
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Acts 20:35
-  language: zh
-  type: Short (short-funnel)
-  title: '每日經文 2026-12-01｜使徒行傳 20:35 今天，你願意在哪一處先從豐盛裡給出一次？ #Shorts'
-  published: '2026-12-01'
-  url: https://www.youtube.com/shorts/6j2zr9eXn9w
-  native_id: 6j2zr9eXn9w
-  playlist: 每日經文 · Neville 解讀 2026（中文）
-  archive_note: c720a385-a414-4971-bb0f-e2c82ff1d312
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Acts 20:35
-  language: en
-  type: Long
-  title: 'Daily Verse 2026-12-01 · Acts 20:35 | More Blessed to Give — Giving from Abundance'
-  published: '2026-12-01'
-  url: https://youtu.be/RkUoiD3JDw8
-  native_id: RkUoiD3JDw8
-  playlist: Daily Verse · Neville Readings 2026 (English)
-  archive_note: 3f968d99-1714-4cf9-8d18-1840dd1e6354
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Acts 20:35
-  language: en
-  type: Short (short-hook)
-  title: 'Daily Verse 2026-12-01 | Acts 20:35 More Blessed to Give #Shorts'
-  published: '2026-12-01'
-  url: https://www.youtube.com/shorts/eU-6Hq8sSBw
-  native_id: eU-6Hq8sSBw
-  playlist: Daily Verse · Neville Readings 2026 (English)
-  archive_note: 3f968d99-1714-4cf9-8d18-1840dd1e6354
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Acts 20:35
-  language: en
-  type: Short (short-funnel)
-  title: 'Daily Verse 2026-12-01 | Acts 20:35 Where Will You Give First, From Abundance? #Shorts'
-  published: '2026-12-01'
-  url: https://www.youtube.com/shorts/G5ckeJE6LPI
-  native_id: G5ckeJE6LPI
-  playlist: Daily Verse · Neville Readings 2026 (English)
-  archive_note: 3f968d99-1714-4cf9-8d18-1840dd1e6354
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Acts 20:35
-  language: ja
-  type: Long
-  title: '毎日の聖句 2026-12-01 · ネヴィル解読｜使徒行伝 20:35 受けるよりも与える方が、さいわいである'
-  published: '2026-12-01'
-  url: https://youtu.be/_NRF7AB1RQc
-  native_id: _NRF7AB1RQc
-  playlist: 毎日の聖句 · 日本語
-  archive_note: bcfad26a-5bb5-404a-96cc-0b9d9e4788ee
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Acts 20:35
-  language: ja
-  type: Short (short-hook)
-  title: '毎日の聖句 2026-12-01｜使徒行伝 20:35 与えることは、すでに持っていることのしるし #Shorts'
-  published: '2026-12-01'
-  url: https://www.youtube.com/shorts/oXPvIWEsMXM
-  native_id: oXPvIWEsMXM
-  playlist: 毎日の聖句 · 日本語
-  archive_note: bcfad26a-5bb5-404a-96cc-0b9d9e4788ee
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Acts 20:35
-  language: ja
-  type: Short (short-funnel)
-  title: '毎日の聖句 2026-12-01｜使徒行伝 20:35 今日、どの領域でまず与えますか #Shorts'
-  published: '2026-12-01'
-  url: https://www.youtube.com/shorts/5dgzK06ffi4
-  native_id: 5dgzK06ffi4
-  playlist: 毎日の聖句 · 日本語
-  archive_note: bcfad26a-5bb5-404a-96cc-0b9d9e4788ee
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Acts 20:35
-  language: ko
-  type: Long
-  title: '매일의 말씀 2026-12-01 · 네빌 해설｜사도행전 20:35 주는 것이 받는 것보다 복이 있다'
-  published: '2026-12-01'
-  url: https://youtu.be/YJR0n_KCT-4
-  native_id: YJR0n_KCT-4
-  playlist: 매일의 말씀 · 한국어
-  archive_note: ef38b713-fb1c-4772-9240-e997e5228207
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Acts 20:35
-  language: ko
-  type: Short (short-hook)
-  title: '매일의 말씀 2026-12-01｜사도행전 20:35 베풂은 이미 가지고 있다는 표지 #Shorts'
-  published: '2026-12-01'
-  url: https://www.youtube.com/shorts/V6jXeqZR_l8
-  native_id: V6jXeqZR_l8
-  playlist: 매일의 말씀 · 한국어
-  archive_note: ef38b713-fb1c-4772-9240-e997e5228207
-  status: Public
-- platform: YouTube
-  series: Daily Verse · Neville Readings
-  topic: Acts 20:35
-  language: ko
-  type: Short (short-funnel)
-  title: '매일의 말씀 2026-12-01｜사도행전 20:35 오늘, 어느 영역에서 먼저 베푸시겠습니까 #Shorts'
-  published: '2026-12-01'
-  url: https://www.youtube.com/shorts/xzduh1z5DEg
-  native_id: xzduh1z5DEg
-  playlist: 매일의 말씀 · 한국어
-  archive_note: ef38b713-fb1c-4772-9240-e997e5228207
-  status: Public
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
   reason: The 2026-11-19 packs lane published Lessons 23 ZH, 23 EN and 24 ZH (9 pieces) and then hit the exhausted generic quota pool (403 quotaExceeded on a captions list call during the Lesson 24 ZH finalize verify) and stopped per protocol. Not yet uploaded — Lesson 24 EN, Lesson 30 ZH, Lesson 30 EN, and the EN sets of Lessons 25–29 (8 sets, 24 pieces; all upload-packs authored and builder-verified 2026-11-19). Also pending — the pinned comment on the Lesson 24 ZH long R6UD0txPBK4, the post-reset read-back verify of the two Lesson 24 ZH Shorts, and the Evernote archive notes for Lessons 23 ZH, 23 EN and 24 ZH.
@@ -11515,3 +11498,6 @@ unverified:
 - item: Lives of Light Ep.1 Arnold Shorts S1-S3 (12 videos, published 2026-11-26) — Evernote archive notes not yet created
   reason: Registered 2026-11-26 at publish time; the Video Artifacts archive notes for the Arnold episode (longs + Shorts) have not been built yet, so archive_note is absent on the twelve Shorts rows (and on the Ep.1 long rows), deliberately.
   action: Build the Video Artifacts archive note(s) for Lives of Light Ep.1 (4 longs + 12 Shorts), verify landed, then backfill archive_note GUIDs on all Ep.1 rows.
+- item: Daily Verse Jeremiah 29:11 EN hook Short (2026-11-26 episode) — held, never uploaded
+  reason: 'Registered in publications with no URL or video ID and status ''Held — not uploaded (To Do #91 API-demo vehicle)''; the episode''s other 11 pieces were published Public on 2026-11-28. Episode archive note 2278c3a5-6a69-41f0-80de-ed51cb213094 covers the published set. Moved out of the public list on 2026-12-03 so the index no longer counts an un-uploaded video among public videos.'
+  action: Upload the EN hook Short and register it as a publication, or formally close the gap.
