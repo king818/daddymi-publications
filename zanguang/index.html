@@ -154,12 +154,17 @@
   </section>
 
   <section>
-    <h2>《今生有幸》紀念卡</h2>
-    <div class="slotframe"><p class="slotstar">✦</p>
-    <p class="cardnote">紀念卡製作中。</p>
+    <h2>《今生有幸》· 會員留言</h2>
+    <p class="msginvite">誠邀本尊道各位會員在此留言分享——願歌聲所到之處，都有光同行。</p>
+    <div class="msgboard" data-zg-messages data-sent="留言已送出，謝謝您。" data-failed="送出未成功，請稍後再試。">
+      <ul class="msglist"><li class="msgempty">—</li></ul>
+      <form class="msgform">
+        <input class="msgname" type="text" maxlength="30" autocomplete="name" placeholder="姓名" aria-label="姓名">
+        <textarea class="msgtext" maxlength="300" rows="3" placeholder="寫下您的留言…" aria-label="寫下您的留言…"></textarea>
+        <button class="msgsend" type="submit">送出留言</button>
+        <p class="msgstatus" hidden></p>
+      </form>
     </div>
-    <!-- Keepsake card slot: 1080x1920 JPEG <=250KB, shared template, lazy-loaded;
-         formal card carries the dedication line in all five locales. -->
   </section>
 
   <section>
@@ -180,6 +185,7 @@
 <script src="/zanguang/zanguang-timing-v2.js"></script>
 <script src="/zanguang/zanguang-sync-v2.js"></script>
 <script src="/zanguang/zanguang-vote-v2.js"></script>
+<script src="/zanguang/zanguang-messages-v1.js"></script>
 <script src="/assets/loop-btn-v2.js" defer></script>
 <script src="/zanguang/zanguang-intl-data-v1.js"></script>
 <script src="/zanguang/zanguang-intl-sync-v1.js"></script>

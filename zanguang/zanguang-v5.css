@@ -132,3 +132,26 @@ footer .langbar{padding-top:10px;}
 
 /* Long Latin title: slightly smaller H1 so the first-screen rule holds */
 html[lang="en"] h1{font-size:28px; line-height:1.2;}
+/* Member message board (replaces the keepsake card slot) */
+.msginvite{text-align:center; color:var(--fog); font-size:15px; margin:0 auto 18px; max-width:560px; line-height:1.7;}
+.msgboard{border:1.5px dashed rgba(168,128,58,.55); border-radius:12px; padding:22px 18px; background:rgba(232,182,76,.04); max-width:640px; margin:0 auto;}
+.msglist{list-style:none; margin:0 0 18px; padding:0;}
+.msgitem{border-bottom:1px solid rgba(168,128,58,.25); padding:10px 2px;}
+.msgitem:last-child{border-bottom:none;}
+.msgempty{text-align:center; color:var(--fog); padding:8px 0;}
+.msghead{margin:0 0 4px; display:flex; justify-content:space-between; gap:12px; align-items:baseline;}
+.msgwho{color:var(--gold-warm); font-size:15px; letter-spacing:.03em;}
+.msgwhen{color:var(--fog); font-size:12.5px; white-space:nowrap;}
+.msgbody{margin:0; font-size:15.5px; line-height:1.65; white-space:pre-wrap; word-break:break-word;}
+.msgform{display:flex; flex-direction:column; gap:10px;}
+.msgname,.msgtext{font-family:inherit; font-size:15px; color:var(--light-warm); background:rgba(0,0,0,.18); border:1px solid rgba(168,128,58,.45); border-radius:8px; padding:10px 12px; width:100%; box-sizing:border-box;}
+.msgname:focus,.msgtext:focus{outline:none; border-color:var(--gold-warm);}
+.msgtext{resize:vertical;}
+.msgsend{align-self:center; cursor:pointer; padding:8px 26px; border-radius:999px; border:1.5px solid var(--gold-warm); background:rgba(232,182,76,.12); color:var(--light-warm); font-size:15px; letter-spacing:.05em; font-family:inherit;}
+.msgsend:hover{background:rgba(232,182,76,.25);}
+.msgsend[disabled]{opacity:.55; cursor:default;}
+.msgstatus{text-align:center; color:var(--fog); font-size:14px; margin:2px 0 0;}
+
+.msgcount{font-size:.82em;opacity:.7;text-align:right;margin:.15em 0 .4em;}
+.msgcount.near{opacity:1;color:#b8860b;}
+.msgcount.warn{opacity:1;color:#c0392b;font-weight:600;}

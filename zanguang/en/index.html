@@ -153,12 +153,17 @@
   </section>
 
   <section>
-    <h2>Keepsake Card</h2>
-    <div class="slotframe"><p class="slotstar">✦</p>
-    <p class="cardnote">The keepsake card is in preparation.</p>
+    <h2>“In This Life, With Light” · Messages from Members</h2>
+    <p class="msginvite">Members of the community are warmly invited to leave a message here — may the light travel wherever this song is heard.</p>
+    <div class="msgboard" data-zg-messages data-sent="Thank you — your message has been posted." data-failed="Sending failed — please try again later.">
+      <ul class="msglist"><li class="msgempty">—</li></ul>
+      <form class="msgform">
+        <input class="msgname" type="text" maxlength="30" autocomplete="name" placeholder="Name" aria-label="Name">
+        <textarea class="msgtext" maxlength="300" rows="3" placeholder="Write your message…" aria-label="Write your message…"></textarea>
+        <button class="msgsend" type="submit">Send</button>
+        <p class="msgstatus" hidden></p>
+      </form>
     </div>
-    <!-- Keepsake card slot: 1080x1920 JPEG <=250KB, shared template, lazy-loaded;
-         formal card carries the dedication line in all five locales. -->
   </section>
 
   <section>
@@ -179,6 +184,7 @@
 <script src="/zanguang/zanguang-timing-v2.js"></script>
 <script src="/zanguang/zanguang-sync-v2.js"></script>
 <script src="/zanguang/zanguang-vote-v2.js"></script>
+<script src="/zanguang/zanguang-messages-v1.js"></script>
 <script src="/assets/loop-btn-v2.js" defer></script>
 <script src="/zanguang/zanguang-intl-data-v1.js"></script>
 <script src="/zanguang/zanguang-intl-sync-v1.js"></script>
