@@ -10402,6 +10402,28 @@ publications:
   playlist: 매일의 말씀 · 한국어
   archive_note: ed102fda-e0f6-436e-9c63-6199b2725539
   status: Public
+- platform: YouTube
+  series: General Conference Talks (Elders Quorum)
+  topic: Rosemary K. Chibota — A Child of God
+  language: zh
+  type: Long
+  title: 長老定額組討論｜神的孩子 · 奇博塔會長
+  published: '2026-12-04'
+  url: https://youtu.be/ZNEkKELE1-U
+  native_id: ZNEkKELE1-U
+  playlist: 總會大會演講 2026（中文）
+  status: Public
+- platform: YouTube
+  series: General Conference Talks (Elders Quorum)
+  topic: Rosemary K. Chibota — A Child of God
+  language: en
+  type: Long
+  title: Elders Quorum | A Child of God · Rosemary K. Chibota
+  published: '2026-12-04'
+  url: https://youtu.be/GmPNSqrJvrw
+  native_id: GmPNSqrJvrw
+  playlist: General Conference Talks 2026 (English)
+  status: Public
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026
