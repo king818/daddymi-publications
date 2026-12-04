@@ -9215,6 +9215,108 @@ publications:
   locations: YouTube (above); Evernote archive note 7d03ffb5-ab92-4b5a-afd3-cb24368e648e (Video Artifacts notebook, ZIP cfm2027-w03-en-funnel.zip MD5 adaac5318f0bc135f39dca8adc4c7d2a, contains finished video); VM run folder podcast-runs/2026-12-03-cfm-2027-week-03/finals/cfm-2027-w03-en-funnel.mp4 (MD5 87b7011e417bd03f849548550148dbbd)
 
 - platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 4 — Matthew 3; Mark 1; Luke 3
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第4週（1月18日–24日）｜預備主的道 · 馬太福音 3；馬可福音 1；路加福音 3'
+  published: '2026-12-04'
+  url: https://youtu.be/j2JskWhIkHk
+  native_id: j2JskWhIkHk
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 4a0bdf22-7a91-46c5-9023-e1290fd5512b
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS-with-splice-cut (G1–G4; splice master re-verified PASS); BGM verify 7/7 windows −8.01…−8.02 dB; final 1456.600 s, −16.73 LUFS / TP −0.93, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 94.54 PASS; API read-back verify ALL-OK 2026-12-04
+  locations: YouTube (above); Evernote archive note 4a0bdf22-7a91-46c5-9023-e1290fd5512b (Gospel notebook, ZIP cfm2027-w04-zh-long.zip MD5 8c7f1b75f0f8352014ac299b3a861b1e — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-04-cfm-2027-week-04
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 4 — Matthew 3; Mark 1; Luke 3
+  language: zh
+  type: Short (hook)
+  title: '2027 第4週｜耶穌受了洗，天就開了 #Shorts'
+  published: '2026-12-04'
+  url: https://youtu.be/jaLODsiU9rw
+  native_id: jaLODsiU9rw
+  playlist: 來跟隨我 2027（中文）
+  archive_note: d2de5411-d6e5-4b71-a9e2-5991bf8c20b0
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1131…1136; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion gate W median 17.21 PASS; full decode 0 errors; no ≥0.5 s freeze in narration; brightness mean YAVG 77.08 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-04
+  locations: YouTube (above); Evernote archive note d2de5411-d6e5-4b71-a9e2-5991bf8c20b0 (Gospel notebook, ZIP cfm2027-w04-zh-hook.zip MD5 ffeaa9b16945ebce680a857a72d39401, contains finished video); VM run folder podcast-runs/2026-12-04-cfm-2027-week-04/finals/cfm-2027-w04-zh-hook.mp4 (MD5 a6560812d29dcbccb2a048f81bd55611)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 4 — Matthew 3; Mark 1; Luke 3
+  language: zh
+  type: Short (funnel)
+  title: '2027 第4週｜這週，把一條彎曲的路修直 #Shorts'
+  published: '2026-12-04'
+  url: https://youtu.be/bLTQZe84IQY
+  native_id: bLTQZe84IQY
+  playlist: 來跟隨我 2027（中文）
+  archive_note: bd05bb0c-c2e4-44da-a378-bcab65245672
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1131…1136; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion gate W median 14.11 PASS; full decode 0 errors; no ≥0.5 s freeze in narration; brightness mean YAVG 62.81 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-04
+  locations: YouTube (above); Evernote archive note bd05bb0c-c2e4-44da-a378-bcab65245672 (Gospel notebook, ZIP cfm2027-w04-zh-funnel.zip MD5 6eb390e1d4d38d828df91a16a2b82c4e, contains finished video); VM run folder podcast-runs/2026-12-04-cfm-2027-week-04/finals/cfm-2027-w04-zh-funnel.mp4 (MD5 3ded59c18d655cd03ae232034cc055ec)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 4 — Matthew 3; Mark 1; Luke 3
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 4 (Jan 18–24) | Prepare Ye the Way of the Lord — Matthew 3; Mark 1; Luke 3'
+  published: '2026-12-04'
+  url: https://youtu.be/YZ3IReYrtNs
+  native_id: YZ3IReYrtNs
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: d9c0bd5f-870a-4066-9204-19a632d11c33
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS-with-splice-cut (G1–G4; splice master re-verified PASS); BGM verify 7/7 windows −8.01…−8.02 dB; final 890.433 s, −17.15 LUFS / TP −1.12, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 96.77 PASS; API read-back verify ALL-OK 2026-12-04. Note — EN body 14:24 is 36 s under the 15-min floor, ACCEPTED-WITH-FLAG per boss 2026-11-09 ruling (NotebookLM duration not controllable; no regeneration for length).
+  locations: YouTube (above); Evernote archive note d9c0bd5f-870a-4066-9204-19a632d11c33 (Video Artifacts notebook, ZIP cfm2027-w04-en-long.zip MD5 3c852f8821d9723b51feb29786481b5f — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-04-cfm-2027-week-04
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 4 — Matthew 3; Mark 1; Luke 3
+  language: en
+  type: Short (hook)
+  title: '2027 Week 4 | Jesus Was Baptized, and the Heavens Opened #Shorts'
+  published: '2026-12-04'
+  url: https://youtu.be/7wvVPVHc5WI
+  native_id: 7wvVPVHc5WI
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 00914364-d7fc-4f7d-9936-23114afe3532
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1131…1136; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion gate W median 16.29 PASS; full decode 0 errors; no ≥0.5 s freeze in narration; brightness mean YAVG 78.71 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-04
+  locations: YouTube (above); Evernote archive note 00914364-d7fc-4f7d-9936-23114afe3532 (Video Artifacts notebook, ZIP cfm2027-w04-en-hook.zip MD5 9004ca23fc8e65e0dbf3b219ea60171d, contains finished video); VM run folder podcast-runs/2026-12-04-cfm-2027-week-04/finals/cfm-2027-w04-en-hook.mp4 (MD5 0019fca9776c6eaba7775f10b53f407d)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 4 — Matthew 3; Mark 1; Luke 3
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 4 | Make One Crooked Thing Straight #Shorts'
+  published: '2026-12-04'
+  url: https://youtu.be/auw8-JpB-4s
+  native_id: auw8-JpB-4s
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 5c55986e-a1d6-4473-a606-e795d5e1f079
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips DMI-BG-1131…1136; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion gate W median 14.05 PASS; full decode 0 errors; no ≥0.5 s freeze in narration; brightness mean YAVG 63.54 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-04. Note — first upload attempt died mid-transfer (RemoteDisconnected) leaving a P0D zombie nH6djGthrTc, deleted via API and verified gone before this successful upload — no duplicate.
+  locations: YouTube (above); Evernote archive note 5c55986e-a1d6-4473-a606-e795d5e1f079 (Video Artifacts notebook, ZIP cfm2027-w04-en-funnel.zip MD5 a2b3967e819c9d5e29967a974a75fe17, contains finished video); VM run folder podcast-runs/2026-12-04-cfm-2027-week-04/finals/cfm-2027-w04-en-funnel.mp4 (MD5 6dbc781cb46603625200d55ac8278f10)
+
+- platform: YouTube
   series: Daily Verse · Neville Readings
   topic: Psalm 33:5
   language: zh

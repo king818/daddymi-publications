@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**839 public videos** · 109 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 18 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**845 public videos** · 109 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 24 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -911,10 +911,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## Come, Follow Me 2027 — 中文（9）
+## Come, Follow Me 2027 — 中文（12）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | [來跟隨我 2027 第4週（1月18日–24日）｜預備主的道 · 馬太福音 3；馬可福音 1；路加福音 3](https://youtu.be/j2JskWhIkHk) | 長集 | 來跟隨我 2027（中文） | 已存档 · 4a0bdf22 | 已發布 | `j2JskWhIkHk` |
+| 2026-12-04 | [2027 第4週｜耶穌受了洗，天就開了](https://youtu.be/jaLODsiU9rw) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d2de5411 | 已發布 | `jaLODsiU9rw` |
+| 2026-12-04 | [2027 第4週｜這週，把一條彎曲的路修直](https://youtu.be/bLTQZe84IQY) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · bd05bb0c | 已發布 | `bLTQZe84IQY` |
 | 2026-12-03 | [來跟隨我 2027 第3週（1月11日–17日）｜我們遇見彌賽亞了 · 約翰福音 1](https://youtu.be/RguqvCm64r4) | 長集 | 來跟隨我 2027（中文） | 已存档 · 220d9cbd | 已發布 | `RguqvCm64r4` |
 | 2026-12-03 | [2027 第3週｜看哪，神的羔羊，除去世人罪孽的](https://youtu.be/qiKuwHJF09c) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 40c818e0 | 已發布 | `qiKuwHJF09c` |
 | 2026-12-03 | [2027 第3週｜這週，邀請一個人「來看」](https://youtu.be/S6igDQbFX0Y) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 2d41c057 | 已發布 | `S6igDQbFX0Y` |
@@ -925,10 +928,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d8e22ea3 | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 22e70fa6 | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (9)
+## Come, Follow Me 2027 — English (12)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | [Come, Follow Me 2027 Week 4 (Jan 18–24) | Prepare Ye the Way of the Lord — Matthew 3; Mark 1; Luke 3](https://youtu.be/YZ3IReYrtNs) | Long | Come, Follow Me 2027 (English) | Archived · d9c0bd5f | Live | `YZ3IReYrtNs` |
+| 2026-12-04 | [2027 Week 4 | Jesus Was Baptized, and the Heavens Opened](https://youtu.be/7wvVPVHc5WI) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 00914364 | Live | `7wvVPVHc5WI` |
+| 2026-12-04 | [2027 Week 4 | Make One Crooked Thing Straight](https://youtu.be/auw8-JpB-4s) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 5c55986e | Live | `auw8-JpB-4s` |
 | 2026-12-03 | [Come, Follow Me 2027 Week 3 (Jan 11–17) | We Have Found the Messiah — John 1](https://youtu.be/JuydPB33ywg) | Long | Come, Follow Me 2027 (English) | Archived · a4241353 | Live | `JuydPB33ywg` |
 | 2026-12-03 | [2027 Week 3 | Behold the Lamb of God](https://youtu.be/FNqki3BL83w) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 818cfe85 | Live | `FNqki3BL83w` |
 | 2026-12-03 | [2027 Week 3 | Invite One Person to Come and See](https://youtu.be/GQ7xYO0mw4g) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 7d03ffb5 | Live | `GQ7xYO0mw4g` |
