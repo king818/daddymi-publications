@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**845 public videos** · 109 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 24 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**847 public videos** · 109 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 24 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -768,10 +768,11 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [2026-10-31 · 2 Timothy 3:16-17](https://www.youtube.com/shorts/JdMBqNHm6rA)<br><sub>Daily Verse 2026-10-31 | 2 Timothy 3:16-17 | The Bible Is Your Own Autobiography</sub> | Short (hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 23d36fc2 | Live | `JdMBqNHm6rA` |
 | 2026-10-31 | [2026-10-31 · 2 Timothy 3:16-17](https://www.youtube.com/shorts/T5KFITY_EvI)<br><sub>Daily Verse 2026-10-31 | 2 Timothy 3:16-17 | Not Waiting to Be Assembled — Only to Be Claimed</sub> | Short (funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 512c0577 | Live | `T5KFITY_EvI` |
 
-## 總會大會 · 長老定額組討論 — 中文（15）
+## 總會大會 · 長老定額組討論 — 中文（16）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | [長老定額組討論](https://youtu.be/ZNEkKELE1-U)<br><sub>長老定額組討論｜神的孩子 · 奇博塔會長</sub> | 長集 | 總會大會演講 2026（中文） | 待存档 | 已發布 | `ZNEkKELE1-U` |
 | 2026-11-12 | [長老定額組討論](https://youtu.be/IFNfaUdcg5M)<br><sub>長老定額組討論｜如今就在此試試我 · 摩西斯·維拉紐瓦</sub> | 長集 | 總會大會演講 2026（中文） | 待存档 | 已發布 | `IFNfaUdcg5M` |
 | 2026-11-07 | [長老定額組討論](https://youtu.be/fGcZ76XH3BI)<br><sub>長老定額組討論｜聖靈的安慰 · 馬修·艾寧長老</sub> | 長集 | 總會大會演講 2026（中文） | 已存档 · d76c7dc7 | 已發布 | `fGcZ76XH3BI` |
 | 2026-11-07 | [長老定額組討論](https://youtube.com/shorts/3AcJS6OdvQw)<br><sub>長老定額組討論｜當你說「我無能為力」的那一天</sub> | Short · 鉤子 | 總會大會演講 2026（中文） | 已存档 · 792df700 | 已發布 | `3AcJS6OdvQw` |
@@ -788,10 +789,11 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [我們越接近祂，就越接近彼此](https://www.youtube.com/shorts/3NpnGyy6F1A)<br><sub>我們越接近祂，就越接近彼此｜以基督為中心的合一</sub> | Short · 鉤子 | 總會大會演講 2026（中文） | 已存档 · a480e34d | 已發布 | `3NpnGyy6F1A` |
 | 2026-10-31 | [出席不等於屬於](https://www.youtube.com/shorts/Hgk5GlRb3tI)<br><sub>出席不等於屬於｜以基督為中心的合一</sub> | Short · 導入 | 總會大會演講 2026（中文） | 已存档 · 7995279f | 已發布 | `Hgk5GlRb3tI` |
 
-## General Conference Talks (Elders Quorum) — English (15)
+## General Conference Talks (Elders Quorum) — English (16)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | [Rosemary K. Chibota — A Child of God](https://youtu.be/GmPNSqrJvrw)<br><sub>Elders Quorum | A Child of God · Rosemary K. Chibota</sub> | Long | General Conference Talks 2026 (English) | Not archived yet | Live | `GmPNSqrJvrw` |
 | 2026-11-12 | [Moisés Villanueva — Prove Me Now Herewith](https://youtu.be/vsHWCROjFlg)<br><sub>Elders Quorum | Prove Me Now Herewith · Moisés Villanueva</sub> | Long | General Conference Talks 2026 (English) | Not archived yet | Live | `vsHWCROjFlg` |
 | 2026-11-07 | [Eyring — Comfort from the Holy Ghost](https://youtu.be/wnRykgNXu7w)<br><sub>Elders Quorum | Comfort from the Holy Ghost · Matthew J. Eyring</sub> | Long | General Conference Talks 2026 (English) | Archived · 1850f84c | Live | `wnRykgNXu7w` |
 | 2026-11-07 | [Eyring — Comfort from the Holy Ghost](https://youtube.com/shorts/RKvbTIZCQ_A)<br><sub>Elders Quorum | "I Can't Fix This" · Comfort from the Holy Ghost</sub> | Short (hook) | General Conference Talks 2026 (English) | Archived · 29fb9dfc | Live | `RKvbTIZCQ_A` |
