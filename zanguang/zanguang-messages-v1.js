@@ -1,6 +1,8 @@
 /* Zanguang member message board — shared by all five locales.
    Loads the latest messages, renders them (textContent only, so any HTML
    in a message is shown as plain text), and posts new messages.
+   Each message renders in the page's own language when a stored i18n
+   version exists for it, otherwise in its original text.
    On any load/send failure the list area degrades to a plain "—". */
 (function () {
   "use strict";
@@ -38,6 +40,28 @@
     if (path.indexOf("/ja/") >= 0) return "ja";
     if (path.indexOf("/ko/") >= 0) return "ko";
     return "zh";
+  }
+  /* Display language for message bodies: the page's lang attribute
+     (zh-Hant on the root page, zh-Hans, en, ja, ko), with the path-based
+     locale as fallback. */
+  function pageLang() {
+    var l = (document.documentElement.lang || "").toLowerCase();
+    if (l.indexOf("zh-hans") === 0) return "zh-Hans";
+    if (l.indexOf("zh-hant") === 0) return "zh-Hant";
+    if (l.indexOf("en") === 0) return "en";
+    if (l.indexOf("ja") === 0) return "ja";
+    if (l.indexOf("ko") === 0) return "ko";
+    var loc = pageLocale();
+    if (loc === "zh") return "zh-Hant";
+    if (loc === "zh-hans") return "zh-Hans";
+    return loc;
+  }
+  function pickText(m) {
+    if (m && m.i18n) {
+      var t = m.i18n[pageLang()];
+      if (t) return t;
+    }
+    return (m && m.text) || "";
   }
   function addCounter(input, max) {
     if (!input) return;
@@ -97,7 +121,7 @@
       }
       var body = document.createElement("p");
       body.className = "msgbody";
-      body.textContent = m.text || "";
+      body.textContent = pickText(m);
       li.appendChild(head);
       li.appendChild(body);
       listEl.appendChild(li);
