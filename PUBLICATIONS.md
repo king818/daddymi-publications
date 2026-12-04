@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**827 public videos** · 109 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 18 · Daily Motivational: 13 · Daily Verse · Neville Readings: 421 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**839 public videos** · 109 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 18 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 30 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -325,10 +325,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/HYBj9c6Z5EU)<br><sub>2026 Week 45 | God Goes to the Exiles | Ezekiel</sub> | Short (hook) | Come, Follow Me 2026 (English) | Archived · 777370cb | Live | `HYBj9c6Z5EU` |
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/oCqZeKxPCdE)<br><sub>2026 Week 45 | A Heart of Flesh, Not Stone | Ezekiel</sub> | Short (funnel) | Come, Follow Me 2026 (English) | Archived · f18bffbe | Live | `oCqZeKxPCdE` |
 
-## 每日經文 · Neville 解讀 — 中文（153）
+## 每日經文 · Neville 解讀 — 中文（156）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | [2026-12-03 · 馬太福音 24:42](https://youtu.be/ONPSQoxC9gw)<br><sub>每日經文 2026-12-03 · Neville 解讀｜馬太福音 24:42 你們要警醒——醒著等候主來到</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 941b9c6d | 已發布 | `ONPSQoxC9gw` |
+| 2026-12-03 | [2026-12-03 · 馬太福音 24:42](https://www.youtube.com/shorts/Ka_v-WYdfcU)<br><sub>每日經文 2026-12-03｜馬太福音 24:42 你們要警醒</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 941b9c6d | 已發布 | `Ka_v-WYdfcU` |
+| 2026-12-03 | [2026-12-03 · 馬太福音 24:42](https://www.youtube.com/shorts/Ama5O0IdE1k)<br><sub>每日經文 2026-12-03｜馬太福音 24:42 今晚入睡前，你願意帶著哪一個感覺睡去？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 941b9c6d | 已發布 | `Ama5O0IdE1k` |
 | 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://youtu.be/HDFxNcbVV2w)<br><sub>每日經文 2026-12-01 · Neville 解讀｜使徒行傳 20:35 施比受更為有福——從豐盛中給予</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `HDFxNcbVV2w` |
 | 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://www.youtube.com/shorts/CFZtJKJArD0)<br><sub>每日經文 2026-12-01｜使徒行傳 20:35 施比受更為有福</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `CFZtJKJArD0` |
 | 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://www.youtube.com/shorts/6j2zr9eXn9w)<br><sub>每日經文 2026-12-01｜使徒行傳 20:35 今天，你願意在哪一處先從豐盛裡給出一次？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `6j2zr9eXn9w` |
@@ -483,10 +486,19 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/pvP-BoX9vN0)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜聖經是你自己意識的自傳</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 1f8daa60 | 已發布 | `pvP-BoX9vN0` |
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/zMRz5A8ZLyg)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜你不是等著被組裝的人</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d7f07ddb | 已發布 | `zMRz5A8ZLyg` |
 
-## Daily Verse · Neville Readings — English (268)
+## Daily Verse · Neville Readings — English (277)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | [2026-12-03 · Matthew 24:42](https://youtu.be/sA3Av8RGau0)<br><sub>Daily Verse 2026-12-03 · Matthew 24:42 | Watch Therefore — Awake, Not Anxious</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 843750fd | Live | `sA3Av8RGau0` |
+| 2026-12-03 | [2026-12-03 · Matthew 24:42](https://www.youtube.com/shorts/b2k4n9Ktp0s)<br><sub>Daily Verse 2026-12-03 | Matthew 24:42 Watch Therefore</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 843750fd | Live | `b2k4n9Ktp0s` |
+| 2026-12-03 | [2026-12-03 · Matthew 24:42](https://www.youtube.com/shorts/bX2zkPNrIKY)<br><sub>Daily Verse 2026-12-03 | Matthew 24:42 What Feeling Will You Fall Asleep In Tonight?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 843750fd | Live | `bX2zkPNrIKY` |
+| 2026-12-03 | [2026-12-03 · Matthew 24:42](https://youtu.be/lOCOELcCewI)<br><sub>毎日の聖句 2026-12-03 · ネヴィル解読｜マタイによる福音書 24:42 目をさましていなさい</sub> | Long | 毎日の聖句 · 日本語 | Archived · 0f736bce | Live | `lOCOELcCewI` |
+| 2026-12-03 | [2026-12-03 · Matthew 24:42](https://www.youtube.com/shorts/FAYeKy6_-dM)<br><sub>毎日の聖句 2026-12-03｜マタイによる福音書 24:42 目をさましていることは、不安ではない</sub> | Short (short-hook) | 毎日の聖句 · 日本語 | Archived · 0f736bce | Live | `FAYeKy6_-dM` |
+| 2026-12-03 | [2026-12-03 · Matthew 24:42](https://www.youtube.com/shorts/0KGKAo925Hw)<br><sub>毎日の聖句 2026-12-03｜マタイによる福音書 24:42 今夜、どんな気持ちで眠りますか</sub> | Short (short-funnel) | 毎日の聖句 · 日本語 | Archived · 0f736bce | Live | `0KGKAo925Hw` |
+| 2026-12-03 | [2026-12-03 · Matthew 24:42](https://youtu.be/pyknX2Q-4zs)<br><sub>매일의 말씀 2026-12-03 · 네빌 해설｜마태복음 24:42 깨어 있으라</sub> | Long | 매일의 말씀 · 한국어 | Archived · ed102fda | Live | `pyknX2Q-4zs` |
+| 2026-12-03 | [2026-12-03 · Matthew 24:42](https://www.youtube.com/shorts/OR5YtuUYkbk)<br><sub>매일의 말씀 2026-12-03｜마태복음 24:42 깨어 있음은 불안이 아니다</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Archived · ed102fda | Live | `OR5YtuUYkbk` |
+| 2026-12-03 | [2026-12-03 · Matthew 24:42](https://www.youtube.com/shorts/YMAXLc_Dg5M)<br><sub>매일의 말씀 2026-12-03｜마태복음 24:42 오늘 밤, 어떤 느낌으로 잠드시겠습니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Archived · ed102fda | Live | `YMAXLc_Dg5M` |
 | 2026-12-01 | [2026-12-01 · Acts 20:35](https://youtu.be/RkUoiD3JDw8)<br><sub>Daily Verse 2026-12-01 · Acts 20:35 | More Blessed to Give — Giving from Abundance</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 3f968d99 | Live | `RkUoiD3JDw8` |
 | 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/eU-6Hq8sSBw)<br><sub>Daily Verse 2026-12-01 | Acts 20:35 More Blessed to Give</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 3f968d99 | Live | `eU-6Hq8sSBw` |
 | 2026-12-01 | [2026-12-01 · Acts 20:35](https://www.youtube.com/shorts/G5ckeJE6LPI)<br><sub>Daily Verse 2026-12-01 | Acts 20:35 Where Will You Give First, From Abundance?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 3f968d99 | Live | `G5ckeJE6LPI` |
