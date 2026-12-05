@@ -330,37 +330,37 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
 | 2026-12-03 | [2026-12-03 · 馬太福音 24:42](https://youtu.be/ONPSQoxC9gw)<br><sub>每日經文 2026-12-03 · Neville 解讀｜馬太福音 24:42 你們要警醒——醒著等候主來到</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 941b9c6d | 已發布 | `ONPSQoxC9gw` |
-| 2026-12-03 | [2026-12-03 · 馬太福音 24:42](https://www.youtube.com/shorts/Ka_v-WYdfcU)<br><sub>每日經文 2026-12-03｜馬太福音 24:42 你們要警醒</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 941b9c6d | 已發布 | `Ka_v-WYdfcU` |
-| 2026-12-03 | [2026-12-03 · 馬太福音 24:42](https://www.youtube.com/shorts/Ama5O0IdE1k)<br><sub>每日經文 2026-12-03｜馬太福音 24:42 今晚入睡前，你願意帶著哪一個感覺睡去？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 941b9c6d | 已發布 | `Ama5O0IdE1k` |
+| 2026-12-03 | [2026-12-03 · 馬太福音 24:42](https://www.youtube.com/shorts/Ka_v-WYdfcU)<br><sub>每日經文 2026-12-03｜馬太福音 24:42 你們要警醒</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 941b9c6d | 已發布 | `Ka_v-WYdfcU` |
+| 2026-12-03 | [2026-12-03 · 馬太福音 24:42](https://www.youtube.com/shorts/Ama5O0IdE1k)<br><sub>每日經文 2026-12-03｜馬太福音 24:42 今晚入睡前，你願意帶著哪一個感覺睡去？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 941b9c6d | 已發布 | `Ama5O0IdE1k` |
 | 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://youtu.be/HDFxNcbVV2w)<br><sub>每日經文 2026-12-01 · Neville 解讀｜使徒行傳 20:35 施比受更為有福——從豐盛中給予</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `HDFxNcbVV2w` |
-| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://www.youtube.com/shorts/CFZtJKJArD0)<br><sub>每日經文 2026-12-01｜使徒行傳 20:35 施比受更為有福</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `CFZtJKJArD0` |
-| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://www.youtube.com/shorts/6j2zr9eXn9w)<br><sub>每日經文 2026-12-01｜使徒行傳 20:35 今天，你願意在哪一處先從豐盛裡給出一次？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `6j2zr9eXn9w` |
+| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://www.youtube.com/shorts/CFZtJKJArD0)<br><sub>每日經文 2026-12-01｜使徒行傳 20:35 施比受更為有福</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `CFZtJKJArD0` |
+| 2026-12-01 | [2026-12-01 · 使徒行傳 20:35](https://www.youtube.com/shorts/6j2zr9eXn9w)<br><sub>每日經文 2026-12-01｜使徒行傳 20:35 今天，你願意在哪一處先從豐盛裡給出一次？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · c720a385 | 已發布 | `6j2zr9eXn9w` |
 | 2026-11-30 | [2026-11-30 · 詩篇 33:5](https://youtu.be/1OCRlzkaE4A)<br><sub>每日經文 2026-11-30 · Neville 解讀｜詩篇 33:5 遍地滿了耶和華的慈愛</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 32c21dd6 | 已發布 | `1OCRlzkaE4A` |
-| 2026-11-30 | [2026-11-30 · 詩篇 33:5](https://www.youtube.com/shorts/UDBNo--Q3aM)<br><sub>每日經文 2026-11-30｜詩篇 33:5 遍地已經滿了</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 32c21dd6 | 已發布 | `UDBNo--Q3aM` |
-| 2026-11-30 | [2026-11-30 · 詩篇 33:5](https://www.youtube.com/shorts/yG8yP9ILCOo)<br><sub>每日經文 2026-11-30｜詩篇 33:5 今天，你願意在哪一處看見「已經滿了」？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 32c21dd6 | 已發布 | `yG8yP9ILCOo` |
+| 2026-11-30 | [2026-11-30 · 詩篇 33:5](https://www.youtube.com/shorts/UDBNo--Q3aM)<br><sub>每日經文 2026-11-30｜詩篇 33:5 遍地已經滿了</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 32c21dd6 | 已發布 | `UDBNo--Q3aM` |
+| 2026-11-30 | [2026-11-30 · 詩篇 33:5](https://www.youtube.com/shorts/yG8yP9ILCOo)<br><sub>每日經文 2026-11-30｜詩篇 33:5 今天，你願意在哪一處看見「已經滿了」？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 32c21dd6 | 已發布 | `yG8yP9ILCOo` |
 | 2026-11-29 | [2026-11-29 · 以賽亞書 40:3](https://youtu.be/LAHsbDL2ZNc)<br><sub>每日經文 2026-11-29 · Neville 解讀｜以賽亞書 40:3 有人聲喊着說：在曠野預備耶和華的路</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4b6f0e69 | 已發布 | `LAHsbDL2ZNc` |
-| 2026-11-29 | [2026-11-29 · 以賽亞書 40:3](https://www.youtube.com/shorts/gWPRYw2FM4U)<br><sub>每日經文 2026-11-29｜以賽亞書 40:3 路不是等來的，是在心裡修直的</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4b6f0e69 | 已發布 | `gWPRYw2FM4U` |
-| 2026-11-29 | [2026-11-29 · 以賽亞書 40:3](https://www.youtube.com/shorts/CAqvhofNXkA)<br><sub>每日經文 2026-11-29｜以賽亞書 40:3 今天，你的曠野是哪一個？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4b6f0e69 | 已發布 | `CAqvhofNXkA` |
+| 2026-11-29 | [2026-11-29 · 以賽亞書 40:3](https://www.youtube.com/shorts/gWPRYw2FM4U)<br><sub>每日經文 2026-11-29｜以賽亞書 40:3 路不是等來的，是在心裡修直的</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4b6f0e69 | 已發布 | `gWPRYw2FM4U` |
+| 2026-11-29 | [2026-11-29 · 以賽亞書 40:3](https://www.youtube.com/shorts/CAqvhofNXkA)<br><sub>每日經文 2026-11-29｜以賽亞書 40:3 今天，你的曠野是哪一個？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 4b6f0e69 | 已發布 | `CAqvhofNXkA` |
 | 2026-11-28 | [2026-11-28 · 約翰一書 4:11](https://youtu.be/NkXU1415J0c)<br><sub>每日經文 2026-11-28 · Neville 解讀｜約翰一書 4:11 親愛的弟兄啊，上帝既是這樣愛我們，我們也當彼此相愛</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 2abe5ebd | 已發布 | `NkXU1415J0c` |
-| 2026-11-28 | [2026-11-28 · 約翰一書 4:11](https://www.youtube.com/shorts/9YuHy1HqZEE)<br><sub>每日經文 2026-11-28｜約翰一書 4:11 愛不是還債，是源頭的流溢</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 2abe5ebd | 已發布 | `9YuHy1HqZEE` |
-| 2026-11-28 | [2026-11-28 · 約翰一書 4:11](https://www.youtube.com/shorts/sPzdhbllwhY)<br><sub>每日經文 2026-11-28｜約翰一書 4:11 今天，你願意從「已經被愛」出發，去愛哪一個人？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 2abe5ebd | 已發布 | `sPzdhbllwhY` |
+| 2026-11-28 | [2026-11-28 · 約翰一書 4:11](https://www.youtube.com/shorts/9YuHy1HqZEE)<br><sub>每日經文 2026-11-28｜約翰一書 4:11 愛不是還債，是源頭的流溢</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 2abe5ebd | 已發布 | `9YuHy1HqZEE` |
+| 2026-11-28 | [2026-11-28 · 約翰一書 4:11](https://www.youtube.com/shorts/sPzdhbllwhY)<br><sub>每日經文 2026-11-28｜約翰一書 4:11 今天，你願意從「已經被愛」出發，去愛哪一個人？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 2abe5ebd | 已發布 | `sPzdhbllwhY` |
 | 2026-11-28 | [2026-11-26 · 耶利米書 29:11](https://youtu.be/fOcQzDQMmKA)<br><sub>每日經文 2026-11-26 · Neville 解讀｜耶利米書 29:11 耶和華說：我知道我向你們所懷的意念是賜平安的意念</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · ee4001a7 | 已發布 | `fOcQzDQMmKA` |
-| 2026-11-28 | [2026-11-26 · 耶利米書 29:11](https://www.youtube.com/shorts/IbvnbHmVc9g)<br><sub>每日經文 2026-11-26｜耶利米書 29:11 末後已經定了，指望不是空想</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · ee4001a7 | 已發布 | `IbvnbHmVc9g` |
-| 2026-11-28 | [2026-11-26 · 耶利米書 29:11](https://www.youtube.com/shorts/BRHfn8myisI)<br><sub>每日經文 2026-11-26｜耶利米書 29:11 今天，你的生命裡哪一個領域仍然像巴比倫？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · ee4001a7 | 已發布 | `BRHfn8myisI` |
+| 2026-11-28 | [2026-11-26 · 耶利米書 29:11](https://www.youtube.com/shorts/IbvnbHmVc9g)<br><sub>每日經文 2026-11-26｜耶利米書 29:11 末後已經定了，指望不是空想</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · ee4001a7 | 已發布 | `IbvnbHmVc9g` |
+| 2026-11-28 | [2026-11-26 · 耶利米書 29:11](https://www.youtube.com/shorts/BRHfn8myisI)<br><sub>每日經文 2026-11-26｜耶利米書 29:11 今天，你的生命裡哪一個領域仍然像巴比倫？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · ee4001a7 | 已發布 | `BRHfn8myisI` |
 | 2026-11-27 | [2026-11-27 · 詩篇 100:4](https://youtu.be/2xJYe2Z3iqs)<br><sub>每日經文 2026-11-27 · Neville 解讀｜詩篇 100:4 當稱謝進入他的門，當讚美進入他的院</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 389a9d63 | 已發布 | `2xJYe2Z3iqs` |
-| 2026-11-27 | [2026-11-27 · 詩篇 100:4](https://www.youtube.com/shorts/75WJFMFWcZw)<br><sub>每日經文 2026-11-27｜詩篇 100:4 感謝是進入的路，不是進入之後的回禮</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 389a9d63 | 已發布 | `75WJFMFWcZw` |
-| 2026-11-27 | [2026-11-27 · 詩篇 100:4](https://www.youtube.com/shorts/cwEhPWWj5xY)<br><sub>每日經文 2026-11-27｜詩篇 100:4 今天，你願意先為什麼事獻上感謝？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 389a9d63 | 已發布 | `cwEhPWWj5xY` |
+| 2026-11-27 | [2026-11-27 · 詩篇 100:4](https://www.youtube.com/shorts/75WJFMFWcZw)<br><sub>每日經文 2026-11-27｜詩篇 100:4 感謝是進入的路，不是進入之後的回禮</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 389a9d63 | 已發布 | `75WJFMFWcZw` |
+| 2026-11-27 | [2026-11-27 · 詩篇 100:4](https://www.youtube.com/shorts/cwEhPWWj5xY)<br><sub>每日經文 2026-11-27｜詩篇 100:4 今天，你願意先為什麼事獻上感謝？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 389a9d63 | 已發布 | `cwEhPWWj5xY` |
 | 2026-11-26 | [2026-11-25 · 哥林多前書 15:57](https://youtu.be/rjvoZpUdotM)<br><sub>每日經文 2026-11-25 · Neville 解讀｜哥林多前書 15:57 感謝上帝，使我們藉着我們的主耶穌基督得勝</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 974f6285 | 已發布 | `rjvoZpUdotM` |
-| 2026-11-26 | [2026-11-25 · 哥林多前書 15:57](https://www.youtube.com/shorts/XtceYXlgSSk)<br><sub>每日經文 2026-11-25｜哥林多前書 15:57 得勝是賜下的，不是掙來的</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 974f6285 | 已發布 | `XtceYXlgSSk` |
-| 2026-11-26 | [2026-11-25 · 哥林多前書 15:57](https://www.youtube.com/shorts/H0C_dSnOpY4)<br><sub>每日經文 2026-11-25｜哥林多前書 15:57 你願意今天先為什麼事獻上感謝？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 974f6285 | 已發布 | `H0C_dSnOpY4` |
+| 2026-11-26 | [2026-11-25 · 哥林多前書 15:57](https://www.youtube.com/shorts/XtceYXlgSSk)<br><sub>每日經文 2026-11-25｜哥林多前書 15:57 得勝是賜下的，不是掙來的</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 974f6285 | 已發布 | `XtceYXlgSSk` |
+| 2026-11-26 | [2026-11-25 · 哥林多前書 15:57](https://www.youtube.com/shorts/H0C_dSnOpY4)<br><sub>每日經文 2026-11-25｜哥林多前書 15:57 你願意今天先為什麼事獻上感謝？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 974f6285 | 已發布 | `H0C_dSnOpY4` |
 | 2026-11-25 | [2026-11-24 · Joshua 1:8](https://youtu.be/fNXJNTglAuI)<br><sub>每日經文 2026-11-24 · Neville 解讀｜約書亞記 1:8 這律法書不可離開你的口，總要晝夜思想</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · e3ba628c | 已發布 | `fNXJNTglAuI` |
-| 2026-11-25 | [2026-11-24 · Joshua 1:8](https://www.youtube.com/shorts/-qmWgT98ozU)<br><sub>每日經文 2026-11-24｜約書亞記 1:8 這律法書不可離開你的口</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · e3ba628c | 已發布 | `-qmWgT98ozU` |
-| 2026-11-25 | [2026-11-24 · Joshua 1:8](https://www.youtube.com/shorts/_je2xMLPy1w)<br><sub>每日經文 2026-11-24｜約書亞記 1:8 道路如何亨通？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · e3ba628c | 已發布 | `_je2xMLPy1w` |
-| 2026-11-24 | [2026-11-24 · 馬太福音 6:11](https://youtu.be/rc9VAtGDTeM)<br><sub>晨禱 · 今日的糧食 | 2026年11月13日 · 馬太福音 6:11</sub> | Prayer | 晨禱 · 每日禱告 | 待存档 | 已發布 | `rc9VAtGDTeM` |
-| 2026-11-24 | [2026-11-24 · 馬太福音 6:11](https://youtu.be/AlQoAXsL6bE)<br><sub>晚禱 · 在今日的糧中安歇 | 2026年11月13日 · 馬太福音 6:11</sub> | Prayer | 晚禱 · 每日禱告 | 待存档 | 已發布 | `AlQoAXsL6bE` |
+| 2026-11-25 | [2026-11-24 · Joshua 1:8](https://www.youtube.com/shorts/-qmWgT98ozU)<br><sub>每日經文 2026-11-24｜約書亞記 1:8 這律法書不可離開你的口</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · e3ba628c | 已發布 | `-qmWgT98ozU` |
+| 2026-11-25 | [2026-11-24 · Joshua 1:8](https://www.youtube.com/shorts/_je2xMLPy1w)<br><sub>每日經文 2026-11-24｜約書亞記 1:8 道路如何亨通？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · e3ba628c | 已發布 | `_je2xMLPy1w` |
+| 2026-11-24 | [2026-11-24 · 馬太福音 6:11](https://youtu.be/rc9VAtGDTeM)<br><sub>晨禱 · 今日的糧食 | 2026年11月13日 · 馬太福音 6:11</sub> | 禱告 | 晨禱 · 每日禱告 | 待存档 | 已發布 | `rc9VAtGDTeM` |
+| 2026-11-24 | [2026-11-24 · 馬太福音 6:11](https://youtu.be/AlQoAXsL6bE)<br><sub>晚禱 · 在今日的糧中安歇 | 2026年11月13日 · 馬太福音 6:11</sub> | 禱告 | 晚禱 · 每日禱告 | 待存档 | 已發布 | `AlQoAXsL6bE` |
 | 2026-11-23 | [2026-11-23 · 羅馬書 15:4](https://youtu.be/pE8drfsfXus)<br><sub>每日經文 2026-11-23 · Neville 解讀｜羅馬書 15:4 從前所寫的聖經都是為教訓我們寫的</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d068187a | 已發布 | `pE8drfsfXus` |
-| 2026-11-23 | [2026-11-23 · 羅馬書 15:4](https://www.youtube.com/shorts/EvZ2teYQ5gM)<br><sub>每日經文 2026-11-23｜羅馬書 15:4 從前所寫的都是為教訓我們寫的</sub> | Short (short-hook) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d068187a | 已發布 | `EvZ2teYQ5gM` |
-| 2026-11-23 | [2026-11-23 · 羅馬書 15:4](https://www.youtube.com/shorts/cdaiRie-b5I)<br><sub>每日經文 2026-11-23｜羅馬書 15:4 盼望從哪裡來？</sub> | Short (short-funnel) | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d068187a | 已發布 | `cdaiRie-b5I` |
+| 2026-11-23 | [2026-11-23 · 羅馬書 15:4](https://www.youtube.com/shorts/EvZ2teYQ5gM)<br><sub>每日經文 2026-11-23｜羅馬書 15:4 從前所寫的都是為教訓我們寫的</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d068187a | 已發布 | `EvZ2teYQ5gM` |
+| 2026-11-23 | [2026-11-23 · 羅馬書 15:4](https://www.youtube.com/shorts/cdaiRie-b5I)<br><sub>每日經文 2026-11-23｜羅馬書 15:4 盼望從哪裡來？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d068187a | 已發布 | `cdaiRie-b5I` |
 | 2026-11-22 | [2026-11-21 · 約翰福音 15:13](https://youtu.be/goOe8esIfbw)<br><sub>每日經文 2026-11-21 · Neville 解讀｜約翰福音 15:13 人為朋友捨命——沒有比這更大的愛</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 87687c50 | 已發布 | `goOe8esIfbw` |
 | 2026-11-22 | [2026-11-21 · 約翰福音 15:13](https://www.youtube.com/shorts/HAKI1qF_uYc)<br><sub>每日經文 2026-11-21｜約翰福音 15:13 人為朋友捨命</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 87687c50 | 已發布 | `HAKI1qF_uYc` |
 | 2026-11-22 | [2026-11-21 · 約翰福音 15:13](https://www.youtube.com/shorts/cEYXpedfYNs)<br><sub>每日經文 2026-11-21｜約翰福音 15:13 你願意先為哪一位朋友放下舊看法？</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 87687c50 | 已發布 | `cEYXpedfYNs` |
@@ -373,20 +373,20 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-21 | [2026-11-20 · 哥林多前書 15:58](https://youtu.be/E0lTTz949qo)<br><sub>每日經文 2026-11-20 · Neville 解讀｜哥林多前書 15:58 堅固，不可搖動——勞苦不是徒然</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · dceae96b | 已發布 | `E0lTTz949qo` |
 | 2026-11-21 | [2026-11-20 · 哥林多前書 15:58](https://www.youtube.com/shorts/cTxfU2_npOs)<br><sub>每日經文 2026-11-20｜哥林多前書 15:58 勞苦在主裏面不是徒然</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · dceae96b | 已發布 | `cTxfU2_npOs` |
 | 2026-11-21 | [2026-11-20 · 哥林多前書 15:58](https://www.youtube.com/shorts/jD_XunpJ8a4)<br><sub>每日經文 2026-11-20｜哥林多前書 15:58 成果還沒顯現時，你願意繼續哪一份勞苦？</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · dceae96b | 已發布 | `jD_XunpJ8a4` |
-| 2026-11-19 | [2026-11-19 · 以賽亞書 40:8](https://youtu.be/ZtIlFGHQFic)<br><sub>晨禱 · 站在永遠立定的話語上 | 2026年11月19日 · 以賽亞書 40:8</sub> | Prayer | 晨禱 · 每日禱告 | 待存档 | 已發布 | `ZtIlFGHQFic` |
-| 2026-11-19 | [2026-11-19 · 以賽亞書 40:8](https://youtu.be/9RlR3IgTAck)<br><sub>晚禱 · 在永遠立定的話語中安歇 | 2026年11月19日 · 以賽亞書 40:8</sub> | Prayer | 晚禱 · 每日禱告 | 待存档 | 已發布 | `9RlR3IgTAck` |
-| 2026-11-18 | [2026-11-18 · 詩篇 119:114](https://youtu.be/hmdu8IRtDwM)<br><sub>晨禱 · 在藏身之處中醒來 | 2026年11月17日 · 詩篇 119:114</sub> | Prayer | 晨禱 · 每日禱告 | 待存档 | 已發布 | `hmdu8IRtDwM` |
-| 2026-11-18 | [2026-11-18 · 詩篇 119:114](https://youtu.be/gHDeURCCLDQ)<br><sub>晚禱 · 在盾牌的保守中入睡 | 2026年11月17日 · 詩篇 119:114</sub> | Prayer | 晚禱 · 每日禱告 | 待存档 | 已發布 | `gHDeURCCLDQ` |
-| 2026-11-18 | [2026-11-18 · 馬太福音 4:4](https://youtu.be/TvwclovKt24)<br><sub>晨禱 · 靠祂的話活著 | 2026年11月18日 · 馬太福音 4:4</sub> | Prayer | 晨禱 · 每日禱告 | 待存档 | 已發布 | `TvwclovKt24` |
-| 2026-11-18 | [2026-11-18 · 馬太福音 4:4](https://youtu.be/0re9Lvlrk-w)<br><sub>晚禱 · 在祂的話語中安歇 | 2026年11月18日 · 馬太福音 4:4</sub> | Prayer | 晚禱 · 每日禱告 | 待存档 | 已發布 | `0re9Lvlrk-w` |
+| 2026-11-19 | [2026-11-19 · 以賽亞書 40:8](https://youtu.be/ZtIlFGHQFic)<br><sub>晨禱 · 站在永遠立定的話語上 | 2026年11月19日 · 以賽亞書 40:8</sub> | 禱告 | 晨禱 · 每日禱告 | 待存档 | 已發布 | `ZtIlFGHQFic` |
+| 2026-11-19 | [2026-11-19 · 以賽亞書 40:8](https://youtu.be/9RlR3IgTAck)<br><sub>晚禱 · 在永遠立定的話語中安歇 | 2026年11月19日 · 以賽亞書 40:8</sub> | 禱告 | 晚禱 · 每日禱告 | 待存档 | 已發布 | `9RlR3IgTAck` |
+| 2026-11-18 | [2026-11-18 · 詩篇 119:114](https://youtu.be/hmdu8IRtDwM)<br><sub>晨禱 · 在藏身之處中醒來 | 2026年11月17日 · 詩篇 119:114</sub> | 禱告 | 晨禱 · 每日禱告 | 待存档 | 已發布 | `hmdu8IRtDwM` |
+| 2026-11-18 | [2026-11-18 · 詩篇 119:114](https://youtu.be/gHDeURCCLDQ)<br><sub>晚禱 · 在盾牌的保守中入睡 | 2026年11月17日 · 詩篇 119:114</sub> | 禱告 | 晚禱 · 每日禱告 | 待存档 | 已發布 | `gHDeURCCLDQ` |
+| 2026-11-18 | [2026-11-18 · 馬太福音 4:4](https://youtu.be/TvwclovKt24)<br><sub>晨禱 · 靠祂的話活著 | 2026年11月18日 · 馬太福音 4:4</sub> | 禱告 | 晨禱 · 每日禱告 | 待存档 | 已發布 | `TvwclovKt24` |
+| 2026-11-18 | [2026-11-18 · 馬太福音 4:4](https://youtu.be/0re9Lvlrk-w)<br><sub>晚禱 · 在祂的話語中安歇 | 2026年11月18日 · 馬太福音 4:4</sub> | 禱告 | 晚禱 · 每日禱告 | 待存档 | 已發布 | `0re9Lvlrk-w` |
 | 2026-11-17 | [2026-11-17 · 詩篇 119:114](https://youtu.be/5kA-KTk3J8A)<br><sub>每日經文 2026-11-17 · Neville 解讀｜詩篇 119:114 從躲藏到安穩</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `5kA-KTk3J8A` |
 | 2026-11-17 | [2026-11-17 · 詩篇 119:114](https://www.youtube.com/shorts/UGyqcg76pKk)<br><sub>每日經文 2026-11-17｜詩篇 119:114 先回到藏身之處恢復自己</sub> | Short | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `UGyqcg76pKk` |
 | 2026-11-17 | [2026-11-17 · 詩篇 119:114](https://www.youtube.com/shorts/bmvspdjM79c)<br><sub>每日經文 2026-11-17｜詩篇 119:114 風浪來時，你的藏身之處在哪裏？</sub> | Short | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `bmvspdjM79c` |
 | 2026-11-16 | [2026-11-16 · 約翰福音 14:27](https://youtu.be/H0onhYmGphs)<br><sub>每日經文 2026-11-16 · Neville 解讀｜約翰福音 14:27 從憂愁到平安</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `H0onhYmGphs` |
 | 2026-11-16 | [2026-11-16 · 約翰福音 14:27](https://www.youtube.com/shorts/1RTVC6u4az4)<br><sub>每日經文 2026-11-16｜約翰福音 14:27 你願意如何領受，主已經留給你的平安？</sub> | Short | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `1RTVC6u4az4` |
 | 2026-11-16 | [2026-11-16 · 約翰福音 14:27](https://www.youtube.com/shorts/O2N8aKuV5mY)<br><sub>每日經文 2026-11-16｜約翰福音 14:27 先住在平安中，再改變世界</sub> | Short | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `O2N8aKuV5mY` |
-| 2026-11-16 | [2026-11-16 · 約翰福音 14:27](https://youtu.be/EsEhOUw92a4)<br><sub>晨禱 · 在已經賜下的平安中醒來 | 2026年11月16日 · 約翰福音 14:27</sub> | Prayer | 晨禱 · 每日禱告 | 待存档 | 已發布 | `EsEhOUw92a4` |
-| 2026-11-16 | [2026-11-16 · 約翰福音 14:27](https://youtu.be/Rg7bGsG4ISU)<br><sub>晚禱 · 在已經成就的平安中入睡 | 2026年11月16日 · 約翰福音 14:27</sub> | Prayer | 晚禱 · 每日禱告 | 待存档 | 已發布 | `Rg7bGsG4ISU` |
+| 2026-11-16 | [2026-11-16 · 約翰福音 14:27](https://youtu.be/EsEhOUw92a4)<br><sub>晨禱 · 在已經賜下的平安中醒來 | 2026年11月16日 · 約翰福音 14:27</sub> | 禱告 | 晨禱 · 每日禱告 | 待存档 | 已發布 | `EsEhOUw92a4` |
+| 2026-11-16 | [2026-11-16 · 約翰福音 14:27](https://youtu.be/Rg7bGsG4ISU)<br><sub>晚禱 · 在已經成就的平安中入睡 | 2026年11月16日 · 約翰福音 14:27</sub> | 禱告 | 晚禱 · 每日禱告 | 待存档 | 已發布 | `Rg7bGsG4ISU` |
 | 2026-11-15 | [2026-11-15 · 約翰福音 10:10](https://youtu.be/bCEnsA5wBSA)<br><sub>每日經文 2026-11-15 · Neville 解讀｜約翰福音 10:10 從匱乏到豐盛 Part 1</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `bCEnsA5wBSA` |
 | 2026-11-15 | [2026-11-15 · 約翰福音 10:10](https://youtu.be/EkkAd8MTRvY)<br><sub>每日經文 2026-11-15 · Neville 解讀｜約翰福音 10:10 從匱乏到豐盛 Part 2</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `EkkAd8MTRvY` |
 | 2026-11-15 | [2026-11-09 · 帖撒羅尼迦前書 5:16-18](https://www.youtube.com/shorts/49j4WjHxg_k)<br><sub>每日經文 2026-11-09｜帖撒羅尼迦前書 5:16-18 假設難題已經解決</sub> | Short | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `49j4WjHxg_k` |
@@ -399,8 +399,8 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-15 | [2026-11-14 · 詩篇 139:10](https://www.youtube.com/shorts/eGbehfRrxtU)<br><sub>每日經文 2026-11-14｜詩篇 139:10 在失落的位置，重新選擇你的身分</sub> | Short | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `eGbehfRrxtU` |
 | 2026-11-15 | [2026-11-15 · 約翰福音 10:10](https://www.youtube.com/shorts/NA2kcfsIrag)<br><sub>每日經文 2026-11-15｜約翰福音 10:10 我不再讓恐懼定義我的生命</sub> | Short | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `NA2kcfsIrag` |
 | 2026-11-15 | [2026-11-15 · 約翰福音 10:10](https://www.youtube.com/shorts/U-IzoVH1REo)<br><sub>每日經文 2026-11-15｜約翰福音 10:10 我來了，是要叫羊得生命，並且得的更豐盛</sub> | Short | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `U-IzoVH1REo` |
-| 2026-11-15 | [2026-11-15 · 約翰福音 10:10](https://youtu.be/2bawk98jpFw)<br><sub>晨禱 · 豐盛的生命 | 2026年11月15日 · 約翰福音 10:10</sub> | Prayer | 晨禱 · 每日禱告 | 待存档 | 已發布 | `2bawk98jpFw` |
-| 2026-11-15 | [2026-11-15 · 約翰福音 10:10](https://youtu.be/5h9hr3rze9w)<br><sub>晚禱 · 在豐盛中安睡 | 2026年11月15日 · 約翰福音 10:10</sub> | Prayer | 晚禱 · 每日禱告 | 待存档 | 已發布 | `5h9hr3rze9w` |
+| 2026-11-15 | [2026-11-15 · 約翰福音 10:10](https://youtu.be/2bawk98jpFw)<br><sub>晨禱 · 豐盛的生命 | 2026年11月15日 · 約翰福音 10:10</sub> | 禱告 | 晨禱 · 每日禱告 | 待存档 | 已發布 | `2bawk98jpFw` |
+| 2026-11-15 | [2026-11-15 · 約翰福音 10:10](https://youtu.be/5h9hr3rze9w)<br><sub>晚禱 · 在豐盛中安睡 | 2026年11月15日 · 約翰福音 10:10</sub> | 禱告 | 晚禱 · 每日禱告 | 待存档 | 已發布 | `5h9hr3rze9w` |
 | 2026-11-14 | [2026-11-14 · 詩篇 139:10](https://youtu.be/RPWsM5RWgpk)<br><sub>每日經文 2026-11-14 · Neville 解讀｜詩篇 139:10 即使在那裡，祂的手仍然扶持我</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 9c5976e8 | 已發布 | `RPWsM5RWgpk` |
 | 2026-11-13 | [2026-11-13 · 馬太福音 6:11](https://youtu.be/4An87UxInCA)<br><sub>每日經文 2026-11-13 · Neville 解讀｜馬太福音 6:11 別用明天的憂慮透支今天 Part 1</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 18cc4f2e | 已發布 | `4An87UxInCA` |
 | 2026-11-13 | [2026-11-13 · 馬太福音 6:11](https://youtu.be/1nPCuToIoyk)<br><sub>每日經文 2026-11-13 · Neville 解讀｜馬太福音 6:11 別用明天的憂慮透支今天 Part 2</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 18cc4f2e | 已發布 | `1nPCuToIoyk` |
@@ -852,7 +852,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-12 | [《燈下擂茶》米曦 Mi Xi 原創單曲 MTV｜謝謝你，媽媽](https://www.youtube.com/watch?v=gRbiXvJxEic) | MTV | 音樂錄影帶 MV | 待存档 | 已發布 | `gRbiXvJxEic` |
 | 2026-11-08 | [「換我們為妳點燈」米曦 Mi Xi 原創單曲 MTV](https://www.youtube.com/watch?v=w3UkV2G7Tl8) | MTV | 音樂錄影帶 MV | 待存档 | 已發布 | `w3UkV2G7Tl8` |
 
-## Mi Xi Intro Podcast — 中文（1）
+## 認識米曦 · 米曦介紹播客 — 中文（1）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
@@ -867,7 +867,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-13 | [ミーシーを知る：五つの歌、一つの声](https://youtu.be/sYU1VqoLeNA) | Long | PLXi8P8Db85T4 | Not archived yet | Live | `sYU1VqoLeNA` |
 | 2026-11-13 | [ミーシーを知る：五つの歌、一つの声](https://youtu.be/kbMqv2f3VCQ) | Long | PLXi8P8Db85T4 | Not archived yet | Live | `kbMqv2f3VCQ` |
 
-## Daily Motivational — 中文（3）
+## 每日勵志 — 中文（3）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
@@ -890,7 +890,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-19 | [Mount Up with Wings as Eagles | Isaiah 40:31 — Daily Motivational](https://www.youtube.com/shorts/mWTY6CMdKPc) | Short | Daily Motivational | Archived · a9f7d912 | Live | `mWTY6CMdKPc` |
 | 2026-11-19 | [翼を広げて上へ | イザヤ書 40:31 — Daily Motivational](https://www.youtube.com/shorts/6YGL56IrX5Y) | Short | Daily Motivational | Archived · a9f7d912 | Live | `6YGL56IrX5Y` |
 
-## Lives of Light — 中文（3）
+## 生命之光 · 勵志人物 — 中文（3）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
@@ -913,7 +913,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## Come, Follow Me 2027 — 中文（12）
+## 來跟隨我 2027 — 中文（12）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
@@ -1067,7 +1067,7 @@ Same productions, kept for the record — not public.
 | 2026-11-18 | [你留下的光 | 米曦 Mi Xi](https://www.youtube.com/watch?v=8JNVQ6gEuZs) | MTV | 音樂錄影帶 MV | 待存档 | Private | `8JNVQ6gEuZs` |
 | 2026-11-18 | [你留下的光 | 米曦 Mi Xi](https://www.youtube.com/watch?v=aEOw0R1SrIs) | MTV | — | 待存档 | Private | `aEOw0R1SrIs` |
 | 2026-11-17 | [等你等到天光（粵語）| 米曦 Mi Xi](https://www.youtube.com/watch?v=giTWQBQO2jM) | MTV | 音樂錄影帶 MV | 待存档 | Private · 重複上傳 | `giTWQBQO2jM` |
-| 2026-11-12 | [《燈下擂茶》米曦 Mi Xi 原創單曲｜謝謝你，媽媽](https://www.youtube.com/watch?v=-t6mGZf0G4k) | Official Audio | 音樂錄影帶 MV | 待存档 | Private | `-t6mGZf0G4k` |
+| 2026-11-12 | [《燈下擂茶》米曦 Mi Xi 原創單曲｜謝謝你，媽媽](https://www.youtube.com/watch?v=-t6mGZf0G4k) | 官方音頻 | 音樂錄影帶 MV | 待存档 | Private | `-t6mGZf0G4k` |
 | 2026-11-12 | [《燈下擂茶》｜謝謝你，媽媽（獻給媽媽的私人版）](https://youtu.be/htNjC_xlI2w) | MTV | 音樂錄影帶 MV | 待存档 | Unlisted | `htNjC_xlI2w` |
 
 ### 已取代 / Private · Neville 內在解讀播客 — 中文（5）
@@ -1105,7 +1105,7 @@ Same productions, kept for the record — not public.
 |---|---|---|---|---|---|---|
 | 2026-11-04 | [Eyring — Comfort from the Holy Ghost](https://youtu.be/qtSEFFhFwIE)<br><sub>Elders Quorum | Comfort from the Holy Ghost · Matthew J. Eyring</sub> | Long | General Conference Talks 2026 (English) | Archived · 1850f84c | Private · replaced | `qtSEFFhFwIE` |
 
-### 已取代 / Private · Standalone — 中文（1）
+### 已取代 / Private · 獨立作品 — 中文（1）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|

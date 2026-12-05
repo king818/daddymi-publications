@@ -36,6 +36,26 @@ SERIES_DISP = {
     "Neville Inner Reading Podcast": {"zh": "Neville 內在解讀播客", "hans": "Neville 内在解读播客", "hant": "Neville 內在解讀播客", "en": "Neville Inner Reading Podcast"},
     "Finance Basics": {"zh": "財經基礎 · 錢的知識", "hans": "财经基础 · 钱的知识", "hant": "財經基礎 · 錢的知識", "en": "Finance Basics"},
     "Music Videos": {"zh": "音樂錄影帶 MV", "hans": "音乐录影带 MV", "hant": "音樂錄影帶 MV", "en": "Music Videos"},
+    "Come, Follow Me 2027": {"zh": "來跟隨我 2027", "hans": "来跟随我 2027", "hant": "來跟隨我 2027", "en": "Come, Follow Me 2027"},
+    "Mi Xi Intro Podcast": {"zh": "認識米曦 · 米曦介紹播客", "hans": "认识米曦 · 米曦介绍播客", "hant": "認識米曦 · 米曦介紹播客", "en": "Mi Xi Intro Podcast"},
+    "Daily Motivational": {"zh": "每日勵志", "hans": "每日励志", "hant": "每日勵志", "en": "Daily Motivational"},
+    "Lives of Light": {"zh": "生命之光 · 勵志人物", "hans": "生命之光 · 励志人物", "hant": "生命之光 · 勵志人物", "en": "Lives of Light"},
+    "Standalone": {"zh": "獨立作品", "hans": "独立作品", "hant": "獨立作品", "en": "Standalone"},
+}
+
+# Localized names for the filter dropdowns, keyed by UI view (hans|hant|en).
+# Platform names are proper nouns — identical in every view, but routed
+# through the same table so the relabel mechanism covers every filter.
+PLAT_DISP = {
+    "YouTube": {"hans": "YouTube", "hant": "YouTube", "en": "YouTube"},
+}
+LANG_DISP = {
+    "zh": {"hans": "中文", "hant": "中文", "en": "Chinese"},
+    "zh-Hans": {"hans": "中文（简体）", "hant": "中文（簡體）", "en": "Chinese (Simplified)"},
+    "zh-Hant": {"hans": "中文（繁体）", "hant": "中文（繁體）", "en": "Chinese (Traditional)"},
+    "en": {"hans": "English", "hant": "English", "en": "English"},
+    "ja": {"hans": "日语", "hant": "日語", "en": "Japanese"},
+    "ko": {"hans": "韩语", "hant": "韓語", "en": "Korean"},
 }
 
 def lang_group(lang):
@@ -146,10 +166,10 @@ def human_label(r):
     return _strip_shorts(title)
 
 TYPE_DISP = {
-    "zh": {"Long": "長集", "Short (hook)": "Short · 鉤子", "Short (funnel)": "Short · 導入", "Short (sister cut)": "Short · 加剪（sister cut）", "Short": "Short"},
-    "hans": {"Long": "长集", "Short (hook)": "Short · 钩子", "Short (funnel)": "Short · 导入", "Short (sister cut)": "Short · 加剪（sister cut）", "Short": "Short"},
-    "hant": {"Long": "長集", "Short (hook)": "Short · 鉤子", "Short (funnel)": "Short · 導入", "Short (sister cut)": "Short · 加剪（sister cut）", "Short": "Short"},
-    "en": {"Long": "Long", "Short (hook)": "Short (hook)", "Short (funnel)": "Short (funnel)", "Short (sister cut)": "Short · Extra cut (sister cut)", "Short": "Short"},
+    "zh": {"Long": "長集", "Short (hook)": "Short · 鉤子", "Short (funnel)": "Short · 導入", "Short (sister cut)": "Short · 加剪（sister cut）", "Short": "Short", "MTV": "MTV", "Prayer": "禱告", "Short (short-hook)": "Short · 短鉤子", "Short (short-funnel)": "Short · 短導入", "Official Audio": "官方音頻"},
+    "hans": {"Long": "长集", "Short (hook)": "Short · 钩子", "Short (funnel)": "Short · 导入", "Short (sister cut)": "Short · 加剪（sister cut）", "Short": "Short", "MTV": "MTV", "Prayer": "祷告", "Short (short-hook)": "Short · 短钩子", "Short (short-funnel)": "Short · 短导入", "Official Audio": "官方音频"},
+    "hant": {"Long": "長集", "Short (hook)": "Short · 鉤子", "Short (funnel)": "Short · 導入", "Short (sister cut)": "Short · 加剪（sister cut）", "Short": "Short", "MTV": "MTV", "Prayer": "禱告", "Short (short-hook)": "Short · 短鉤子", "Short (short-funnel)": "Short · 短導入", "Official Audio": "官方音頻"},
+    "en": {"Long": "Long", "Short (hook)": "Short (hook)", "Short (funnel)": "Short (funnel)", "Short (sister cut)": "Short · Extra cut (sister cut)", "Short": "Short", "MTV": "MTV", "Prayer": "Prayer", "Short (short-hook)": "Short (short-hook)", "Short (short-funnel)": "Short (short-funnel)", "Official Audio": "Official Audio"},
 }
 
 def type_label(r, view=None):
@@ -489,6 +509,9 @@ def main():
 const PUBS = __PUBS_JSON__;
 const PRIV = __PRIV_JSON__;
 const SERIES_DISP = __SERIES_DISP__;
+const TYPE_DISP = __TYPE_DISP__;
+const PLAT_DISP = __PLAT_DISP__;
+const LANG_DISP = __LANG_DISP__;
 const $ = id => document.getElementById(id);
 const UI = {
   "zh-hans": { tagline: "我们制作并发布的每一支视频，都在这里。", search: "搜索标题 / 主题 / 视频 ID…",
@@ -573,6 +596,31 @@ window.gwApplyLang = function () {
     const k = el.getAttribute('data-ui');
     if (u[k]) { el.textContent = u[k]; }
   });
+  const dk = dispKey();
+  document.querySelectorAll('#fPlatform option[data-plat]').forEach(o => {
+    const d = (PLAT_DISP[o.getAttribute('data-plat')] || {})[dk];
+    if (d) { o.textContent = d; }
+  });
+  document.querySelectorAll('#fSeries option[data-series]').forEach(o => {
+    const s = o.getAttribute('data-series');
+    o.textContent = (SERIES_DISP[s] || {})[dk] || (SERIES_DISP[s] || {}).en || s;
+  });
+  document.querySelectorAll('#fLang option[data-langopt]').forEach(o => {
+    const d = (LANG_DISP[o.getAttribute('data-langopt')] || {})[dk];
+    if (d) { o.textContent = d; }
+  });
+  document.querySelectorAll('#fType option[data-type]').forEach(o => {
+    const t = o.getAttribute('data-type');
+    o.textContent = (TYPE_DISP[dk] || {})[t] || t;
+  });
+  document.querySelectorAll('[data-chip-plat]').forEach(el => {
+    const d = (PLAT_DISP[el.getAttribute('data-chip-plat')] || {})[dk];
+    if (d) { el.textContent = d; }
+  });
+  document.querySelectorAll('[data-chip-series]').forEach(el => {
+    const s = el.getAttribute('data-chip-series');
+    el.textContent = (SERIES_DISP[s] || {})[dk] || (SERIES_DISP[s] || {}).en || s;
+  });
   $('q').setAttribute('placeholder', u.search);
   const unvH = document.getElementById('unvTitle');
   if (unvH) { unvH.textContent = u.unv; }
@@ -589,10 +637,10 @@ window.gwApplyLang();
 </html>
 """
 
-    LANG_LABEL = {"zh": "中文", "en": "English", "": "—"}
+    LANG_LABEL = {"zh": "中文", "zh-Hans": "中文（简体）", "zh-Hant": "中文（繁體）", "en": "English", "ja": "日本語", "ko": "한국어", "": "—"}
     chips = [f"<span class='chip'><b>{len(PUBS)}</b> <span data-ui='publicVideos'>public videos</span></span>"]
-    chips += [f"<span class='chip'>{html.escape(p)}: <b>{plat_counts[p]}</b></span>" for p in platforms]
-    chips += [f"<span class='chip'>{html.escape(s)}: <b>{series_counts[s]}</b></span>" for s in series_list]
+    chips += [f"<span class='chip'><span data-chip-plat='{html.escape(p)}'>{html.escape(p)}</span>: <b>{plat_counts[p]}</b></span>" for p in platforms]
+    chips += [f"<span class='chip'><span data-chip-series='{html.escape(s)}'>{html.escape(s)}</span>: <b>{series_counts[s]}</b></span>" for s in series_list]
     chips.append(f"<span class='chip'><b>{len(PRIV)}</b> <span data-ui='replacedPrivate'>replaced/private</span></span>")
 
     unv_html = ""
@@ -603,12 +651,15 @@ window.gwApplyLang();
     html_doc = (html_doc
         .replace("__TODAY__", today)
         .replace("__CHIPS__", "".join(chips))
-        .replace("__PLAT_OPTS__", "".join(f"<option>{html.escape(p)}</option>" for p in platforms))
-        .replace("__SERIES_OPTS__", "".join(f"<option>{html.escape(s)}</option>" for s in series_list))
-        .replace("__LANG_OPTS__", "".join(f"<option value='{l}'>{LANG_LABEL.get(l, l)}</option>" for l in langs))
-        .replace("__TYPE_OPTS__", "".join(f"<option>{html.escape(t)}</option>" for t in types))
+        .replace("__PLAT_OPTS__", "".join(f"<option value='{html.escape(p)}' data-plat='{html.escape(p)}'>{html.escape(p)}</option>" for p in platforms))
+        .replace("__SERIES_OPTS__", "".join(f"<option value='{html.escape(s)}' data-series='{html.escape(s)}'>{html.escape(s)}</option>" for s in series_list))
+        .replace("__LANG_OPTS__", "".join(f"<option value='{l}' data-langopt='{l}'>{LANG_LABEL.get(l, l)}</option>" for l in langs))
+        .replace("__TYPE_OPTS__", "".join(f"<option value='{html.escape(t)}' data-type='{html.escape(t)}'>{html.escape(t)}</option>" for t in types))
         .replace("__UNV_HTML__", unv_html)
         .replace("__SERIES_DISP__", json.dumps(SERIES_DISP, ensure_ascii=False))
+        .replace("__TYPE_DISP__", json.dumps({v: TYPE_DISP[v] for v in ("hans", "hant", "en")}, ensure_ascii=False))
+        .replace("__PLAT_DISP__", json.dumps(PLAT_DISP, ensure_ascii=False))
+        .replace("__LANG_DISP__", json.dumps(LANG_DISP, ensure_ascii=False))
         .replace("__PUBS_JSON__", embed(PUBS))
         .replace("__PRIV_JSON__", embed(PRIV)))
     # /publications/ variant: the same document with a back-link bar
