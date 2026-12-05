@@ -16,7 +16,6 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png">
 <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="/zanguang/zanguang-v5.css?v=20261204b">
-<link rel="stylesheet" href="/zanguang/zanguang-mvsrc-v1.css">
 </head>
 <body>
 <div class="sitehead"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"><span>米老爸 DADDY MI</span></div>
@@ -122,6 +121,10 @@
     <p class="vocalist">노래: <a href="/music/miyo/ko/">Mi Yo</a></p>
     <audio class="song" id="audio-take3-en" controls preload="metadata" src="/zanguang/zanguang-take3-en-v2.m4a" data-low="/zanguang/zanguang-take3-en-v2-low.m4a">사용 중인 브라우저는 오디오 재생을 지원하지 않습니다. 여기를 눌러 다운로드한 후 감상해 주세요.</audio>
     <div class="lyrics lyrics-intl" data-version="en"></div>
+    <p class="songnote">《이생에 빛과 함께 걷는 행복》 · Take 3 광둥어 버전</p>
+    <p class="vocalist">노래: <a href="/music/miyo/ko/">Mi Yo</a></p>
+    <audio class="song" id="audio-take3-yue" controls preload="metadata" src="/zanguang/zanguang-take3-yue-v2.m4a" data-low="/zanguang/zanguang-take3-yue-v2-low.m4a">사용 중인 브라우저는 오디오 재생을 지원하지 않습니다. 여기를 눌러 다운로드한 후 감상해 주세요.</audio>
+    <div class="lyrics lyrics-intl" data-version="yue"></div>
     </div>
     <div class="voteblock">
       <div class="voterow"><button class="votebtn" data-vote="take1" data-voted-label="투표 완료">Take 1에 투표</button><span class="votecount"><span data-vote-count="take1">—</span> 표</span></div>
@@ -130,6 +133,7 @@
       <div class="voterow"><button class="votebtn" data-vote="take3-ja" data-voted-label="투표 완료">Take 3 일본어 버전에 투표</button><span class="votecount"><span data-vote-count="take3-ja">—</span> 표</span></div>
       <div class="voterow"><button class="votebtn" data-vote="take3-ko" data-voted-label="투표 완료">Take 3 한국어 버전에 투표</button><span class="votecount"><span data-vote-count="take3-ko">—</span> 표</span></div>
       <div class="voterow"><button class="votebtn" data-vote="take3-en" data-voted-label="투표 완료">Take 3 영어 버전에 투표</button><span class="votecount"><span data-vote-count="take3-en">—</span> 표</span></div>
+      <div class="voterow"><button class="votebtn" data-vote="take3-yue" data-voted-label="투표 완료">Take 3 광둥어 버전에 투표</button><span class="votecount"><span data-vote-count="take3-yue">—</span> 표</span></div>
       <p class="votedeadline">투표 마감: <span data-vote-deadline data-tba="추후 공지"></span></p>
     </div>
     <div class="songcredits"><p>작사　君喜</p><p>제작　Amani Team</p><p>총괄 프로듀서　米老爸 Daddy Mi</p></div>
@@ -139,25 +143,12 @@
     <h2>뮤직비디오</h2>
     <div class="slotframe"><p class="slotstar">✦</p>
     <p class="mvnote">빛을 찾고, 빛을 만나, 빛과 함께 걷기까지.</p>
-    <div data-mvsrc-root>
-      <div class="mvsrcbar" role="group" aria-label="재생 소스 선택">
-        <button type="button" class="mvsrcbtn" data-mvsrc="yt" aria-pressed="false">해외 · YouTube</button>
-        <button type="button" class="mvsrcbtn" data-mvsrc="cn" aria-pressed="false">중국 · 로컬 재생</button>
-      </div>
-      <div class="mvpanel" data-mvpanel="yt" hidden>
-        <div class="mvyt"><iframe src="https://www.youtube.com/embed/zV7du5X2mU4" title="今生有幸與光同行 — Take 3 中文版 MV" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>
-      </div>
-      <div class="mvpanel" data-mvpanel="cn">
-        <video controls controlslist="nodownload" disablepictureinpicture preload="none" poster="/zanguang/mv-take3-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/zanguang/zanguang-take3-mv.mp4"></video>
-      </div>
+    <video controls preload="none" poster="/zanguang/mv-take3-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/zanguang/zanguang-take3-mv.mp4" style="width:100%;border-radius:12px;display:block"></video>
+    <p class="mvnote"><a href="https://youtu.be/zV7du5X2mU4" target="_blank" rel="noopener">YouTube에서 보기</a></p>
     </div>
-    </div>
-    <!-- MV slot (boss orders 2026-12-04): ONE player slot with a source
-         selector above it — 해외 = YouTube EMBEDDED in the page (never an
-         external text link), 중국 = local COS player (Guangzhou bucket
-         daddymi-media-1542185912). Local player is no-download hardened:
-         controlsList=nodownload, PiP disabled, right-click save suppressed
-         (zanguang-mvsrc-v1.js). -->
+    <!-- MV slot: poster (16:9 WebP, solemn frame from the approved cut) and the
+         local player go here at MV launch; YouTube stays an external text link
+         on zh-Hant/en/ja/ko pages only, never embedded, never on zh-Hans. -->
   </section>
 
   <section class="dedication-sec">
@@ -198,11 +189,10 @@
 </div>
 <script src="/zanguang/zanguang-timing-v2.js"></script>
 <script src="/zanguang/zanguang-sync-v2.js"></script>
-<script src="/zanguang/zanguang-vote-v2.js"></script>
+<script src="/zanguang/zanguang-vote-v3.js"></script>
 <script src="/zanguang/zanguang-messages-v1.js"></script>
 <script src="/assets/loop-btn-v2.js" defer></script>
-<script src="/zanguang/zanguang-intl-data-v1.js"></script>
+<script src="/zanguang/zanguang-intl-data-v2.js"></script>
 <script src="/zanguang/zanguang-intl-sync-v1.js"></script>
-<script src="/zanguang/zanguang-mvsrc-v1.js"></script>
 </body>
 </html>
