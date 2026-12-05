@@ -16,6 +16,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png">
 <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="/zanguang/zanguang-v5.css?v=20261204b">
+<link rel="stylesheet" href="/zanguang/zanguang-mvsrc-v1.css">
 </head>
 <body>
 <div class="sitehead"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"><span>米老爸 DADDY MI</span></div>
@@ -143,12 +144,30 @@
     <h2>Music Video</h2>
     <div class="slotframe"><p class="slotstar">✦</p>
     <p class="mvnote">From seeking the light and finding the light to walking with the light.</p>
-    <video controls preload="none" poster="/zanguang/mv-take3-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/zanguang/zanguang-take3-mv.mp4" style="width:100%;border-radius:12px;display:block"></video>
-    <p class="mvnote"><a href="https://youtu.be/zV7du5X2mU4" target="_blank" rel="noopener">Watch on YouTube</a></p>
+    <div data-mvsrc-root>
+      <div class="mvsrcbar" role="group" aria-label="Choose playback source">
+        <button type="button" class="mvsrcbtn" data-mvsrc="yt" aria-pressed="false">Overseas · YouTube</button>
+        <button type="button" class="mvsrcbtn" data-mvsrc="cn" aria-pressed="false">China · Local Player</button>
+      </div>
+      <div class="mvpanel" data-mvpanel="yt" hidden>
+        <div class="mvyt"><iframe src="https://www.youtube.com/embed/zV7du5X2mU4" title="Walking with the Light in This Life — Take 3 (Chinese) MV" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>
+      </div>
+      <div class="mvpanel" data-mvpanel="cn">
+        <video controls controlslist="nodownload" disablepictureinpicture playsinline preload="metadata" poster="/zanguang/mv-take3-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/zanguang/zanguang-take3-mv.mp4" style="width:100%;aspect-ratio:16/9;border-radius:12px;display:block;background:#000"></video>
+      </div>
     </div>
-    <!-- MV slot: poster (16:9 WebP, solemn frame from the approved cut) and the
-         local player go here at MV launch; YouTube stays an external text link
-         on zh-Hant/en/ja/ko pages only, never embedded, never on zh-Hans. -->
+    </div>
+    <!-- MV slot (boss orders 2026-12-04, final form): ONE player slot
+         with a source selector above it - Overseas = YouTube EMBEDDED
+         in the page (never an external text link), China = local COS
+         player (Guangzhou bucket daddymi-media-1542185912). The local
+         panel is the statically-visible default so the China player
+         is seen immediately on landing (boss 20:58 ground truth);
+         zanguang-mvsrc-v1.js applies the region default and wires
+         switching. Local player no-download hardened
+         (controlsList=nodownload, PiP disabled, right-click save
+         suppressed). Never let a one-shot apply overwrite this block
+         from a stale snapshot again. -->
   </section>
 
   <section class="dedication-sec">
@@ -193,6 +212,7 @@
 <script src="/zanguang/zanguang-messages-v1.js"></script>
 <script src="/assets/loop-btn-v2.js" defer></script>
 <script src="/zanguang/zanguang-intl-data-v2.js"></script>
+<script src="/zanguang/zanguang-mvsrc-v1.js"></script>
 <script src="/zanguang/zanguang-intl-sync-v1.js"></script>
 </body>
 </html>

@@ -16,6 +16,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png">
 <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="/zanguang/zanguang-v5.css?v=20261204b">
+<link rel="stylesheet" href="/zanguang/zanguang-mvsrc-v1.css">
 </head>
 <body>
 <div class="sitehead"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"><span>米老爸 DADDY MI</span></div>
@@ -144,23 +145,30 @@
     <h2>音樂錄影帶</h2>
     <div class="slotframe"><p class="slotstar">✦</p>
     <p class="mvnote">從尋光、遇光，到與光同行。</p>
-    <p class="mvnote" style="font-size:17px;color:var(--gold-warm);margin-top:14px">本地播放 · 中國地區</p>
-    <video controls controlslist="nodownload" disablepictureinpicture playsinline preload="metadata" poster="/zanguang/mv-take3-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/zanguang/zanguang-take3-mv.mp4" style="width:100%;aspect-ratio:16/9;border-radius:12px;display:block;background:#000"></video>
-    <p class="mvnote" style="font-size:17px;color:var(--gold-warm);margin-top:18px">YouTube 播放 · 海外</p>
-    <div style="position:relative;width:100%;padding-top:56.25%">
-      <iframe src="https://www.youtube.com/embed/zV7du5X2mU4" title="今生有幸與光同行 — Take 3 中文版 MV" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+    <div data-mvsrc-root>
+      <div class="mvsrcbar" role="group" aria-label="選擇播放來源">
+        <button type="button" class="mvsrcbtn" data-mvsrc="yt" aria-pressed="false">海外 · YouTube</button>
+        <button type="button" class="mvsrcbtn" data-mvsrc="cn" aria-pressed="false">中國 · 本地播放</button>
+      </div>
+      <div class="mvpanel" data-mvpanel="yt" hidden>
+        <div class="mvyt"><iframe src="https://www.youtube.com/embed/zV7du5X2mU4" title="今生有幸與光同行 — Take 3 中文版 MV" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>
+      </div>
+      <div class="mvpanel" data-mvpanel="cn">
+        <video controls controlslist="nodownload" disablepictureinpicture playsinline preload="metadata" poster="/zanguang/mv-take3-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/zanguang/zanguang-take3-mv.mp4" style="width:100%;aspect-ratio:16/9;border-radius:12px;display:block;background:#000"></video>
+      </div>
     </div>
     </div>
-    <!-- MV slot (boss orders 2026-12-04; viewer-truth fix, restored
-         after the Track 7 one-shot apply in 2baa41f reverted this
-         section from a stale snapshot): BOTH players are stacked
-         and VISIBLE on the Chinese pages - local COS player
-         (Guangzhou bucket daddymi-media-1542185912) labelled as the
-         China-region local player FIRST, YouTube embed labelled
-         below it. Never hide either player behind a toggle, and
-         never let a one-shot apply overwrite this block from a
-         stale snapshot again. Local player keeps no-download
-         hardening (controlsList=nodownload, PiP disabled). -->
+    <!-- MV slot (boss orders 2026-12-04, final form): ONE player slot
+         with a source selector above it - Overseas = YouTube EMBEDDED
+         in the page (never an external text link), China = local COS
+         player (Guangzhou bucket daddymi-media-1542185912). The local
+         panel is the statically-visible default so the China player
+         is seen immediately on landing (boss 20:58 ground truth);
+         zanguang-mvsrc-v1.js applies the region default and wires
+         switching. Local player no-download hardened
+         (controlsList=nodownload, PiP disabled, right-click save
+         suppressed). Never let a one-shot apply overwrite this block
+         from a stale snapshot again. -->
   </section>
 
   <section class="dedication-sec">
@@ -205,6 +213,7 @@
 <script src="/zanguang/zanguang-messages-v1.js"></script>
 <script src="/assets/loop-btn-v2.js" defer></script>
 <script src="/zanguang/zanguang-intl-data-v2.js"></script>
+<script src="/zanguang/zanguang-mvsrc-v1.js"></script>
 <script src="/zanguang/zanguang-intl-sync-v1.js"></script>
 </body>
 </html>
