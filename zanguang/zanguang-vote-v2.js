@@ -1,7 +1,7 @@
 /* Take preview voting — shared by all five /zanguang/ locales.
    The site is static-hosted (no backend), so counts live in a free
    Abacus counter namespace (https://abacus.jasoncameron.dev). Each take
-   has its own counter key; every page reads the same seven counters, so
+   has its own counter key; every page reads the same six counters, so
    votes from all five locales add up in one place.
    - One vote per take per browser (localStorage flag).
    - If the counter service is unreachable, counts stay "—" and the vote
@@ -16,7 +16,7 @@
 
   var NS = "zanguang-votes-v1";
   var API = "https://abacus.jasoncameron.dev";
-  var KEYS = ["take1", "take2", "take3", "take3-ja", "take3-ko", "take3-en", "take3-yue"];
+  var KEYS = ["take1", "take2", "take3", "take3-ja", "take3-ko", "take3-en"];
 
   var closed = false;
   if (ZG_VOTE_DEADLINE) {
