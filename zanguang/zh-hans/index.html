@@ -143,11 +143,23 @@
     <h2>音乐录影带</h2>
     <div class="slotframe"><p class="slotstar">✦</p>
     <p class="mvnote">从寻光、遇光，到与光同行。</p>
-    <video controls preload="none" poster="/zanguang/mv-take3-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/zanguang/zanguang-take3-mv.mp4" style="width:100%;border-radius:12px;display:block"></video>
+    <p class="mvnote" style="font-size:17px;color:var(--gold-warm);margin-top:14px">本地播放 · 中国地区</p>
+    <video controls controlslist="nodownload" disablepictureinpicture playsinline preload="metadata" poster="/zanguang/mv-take3-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/zanguang/zanguang-take3-mv.mp4" style="width:100%;aspect-ratio:16/9;border-radius:12px;display:block;background:#000"></video>
+    <p class="mvnote" style="font-size:17px;color:var(--gold-warm);margin-top:18px">YouTube 播放 · 海外</p>
+    <div style="position:relative;width:100%;padding-top:56.25%">
+      <iframe src="https://www.youtube.com/embed/zV7du5X2mU4" title="今生有幸与光同行 — Take 3 中文版 MV" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
     </div>
-    <!-- MV slot: poster (16:9 WebP, solemn frame from the approved cut) and the
-         local player go here at MV launch; YouTube stays an external text link
-         on zh-Hant/en/ja/ko pages only, never embedded, never on zh-Hans. -->
+    </div>
+    <!-- MV slot (boss orders 2026-12-04; viewer-truth fix, restored
+         after the Track 7 one-shot apply in 2baa41f reverted this
+         section from a stale snapshot): BOTH players are stacked
+         and VISIBLE on the Chinese pages - local COS player
+         (Guangzhou bucket daddymi-media-1542185912) labelled as the
+         China-region local player FIRST, YouTube embed labelled
+         below it. Never hide either player behind a toggle, and
+         never let a one-shot apply overwrite this block from a
+         stale snapshot again. Local player keeps no-download
+         hardening (controlsList=nodownload, PiP disabled). -->
   </section>
 
   <section class="dedication-sec">
