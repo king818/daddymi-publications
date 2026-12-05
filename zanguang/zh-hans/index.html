@@ -138,15 +138,21 @@
     <h2>音乐录影带</h2>
     <div class="slotframe"><p class="slotstar">✦</p>
     <p class="mvnote">从寻光、遇光，到与光同行。</p>
-    <video controls preload="none" poster="/zanguang/mv-take3-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/zanguang/zanguang-take3-mv.mp4" style="width:100%;border-radius:12px;display:block"></video>
-    <p class="mvnote">在 YouTube 观看：</p>
+    <p class="mvnote" style="font-size:17px;color:var(--gold-warm);margin-top:14px">本地播放 · 中国地区</p>
+    <video controls controlslist="nodownload" disablepictureinpicture playsinline preload="metadata" poster="/zanguang/mv-take3-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/zanguang/zanguang-take3-mv.mp4" style="width:100%;aspect-ratio:16/9;border-radius:12px;display:block;background:#000"></video>
+    <p class="mvnote" style="font-size:17px;color:var(--gold-warm);margin-top:18px">YouTube 播放 · 海外</p>
     <div style="position:relative;width:100%;padding-top:56.25%">
       <iframe src="https://www.youtube.com/embed/zV7du5X2mU4" title="今生有幸与光同行 — Take 3 中文版 MV" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
     </div>
     </div>
-    <!-- MV slot (updated 2026-12-04, boss order): the COS local player AND an
-         embedded YouTube player both live on the Chinese pages (zh-Hant +
-         zh-Hans); this amends the former external-text-link-only rule. -->
+    <!-- MV slot (boss orders 2026-12-04; viewer-truth fix after the
+         boss's 20:58 report that he could not see the local player):
+         BOTH players are stacked and VISIBLE on the Chinese pages -
+         local COS player (Guangzhou bucket daddymi-media-1542185912)
+         labelled as the China-region local player FIRST, YouTube
+         embed labelled below it. Never hide either player behind a
+         toggle/selector. Local player keeps no-download hardening
+         (controlsList=nodownload, PiP disabled). -->
   </section>
 
   <section class="dedication-sec">
