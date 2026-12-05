@@ -9316,6 +9316,108 @@ publications:
   qc: contact sheet PASS (1 fps visual read); motion gate W median 14.05 PASS; full decode 0 errors; no ≥0.5 s freeze in narration; brightness mean YAVG 63.54 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-04. Note — first upload attempt died mid-transfer (RemoteDisconnected) leaving a P0D zombie nH6djGthrTc, deleted via API and verified gone before this successful upload — no duplicate.
   locations: YouTube (above); Evernote archive note 5c55986e-a1d6-4473-a606-e795d5e1f079 (Video Artifacts notebook, ZIP cfm2027-w04-en-funnel.zip MD5 a2b3967e819c9d5e29967a974a75fe17, contains finished video); VM run folder podcast-runs/2026-12-04-cfm-2027-week-04/finals/cfm-2027-w04-en-funnel.mp4 (MD5 6dbc781cb46603625200d55ac8278f10)
 
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 5 — Matthew 4; Luke 4–5
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第5週（1月25日–31日）｜主的靈在我身上 · 馬太福音 4；路加福音 4–5'
+  published: '2026-12-05'
+  url: https://youtu.be/92txH-2dFYk
+  native_id: 92txH-2dFYk
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 4245504f-851f-432a-83f3-2d2cbbd33e32
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS; BGM verify 7/7 windows −8.01…−8.02 dB; final 1296.725 s, −16.41 LUFS / TP −1.12, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 84.86 PASS; captions zh-Hans + zh-Hant; API read-back verify ALL-OK 2026-12-05
+  locations: YouTube (above); Evernote archive note 4245504f-851f-432a-83f3-2d2cbbd33e32 (Gospel notebook, ZIP cfm2027-w05-zh-long.zip MD5 62836e78fcc902842af4e2700f480ad5 — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-05-cfm-2027-week-05
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 5 — Matthew 4; Luke 4–5
+  language: zh
+  type: Short (hook)
+  title: '2027 第5週｜主的靈在我身上 #Shorts'
+  published: '2026-12-05'
+  url: https://youtu.be/JYN-947kxJc
+  native_id: JYN-947kxJc
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 7c5c080c-e04b-48bd-9c5b-2fc11b9a63cc
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion median 20.85 PASS; full decode 0 errors; freeze only at end card; brightness mean YAVG 50.95 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-05
+  locations: YouTube (above); Evernote archive note 7c5c080c-e04b-48bd-9c5b-2fc11b9a63cc (Gospel notebook, ZIP cfm2027-w05-zh-hook.zip MD5 6a5547dbf4f1f18d7d5995b198fff9b8, contains finished video); VM run folder podcast-runs/2026-12-05-cfm-2027-week-05/finals/cfm-2027-w05-zh-hook.mp4 (MD5 7695a5edad60157ae8b5104b8b82e3fd)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 5 — Matthew 4; Luke 4–5
+  language: zh
+  type: Short (funnel)
+  title: '2027 第5週｜這週，給自己一段曠野時間 #Shorts'
+  published: '2026-12-05'
+  url: https://youtu.be/i2hj0IIDSnY
+  native_id: i2hj0IIDSnY
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 25c75a60-e8e6-4864-a4fd-53c4e41d67c4
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion median 39.61 PASS; full decode 0 errors; freeze only at end card; brightness mean YAVG 87.71 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-05
+  locations: YouTube (above); Evernote archive note 25c75a60-e8e6-4864-a4fd-53c4e41d67c4 (Gospel notebook, ZIP cfm2027-w05-zh-funnel.zip MD5 f41b0593e1d78e817fba32b12ae905e3, contains finished video); VM run folder podcast-runs/2026-12-05-cfm-2027-week-05/finals/cfm-2027-w05-zh-funnel.mp4 (MD5 e72f930b8224660b43e7918b1aab4f98)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 5 — Matthew 4; Luke 4–5
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 5 (Jan 25–31) | The Spirit of the Lord Is upon Me — Matthew 4; Luke 4–5'
+  published: '2026-12-05'
+  url: https://youtu.be/t427nJFiyFg
+  native_id: t427nJFiyFg
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: b638efb9-4112-4406-9b03-fefb0f217e35
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS; BGM verify 7/7 windows −8.01…−8.02 dB; final 1216.234 s, −17.09 LUFS / TP −1.12, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 87.19 PASS; captions en; API read-back verify ALL-OK 2026-12-05
+  locations: YouTube (above); Evernote archive note b638efb9-4112-4406-9b03-fefb0f217e35 (Video Artifacts notebook, ZIP cfm2027-w05-en-long.zip MD5 86f64801a5224a36574e9290a75c049e — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-05-cfm-2027-week-05
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 5 — Matthew 4; Luke 4–5
+  language: en
+  type: Short (hook)
+  title: '2027 Week 5 | The Spirit of the Lord Is upon Me #Shorts'
+  published: '2026-12-05'
+  url: https://youtu.be/Y6AJGjd232g
+  native_id: Y6AJGjd232g
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 8c91feb4-6d52-4446-af0a-083b91b59f72
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion median 18.92 PASS; full decode 0 errors; freeze only at end card; brightness mean YAVG 52.81 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-05. Note — first upload attempt died mid-transfer leaving a P0D zombie ZMpsczEDYaw, deleted via API and verified gone before this successful upload — no duplicate.
+  locations: YouTube (above); Evernote archive note 8c91feb4-6d52-4446-af0a-083b91b59f72 (Video Artifacts notebook, ZIP cfm2027-w05-en-hook.zip MD5 28f8e2a5ab95d4dad971281d2cea6add, contains finished video); VM run folder podcast-runs/2026-12-05-cfm-2027-week-05/finals/cfm-2027-w05-en-hook.mp4 (MD5 e0c7a4bcf1c1906a0474d5875ec5079b)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 5 — Matthew 4; Luke 4–5
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 5 | Nevertheless, at Thy Word #Shorts'
+  published: '2026-12-05'
+  url: https://youtu.be/4Rw3e-FulLc
+  native_id: 4Rw3e-FulLc
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: f292394c-d76b-4088-b311-0feb499b7c86
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion median 36.98 PASS; full decode 0 errors; freeze only at end card; brightness mean YAVG 88.07 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-05
+  locations: YouTube (above); Evernote archive note f292394c-d76b-4088-b311-0feb499b7c86 (Video Artifacts notebook, ZIP cfm2027-w05-en-funnel.zip MD5 02a6df0131fe2e99bdc19782a66c5b75, contains finished video); VM run folder podcast-runs/2026-12-05-cfm-2027-week-05/finals/cfm-2027-w05-en-funnel.mp4 (MD5 5b2bf3de339b87457d15592d2d11c477)
 - platform: YouTube
   series: Daily Verse · Neville Readings
   topic: Psalm 33:5
