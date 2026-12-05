@@ -1,0 +1,13 @@
+/* Zanguang MV source selector — boss order 2026-12-04.
+   ONE player slot, two sources behind a viewer choice placed ABOVE the
+   player: 海外 = embedded YouTube, 中國 = local Tencent COS player.
+   Segmented pill control in the page's own .votebtn/.langbar idiom;
+   colors come from the zanguang-v5.css design tokens. */
+.mvsrcbar{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:12px auto 14px;}
+.mvsrcbtn{cursor:pointer; padding:8px 20px; min-height:44px; border-radius:999px; border:1.5px solid rgba(168,128,58,.55); background:rgba(232,182,76,.05); color:var(--moon); font-size:15px; letter-spacing:.05em; font-family:inherit;}
+.mvsrcbtn:hover{color:var(--light-warm); border-color:var(--gold-warm);}
+.mvsrcbtn[aria-pressed="true"]{color:var(--light-warm); border-color:var(--gold-warm); background:rgba(232,182,76,.22); font-weight:700;}
+.mvpanel[hidden]{display:none;}
+.mvpanel video{width:100%; border-radius:12px; display:block;}
+.mvyt{position:relative; width:100%; padding-top:56.25%;}
+.mvyt iframe{position:absolute; inset:0; width:100%; height:100%; border:0; border-radius:12px;}
