@@ -345,7 +345,7 @@ def main():
             slim.append({
                 "platform": r["platform"], "series": r["series"], "language": r["language"],
                 "type": r["type"], "published": r["published"], "url": r.get("url"),
-                "native_id": r["native_id"], "playlist": r.get("playlist") or "",
+                "native_id": r["native_id"], "playlist": r.get("playlist") or "", "topic": r.get("topic") or "",
                 "disp": disp3(r),
             })
         return json.dumps(slim, ensure_ascii=False).replace("</", "<\\/")
@@ -551,7 +551,7 @@ function groupsOf(rows) {
 function render() {
   const q = $('q').value.trim().toLowerCase(), fp=$('fPlatform').value, fs=$('fSeries').value, fl=$('fLang').value, ft=$('fType').value;
   const match = r => (!fp||r.platform===fp)&&(!fs||r.series===fs)&&(!fl||r.language===fl)&&(!ft||r.type===ft)
-    &&(!q||(['hans','hant','en'].map(k=>r.disp[k].label+' '+r.disp[k].sub).join(' ')+' '+r.native_id+' '+r.series).toLowerCase().includes(q));
+    &&(!q||(['hans','hant','en'].map(k=>r.disp[k].label+' '+r.disp[k].sub).join(' ')+' '+r.native_id+' '+r.series+' '+(r.topic||'')).toLowerCase().includes(q));
   let h = '';
   groupsOf(PUBS.filter(match)).forEach(g=>{
     ["zh","en"].forEach(lg=>{ const rows = g[lg]; if(rows.length){ h += '<h2>'+escapeHtml(blockTitle(g.series, lg, rows.length, false))+'</h2>' + tableHtml(rows, false); } });
