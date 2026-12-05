@@ -6,6 +6,10 @@
    RUNBOOK section 6: mainland time zones first, zh-CN language as the
    fallback) -> cn for mainland viewers, yt for everyone else. The viewer
    can switch at any time; switching away pauses the hidden player.
+   Static-HTML default is the cn (local) panel VISIBLE — the local player
+   must be seen immediately on landing, with or without JS (boss's 20:58
+   ground-truth complaint); this script only switches the overseas
+   default to yt and wires the selector buttons.
    No-download hardening for the local player (boss order 2026-12-04):
    controlsList="nodownload" + disablePictureInPicture are in the markup;
    here we also suppress the right-click save affordance on the video.
