@@ -1,0 +1,14 @@
+name = "zanguang-messages"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# Deploy steps (one time):
+#   npm install -g wrangler
+#   wrangler login                      # saved cloudflare.com account
+#   wrangler kv namespace create ZANGUANG_MESSAGES
+#   -> paste the returned id below and uncomment the block
+#   wrangler deploy
+#
+# [[kv_namespaces]]
+# binding = "MESSAGES"
+# id = "<KV_NAMESPACE_ID>"

@@ -9418,6 +9418,108 @@ publications:
   toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
   qc: contact sheet PASS (1 fps visual read); motion median 36.98 PASS; full decode 0 errors; freeze only at end card; brightness mean YAVG 88.07 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-05
   locations: YouTube (above); Evernote archive note f292394c-d76b-4088-b311-0feb499b7c86 (Video Artifacts notebook, ZIP cfm2027-w05-en-funnel.zip MD5 02a6df0131fe2e99bdc19782a66c5b75, contains finished video); VM run folder podcast-runs/2026-12-05-cfm-2027-week-05/finals/cfm-2027-w05-en-funnel.mp4 (MD5 5b2bf3de339b87457d15592d2d11c477)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 6 — John 2–4
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第6週（2月1日–7日）｜你們必須重生 · 約翰福音 2–4'
+  published: '2026-12-06'
+  url: https://youtu.be/Fq_43wQ2-xM
+  native_id: Fq_43wQ2-xM
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 6648ff7a-2901-4ce3-900f-a34fe2f35dec
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS (ZH internal AI-disclosure block [50.70, 76.34] cut at splice, verified gone by master re-transcription); BGM verify 7/7 windows −8.63 dB; final 1227.467 s, −16.81 LUFS / TP −1.13, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 80.79 PASS; captions zh-Hans + zh-Hant; API read-back verify ALL-OK 2026-12-06
+  locations: YouTube (above); Evernote archive note 6648ff7a-2901-4ce3-900f-a34fe2f35dec (Gospel notebook, ZIP cfm2027-w06-zh-long.zip MD5 3f8844375e2203ac0b1e1b23555a9c4d — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-06-cfm-2027-week-06
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 6 — John 2–4
+  language: zh
+  type: Short (hook)
+  title: '2027 第6週｜你們必須重生 #Shorts'
+  published: '2026-12-06'
+  url: https://youtu.be/JBLayLkcIyM
+  native_id: JBLayLkcIyM
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 7839fd7d-3f17-496a-88ed-6f491437486c
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion median 13.53 PASS; full decode 0 errors; freeze only at end card; brightness mean YAVG 47.77 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-06
+  locations: YouTube (above); Evernote archive note 7839fd7d-3f17-496a-88ed-6f491437486c (Gospel notebook, ZIP cfm2027-w06-zh-hook.zip MD5 1c43b80fd35c67cd5b25b844143c2361, contains finished video); VM run folder podcast-runs/2026-12-06-cfm-2027-week-06/finals/cfm-2027-w06-zh-hook.mp4 (MD5 b9412b455498be006f4e0abfebfb0135)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 6 — John 2–4
+  language: zh
+  type: Short (funnel)
+  title: '2027 第6週｜這週，讓活水在你裡面湧流 #Shorts'
+  published: '2026-12-06'
+  url: https://youtu.be/LjWeJ1p5ngg
+  native_id: LjWeJ1p5ngg
+  playlist: 來跟隨我 2027（中文）
+  archive_note: d688e463-8c70-45e8-8765-6e56c09e29b8
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion median 27.19 PASS; full decode 0 errors; freeze only at end card; brightness mean YAVG 70.98 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-06
+  locations: YouTube (above); Evernote archive note d688e463-8c70-45e8-8765-6e56c09e29b8 (Gospel notebook, ZIP cfm2027-w06-zh-funnel.zip MD5 164ad3d250dc4a0906c7057305833058, contains finished video); VM run folder podcast-runs/2026-12-06-cfm-2027-week-06/finals/cfm-2027-w06-zh-funnel.mp4 (MD5 9d66fbe565b47c60ecdd1b7cd35b2f44)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 6 — John 2–4
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 6 (Feb 1–7) | Ye Must Be Born Again — John 2–4'
+  published: '2026-12-06'
+  url: https://youtu.be/QH56UyD6SAg
+  native_id: QH56UyD6SAg
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 6ba39d07-148e-4318-9698-7db48b69053f
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS (EN head AI-disclosure block [0.00, 24.94] cut at splice, verified gone by master re-transcription); BGM verify 7/7 windows −8.62…−8.64 dB; final 1377.900 s, −17.11 LUFS / TP −1.13, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 80.51 PASS; captions en; API read-back verify ALL-OK 2026-12-06. Note — first upload attempt died at 44% (proxy disconnect) leaving a P0D zombie mY-0ysMMV-A, deleted via API and verified gone before this successful upload — no duplicate.
+  locations: YouTube (above); Evernote archive note 6ba39d07-148e-4318-9698-7db48b69053f (Video Artifacts notebook, ZIP cfm2027-w06-en-long.zip MD5 626ad667f165a3d9a1371519497fec9e — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-06-cfm-2027-week-06
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 6 — John 2–4
+  language: en
+  type: Short (hook)
+  title: '2027 Week 6 | Ye Must Be Born Again #Shorts'
+  published: '2026-12-06'
+  url: https://youtu.be/Up4-mKqabmA
+  native_id: Up4-mKqabmA
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 4d27055a-989d-4d32-b7d9-14a71e77ce08
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion median 13.38 PASS; full decode 0 errors; freeze only at end card; brightness mean YAVG 48.75 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-06
+  locations: YouTube (above); Evernote archive note 4d27055a-989d-4d32-b7d9-14a71e77ce08 (Video Artifacts notebook, ZIP cfm2027-w06-en-hook.zip MD5 eec8a94b23ed8ddda1051129eaf9c8ca, contains finished video); VM run folder podcast-runs/2026-12-06-cfm-2027-week-06/finals/cfm-2027-w06-en-hook.mp4 (MD5 ae671a0dcfbfab70e54f1fce771fd15f)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 6 — John 2–4
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 6 | Living Water That Never Runs Dry #Shorts'
+  published: '2026-12-06'
+  url: https://youtu.be/Dioa2qwfo_M
+  native_id: Dioa2qwfo_M
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 1299dd0f-cc1f-4821-946c-c85fa270bd94
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion median 26.03 PASS; full decode 0 errors; freeze only at end card plus one 0.67 s settle inside the final source clip (recorded in QC-SHORTS); brightness mean YAVG 68.67 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-06
+  locations: YouTube (above); Evernote archive note 1299dd0f-cc1f-4821-946c-c85fa270bd94 (Video Artifacts notebook, ZIP cfm2027-w06-en-funnel.zip MD5 32e60c6efedbfc1fb9bf063a11a03960, contains finished video); VM run folder podcast-runs/2026-12-06-cfm-2027-week-06/finals/cfm-2027-w06-en-funnel.mp4 (MD5 aebba243e048f812e3900b8e43de23d4)
 - platform: YouTube
   series: Daily Verse · Neville Readings
   topic: Psalm 33:5
