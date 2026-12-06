@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**853 public videos** · 109 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 30 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**859 public videos** · 109 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 36 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -913,10 +913,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## 來跟隨我 2027 — 中文（15）
+## 來跟隨我 2027 — 中文（18）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | [來跟隨我 2027 第6週（2月1日–7日）｜你們必須重生 · 約翰福音 2–4](https://youtu.be/Fq_43wQ2-xM) | 長集 | 來跟隨我 2027（中文） | 已存档 · 6648ff7a | 已發布 | `Fq_43wQ2-xM` |
+| 2026-12-06 | [2027 第6週｜你們必須重生](https://youtu.be/JBLayLkcIyM) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 7839fd7d | 已發布 | `JBLayLkcIyM` |
+| 2026-12-06 | [2027 第6週｜這週，讓活水在你裡面湧流](https://youtu.be/LjWeJ1p5ngg) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · d688e463 | 已發布 | `LjWeJ1p5ngg` |
 | 2026-12-05 | [來跟隨我 2027 第5週（1月25日–31日）｜主的靈在我身上 · 馬太福音 4；路加福音 4–5](https://youtu.be/92txH-2dFYk) | 長集 | 來跟隨我 2027（中文） | 已存档 · 4245504f | 已發布 | `92txH-2dFYk` |
 | 2026-12-05 | [2027 第5週｜主的靈在我身上](https://youtu.be/JYN-947kxJc) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 7c5c080c | 已發布 | `JYN-947kxJc` |
 | 2026-12-05 | [2027 第5週｜這週，給自己一段曠野時間](https://youtu.be/i2hj0IIDSnY) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 25c75a60 | 已發布 | `i2hj0IIDSnY` |
@@ -933,10 +936,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d8e22ea3 | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 22e70fa6 | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (15)
+## Come, Follow Me 2027 — English (18)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | [Come, Follow Me 2027 Week 6 (Feb 1–7) | Ye Must Be Born Again — John 2–4](https://youtu.be/QH56UyD6SAg) | Long | Come, Follow Me 2027 (English) | Archived · 6ba39d07 | Live | `QH56UyD6SAg` |
+| 2026-12-06 | [2027 Week 6 | Ye Must Be Born Again](https://youtu.be/Up4-mKqabmA) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 4d27055a | Live | `Up4-mKqabmA` |
+| 2026-12-06 | [2027 Week 6 | Living Water That Never Runs Dry](https://youtu.be/Dioa2qwfo_M) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 1299dd0f | Live | `Dioa2qwfo_M` |
 | 2026-12-05 | [Come, Follow Me 2027 Week 5 (Jan 25–31) | The Spirit of the Lord Is upon Me — Matthew 4; Luke 4–5](https://youtu.be/t427nJFiyFg) | Long | Come, Follow Me 2027 (English) | Archived · b638efb9 | Live | `t427nJFiyFg` |
 | 2026-12-05 | [2027 Week 5 | The Spirit of the Lord Is upon Me](https://youtu.be/Y6AJGjd232g) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 8c91feb4 | Live | `Y6AJGjd232g` |
 | 2026-12-05 | [2027 Week 5 | Nevertheless, at Thy Word](https://youtu.be/4Rw3e-FulLc) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · f292394c | Live | `4Rw3e-FulLc` |
