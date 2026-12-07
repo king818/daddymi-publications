@@ -9520,6 +9520,109 @@ publications:
   toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
   qc: contact sheet PASS (1 fps visual read); motion median 26.03 PASS; full decode 0 errors; freeze only at end card plus one 0.67 s settle inside the final source clip (recorded in QC-SHORTS); brightness mean YAVG 68.67 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-06
   locations: YouTube (above); Evernote archive note 1299dd0f-cc1f-4821-946c-c85fa270bd94 (Video Artifacts notebook, ZIP cfm2027-w06-en-funnel.zip MD5 32e60c6efedbfc1fb9bf063a11a03960, contains finished video); VM run folder podcast-runs/2026-12-06-cfm-2027-week-06/finals/cfm-2027-w06-en-funnel.mp4 (MD5 aebba243e048f812e3900b8e43de23d4)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 7 — Matthew 5; Luke 6
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第7週（2月8日–14日）｜你們就有福了 · 馬太福音 5；路加福音 6'
+  published: '2026-12-07'
+  url: https://youtu.be/-H9OJj1nMAM
+  native_id: -H9OJj1nMAM
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 7d60789e-654f-4122-b9dc-fbb520374ca1
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS (ZH no AI-disclosure block; name tokens 0); BGM verify 7/7 windows −8.00…−8.02 dB; final 1244.192 s, −16.53 LUFS / TP −0.96, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 77.81 PASS; captions zh-Hans + zh-Hant; API read-back verify ALL-OK 2026-12-07
+  locations: YouTube (above); Evernote archive note 7d60789e-654f-4122-b9dc-fbb520374ca1 (Gospel notebook, ZIP cfm2027-w07-zh-long.zip MD5 ab32935cc1507c7a492158bcfa231b6b — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-07-cfm-2027-week-07
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 7 — Matthew 5; Luke 6
+  language: zh
+  type: Short (hook)
+  title: '2027 第7週｜你們就有福了 #Shorts'
+  published: '2026-12-07'
+  url: https://youtu.be/ruRUG0B4zew
+  native_id: ruRUG0B4zew
+  playlist: 來跟隨我 2027（中文）
+  archive_note: ade8e056-2d77-499c-bdae-3cc81d425710
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion median 20.31 PASS; full decode 0 errors; freeze only at end card; brightness mean YAVG 54.21 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-07
+  locations: YouTube (above); Evernote archive note ade8e056-2d77-499c-bdae-3cc81d425710 (Gospel notebook, ZIP cfm2027-w07-zh-hook.zip MD5 01b981a7febd6943e428e071cac98fd0, contains finished video); VM run folder podcast-runs/2026-12-07-cfm-2027-week-07/finals/cfm-2027-w07-zh-hook.mp4 (MD5 374ee9b89accf9231c7d00f012d7b96e)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 7 — Matthew 5; Luke 6
+  language: zh
+  type: Short (funnel)
+  title: '2027 第7週｜這週，讓你的光照在人前 #Shorts'
+  published: '2026-12-07'
+  url: https://youtu.be/N09ACMvqP3o
+  native_id: N09ACMvqP3o
+  playlist: 來跟隨我 2027（中文）
+  archive_note: d583a32c-9f5c-4787-aee7-4c4480827bc9
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion median 12.48 PASS; full decode 0 errors; freeze only at end card; brightness mean YAVG 39.04 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-07
+  locations: YouTube (above); Evernote archive note d583a32c-9f5c-4787-aee7-4c4480827bc9 (Gospel notebook, ZIP cfm2027-w07-zh-funnel.zip MD5 5abdda86352dd4ea178576f20678c3bd, contains finished video); VM run folder podcast-runs/2026-12-07-cfm-2027-week-07/finals/cfm-2027-w07-zh-funnel.mp4 (MD5 3db3e71a91ba6b0ffc004b295ce72c74)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 7 — Matthew 5; Luke 6
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 7 (Feb 8–14) | Blessed Are Ye — Matthew 5; Luke 6'
+  published: '2026-12-07'
+  url: https://youtu.be/GPHuFr2Pzho
+  native_id: GPHuFr2Pzho
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 1472b6eb-fea4-4495-a27f-5543c2299b87
+  status: Live
+  machine: VM (upload, gates) + M1 mini (Remotion render, BGM, mux, Shorts)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice; faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS (EN disclosure block [12.70, 32.18] cut at splice [12.60, 32.42], verified gone by master re-transcription); BGM verify 7/7 windows −8.00…−8.02 dB; final 1293.349 s, −17.19 LUFS / TP −1.12, yuv420p bt709 limited, full decode 0 errors, measured brightness mean YAVG 80.16 PASS; captions en; API read-back verify ALL-OK 2026-12-07
+  locations: YouTube (above); Evernote archive note 1472b6eb-fea4-4495-a27f-5543c2299b87 (Video Artifacts notebook, ZIP cfm2027-w07-en-long.zip MD5 25492356f8a599b467ab8dc8c4b7394c — full production package; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-07-cfm-2027-week-07
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 7 — Matthew 5; Luke 6
+  language: en
+  type: Short (hook)
+  title: '2027 Week 7 | Blessed Are Ye #Shorts'
+  published: '2026-12-07'
+  url: https://youtu.be/4BoRlXrRJf4
+  native_id: 4BoRlXrRJf4
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: e6215410-6f8f-4043-9f97-3a7db105a01b
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion median 19.62 PASS; full decode 0 errors; freeze only at end card; brightness mean YAVG 54.17 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-07
+  locations: YouTube (above); Evernote archive note e6215410-6f8f-4043-9f97-3a7db105a01b (Video Artifacts notebook, ZIP cfm2027-w07-en-hook.zip MD5 c248db525c9d464d3f2f7fec75e855fd, contains finished video); VM run folder podcast-runs/2026-12-07-cfm-2027-week-07/finals/cfm-2027-w07-en-hook.mp4 (MD5 747316e0493e3927d3159723d3904d9b)
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 7 — Matthew 5; Luke 6
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 7 | Let Your Light So Shine #Shorts'
+  published: '2026-12-07'
+  url: https://youtu.be/O9nW7f4Hqgk
+  native_id: O9nW7f4Hqgk
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: f009fcd8-1df0-45a7-a2e9-6fae8d5661bf
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: contact sheet PASS (1 fps visual read); motion median 13.42 PASS; full decode 0 errors; freeze only at end card; brightness mean YAVG 40.45 PASS; BGM −10.01 dB; API read-back verify ALL-OK 2026-12-07
+  locations: YouTube (above); Evernote archive note f009fcd8-1df0-45a7-a2e9-6fae8d5661bf (Video Artifacts notebook, ZIP cfm2027-w07-en-funnel.zip MD5 4d502a9e89c697d393b571226e299348, contains finished video); VM run folder podcast-runs/2026-12-07-cfm-2027-week-07/finals/cfm-2027-w07-en-funnel.mp4 (MD5 d6a209662a0c3586a8f89a48b7bc510d)
+
 - platform: YouTube
   series: Daily Verse · Neville Readings
   topic: Psalm 33:5
