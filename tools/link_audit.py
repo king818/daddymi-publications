@@ -31,6 +31,7 @@ SEEDS = [
     "/music/mx005/ja/", "/music/mx005/ko/",
     "/music/mx005/archive/", "/album/gallery/", "/order/",
     "/publications/", "/concordance/", "/404.html",
+    "/history-drama/", "/history-drama/chen-qiuju/",
 ]
 
 REF_ATTRS = ("href", "src", "action", "poster")

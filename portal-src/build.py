@@ -91,6 +91,7 @@ TEMPLATE = """<!DOCTYPE html>
     <a href="%%MIXI_LINK%%">%%NAV_MIXI%%</a>
     <a href="%%DM_LINK%%">%%NAV_MOTIVATIONAL%%</a>
     <a href="%%LOL_LINK%%">%%NAV_LIVES%%</a>
+    <a href="%%HD_LINK%%">%%NAV_HISTORY%%</a>
     <a href="%%PUBS_LINK%%">%%NAV_VIDEOS%%</a>
     <a href="%%ARCHIVE_LINK%%">%%NAV_ARCHIVE%%</a>
     <a href="%%GALLERY_LINK%%">%%NAV_GALLERY%%</a>
@@ -280,6 +281,9 @@ DM_PATH = {"zh-hans": "/daily-motivational/", "zh-hant": "/daily-motivational/tc
 LOL_PATH = {"zh-hans": "/lives-of-light/", "zh-hant": "/lives-of-light/tc/",
             "en": "/lives-of-light/en/", "ja": "/lives-of-light/ja/",
             "ko": "/lives-of-light/ko/"}
+HD_PATH = {"zh-hans": "/history-drama/", "zh-hant": "/history-drama/tc/",
+           "en": "/history-drama/en/", "ja": "/history-drama/ja/",
+           "ko": "/history-drama/ko/"}
 MX005_PATH = {"zh-hans": "/music/mx005/", "zh-hant": "/music/mx005/tc/",
               "en": "/music/mx005/en/", "ja": "/music/mx005/ja/",
               "ko": "/music/mx005/ko/"}
@@ -435,8 +439,8 @@ def render(code, page, site, pages):
         "NAV_GW": page["nav_gw"], "NAV_MIXI": page["nav_mixi"], "NAV_VIDEOS": page["nav_videos"],
         "NAV_COMMUNITY": page["nav_community"],
         "NAV_ARCHIVE": page["nav_archive"], "NAV_GALLERY": page["nav_gallery"],
-        "NAV_MOTIVATIONAL": page["nav_motivational"], "NAV_LIVES": page["nav_lives"],
-        "ARCHIVE_LINK": ARCHIVE_PATH[code], "GALLERY_LINK": GALLERY_PATH[code], "DM_LINK": DM_PATH[code], "LOL_LINK": LOL_PATH[code],
+        "NAV_MOTIVATIONAL": page["nav_motivational"], "NAV_LIVES": page["nav_lives"], "NAV_HISTORY": page["nav_history"],
+        "ARCHIVE_LINK": ARCHIVE_PATH[code], "GALLERY_LINK": GALLERY_PATH[code], "DM_LINK": DM_PATH[code], "LOL_LINK": LOL_PATH[code], "HD_LINK": HD_PATH[code],
         "PREVIEW_SECTION": _preview_section(page, code, "/" + ORDER_PATH[code]),
         "LISTEN_IMG_ALT": page["listen_img_alt"],
         "COVER": prefix + site["cover_path"],

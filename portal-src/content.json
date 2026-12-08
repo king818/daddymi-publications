@@ -97,7 +97,8 @@
    "title": "Daddy Mi — Wisdom for Life. Technology with Heart.",
    "works_h": "Explore our work",
    "yt_channel": "Daddy Mi on YouTube ↗ (requires network access outside mainland China)",
-   "yt_mv": "Music Videos playlist ↗ (requires network access outside mainland China)"
+   "yt_mv": "Music Videos playlist ↗ (requires network access outside mainland China)",
+   "nav_history": "Historical Drama"
   },
   "ja": {
    "about_faith": "このすべての土台は、天の父とイエス・キリストへの信仰です。私たちがお届けする美と光が、すべて神の栄光となりますように。",
@@ -196,7 +197,8 @@
    "title": "Daddy Mi 米老爸 — 人生に知恵を。テクノロジーに、心を。",
    "works_h": "作品のご案内",
    "yt_channel": "Daddy MiのYouTubeチャンネル ↗（視聴には中国本土の外のネットワークが必要です）",
-   "yt_mv": "ミュージックビデオのプレイリスト ↗（視聴には中国本土の外のネットワークが必要です）"
+   "yt_mv": "ミュージックビデオのプレイリスト ↗（視聴には中国本土の外のネットワークが必要です）",
+   "nav_history": "歴史ドラマ"
   },
   "ko": {
    "about_faith": "이 모든 것의 뿌리는 하늘 아버지와 예수 그리스도에 대한 우리의 신앙입니다. 우리가 전하는 아름다움과 빛이 모두 그분께 영광이 되기를 바랍니다.",
@@ -295,7 +297,8 @@
    "title": "Daddy Mi 米老爸 — 삶에는 지혜를, 기술에는 마음을",
    "works_h": "작품 안내",
    "yt_channel": "Daddy Mi 유튜브 채널 ↗ (중국 본토 밖의 네트워크가 필요합니다)",
-   "yt_mv": "뮤직비디오 재생목록 ↗ (중국 본토 밖의 네트워크가 필요합니다)"
+   "yt_mv": "뮤직비디오 재생목록 ↗ (중국 본토 밖의 네트워크가 필요합니다)",
+   "nav_history": "역사 드라마"
   },
   "zh-hans": {
    "about_faith": "这一切的根基，是我们对天父和耶稣基督的信仰；愿我们所呈现的美与光，都归荣耀给祂。",
@@ -394,7 +397,8 @@
    "title": "米老爸 Daddy Mi — 以智慧启发人生，以科技传递温暖",
    "works_h": "探索作品",
    "yt_channel": "米老爸 YouTube 频道 ↗（需境外网络）",
-   "yt_mv": "音乐录影带 MV 清单 ↗（需境外网络）"
+   "yt_mv": "音乐录影带 MV 清单 ↗（需境外网络）",
+   "nav_history": "历史人物短剧"
   },
   "zh-hant": {
    "about_faith": "這一切的根基，是我們對天父和耶穌基督的信仰；願我們所呈現的美與光，都歸榮耀給祂。",
@@ -493,7 +497,8 @@
    "title": "米老爸 Daddy Mi — 以智慧啟發人生，以科技傳遞溫暖",
    "works_h": "探索作品",
    "yt_channel": "米老爸 YouTube 頻道 ↗（需境外網絡）",
-   "yt_mv": "音樂錄影帶 MV 清單 ↗（需境外網絡）"
+   "yt_mv": "音樂錄影帶 MV 清單 ↗（需境外網絡）",
+   "nav_history": "歷史人物短劇"
   }
  },
  "site": {
