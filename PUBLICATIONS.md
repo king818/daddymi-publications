@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**871 public videos** · 109 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**871 public videos** · 113 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -971,7 +971,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 98581128 | Live | `3fy28MYXJh4` |
 | 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 0b744cd5 | Live | `bC5PpC4utKY` |
 
-## Replaced / Private versions (109)
+## Replaced / Private versions (113)
 
 Same productions, kept for the record — not public.
 
@@ -1134,6 +1134,20 @@ Same productions, kept for the record — not public.
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
 | 2026-11-04 | [現代僑批 · 硅谷寄廣州](https://youtu.be/f5CI8tvat4Q) | Short | — | 待存档 | Private | `f5CI8tvat4Q` |
+
+### 已取代 / Private · 每日勵志 — 中文（1）
+
+| 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
+|---|---|---|---|---|---|---|
+| 2026-12-08 | [時候到，就要收成 | 加拉太書 6:9 — Daily Motivational](https://www.youtube.com/shorts/8GDyvNzFyKw) | Short | Daily Motivational | 已存档 · 133c3647 | 已發布 | `8GDyvNzFyKw` |
+
+### 已取代 / Private · Daily Motivational — English (3)
+
+| 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
+|---|---|---|---|---|---|---|
+| 2026-12-08 | [The Harvest Is Coming | Galatians 6:9 — Daily Motivational](https://www.youtube.com/shorts/ryuTxMGQ8Gw) | Short | Daily Motivational | Archived · 133c3647 | Live | `ryuTxMGQ8Gw` |
+| 2026-12-08 | [刈り取りの時は来る | ガラテヤ人への手紙 6:9 — Daily Motivational](https://www.youtube.com/shorts/GxdoOigA-54) | Short | Daily Motivational | Archived · 133c3647 | Live | `GxdoOigA-54` |
+| 2026-12-08 | [거둘 때가 반드시 온다 | 갈라디아서 6:9 — Daily Motivational](https://www.youtube.com/shorts/lNAOxuCjdm0) | Short | Daily Motivational | Archived · 133c3647 | Live | `lNAOxuCjdm0` |
 
 ## Unverified / pending
 
