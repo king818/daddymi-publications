@@ -12184,3 +12184,51 @@ unverified:
 - item: Daily Verse Jeremiah 29:11 EN hook Short (2026-11-26 episode) — held, never uploaded
   reason: 'Registered in publications with no URL or video ID and status ''Held — not uploaded (To Do #91 API-demo vehicle)''; the episode''s other 11 pieces were published Public on 2026-11-28. Episode archive note 2278c3a5-6a69-41f0-80de-ed51cb213094 covers the published set. Moved out of the public list on 2026-12-03 so the index no longer counts an un-uploaded video among public videos.'
   action: Upload the EN hook Short and register it as a publication, or formally close the gap.
+- platform: YouTube
+  series: Daily Motivational
+  topic: Galatians 6:9 — The Harvest Is Coming
+  language: en
+  type: Short
+  title: The Harvest Is Coming | Galatians 6:9 — Daily Motivational
+  published: '2026-12-08'
+  url: https://www.youtube.com/shorts/ryuTxMGQ8Gw
+  native_id: ryuTxMGQ8Gw
+  playlist: Daily Motivational
+  archive_note: 133c3647-c3e6-4b04-8832-0bae5cf6ad41
+  status: Live
+- platform: YouTube
+  series: Daily Motivational
+  topic: Galatians 6:9 — The Harvest Is Coming
+  language: zh
+  type: Short
+  title: 時候到，就要收成 | 加拉太書 6:9 — Daily Motivational
+  published: '2026-12-08'
+  url: https://www.youtube.com/shorts/8GDyvNzFyKw
+  native_id: 8GDyvNzFyKw
+  playlist: Daily Motivational
+  archive_note: 133c3647-c3e6-4b04-8832-0bae5cf6ad41
+  status: Live
+- platform: YouTube
+  series: Daily Motivational
+  topic: Galatians 6:9 — The Harvest Is Coming
+  language: ja
+  type: Short
+  title: 刈り取りの時は来る | ガラテヤ人への手紙 6:9 — Daily Motivational
+  published: '2026-12-08'
+  url: https://www.youtube.com/shorts/GxdoOigA-54
+  native_id: GxdoOigA-54
+  playlist: Daily Motivational
+  archive_note: 133c3647-c3e6-4b04-8832-0bae5cf6ad41
+  status: Live
+- platform: YouTube
+  series: Daily Motivational
+  topic: Galatians 6:9 — The Harvest Is Coming
+  language: ko
+  type: Short
+  title: 거둘 때가 반드시 온다 | 갈라디아서 6:9 — Daily Motivational
+  published: '2026-12-08'
+  url: https://www.youtube.com/shorts/lNAOxuCjdm0
+  native_id: lNAOxuCjdm0
+  playlist: Daily Motivational
+  archive_note: 133c3647-c3e6-4b04-8832-0bae5cf6ad41
+  status: Live
