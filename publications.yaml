@@ -12198,6 +12198,108 @@ replaced_or_private:
   archive_note: 133c3647-c3e6-4b04-8832-0bae5cf6ad41
   status: Live
 
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 9 — Matthew 8; Mark 2–4; Luke 7
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第9週（2月22日–28日）｜你的信救了你 · 馬太福音 8；馬可福音 2–4；路加福音 7'
+  published: '2026-12-09'
+  url: https://youtu.be/H_VNuiFcF_g
+  native_id: H_VNuiFcF_g
+  playlist: 來跟隨我 2027（中文）
+  archive_note: df449c62-d3ad-4d95-ba59-2e38bc853638
+  status: Live
+  machine: VM (splice, BGM mix/verify, finish encode, upload, gates) + M1 mini (Remotion render, QC transcriptions)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (fixed intro zh-intro-fixed.wav from the start); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (name tokens 0; ZH body had no disclosure block; quotation readings recorded as heard in CONTENT-GATE — Mark 3:35 paraphrase, Mark 4:40 split, Matt 8:26 full form); SPLICE-QC PASS (fixed intro verbatim, closing blessing exactly once); BGM verify 7/7 windows −8.0 dB; brightness mean YAVG 71.82; final 1428.907 s; captions zh-Hans + zh-Hant; API read-back verify ALL-OK 2026-12-09
+  locations: YouTube (above); Evernote archive note df449c62-d3ad-4d95-ba59-2e38bc853638 (Gospel notebook, ZIP cfm2027-w09-zh-long.zip MD5 56eb0604718598676e6622955b5aaff3 — full production package with spliced master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-08-cfm-2027-week-09
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 9 — Matthew 8; Mark 2–4; Luke 7
+  language: zh
+  type: Short (hook)
+  title: '2027 第9週｜你的信救了你 #Shorts'
+  published: '2026-12-09'
+  url: https://youtu.be/Jk_lsv1gYa4
+  native_id: Jk_lsv1gYa4
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 81be88ba-08ee-488b-a192-5b39b1e9ff52
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-09
+  locations: YouTube (above); Evernote archive note 81be88ba-08ee-488b-a192-5b39b1e9ff52 (Gospel notebook, ZIP cfm2027-w09-zh-hook.zip MD5 129778254442e1d52cb3f418e64ad941, contains finished video); VM run folder podcast-runs/2026-12-08-cfm-2027-week-09/finals/cfm-2027-w09-zh-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 9 — Matthew 8; Mark 2–4; Luke 7
+  language: zh
+  type: Short (funnel)
+  title: '2027 第9週｜祂在風暴中帶來平安 #Shorts'
+  published: '2026-12-09'
+  url: https://youtu.be/AshpFJ8dt8U
+  native_id: AshpFJ8dt8U
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 0b3c97ae-4ce1-4fba-b2ea-16168acbc948
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-09
+  locations: YouTube (above); Evernote archive note 0b3c97ae-4ce1-4fba-b2ea-16168acbc948 (Gospel notebook, ZIP cfm2027-w09-zh-funnel.zip MD5 59038be5b57c74bc4db3626b4af1ad96, contains finished video); VM run folder podcast-runs/2026-12-08-cfm-2027-week-09/finals/cfm-2027-w09-zh-funnel.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 9 — Matthew 8; Mark 2–4; Luke 7
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 9 (Feb 22–28) | Thy Faith Hath Saved Thee — Matthew 8; Mark 2–4; Luke 7'
+  published: '2026-12-09'
+  url: https://youtu.be/zpl_88ie9RA
+  native_id: zpl_88ie9RA
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 595b2260-2c1d-4e2b-98e3-be5227b3e78e
+  status: Live
+  machine: VM (splice, BGM mix/verify, finish encode, upload, gates) + M1 mini (Remotion render, master re-transcription)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (fixed intro en-intro-fixed.wav from the start); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (name tokens 0; quotation readings recorded as heard in CONTENT-GATE — Mark 3:35 paraphrase, Mark 4:40 connected whole, Matt 8:13 recovered verbatim by window re-transcription); EN body AI self-disclosure block (body 17.70–28.79 s, 11.09 s) cut at splice and confirmed GONE by full master re-transcription (SPLICE-QC PASS); closing blessing exactly once; BGM verify 7/7 windows −8.0 dB; brightness mean YAVG 78.93 (sampled frames); final 1269.339 s; captions en; API read-back verify ALL-OK 2026-12-09
+  locations: YouTube (above); Evernote archive note 595b2260-2c1d-4e2b-98e3-be5227b3e78e (Video Artifacts notebook, ZIP cfm2027-w09-en-long.zip MD5 7b0dd5d0a6022d01d1dc6368724ad7c3 — full production package with spliced master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-08-cfm-2027-week-09
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 9 — Matthew 8; Mark 2–4; Luke 7
+  language: en
+  type: Short (hook)
+  title: '2027 Week 9 | Thy Faith Hath Saved Thee #Shorts'
+  published: '2026-12-09'
+  url: https://youtu.be/gvMGDBbD8Zk
+  native_id: gvMGDBbD8Zk
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 752b0da0-aeba-468b-af53-e7b17eee00ea
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-09
+  locations: YouTube (above); Evernote archive note 752b0da0-aeba-468b-af53-e7b17eee00ea (Video Artifacts notebook, ZIP cfm2027-w09-en-hook.zip MD5 8b18de46067bd74ff7d3189ce7e70f81, contains finished video); VM run folder podcast-runs/2026-12-08-cfm-2027-week-09/finals/cfm-2027-w09-en-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 9 — Matthew 8; Mark 2–4; Luke 7
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 9 | Peace in the Storm #Shorts'
+  published: '2026-12-09'
+  url: https://youtu.be/pSg4SclpUFM
+  native_id: pSg4SclpUFM
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 98b13c08-14e2-4d5e-bcc1-71be24b23e83
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-09
+  locations: YouTube (above); Evernote archive note 98b13c08-14e2-4d5e-bcc1-71be24b23e83 (Video Artifacts notebook, ZIP cfm2027-w09-en-funnel.zip MD5 64fbaf2647e5adf85ce347d4484b72c4, contains finished video); VM run folder podcast-runs/2026-12-08-cfm-2027-week-09/finals/cfm-2027-w09-en-funnel.mp4
+
 
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
