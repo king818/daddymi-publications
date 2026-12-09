@@ -76,6 +76,12 @@
   .lyrbox .line.on{color:var(--gold-deep);font-weight:700;background:rgba(233,212,138,.28);font-size:18px}
   .lyrbox .line .tr{display:block;font-size:13px;line-height:1.55;color:var(--muted);font-weight:400;margin-top:2px;letter-spacing:.02em}
   .lyrbox .line.on .tr{color:var(--ink-soft)}
+
+  .mvslot{margin-top:26px;background:var(--card);border:1px solid var(--hairline);border-radius:16px;padding:22px;backdrop-filter:blur(3px)}
+  .mvslot h2{font-size:17px;letter-spacing:.14em;color:var(--gold-deep);text-align:center;font-weight:600}
+  .mtvframe{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--hairline);margin-top:12px}
+  .mtvframe img{width:100%;display:block}
+  .mtvframe .soon{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font-size:14.5px;line-height:1.7;background:linear-gradient(transparent, rgba(30,25,18,.8));color:#fff}
   .credit{background:rgba(127,110,80,.07);border:1px solid var(--hairline);border-radius:10px;padding:12px 16px;font-size:15px;margin-top:22px;white-space:pre-line;text-align:center;line-height:1.9}
   nav.back{margin-top:26px;background:var(--card);border:1px solid var(--hairline);border-radius:16px;
            padding:18px 22px;backdrop-filter:blur(3px)}
@@ -102,6 +108,15 @@
   </header>
   <p class="note">這是米初出道單曲《一起走過的路》的單曲頁。歌詞已經定稿，音訊正在製作中——音訊上線後，即可在這裡播放全曲；動態歌詞將隨正式音訊逐行對齊。</p>
   <p class="about">一首唱感恩與喜悅的歌。回望一起走過的路：那年的燈火、漫漫長夜裡的陪伴、走過四季仍留在心底的溫暖——原來人間最美的風景，是有人陪著，有人牽掛。願這首歌把那份溫暖，送給每一個聽見它的人：一路有光，一路暖。</p>
+
+  <!-- MV embed slot: when the MV is delivered, replace the .mtvframe placeholder with the MV player (source-selector pattern, Zanguang pages). -->
+  <section class="mvslot">
+    <h2>音樂錄影 · MV</h2>
+    <div class="mtvframe">
+      <img src="/music/michu/yiqi-zouguo-de-lu/poster.jpg" alt="Mi Chu">
+      <div class="soon">🎬 米初出演的 MV 正在製作中——Muse 生成影像與米初的照片交織而成。完成之後，影片會出現在這裡。</div>
+    </div>
+  </section>
 
   <section class="player">
     <img class="cover" src="/music/michu/yiqi-zouguo-de-lu/poster.jpg" alt="一起走過的路">

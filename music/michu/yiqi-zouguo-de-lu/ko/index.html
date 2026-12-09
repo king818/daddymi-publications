@@ -76,6 +76,12 @@
   .lyrbox .line.on{color:var(--gold-deep);font-weight:700;background:rgba(233,212,138,.28);font-size:18px}
   .lyrbox .line .tr{display:block;font-size:13px;line-height:1.55;color:var(--muted);font-weight:400;margin-top:2px;letter-spacing:.02em}
   .lyrbox .line.on .tr{color:var(--ink-soft)}
+
+  .mvslot{margin-top:26px;background:var(--card);border:1px solid var(--hairline);border-radius:16px;padding:22px;backdrop-filter:blur(3px)}
+  .mvslot h2{font-size:17px;letter-spacing:.14em;color:var(--gold-deep);text-align:center;font-weight:600}
+  .mtvframe{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--hairline);margin-top:12px}
+  .mtvframe img{width:100%;display:block}
+  .mtvframe .soon{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font-size:14.5px;line-height:1.7;background:linear-gradient(transparent, rgba(30,25,18,.8));color:#fff}
   .credit{background:rgba(127,110,80,.07);border:1px solid var(--hairline);border-radius:10px;padding:12px 16px;font-size:15px;margin-top:22px;white-space:pre-line;text-align:center;line-height:1.9}
   nav.back{margin-top:26px;background:var(--card);border:1px solid var(--hairline);border-radius:16px;
            padding:18px 22px;backdrop-filter:blur(3px)}
@@ -102,6 +108,15 @@
   </header>
   <p class="note">Mi Chu의 데뷔 싱글 《함께 걸어온 길》의 싱글 페이지입니다. 가사는 완성되었고 음원은 지금 제작 중입니다. 음원이 공개되면 이곳에서 전곡을 들을 수 있으며, 무빙 가사는 완성된 음원에 맞춰 한 줄씩 정렬됩니다.</p>
   <p class="about">감사와 기쁨을 노래하는 곡입니다. 함께 걸어온 길을 돌아봅니다. 그해의 등불, 긴 밤의 곁 지킴, 사계절이 지나도 마음에 남는 따뜻함 —— 세상에서 가장 아름다운 풍경은 곁에 있어 주는 사람, 걱정해 주는 사람이 있는 것입니다. 이 노래가 그 따뜻함을 듣는 모든 이에게 전하기를 바랍니다. 내내 빛, 내내 따뜻함.</p>
+
+  <!-- MV embed slot: when the MV is delivered, replace the .mtvframe placeholder with the MV player (source-selector pattern, Zanguang pages). -->
+  <section class="mvslot">
+    <h2>뮤직비디오 · MV</h2>
+    <div class="mtvframe">
+      <img src="/music/michu/yiqi-zouguo-de-lu/poster.jpg" alt="Mi Chu">
+      <div class="soon">🎬 Mi Chu의 MV는 제작 중입니다 —— Muse 생성 영상과 Mi Chu 본인의 사진을 교차 편집합니다. 완성되면 이곳에 영상이 나타납니다.</div>
+    </div>
+  </section>
 
   <section class="player">
     <img class="cover" src="/music/michu/yiqi-zouguo-de-lu/poster.jpg" alt="함께 걸어온 길">
