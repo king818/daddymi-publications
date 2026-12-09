@@ -9624,6 +9624,114 @@ publications:
   locations: YouTube (above); Evernote archive note f009fcd8-1df0-45a7-a2e9-6fae8d5661bf (Video Artifacts notebook, ZIP cfm2027-w07-en-funnel.zip MD5 4d502a9e89c697d393b571226e299348, contains finished video); VM run folder podcast-runs/2026-12-07-cfm-2027-week-07/finals/cfm-2027-w07-en-funnel.mp4 (MD5 d6a209662a0c3586a8f89a48b7bc510d)
 
 - platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 8 — Matthew 6–7
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第8週（2月15日–21日）｜他教訓他們，正像有權柄的人 · 馬太福音 6–7'
+  published: '2026-12-08'
+  url: https://youtu.be/--OoWbgm0DA
+  native_id: --OoWbgm0DA
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 309101d4-d7f7-4cc9-b266-a269f0cc4087
+  status: Live
+  machine: VM (upload, gates) + M1 mini (re-splice, Remotion render, BGM, finish)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (FIXED intro zh-intro-fixed.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS, zero body cuts; original old-intro master (AI-host self-declaration in intro) never published — re-spliced with fixed intro 5.550s, final first-75s transcription confirms NO AI-host declaration; BGM verify 7/7 windows −8.0 dB; final 1505.557 s; captions zh-Hans + zh-Hant; API read-back verify ALL-OK 2026-12-08
+  locations: YouTube (above); Evernote archive note 309101d4-d7f7-4cc9-b266-a269f0cc4087 (Gospel notebook, ZIP cfm2027-w08-zh-long.zip MD5 3e91caac07419d848e32b618b10f4244 — full production package with FIXED master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-08-cfm-2027-week-08
+
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 8 — Matthew 6–7
+  language: zh
+  type: Short (hook)
+  title: '2027 第8週｜他教訓他們，正像有權柄的人 #Shorts'
+  published: '2026-12-08'
+  url: https://youtu.be/Qi-FrBiZLls
+  native_id: Qi-FrBiZLls
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 87f7575d-c22a-46bd-a148-611c79b478fe
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; description first line links the long episode; API read-back verify ALL-OK 2026-12-08
+  locations: YouTube (above); Evernote archive note 87f7575d-c22a-46bd-a148-611c79b478fe (Gospel notebook, ZIP cfm2027-w08-zh-hook.zip MD5 1997b1eb4376d62cbcc834cb94c7e790, contains finished video); VM run folder podcast-runs/2026-12-08-cfm-2027-week-08/finals/cfm-2027-w08-zh-hook.mp4
+
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 8 — Matthew 6–7
+  language: zh
+  type: Short (funnel)
+  title: '2027 第8週｜把房子蓋在磐石上 #Shorts'
+  published: '2026-12-08'
+  url: https://youtu.be/J4Y9w7kkqK8
+  native_id: J4Y9w7kkqK8
+  playlist: 來跟隨我 2027（中文）
+  archive_note: b59711c4-73d0-4383-9b2d-62599131e8ce
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; description first line links the long episode; API read-back verify ALL-OK 2026-12-08
+  locations: YouTube (above); Evernote archive note b59711c4-73d0-4383-9b2d-62599131e8ce (Gospel notebook, ZIP cfm2027-w08-zh-funnel.zip MD5 a6eb1150d2da801b7de4b89aaa2b8c1a, contains finished video); VM run folder podcast-runs/2026-12-08-cfm-2027-week-08/finals/cfm-2027-w08-zh-funnel.mp4
+
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 8 — Matthew 6–7
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 8 (Feb 15–21) | He Taught Them as One Having Authority — Matthew 6–7'
+  published: '2026-12-08'
+  url: https://youtu.be/8ehpYe1rWqQ
+  native_id: 8ehpYe1rWqQ
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 078b7764-9e69-4712-a94d-1da129b28892
+  status: Live
+  machine: VM (upload, gates) + M1 mini (re-splice, Remotion render, BGM, finish)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (FIXED intro en-intro-fixed.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS, zero body cuts; original old-intro master (AI-host self-declaration in intro) never published — re-spliced with fixed intro 6.461s, final first-75s transcription confirms NO AI-host declaration; BGM verify 7/7 windows −8.0 dB; final 1596.928 s; captions en; API read-back verify ALL-OK 2026-12-08 (upload completed server-side during a connection drop; original ID adopted from channel uploads, no duplicate)
+  locations: YouTube (above); Evernote archive note 078b7764-9e69-4712-a94d-1da129b28892 (Video Artifacts notebook, ZIP cfm2027-w08-en-long.zip MD5 2b0301e89c410804d07fa1547daadad6 — full production package with FIXED master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-08-cfm-2027-week-08
+
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 8 — Matthew 6–7
+  language: en
+  type: Short (hook)
+  title: '2027 Week 8 | He Taught Them as One Having Authority #Shorts'
+  published: '2026-12-08'
+  url: https://youtu.be/2GfHO0MmkoE
+  native_id: 2GfHO0MmkoE
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: b2a19509-2490-47e2-bf95-db8b911c23b4
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; description first line links the long episode; API read-back verify ALL-OK 2026-12-08
+  locations: YouTube (above); Evernote archive note b2a19509-2490-47e2-bf95-db8b911c23b4 (Video Artifacts notebook, ZIP cfm2027-w08-en-hook.zip MD5 a8d73ae4fdba83816004463542ff63f4, contains finished video); VM run folder podcast-runs/2026-12-08-cfm-2027-week-08/finals/cfm-2027-w08-en-hook.mp4
+
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 8 — Matthew 6–7
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 8 | Build Your House upon the Rock #Shorts'
+  published: '2026-12-08'
+  url: https://youtu.be/ukdQjJx6HBk
+  native_id: ukdQjJx6HBk
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 2c265020-a7f6-44cb-af6a-d7106f9e75e9
+  status: Live
+  machine: M1 mini (Shorts build) + VM (upload)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; description first line links the long episode; API read-back verify ALL-OK 2026-12-08
+  locations: YouTube (above); Evernote archive note 2c265020-a7f6-44cb-af6a-d7106f9e75e9 (Video Artifacts notebook, ZIP cfm2027-w08-en-funnel.zip MD5 1f2a372194f0b4741c36ee74f7392ed3, contains finished video); VM run folder podcast-runs/2026-12-08-cfm-2027-week-08/finals/cfm-2027-w08-en-funnel.mp4
+
+
+- platform: YouTube
   series: Daily Verse · Neville Readings
   topic: Psalm 33:5
   language: zh

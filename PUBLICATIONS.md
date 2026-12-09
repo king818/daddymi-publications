@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**865 public videos** · 109 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 42 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**871 public videos** · 109 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -913,10 +913,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## 來跟隨我 2027 — 中文（21）
+## 來跟隨我 2027 — 中文（24）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | [來跟隨我 2027 第8週（2月15日–21日）｜他教訓他們，正像有權柄的人 · 馬太福音 6–7](https://youtu.be/--OoWbgm0DA) | 長集 | 來跟隨我 2027（中文） | 已存档 · 309101d4 | 已發布 | `--OoWbgm0DA` |
+| 2026-12-08 | [2027 第8週｜他教訓他們，正像有權柄的人](https://youtu.be/Qi-FrBiZLls) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 87f7575d | 已發布 | `Qi-FrBiZLls` |
+| 2026-12-08 | [2027 第8週｜把房子蓋在磐石上](https://youtu.be/J4Y9w7kkqK8) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · b59711c4 | 已發布 | `J4Y9w7kkqK8` |
 | 2026-12-07 | [來跟隨我 2027 第7週（2月8日–14日）｜你們就有福了 · 馬太福音 5；路加福音 6](https://youtu.be/-H9OJj1nMAM) | 長集 | 來跟隨我 2027（中文） | 已存档 · 7d60789e | 已發布 | `-H9OJj1nMAM` |
 | 2026-12-07 | [2027 第7週｜你們就有福了](https://youtu.be/ruRUG0B4zew) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · ade8e056 | 已發布 | `ruRUG0B4zew` |
 | 2026-12-07 | [2027 第7週｜這週，讓你的光照在人前](https://youtu.be/N09ACMvqP3o) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · d583a32c | 已發布 | `N09ACMvqP3o` |
@@ -939,10 +942,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d8e22ea3 | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 22e70fa6 | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (21)
+## Come, Follow Me 2027 — English (24)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | [Come, Follow Me 2027 Week 8 (Feb 15–21) | He Taught Them as One Having Authority — Matthew 6–7](https://youtu.be/8ehpYe1rWqQ) | Long | Come, Follow Me 2027 (English) | Archived · 078b7764 | Live | `8ehpYe1rWqQ` |
+| 2026-12-08 | [2027 Week 8 | He Taught Them as One Having Authority](https://youtu.be/2GfHO0MmkoE) | Short (hook) | Come, Follow Me 2027 (English) | Archived · b2a19509 | Live | `2GfHO0MmkoE` |
+| 2026-12-08 | [2027 Week 8 | Build Your House upon the Rock](https://youtu.be/ukdQjJx6HBk) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 2c265020 | Live | `ukdQjJx6HBk` |
 | 2026-12-07 | [Come, Follow Me 2027 Week 7 (Feb 8–14) | Blessed Are Ye — Matthew 5; Luke 6](https://youtu.be/GPHuFr2Pzho) | Long | Come, Follow Me 2027 (English) | Archived · 1472b6eb | Live | `GPHuFr2Pzho` |
 | 2026-12-07 | [2027 Week 7 | Blessed Are Ye](https://youtu.be/4BoRlXrRJf4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · e6215410 | Live | `4BoRlXrRJf4` |
 | 2026-12-07 | [2027 Week 7 | Let Your Light So Shine](https://youtu.be/O9nW7f4Hqgk) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · f009fcd8 | Live | `O9nW7f4Hqgk` |
