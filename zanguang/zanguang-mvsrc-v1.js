@@ -19,12 +19,23 @@
   function isMainland() {
     var tz = '';
     try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-    if (['Asia/Shanghai', 'Asia/Chongqing', 'Asia/Harbin', 'Asia/Urumqi'].indexOf(tz) !== -1) return true;
+    if (['Asia/Shanghai', 'Asia/Chongqing', 'Asia/Chungking', 'Asia/Harbin', 'Asia/Urumqi', 'Asia/Kashgar'].indexOf(tz) !== -1) return true;
     if (!tz) {
       var lang = (navigator.language || '').toLowerCase();
       if (lang === 'zh-cn' || lang.indexOf('zh-hans') === 0) return true;
     }
     return false;
+  }
+  function savedRegion() {
+    try {
+      var s = localStorage.getItem('daddymi-src-region');
+      if (s === 'china') return 'cn';
+      if (s === 'overseas') return 'yt';
+    } catch (e) {}
+    return null;
+  }
+  function saveRegion(which) {
+    try { localStorage.setItem('daddymi-src-region', which === 'cn' ? 'china' : 'overseas'); } catch (e) {}
   }
   var roots = document.querySelectorAll('[data-mvsrc-root]');
   Array.prototype.forEach.call(roots, function (root) {
@@ -39,7 +50,8 @@
         video.addEventListener('contextmenu', function (e) { e.preventDefault(); });
       }
     }
-    function select(which) {
+    function select(which, save) {
+      if (save) saveRegion(which);
       Object.keys(panels).forEach(function (k) {
         var p = panels[k];
         if (k === which) { p.hidden = false; return; }
@@ -52,8 +64,8 @@
       });
     }
     Array.prototype.forEach.call(btns, function (b) {
-      b.addEventListener('click', function () { select(b.getAttribute('data-mvsrc')); });
+      b.addEventListener('click', function () { select(b.getAttribute('data-mvsrc'), true); });
     });
-    select(isMainland() ? 'cn' : 'yt');
+    select(savedRegion() || (isMainland() ? 'cn' : 'yt'));
   });
 })();
