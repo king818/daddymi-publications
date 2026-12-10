@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="一起走過的路 · Take 1 — 米初 Mi Chu · 新歌試聽版">
-<meta property="og:description" content="這是米初出道單曲《一起走過的路》的試聽頁：憑連結即可打開播放，不需登入；本曲尚未正式發行，正式版將另行上線。本頁收錄 Take 1，供審聽。">
+<meta property="og:title" content="一起走過的路 · Take 1 / Take 2 — 米初 Mi Chu · 新歌試聽版">
+<meta property="og:description" content="這是米初出道單曲《一起走過的路》的試聽頁：憑連結即可打開播放，不需登入；本曲尚未正式發行，正式版將另行上線。本頁收錄 Take 1 與 Take 2（完整版），供審聽。">
 <meta property="og:url" content="https://daddymi777.com/music/michu/preview/">
 <meta property="og:image" content="https://daddymi777.com/music/michu/preview/share-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="一起走過的路 · Take 1 — 米初 Mi Chu · 新歌試聽版">
-<meta name="twitter:description" content="這是米初出道單曲《一起走過的路》的試聽頁：憑連結即可打開播放，不需登入；本曲尚未正式發行，正式版將另行上線。本頁收錄 Take 1，供審聽。">
+<meta name="twitter:title" content="一起走過的路 · Take 1 / Take 2 — 米初 Mi Chu · 新歌試聽版">
+<meta name="twitter:description" content="這是米初出道單曲《一起走過的路》的試聽頁：憑連結即可打開播放，不需登入；本曲尚未正式發行，正式版將另行上線。本頁收錄 Take 1 與 Take 2（完整版），供審聽。">
 <meta name="twitter:image" content="https://daddymi777.com/music/michu/preview/share-preview.jpg">
-<title>一起走過的路 · Take 1 — 米初 Mi Chu · 新歌試聽版</title>
+<title>一起走過的路 · Take 1 / Take 2 — 米初 Mi Chu · 新歌試聽版</title>
 <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png">
 <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
@@ -94,6 +94,12 @@
 
   .qc{margin-top:12px;font-size:13.5px;line-height:1.85;color:var(--muted);border-top:1px dashed var(--hairline);padding-top:10px}
   .qc .ql{color:var(--gold-deep);letter-spacing:.1em;font-size:12.5px}
+  .srcsel{display:flex;align-items:center;gap:8px;margin-top:14px;flex-wrap:wrap}
+  .srcsel .sl{font-size:13px;color:var(--muted);letter-spacing:.12em}
+  .srcbtn{font:inherit;font-size:13.5px;letter-spacing:.08em;color:var(--gold-deep);
+          background:rgba(255,255,255,.55);border:1px solid var(--gold);border-radius:999px;
+          padding:6px 16px;cursor:pointer}
+  .srcbtn.on{background:var(--gold-deep);color:#fff;border-color:var(--gold-deep)}
 </style>
 </head>
 <body>
@@ -103,10 +109,10 @@
     <div class="brandline"><img class="mark" src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"><span class="bname">米老爸 Daddy Mi</span></div>
     <h1>一起走過的路</h1>
     <p class="origtitle">The Road We Walked Together</p>
-    <p class="sub">米初 Mi Chu · 初心 · 出道單曲 · Take 1</p>
+    <p class="sub">米初 Mi Chu · 初心 · 出道單曲 · Take 1 · Take 2</p>
     <div class="badge">試聽版 · PREVIEW</div>
   </header>
-  <p class="note">這是《一起走過的路》的單曲試聽頁：憑連結即可打開播放，不需登入；本曲尚未正式發行，正式版將另行上線。本頁收錄 Take 1，供審聽。</p>
+  <p class="note">這是《一起走過的路》的單曲試聽頁：憑連結即可打開播放，不需登入；本曲尚未正式發行，正式版將另行上線。本頁收錄 Take 1 與 Take 2（完整版），供審聽。</p>
 
   <section class="intro">
     <h2>關於米初</h2>
@@ -119,10 +125,24 @@
       <span class="t">一起走過的路 — 全曲試聽 · Take 1</span>
       <span class="chip">Take 1</span><span class="chip">試聽版</span><span class="chip">待審聽</span>
     </div>
-    <audio class="fo-audio" data-song="yiqi" controls preload="none" data-sources='["/music/michu/preview/take1.mp3"]'></audio>
-    <div class="looprow"><button type="button" class="loopbtn" id="loopBtn">循環：關</button></div>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">來源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中國</button></div>
+    <audio class="fo-audio" data-song="yiqi" controls controlsList="nodownload" preload="none" data-overseas="/music/michu/preview/take1.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/michu/yiqizouguo-take1.mp3"></audio>
+    <div class="looprow"><button type="button" class="loopbtn" id="loopBtn" data-loop-for="yiqi">循環：關</button></div>
     <p class="fo-msg">Take 1 音訊製作中——交付後即可在這裡播放審聽。</p>
     <p class="qc"><span class="ql">QC</span><br>審聽備註 · 製作 QC：Take 1 交付後，在此記錄逐句歌詞校驗與音質結論。</p>
+  </section>
+
+  <section class="player">
+    <img class="cover" src="/music/michu/yiqi-zouguo-de-lu/poster.jpg" alt="一起走過的路 — 完整版試聽 · Take 2">
+    <div class="meta">
+      <span class="t">一起走過的路 — 完整版試聽 · Take 2</span>
+      <span class="chip">Take 2</span><span class="chip">完整版</span><span class="chip">4:30</span>
+    </div>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">來源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中國</button></div>
+    <audio class="fo-audio" data-song="yiqi2" controls controlsList="nodownload" preload="none" data-overseas="/music/michu/preview/take2.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/michu/yiqizouguo-take2.mp3"></audio>
+    <div class="looprow"><button type="button" class="loopbtn" id="loopBtn2" data-loop-for="yiqi2">循環：關</button></div>
+    <p class="fo-msg">Take 2 音訊載入中——若長時間無法播放，請切換上方來源（海外／中國）再試。</p>
+    <p class="qc"><span class="ql">QC</span><br>審聽備註 · 製作 QC：Take 2 為完整版——Take 1 前段（主歌一＋副歌）原樣保留，後半新完成橋段、最終副歌與尾聲；全曲 4:30，41 句歌詞逐行對齊校驗通過，全程無時間拉伸。</p>
   </section>
 
   <section class="lyrics">
@@ -184,6 +204,59 @@
 </div>
   </section>
 
+  <section class="lyrics">
+    <h2>Take 2 · 動態歌詞</h2>
+    <p class="lyrhint">以下歌詞按 Take 2 的實際演唱順序排列，隨音訊逐行點亮；點任意一句可跳到那一句。</p>
+<div class="lyrbox" data-song="yiqi2">
+<div class="sec">主歌一</div>
+<div class="line">還記得那年的燈火<span class="tr">I still remember the lamplight of that year</span></div>
+<div class="line">照著平凡日子裡的你我<span class="tr">Shining on you and me in our ordinary days</span></div>
+<div class="line">漫漫長夜 有你陪我<span class="tr">Through the long, long night, you were there with me</span></div>
+<div class="line">再尋常的時光也那麼快樂<span class="tr">And even the plainest hours felt so full of joy</span></div>
+<div class="line">那些說過的心裡話<span class="tr">All those words we spoke from the heart</span></div>
+<div class="line">像春風輕輕吹過臉頰<span class="tr">Brushed my cheek like a gentle spring breeze</span></div>
+<div class="line">原來人間最美的風景<span class="tr">It turns out the most beautiful view in this world</span></div>
+<div class="line">是有人陪著 有人牽掛<span class="tr">Is having someone beside you, someone who cares</span></div>
+<div class="sec">副歌</div>
+<div class="line">一起走過的路 一路有光一路暖<span class="tr">The road we walked together — light and warmth all the way</span></div>
+<div class="line">每一次回望 心裡都是晴天<span class="tr">Every time I look back, my heart is full of sunny skies</span></div>
+<div class="line">那些真心 那些笑臉<span class="tr">All that sincerity, all those smiling faces</span></div>
+<div class="line">讓人間值得如此眷戀<span class="tr">Make this world so worth longing for</span></div>
+<div class="line">一起走過的路 一路有光一路暖<span class="tr">The road we walked together — light and warmth all the way</span></div>
+<div class="line">感謝有你 溫柔了那段流年<span class="tr">Thank you — you softened that stretch of years</span></div>
+<div class="line">願往後的每一個明天<span class="tr">For every tomorrow still to come</span></div>
+<div class="line">你我心中都有花開滿園<span class="tr">May flowers bloom in full in both our hearts</span></div>
+<div class="sec">橋段</div>
+<div class="line">若心中有光 就不怕夜長<span class="tr">With light in the heart, the long night holds no fear</span></div>
+<div class="line">把曾經的溫暖 送給遠方<span class="tr">Let the warmth of yesterday travel far away</span></div>
+<div class="line">願每一顆真誠善良的心<span class="tr">May every sincere and kind heart</span></div>
+<div class="line">都能遇見屬於自己的陽光<span class="tr">Meet the sunlight that belongs to it</span></div>
+<div class="line">讓歡笑在歲月裡流淌<span class="tr">Let laughter flow on through the years</span></div>
+<div class="line">讓感恩在生命中生長<span class="tr">Let gratitude grow within our lives</span></div>
+<div class="line">曾經照亮我的那一束光<span class="tr">The beam of light that once lit my way</span></div>
+<div class="line">也會隨著我的歌聲綻放<span class="tr">Will bloom again, carried on my song</span></div>
+<div class="sec">最終副歌</div>
+<div class="line">一起走過的路 一路有光一路暖<span class="tr">The road we walked together — light and warmth all the way</span></div>
+<div class="line">每一次回望 心裡都是晴天<span class="tr">Every time I look back, my heart is full of sunny skies</span></div>
+<div class="line">那些真心 那些笑臉<span class="tr">All that sincerity, all those smiling faces</span></div>
+<div class="line">讓人間值得如此眷戀<span class="tr">Make this world so worth longing for</span></div>
+<div class="line">一起走過的路 一路有光一路暖<span class="tr">The road we walked together — light and warmth all the way</span></div>
+<div class="line">感謝有你 溫柔了那段流年<span class="tr">Thank you — you softened that stretch of years</span></div>
+<div class="line">願往後的每一個明天<span class="tr">For every tomorrow still to come</span></div>
+<div class="line">你我心中都有花開滿園<span class="tr">May flowers bloom in full in both our hearts</span></div>
+<div class="line">一起走過的路 一路有光一路暖<span class="tr">The road we walked together — light and warmth all the way</span></div>
+<div class="line">願往後的每一個明天<span class="tr">For every tomorrow still to come</span></div>
+<div class="line">你我心中都有花開滿園<span class="tr">May flowers bloom in full in both our hearts</span></div>
+<div class="sec">尾聲</div>
+<div class="line">一起走過的路<span class="tr">The road we walked together</span></div>
+<div class="line">是歲月送來的祝福<span class="tr">Is a blessing sent by the years</span></div>
+<div class="line">心中有光 眼裡有笑<span class="tr">Light in the heart, a smile in the eyes</span></div>
+<div class="line">想起你 就覺得幸福<span class="tr">Thinking of you, I feel happiness</span></div>
+<div class="line">一路有光 一路暖<span class="tr">Light all the way, warmth all the way</span></div>
+<div class="line">願人間處處是晴天<span class="tr">May sunny skies be everywhere in this world</span></div>
+</div>
+  </section>
+
   <div class="credit">作詞 君喜 Junshi
 演唱 米初 Mi Chu
 監製 米老爸 Daddy Mi
@@ -204,9 +277,35 @@
 <script>
 (function(){
   var TIMEOUT = 12000, STALL_MS = 7000;
+  var TZ_CN = {"Asia/Shanghai":1,"Asia/Chongqing":1,"Asia/Chungking":1,
+               "Asia/Harbin":1,"Asia/Urumqi":1,"Asia/Kashgar":1};
+  function detect(){
+    try {
+      var saved = localStorage.getItem('daddymi-src-region');
+      if (saved === 'china' || saved === 'overseas') return saved;
+    } catch (e) {}
+    var tz = '';
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    if (TZ_CN[tz]) return 'china';
+    if ((navigator.language || '').toLowerCase() === 'zh-cn') return 'china';
+    return 'overseas';
+  }
+  var REGION = detect();
+  function orderFor(audio){
+    var ov = audio.getAttribute('data-overseas'), cn = audio.getAttribute('data-china');
+    var list = [];
+    if (REGION === 'china') { if (cn) list.push(cn); if (ov) list.push(ov); }
+    else { if (ov) list.push(ov); if (cn) list.push(cn); }
+    return list;
+  }
+  function paintSelectors(){
+    var btns = document.querySelectorAll('.srcbtn');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setregion') === REGION);
+    }
+  }
   function wire(audio){
-    var sources = [];
-    try { sources = JSON.parse(audio.getAttribute('data-sources') || '[]'); } catch (e) {}
+    var sources = orderFor(audio);
     if (!sources.length) return;
     var section = audio.closest ? (audio.closest('section') || audio.parentNode) : audio.parentNode;
     var msg = section ? section.querySelector('.fo-msg') : null;
@@ -260,13 +359,32 @@
             Math.abs(audio.currentTime - t0) < 0.05) load(idx + 1, true);
       }, STALL_MS);
     });
+    audio._applyRegion = function(){
+      sources = orderFor(audio);
+      if (!sources.length) return;
+      if (dead){ dead = false; audio.style.display = ''; }
+      load(0, true);
+    };
     load(0, false);
   }
   var list = document.querySelectorAll('audio.fo-audio');
   for (var i = 0; i < list.length; i++) wire(list[i]);
+  var sbtns = document.querySelectorAll('.srcbtn');
+  for (var j = 0; j < sbtns.length; j++) {
+    sbtns[j].addEventListener('click', function(){
+      var r = this.getAttribute('data-setregion');
+      if (r !== 'china' && r !== 'overseas') return;
+      REGION = r;
+      try { localStorage.setItem('daddymi-src-region', r); } catch (e) {}
+      paintSelectors();
+      var as = document.querySelectorAll('audio.fo-audio');
+      for (var k = 0; k < as.length; k++) { if (as[k]._applyRegion) as[k]._applyRegion(); }
+    });
+  }
+  paintSelectors();
 })();
 </script>
-<script>var SONG_CUES = {"yiqi": [0.14, 3.44, 7.54, 15.22, 18.92, 26.65, 31.05, 39.49, null, null, null, null, null, null, null, null, 50.1, 72.24, 78.51, 83.01, 88.1, 95.76, 100.5, 106.8, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]};</script>
+<script>var SONG_CUES = {"yiqi": [0.14, 3.44, 7.54, 15.22, 18.92, 26.65, 31.05, 39.49, null, null, null, null, null, null, null, null, 50.1, 72.24, 78.51, 83.01, 88.1, 95.76, 100.5, 106.8, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null], "yiqi2": [0.0, 3.3, 11.6, 14.9, 22.8, 26.3, 34.3, 39.6, 67.2, 73.5, 78.7, 84.6, 89.9, 95.9, 101.2, 107.2, 122.3, 127.3, 132.7, 138.3, 144.2, 149.9, 155.2, 160.9, 168.3, 174.2, 179.4, 185.0, 190.1, 195.8, 201.7, 207.3, 212.9, 218.5, 222.7, 233.6, 238.9, 243.5, 248.9, 254.9, 261.4]};</script>
 <script>
 (function(){
   if (typeof SONG_CUES === 'undefined') return;
@@ -326,30 +444,33 @@
 </script>
 <script>
 (function(){
-  var audio = document.querySelector('audio.fo-audio[data-song="yiqi"]');
-  var btn = document.getElementById('loopBtn');
-  if (!audio || !btn) return;
   var labels = ["循環：關", "循環：重播一次", "循環：無限循環"];
-  var state = 0, repeated = false;
-  function render(){
-    btn.textContent = labels[state];
-    btn.classList.toggle('on', state !== 0);
-    audio.loop = (state === 2);
-  }
-  btn.addEventListener('click', function(){
-    state = (state + 1) % 3;
-    repeated = false;
-    render();
-  });
-  audio.addEventListener('play', function(){ if (state !== 1) repeated = false; });
-  audio.addEventListener('ended', function(){
-    if (state === 1 && !repeated) {
-      repeated = true;
-      audio.currentTime = 0;
-      var p = audio.play(); if (p && p.catch) p.catch(function(){});
+  var btns = document.querySelectorAll('.loopbtn');
+  for (var b = 0; b < btns.length; b++) (function(btn){
+    var key = btn.getAttribute('data-loop-for') || 'yiqi';
+    var audio = document.querySelector('audio.fo-audio[data-song="' + key + '"]');
+    if (!audio) return;
+    var state = 0, repeated = false;
+    function render(){
+      btn.textContent = labels[state];
+      btn.classList.toggle('on', state !== 0);
+      audio.loop = (state === 2);
     }
-  });
-  render();
+    btn.addEventListener('click', function(){
+      state = (state + 1) % 3;
+      repeated = false;
+      render();
+    });
+    audio.addEventListener('play', function(){ if (state !== 1) repeated = false; });
+    audio.addEventListener('ended', function(){
+      if (state === 1 && !repeated) {
+        repeated = true;
+        audio.currentTime = 0;
+        var p = audio.play(); if (p && p.catch) p.catch(function(){});
+      }
+    });
+    render();
+  })(btns[b]);
 })();
 </script>
 </body>
