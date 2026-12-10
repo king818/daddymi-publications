@@ -118,6 +118,7 @@
 .langbar a{white-space:nowrap}
 @media (max-width:560px){.langbar{flex-wrap:nowrap;gap:4px;padding:14px 12px 0}.langbar a{font-size:12px;padding:4px 8px}.langbar .langsep{display:none}h1{font-size:26px}.price{min-width:60px;font-size:21px}}
 </style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
 <body>
 <div class="langbar" role="group" aria-label="Language"><a href="/order/">简体</a><span class="langsep">|</span><a href="/order/tc/">繁體</a><span class="langsep">|</span><a href="/order/en/">English</a><span class="langsep">|</span><a href="/order/ja/" class="active" aria-current="true">日本語</a><span class="langsep">|</span><a href="/order/ko/">한국어</a></div>
@@ -141,14 +142,16 @@
   <div class="vcard">
     <div class="vname">《換我們為妳點燈》 · 父方の叔母への歌</div>
     <p class="vnote">育ててくれた父方の叔母へ、成長した五人の子どもたちからの感謝——「これからは、私たちがあなたのために灯りをともします」。一曲の歌、専用ページ、そして音楽映像。</p>
-    <audio controls preload="none" src="/gospel-wisdom/dian-deng/song.mp3"></audio>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">ソース：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio controls preload="none" src="/gospel-wisdom/dian-deng/song.mp3" data-overseas="/gospel-wisdom/dian-deng/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/gospel-wisdom/dian-deng/song.mp3" controlsList="nodownload"></audio>
     <a class="pagelink" href="/gospel-wisdom/dian-deng/">この曲のページで聴く →</a>
     <p class="vnote"><small>AI 制作補助 · 私たちのスタジオの自作品</small></p>
   </div>
   <div class="vcard">
     <div class="vname">『灯下擂茶』 · 母への歌</div>
     <p class="vnote">母への、娘からの感謝——365日の食事と、一生の静かな見守り。ピアノと弦楽器、そして歌の中に、そっと読み上げられる手紙が入っています。</p>
-    <audio controls preload="none" src="/music/mx005/v4/song.mp3"></audio>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">ソース：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio controls preload="none" src="/music/mx005/v4/song.mp3" data-overseas="/music/mx005/v4/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx005/v4/song.mp3" controlsList="nodownload"></audio>
     <a class="pagelink" href="/music/mx005/ja/">この曲のページで聴く →</a>
     <p class="vnote"><small>AI 制作補助 · 私たちのスタジオの自作品</small></p>
   </div>
@@ -324,5 +327,6 @@
   });
 })();
 </script>
+<script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>

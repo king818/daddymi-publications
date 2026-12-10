@@ -139,6 +139,7 @@
 .vcard.fail .vname,.vcard.fail .vnote{color:#7E8698}
 .line.nosing{cursor:default;opacity:.55}
 </style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
 <body>
 <div class="wm" id="wm"></div>
@@ -315,7 +316,8 @@
   <p class="copy">© 2026 Daddy Mi</p>
 </footer>
 
-<audio id="audio" src="/music/mx005/v6/s606.mp3" preload="metadata"></audio>
+<div class="srcsel" role="group" aria-label="Source"><span class="sl">Source:</span><button type="button" class="srcbtn" data-setregion="overseas">Overseas</button><button type="button" class="srcbtn" data-setregion="china">China</button></div>
+<audio id="audio" src="/music/mx005/v6/s606.mp3" preload="metadata" data-overseas="/music/mx005/v6/s606.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx005/v6/s606.mp3" controlsList="nodownload"></audio>
 <script>
   // watermark tiles
   (function(){var wm=document.getElementById('wm'),s='';
@@ -413,5 +415,6 @@
     }
   });
 </script>
+<script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>

@@ -181,6 +181,7 @@
 .topback:hover{color:var(--accent-dark);border-color:var(--accent)}
 @media (max-width:560px){.topback{font-size:12.5px;padding:4px 10px}}
 </style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
 <body>
 <div class="wrap">
@@ -201,7 +202,8 @@
 
   <section aria-label="Song player" style="margin-top:26px;">
       <p class="playerline" style="text-align:center;"><strong>米曦 Mi Xi 演唱 🎶</strong></p>
-      <audio class="song" id="songAudio" controls preload="metadata" src="/gospel-wisdom/birthday-light/song.mp3" style="width:100%;"></audio>
+      <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio class="song" id="songAudio" controls preload="metadata" src="/gospel-wisdom/birthday-light/song.mp3" style="width:100%;" data-overseas="/gospel-wisdom/birthday-light/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/gospel-wisdom/birthday-light/song.mp3" controlsList="nodownload"></audio>
     </section>
 
   <div class="viewpane view-zh" lang="zh-Hans">
@@ -1015,5 +1017,6 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 <script src="/assets/loop-btn-v2.js" defer></script>
+<script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>

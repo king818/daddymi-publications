@@ -55,6 +55,7 @@
   footer{margin-top:34px;text-align:center;color:var(--muted);font-size:13px;line-height:1.9}
   footer .rule{width:56px;height:1px;background:var(--gold);margin:0 auto 14px;opacity:.7}
 </style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
 <body>
 <div class="wm" aria-hidden="true">
@@ -73,7 +74,8 @@
 
   <section class="track">
     <h2>普通话 · Mandarin <span class="dur">1:08</span> <span class="chip">待审听</span></h2>
-    <audio controls preload="metadata" src="/music/mixi/demo/audio/mixi-demo-zh.mp3"></audio>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio controls preload="metadata" src="/music/mixi/demo/audio/mixi-demo-zh.mp3" data-overseas="/music/mixi/demo/audio/mixi-demo-zh.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mixi/demo/audio/mixi-demo-zh.mp3" controlsList="nodownload"></audio>
     <div class="lyrics">夜再长，也会天亮
 你是我心里的光
 走过风，走过雨
@@ -87,7 +89,8 @@
 
   <section class="track">
     <h2>English · 英语 <span class="dur">1:20</span> <span class="chip">待审听</span></h2>
-    <audio controls preload="metadata" src="/music/mixi/demo/audio/mixi-demo-en.mp3"></audio>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio controls preload="metadata" src="/music/mixi/demo/audio/mixi-demo-en.mp3" data-overseas="/music/mixi/demo/audio/mixi-demo-en.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mixi/demo/audio/mixi-demo-en.mp3" controlsList="nodownload"></audio>
     <div class="lyrics">Every long night finds its morning
 You are the light inside my heart
 Through the wind and through the rain
@@ -101,7 +104,8 @@ Let this love keep glowing bright</div>
 
   <section class="track">
     <h2>日本語 · 日语 <span class="dur">1:18</span> <span class="chip">待母语审听</span></h2>
-    <audio controls preload="metadata" src="/music/mixi/demo/audio/mixi-demo-ja.mp3"></audio>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio controls preload="metadata" src="/music/mixi/demo/audio/mixi-demo-ja.mp3" data-overseas="/music/mixi/demo/audio/mixi-demo-ja.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mixi/demo/audio/mixi-demo-ja.mp3" controlsList="nodownload"></audio>
     <div class="lyrics">長い夜も やがて明ける
 あなたは 心の光
 風の日も 雨の日も
@@ -115,7 +119,8 @@ Let this love keep glowing bright</div>
 
   <section class="track">
     <h2>한국어 · 韩语 <span class="dur">0:57</span> <span class="chip">待母语审听</span></h2>
-    <audio controls preload="metadata" src="/music/mixi/demo/audio/mixi-demo-ko.mp3"></audio>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio controls preload="metadata" src="/music/mixi/demo/audio/mixi-demo-ko.mp3" data-overseas="/music/mixi/demo/audio/mixi-demo-ko.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mixi/demo/audio/mixi-demo-ko.mp3" controlsList="nodownload"></audio>
     <div class="lyrics">긴 밤도 결국 새벽이 와요
 당신은 내 마음의 빛이에요
 바람 불고 비가 와도
@@ -129,7 +134,8 @@ Let this love keep glowing bright</div>
 
   <section class="track">
     <h2>粤语 · Cantonese <span class="dur">0:57</span> <span class="chip">待母语审听</span></h2>
-    <audio controls preload="metadata" src="/music/mixi/demo/audio/mixi-demo-yue.mp3"></audio>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio controls preload="metadata" src="/music/mixi/demo/audio/mixi-demo-yue.mp3" data-overseas="/music/mixi/demo/audio/mixi-demo-yue.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mixi/demo/audio/mixi-demo-yue.mp3" controlsList="nodownload"></audio>
     <div class="lyrics">夜再長，都會天光
 你係我心入面嘅光
 行過風，行過雨
@@ -148,5 +154,6 @@ Let this love keep glowing bright</div>
     © 2026 米老爸 Daddy Mi
   </footer>
 </div>
+<script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>

@@ -79,6 +79,7 @@
   .langbar .langsep{color:var(--muted);font-size:14px}
   footer .rule{width:56px;height:1px;background:var(--gold);margin:0 auto 14px;opacity:.7}
 </style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
 <body>
 <div class="wm" aria-hidden="true">
@@ -109,7 +110,8 @@
 
   <section class="player">
     <img class="cover" src="/music/mx011/v1/poster.jpg" alt="Cover of Waiting for You Till Daybreak">
-    <audio id="film" controls preload="metadata" src="/music/mx011/v1/track6-take1.mp3"></audio>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">Source:</span><button type="button" class="srcbtn" data-setregion="overseas">Overseas</button><button type="button" class="srcbtn" data-setregion="china">China</button></div>
+<audio id="film" controls preload="metadata" src="/music/mx011/v1/track6-take1.mp3" data-overseas="/music/mx011/v1/track6-take1.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx011/v1/track6-take1.mp3" controlsList="nodownload"></audio>
     <div class="meta">
       <span class="t">等你等到天光 — Full Preview</span>
       <span class="chip">4:24</span><span class="chip">Cantonese</span><span class="chip">Take One</span><span class="chip">Preview</span>
@@ -323,5 +325,6 @@ Produced by Daddy Mi · "Waiting for You Till Daybreak" Cantonese Preview (2026-
 })();
 </script>
 
+<script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>

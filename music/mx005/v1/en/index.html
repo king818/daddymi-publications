@@ -119,6 +119,7 @@
 .backbar a{display:inline-block;font-size:13.5px;padding:5px 13px;border-radius:999px;color:var(--ink-soft);border:1px solid rgba(201,162,39,.35);text-decoration:none;background:rgba(255,255,255,.55)}
 @media (max-width:560px){.langbar{flex-wrap:nowrap;gap:4px;padding:14px 12px 0}.langbar a{font-size:12px;padding:4px 8px}.langbar .langsep{display:none}.backbar{padding:10px 12px 0}}
 </style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
 <body>
 <div class="wm" id="wm"></div>
@@ -260,7 +261,8 @@
   <p class="copy">© 2026 Daddy Mi</p>
 </footer>
 
-<audio id="audio" src="/music/mx005/v1/song.mp3" preload="metadata"></audio>
+<div class="srcsel" role="group" aria-label="Source"><span class="sl">Source:</span><button type="button" class="srcbtn" data-setregion="overseas">Overseas</button><button type="button" class="srcbtn" data-setregion="china">China</button></div>
+<audio id="audio" src="/music/mx005/v1/song.mp3" preload="metadata" data-overseas="/music/mx005/v1/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx005/v1/song.mp3" controlsList="nodownload"></audio>
 <script>
   // watermark tiles
   (function(){var wm=document.getElementById('wm'),s='';
@@ -313,5 +315,6 @@
     }
   });
 </script>
+<script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>

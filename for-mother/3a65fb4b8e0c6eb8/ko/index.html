@@ -18,6 +18,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png">
 <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="/for-mother/3a65fb4b8e0c6eb8/mother-love-v6.css">
+<link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
 <body>
 <!-- ===== CURTAIN: press the big button -> the curtain opens -> the song begins -> the page presents itself, station by station (boss ruling 2026-11-12) ===== -->
@@ -140,7 +141,8 @@
   <section class="videosec reveal" id="stVideo">
     <h3>영 상</h3>
     <div class="drule"></div>
-    <div class="videowrap"><video id="mvvideo" controls preload="metadata" playsinline poster="/for-mother/3a65fb4b8e0c6eb8/mtv-poster.jpg"><source src="/for-mother/3a65fb4b8e0c6eb8/mtv-private.mp4" type="video/mp4"></video></div>
+    <div class="videowrap"><div class="srcsel" role="group" aria-label="Source"><span class="sl">소스:</span><button type="button" class="srcbtn" data-setregion="overseas">해외</button><button type="button" class="srcbtn" data-setregion="china">중국</button></div>
+<video id="mvvideo" controls preload="metadata" playsinline poster="/for-mother/3a65fb4b8e0c6eb8/mtv-poster.jpg" data-overseas="/for-mother/3a65fb4b8e0c6eb8/mtv-private.mp4" data-cn-hls="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx005-private/master.m3u8" controlsList="nodownload" disablePictureInPicture><source src="/for-mother/3a65fb4b8e0c6eb8/mtv-private.mp4" type="video/mp4"></video></div>
         <div class="mvbtns">
       <button id="mvPauseBtn" type="button" class="mvbtn" aria-label="일시정지"><span class="mvbtn-ico" aria-hidden="true">&#x25B6;</span><span class="mvbtn-txt">재생</span></button>
       <button id="mvReplayBtn" type="button" class="mvbtn mvbtn-alt" aria-label="처음부터"><span class="mvbtn-ico" aria-hidden="true">&#x21BA;</span><span class="mvbtn-txt">처음부터</span></button>
@@ -177,7 +179,8 @@
 </footer>
 <div class="tour-toast" id="tourToast" role="status" aria-live="polite"></div>
 <div class="tour-buddy" id="tourBuddy" aria-hidden="true"></div>
-<audio id="audio" src="/for-mother/3a65fb4b8e0c6eb8/song.mp3" preload="metadata"></audio>
+<div class="srcsel" role="group" aria-label="Source"><span class="sl">소스:</span><button type="button" class="srcbtn" data-setregion="overseas">해외</button><button type="button" class="srcbtn" data-setregion="china">중국</button></div>
+<audio id="audio" src="/for-mother/3a65fb4b8e0c6eb8/song.mp3" preload="metadata" data-overseas="/for-mother/3a65fb4b8e0c6eb8/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/for-mother/3a65fb4b8e0c6eb8/song.mp3" controlsList="nodownload"></audio>
 
 <script>
   var LYRICS = [{"t": 13.32, "x": "오늘 밤 저는 당신의 침대 곁에 앉아"}, {"t": 16.5, "x": "당신의 손을 살며시 잡아요"}, {"t": 20.0, "x": "평소에는 하지 못했던 말을"}, {"t": 23.08, "x": "오늘 밤은 천천히 당신에게 들려드리고 싶어요"}, {"t": 27.02, "x": "새벽 아궁이의 온기를 기억해요"}, {"t": 30.2, "x": "점심이면 집 안 가득하던 밥 냄새를 기억해요"}, {"t": 33.2, "x": "당신은 작은딸의 머리를 잘라 주었고"}, {"t": 36.84, "x": "예쁜 옷을 입혀 주었어요"}, {"t": 41.3, "x": "당신이 손수 간 그 레이차"}, {"t": 43.54, "x": "땅콩과 참깨, 천천히 갈아 향이 나요"}, {"t": 46.56, "x": "찻물을 밥에 섞고 나물을 곁들여"}, {"t": 49.98, "x": "밤이 되어도 여전히 밥상 가득한 음식"}, {"t": 54.22, "x": "감사해요, 엄마, 당신의 사랑에 감사해요"}, {"t": 57.94, "x": "이 가정을 위해 반평생을 바쁘게 일해 주셔서 감사해요"}, {"t": 67.26, "x": "엄마, 당신이 해 오신 모든 것을"}, {"t": 70.36, "x": "우리는 다 보았고, 다 기억해요"}, {"t": 73.96, "x": "빛이 새벽까지 당신과 함께하기를"}, {"t": 76.2, "x": "부엌의 그 등잔처럼"}, {"t": 80.36, "x": "당신은 평생으로 이 가정을 따뜻하게 했어요"}, {"t": 83.54, "x": "오늘 밤은 우리가 새벽까지 당신과 함께 있을게요"}, {"t": 106.7, "x": "예순이 가까운 당신"}, {"t": 109.44, "x": "뒷모습은 전보다 둥글어졌어요"}, {"t": 112.96, "x": "젊었을 때 당신의 모습을 떠올리면"}, {"t": 116.44, "x": "마음은 아련함과 감사로 가득해요"}, {"t": 119.34, "x": "예전에는 당신이 우리에게 옷을 입혀 주었는데"}, {"t": 123.04, "x": "이제는 딸이 당신의 이불 끝자락을 여며 드려요"}, {"t": 126.4, "x": "당신은 몇 번이나 배고프냐고 물었는데"}, {"t": 129.78, "x": "오늘은 우리가 당신에게 피곤하지 않냐고 물을 차례예요"}, {"t": 134.42, "x": "감사해요, 엄마, 당신의 사랑에 감사해요"}, {"t": 137.9, "x": "매일 어두워질 때까지 일해 주셔서 감사해요"}, {"t": 141.28, "x": "레이차 한 사발, 저녁 밥상 한 상"}, {"t": 143.66, "x": "그 안에 얼마나 많은, 말하지 못한 사랑이 숨어 있을까요"}, {"t": 146.78, "x": "빛이 새벽까지 당신과 함께하기를"}, {"t": 150.22, "x": "사랑이 당신 곁을 지키기를"}, {"t": 154.24, "x": "우리는 살며시 당신을 위해 기도해요"}, {"t": 157.14, "x": "평안이 오늘 밤 당신과 함께하기를"}, {"t": 173.88, "x": "사랑하는 당신도 조금 쉬세요"}, {"t": 176.7, "x": "늘 그렇게 강하지 않아도 돼요"}, {"t": 179.82, "x": "예전에는 당신이 우리를 위해 비바람을 막아 주었는데"}, {"t": 183.08, "x": "앞으로의 날들은 제가 앞에 설게요"}, {"t": 186.68, "x": "내일이 어떻게 될지 우리는 모르지만"}, {"t": 190.1, "x": "이 감사는 영원히 변하지 않을 거예요"}, {"t": 193.94, "x": "하늘 아버지의 손이 당신을 붙들어 주시기를"}, {"t": 196.64, "x": "그리고 지켜보는 어깨도 붙들어 주시기를"}, {"t": 214.0, "x": "감사해요, 엄마, 당신의 사랑에 감사해요"}, {"t": 217.92, "x": "세월을 이 가정에 바쳐 주셔서 감사해요"}, {"t": 221.26, "x": "그 레이차, 그 저녁 밥상"}, {"t": 223.7, "x": "우리는 다 보았고, 평생 기억할게요"}, {"t": 227.0, "x": "빛이 새벽까지 당신과 함께하기를"}, {"t": 230.2, "x": "이제는 우리가 당신 곁을 지킬 차례예요"}, {"t": 234.2, "x": "안심하고 쉬세요, 집안일은 제가 있어요"}, {"t": 237.5, "x": "내일이 어떻든, 제가 당신과 함께 있을게요"}, {"t": 243.86, "x": "엄마, 감사해요"}, {"t": 249.98, "x": "당신이 주신 사랑을 우리는 영원히 기억할게요"}];
@@ -547,118 +550,8 @@
 
 
 
-<script>
-/* ===== Region-based video source (RUNBOOK section 6; wired 2026-11-12) =====
-   Mainland-China viewers are served the bit-identical HLS package from the
-   Guangzhou OSS mirror; everyone else keeps the GitHub Pages MP4 in the
-   <video> tag. Portability law: the media host lives in this ONE config
-   variable -- switching providers = sync the file tree + change
-   CN_MEDIA_BASE. Detection is client-side: mainland time zones first,
-   zh-CN language as the fallback signal when no time zone is reported.
-   Any HLS failure falls back to the original MP4 automatically.
-   Videos with preload="none" are wired lazily on first play. */
-(function(){
-  var CN_MEDIA_BASE = 'https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com';
-  var CN_HLS = CN_MEDIA_BASE + '/mx005-private/master.m3u8';
-  var HLS_JS = [
-    'https://cdn.bootcdn.net/ajax/libs/hls.js/1.5.13/hls.min.js',
-    'https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js',
-    'https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js'
-  ];
-  var videos = Array.prototype.slice.call(document.querySelectorAll('#mvvideo'));
-  if(!videos.length) return;
-  function isMainland(){
-    var tz = '';
-    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch(e){}
-    if(['Asia/Shanghai','Asia/Chongqing','Asia/Harbin','Asia/Urumqi'].indexOf(tz) !== -1) return true;
-    if(!tz){
-      var lang = (navigator.language || navigator.userLanguage || '').toLowerCase();
-      if(lang === 'zh-cn' || lang.indexOf('zh-hans') === 0) return true;
-    }
-    return false;
-  }
-  if(!isMainland()) return;
-  var hlsJsState = 0, hlsWaiters = [];
-  function withHlsJs(cb){
-    if(hlsJsState === 2){ cb(true); return; }
-    if(hlsJsState === 3){ cb(false); return; }
-    hlsWaiters.push(cb);
-    if(hlsJsState === 1) return;
-    hlsJsState = 1;
-    (function trySrc(i){
-      if(i >= HLS_JS.length){
-        hlsJsState = 3;
-        hlsWaiters.splice(0).forEach(function(f){ f(false); });
-        return;
-      }
-      var sc = document.createElement('script');
-      sc.src = HLS_JS[i];
-      sc.onload = function(){
-        hlsJsState = 2;
-        hlsWaiters.splice(0).forEach(function(f){ f(true); });
-      };
-      sc.onerror = function(){ trySrc(i + 1); };
-      document.head.appendChild(sc);
-    })(0);
-  }
-  videos.forEach(function(video){ wireOne(video); });
-  function wireOne(video){
-    var srcEl = video.querySelector('source');
-    var MP4_SRC = video.getAttribute('src') || (srcEl ? srcEl.getAttribute('src') : '') || '';
-    var fellBack = false, begun = false;
-    function useMp4(){
-      if(fellBack) return; fellBack = true;
-      try {
-        video.removeAttribute('src');
-        var s = video.querySelector('source');
-        if(!s){ s = document.createElement('source'); s.type = 'video/mp4'; video.appendChild(s); }
-        s.src = MP4_SRC;
-        video.load();
-      } catch(e){}
-    }
-    function startHls(){
-      if(!(window.Hls && Hls.isSupported())){ useMp4(); return; }
-      var hls = new Hls({ maxBufferLength: 30 });
-      var retried = false;
-      hls.on(Hls.Events.ERROR, function(ev, data){
-        if(!data || !data.fatal) return;
-        if(data.type === Hls.ErrorTypes.NETWORK_ERROR && !retried){ retried = true; hls.startLoad(); return; }
-        if(data.type === Hls.ErrorTypes.MEDIA_ERROR){ try { hls.recoverMediaError(); return; } catch(e){} }
-        try { hls.destroy(); } catch(e){}
-        useMp4();
-      });
-      hls.loadSource(CN_HLS);
-      hls.attachMedia(video);
-    }
-    function begin(resume){
-      if(begun) return; begun = true;
-      if(video.canPlayType('application/vnd.apple.mpegurl')){
-        var s0 = video.querySelector('source');
-        if(s0) s0.parentNode.removeChild(s0);
-        video.src = CN_HLS;
-        video.addEventListener('error', useMp4, { once:true });
-        video.load();
-        if(resume) video.play();
-        return;
-      }
-      withHlsJs(function(ok){
-        if(!ok){ useMp4(); if(resume) video.play(); return; }
-        startHls();
-        if(resume) video.play();
-      });
-    }
-    if(video.getAttribute('preload') === 'none'){
-      video.addEventListener('play', function(){
-        if(begun) return;
-        try { video.pause(); } catch(e){}
-        begin(true);
-      });
-    } else {
-      begin(false);
-    }
-  }
-})();
-</script>
 
+
+<script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>

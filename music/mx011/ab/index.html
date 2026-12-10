@@ -73,6 +73,7 @@
   footer{margin-top:34px;text-align:center;color:var(--muted);font-size:13px;line-height:1.9}
   footer .rule{width:56px;height:1px;background:var(--gold);margin:0 auto 14px;opacity:.7}
 </style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
 <body>
 <div class="wm" aria-hidden="true">
@@ -101,7 +102,8 @@
 
   <section class="player">
     <img class="cover" src="/music/mx011/v1/poster.jpg" alt="《等你等到天光》封面">
-    <audio id="take1" controls preload="metadata" src="/music/mx011/v1/track6-take1.mp3"></audio>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio id="take1" controls preload="metadata" src="/music/mx011/v1/track6-take1.mp3" data-overseas="/music/mx011/v1/track6-take1.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx011/v1/track6-take1.mp3" controlsList="nodownload"></audio>
     <div class="meta">
       <span class="t">等你等到天光 — Take One</span>
       <span class="chip">4:24</span><span class="chip">粤语</span><span class="chip">Take One</span><span class="chip">试听版</span>
@@ -112,7 +114,8 @@
 
   <section class="player">
     <img class="cover" src="/music/mx011/v1/poster.jpg" alt="《等你等到天光》封面">
-    <audio id="take2" controls preload="metadata" src="/music/mx011/ab/track6-take2.mp3"></audio>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio id="take2" controls preload="metadata" src="/music/mx011/ab/track6-take2.mp3" data-overseas="/music/mx011/ab/track6-take2.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx011/ab/track6-take2.mp3" controlsList="nodownload"></audio>
     <div class="meta">
       <span class="t">等你等到天光 — Take Two</span>
       <span class="chip">4:23</span><span class="chip">粤语</span><span class="chip">Take Two</span><span class="chip">试听版</span>
@@ -199,5 +202,6 @@
 })();
 </script>
 
+<script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>

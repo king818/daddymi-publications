@@ -1,0 +1,11 @@
+/* Region source selector — daddymi777.com site pattern (boss order 2026-12-09).
+   One selector above every routed player: 海外 (overseas host) / 中国 (Tencent COS
+   Guangzhou mirror). Auto-default by visitor region; manual choice persists
+   site-wide via localStorage 'daddymi-src-region' (shared with the Mi Chu
+   preview pages' selector, 2026-12-09). */
+.srcsel{display:flex;align-items:center;gap:.45rem;margin:.35rem 0 .55rem;font-size:.92rem}
+.srcsel .sl{opacity:.75}
+.srcsel .srcbtn{appearance:none;border:1px solid rgba(140,140,140,.55);background:transparent;
+  color:inherit;border-radius:999px;padding:.28rem .95rem;font:inherit;cursor:pointer;line-height:1.25}
+.srcsel .srcbtn.on{background:#b98a1c;border-color:#b98a1c;color:#fff;font-weight:600}
+.srcsel .srcbtn:focus-visible{outline:2px solid #b98a1c;outline-offset:2px}

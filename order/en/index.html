@@ -118,6 +118,7 @@
 .langbar a{white-space:nowrap}
 @media (max-width:560px){.langbar{flex-wrap:nowrap;gap:4px;padding:14px 12px 0}.langbar a{font-size:12px;padding:4px 8px}.langbar .langsep{display:none}h1{font-size:26px}.price{min-width:60px;font-size:21px}}
 </style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
 <body>
 <div class="langbar" role="group" aria-label="Language"><a href="/order/">简体</a><span class="langsep">|</span><a href="/order/tc/">繁體</a><span class="langsep">|</span><a href="/order/en/" class="active" aria-current="true">English</a><span class="langsep">|</span><a href="/order/ja/">日本語</a><span class="langsep">|</span><a href="/order/ko/">한국어</a></div>
@@ -141,14 +142,16 @@
   <div class="vcard">
     <div class="vname">《換我們為妳點燈》 · For an aunt</div>
     <p class="vnote">Five grown children thank the aunt who helped raise them — “Now it's our turn to light the lamp for you.” A song, a dedicated page, and a music video.</p>
-    <audio controls preload="none" src="/gospel-wisdom/dian-deng/song.mp3"></audio>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">Source:</span><button type="button" class="srcbtn" data-setregion="overseas">Overseas</button><button type="button" class="srcbtn" data-setregion="china">China</button></div>
+<audio controls preload="none" src="/gospel-wisdom/dian-deng/song.mp3" data-overseas="/gospel-wisdom/dian-deng/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/gospel-wisdom/dian-deng/song.mp3" controlsList="nodownload"></audio>
     <a class="pagelink" href="/gospel-wisdom/dian-deng/">Listen on its page →</a>
     <p class="vnote"><small>AI-assisted · Our own studio work</small></p>
   </div>
   <div class="vcard">
     <div class="vname">《灯下擂茶》 (Lei Cha Beneath the Lamp) · For a mother</div>
     <p class="vnote">A daughter's thank-you to her mother — 365 days of meals, a lifetime of quiet devotion. Piano and strings, and inside the song, a letter read aloud.</p>
-    <audio controls preload="none" src="/music/mx005/v4/song.mp3"></audio>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">Source:</span><button type="button" class="srcbtn" data-setregion="overseas">Overseas</button><button type="button" class="srcbtn" data-setregion="china">China</button></div>
+<audio controls preload="none" src="/music/mx005/v4/song.mp3" data-overseas="/music/mx005/v4/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx005/v4/song.mp3" controlsList="nodownload"></audio>
     <a class="pagelink" href="/music/mx005/en/">Listen on its page →</a>
     <p class="vnote"><small>AI-assisted · Our own studio work</small></p>
   </div>
@@ -324,5 +327,6 @@
   });
 })();
 </script>
+<script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>

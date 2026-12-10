@@ -76,6 +76,7 @@
   footer{margin-top:34px;text-align:center;color:var(--muted);font-size:13px;line-height:1.9}
   footer .rule{width:56px;height:1px;background:var(--gold);margin:0 auto 14px;opacity:.7}
 </style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
 <body>
 <div class="wm" aria-hidden="true">
@@ -119,7 +120,8 @@
   </div>
 
   <section class="player">
-    <video controls preload="metadata" playsinline poster="/music/mx002/runpod-tests/poster-s2av2-latentsync.jpg" src="/music/mx002/runpod-tests/s2av2-latentsync-v2.mp4"></video>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<video controls preload="metadata" playsinline poster="/music/mx002/runpod-tests/poster-s2av2-latentsync.jpg" src="/music/mx002/runpod-tests/s2av2-latentsync-v2.mp4" data-overseas="/music/mx002/runpod-tests/s2av2-latentsync-v2.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx002/runpod-tests/s2av2-latentsync-v2.mp4" controlsList="nodownload" disablePictureInPicture></video>
     <div class="meta">
       <span class="t">S2-Av2 — LatentSync</span>
       <span class="chip">LatentSync 1.6</span><span class="chip">花园近景</span><span class="chip">约 5 秒</span>
@@ -129,7 +131,8 @@
   </section>
 
   <section class="player">
-    <video controls preload="metadata" playsinline poster="/music/mx002/runpod-tests/poster-s6a-latentsync.jpg" src="/music/mx002/runpod-tests/s6a-latentsync-v2.mp4"></video>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<video controls preload="metadata" playsinline poster="/music/mx002/runpod-tests/poster-s6a-latentsync.jpg" src="/music/mx002/runpod-tests/s6a-latentsync-v2.mp4" data-overseas="/music/mx002/runpod-tests/s6a-latentsync-v2.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx002/runpod-tests/s6a-latentsync-v2.mp4" controlsList="nodownload" disablePictureInPicture></video>
     <div class="meta">
       <span class="t">S6-A — LatentSync</span>
       <span class="chip">LatentSync 1.6</span><span class="chip">麦田</span><span class="chip">约 5 秒</span>
@@ -160,7 +163,8 @@
   <p class="secnote">第二轮原计划把几个候选路线在同一镜头上标定一遍，最后出一份结论。实际只跑完了 Wan2.2-S2V 这一条；InfiniteTalk 与 OmniHuman 两条没有运行，也没有写结论文件。下面两段是 Wan 在 S6-A 镜头上的原始输出，仅供存档查看，不代表结论。</p>
 
   <section class="player">
-    <video controls preload="metadata" playsinline poster="/music/mx002/runpod-tests/poster-s6a-wans2v.jpg" src="/music/mx002/runpod-tests/s6a-wans2v-v2.mp4"></video>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<video controls preload="metadata" playsinline poster="/music/mx002/runpod-tests/poster-s6a-wans2v.jpg" src="/music/mx002/runpod-tests/s6a-wans2v-v2.mp4" data-overseas="/music/mx002/runpod-tests/s6a-wans2v-v2.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx002/runpod-tests/s6a-wans2v-v2.mp4" controlsList="nodownload" disablePictureInPicture></video>
     <div class="meta">
       <span class="t">S6-A — Wan2.2-S2V</span>
       <span class="chip">Wan2.2-S2V</span><span class="chip">麦田</span><span class="chip">标定 · 未完成</span>
@@ -170,7 +174,8 @@
   </section>
 
   <section class="player">
-    <video controls preload="metadata" playsinline poster="/music/mx002/runpod-tests/poster-s6a-wans2v20.jpg" src="/music/mx002/runpod-tests/s6a-wans2v20-v2.mp4"></video>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<video controls preload="metadata" playsinline poster="/music/mx002/runpod-tests/poster-s6a-wans2v20.jpg" src="/music/mx002/runpod-tests/s6a-wans2v20-v2.mp4" data-overseas="/music/mx002/runpod-tests/s6a-wans2v20-v2.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx002/runpod-tests/s6a-wans2v20-v2.mp4" controlsList="nodownload" disablePictureInPicture></video>
     <div class="meta">
       <span class="t">S6-A — Wan2.2-S2V（20 步）</span>
       <span class="chip">Wan2.2-S2V · 20-step</span><span class="chip">麦田</span><span class="chip">标定 · 未完成</span>
@@ -196,5 +201,6 @@
     © 2026 米老爸 Daddy Mi
   </footer>
 </div>
+<script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>

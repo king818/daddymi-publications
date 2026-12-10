@@ -71,6 +71,7 @@
   .langbar .langsep{color:var(--muted);font-size:14px}
   footer .rule{width:56px;height:1px;background:var(--gold);margin:0 auto 14px;opacity:.7}
 </style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
 <body>
 <div class="wm" aria-hidden="true">
@@ -103,7 +104,8 @@
   </div>
 
   <section class="player">
-    <video id="mvvideo" controls preload="metadata" playsinline poster="/music/mx002/preview-r10/poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx002/preview-r10/mx002-r10-full-480p.mp4"></video>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">來源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中國</button></div>
+<video id="mvvideo" controls preload="metadata" playsinline poster="/music/mx002/preview-r10/poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx002/preview-r10/mx002-r10-full-480p.mp4" data-overseas="/music/mx002/preview-r10/mx002-r10-full-480p.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx002/preview-r10/mx002-r10-full-480p.mp4" controlsList="nodownload" disablePictureInPicture></video>
     <div class="meta">
       <span class="t">A Little More Like Light — MTV R10 全片</span>
       <span class="chip">1:34</span>
@@ -128,5 +130,6 @@
     © 2026 米老爸 Daddy Mi
   </footer>
 </div>
+<script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>
