@@ -12300,6 +12300,108 @@ replaced_or_private:
   qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-09
   locations: YouTube (above); Evernote archive note 98b13c08-14e2-4d5e-bcc1-71be24b23e83 (Video Artifacts notebook, ZIP cfm2027-w09-en-funnel.zip MD5 64fbaf2647e5adf85ce347d4484b72c4, contains finished video); VM run folder podcast-runs/2026-12-08-cfm-2027-week-09/finals/cfm-2027-w09-en-funnel.mp4
 
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 10 — Matthew 9–10; Mark 5; Luke 9
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第10週（3月1日–7日）｜耶穌差這十二個人去 · 馬太福音 9–10；馬可福音 5；路加福音 9'
+  published: '2026-12-10'
+  url: https://youtu.be/BxmqOsgThfw
+  native_id: BxmqOsgThfw
+  playlist: 來跟隨我 2027（中文）
+  archive_note: b0098151-f9db-43ca-b6e6-3371ea9bd7a5
+  status: Live
+  machine: VM (splice, BGM mix/verify, finish encode, upload, gates) + M1 mini (Remotion render, QC transcriptions)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (fixed intro zh-intro-fixed.wav from the start); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (name tokens 0; neither body had an AI disclosure block — no splice cut; quotation readings recorded as heard in CONTENT-GATE — ASR homophone/transcription-form only); SPLICE-QC PASS (fixed intro verbatim, closing blessing exactly once); BGM verify 7/7 windows −8.01/−8.02 dB; brightness mean YAVG 78.4; final 1374.503 s; captions zh-Hans + zh-Hant; API read-back verify ALL-OK 2026-12-10
+  locations: YouTube (above); Evernote archive note b0098151-f9db-43ca-b6e6-3371ea9bd7a5 (Gospel notebook, ZIP cfm2027-w10-zh-long.zip MD5 6fa6471bd119119eacfcae2a793908d3 — full production package with spliced master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-10-cfm-2027-week-10
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 10 — Matthew 9–10; Mark 5; Luke 9
+  language: zh
+  type: Short (hook)
+  title: '2027 第10週｜不要怕，只要信 #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/k2KjYAn4KJQ
+  native_id: k2KjYAn4KJQ
+  playlist: 來跟隨我 2027（中文）
+  archive_note: b5ee88b7-13fb-4a04-9daa-90188c63a3da
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-10
+  locations: YouTube (above); Evernote archive note b5ee88b7-13fb-4a04-9daa-90188c63a3da (Gospel notebook, ZIP cfm2027-w10-zh-hook.zip MD5 e793ee8ac13c594004d8903d33cf918a, contains finished video); VM run folder podcast-runs/2026-12-10-cfm-2027-week-10/finals/cfm-2027-w10-zh-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 10 — Matthew 9–10; Mark 5; Luke 9
+  language: zh
+  type: Short (funnel)
+  title: '2027 第10週｜耶穌差這十二個人去 #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/YuimzIIbhkY
+  native_id: YuimzIIbhkY
+  playlist: 來跟隨我 2027（中文）
+  archive_note: b644ddb0-f001-4707-9798-6e2320081067
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-10
+  locations: YouTube (above); Evernote archive note b644ddb0-f001-4707-9798-6e2320081067 (Gospel notebook, ZIP cfm2027-w10-zh-funnel.zip MD5 48270a8b9b2ddc20f4f7c290288562c0, contains finished video); VM run folder podcast-runs/2026-12-10-cfm-2027-week-10/finals/cfm-2027-w10-zh-funnel.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 10 — Matthew 9–10; Mark 5; Luke 9
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 10 (Mar 1–7) | These Twelve Jesus Sent Forth: Matthew 9–10; Mark 5; Luke 9'
+  published: '2026-12-10'
+  url: https://youtu.be/zm6NcZlGMlM
+  native_id: zm6NcZlGMlM
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: f0b84fe3-44c5-409e-80ef-f12e45134c5d
+  status: Live
+  machine: VM (splice, BGM mix/verify, finish encode, upload, gates) + M1 mini (Remotion render, master re-transcription)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (fixed intro en-intro-fixed.wav from the start); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (name tokens 0; neither body had an AI disclosure block — no splice cut; quotation readings recorded as heard in CONTENT-GATE — Mark 5:41 Aramaic via ASR transcription form); SPLICE-QC PASS (fixed intro verbatim, closing blessing exactly once); BGM verify 7/7 windows −8.01/−8.02 dB; brightness mean YAVG 78.7; final 1359.735 s; captions en; API read-back verify ALL-OK 2026-12-10
+  locations: YouTube (above); Evernote archive note f0b84fe3-44c5-409e-80ef-f12e45134c5d (Video Artifacts notebook, ZIP cfm2027-w10-en-long.zip MD5 697d23432876568c0ad1fd721d09ae7c — full production package with spliced master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-10-cfm-2027-week-10
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 10 — Matthew 9–10; Mark 5; Luke 9
+  language: en
+  type: Short (hook)
+  title: '2027 Week 10 | Be Not Afraid, Only Believe #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/J6ZyDPD5pDE
+  native_id: J6ZyDPD5pDE
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 7eb5ad38-beb5-455a-913c-69d573eab8ac
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-10
+  locations: YouTube (above); Evernote archive note 7eb5ad38-beb5-455a-913c-69d573eab8ac (Video Artifacts notebook, ZIP cfm2027-w10-en-hook.zip MD5 7fabc30f8549c5c6fccb472c2906b106, contains finished video); VM run folder podcast-runs/2026-12-10-cfm-2027-week-10/finals/cfm-2027-w10-en-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 10 — Matthew 9–10; Mark 5; Luke 9
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 10 | These Twelve Jesus Sent Forth #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/B3Gm7HEo-GA
+  native_id: B3Gm7HEo-GA
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 900f1cd8-34d4-4a82-baf6-fd09b44121f1
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-10
+  locations: YouTube (above); Evernote archive note 900f1cd8-34d4-4a82-baf6-fd09b44121f1 (Video Artifacts notebook, ZIP cfm2027-w10-en-funnel.zip MD5 7004eae0957046fd035c653a42bc2a76, contains finished video); VM run folder podcast-runs/2026-12-10-cfm-2027-week-10/finals/cfm-2027-w10-en-funnel.mp4
+
 
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
