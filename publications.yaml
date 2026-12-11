@@ -12555,6 +12555,108 @@ replaced_or_private:
   qc: motion W median 9.00 (gate ≥ 3.0); contact-sheet QC PASS by Worker 197 (Hindi captions + end card render correctly); funnel beat offsets for beats 4–6 reduced to 1.05s (10s clips vs 8.95s beats) so the video stream is full-length 55.60s and the end card carries no caption overlap — a silent ~1.4s truncation present in the JA funnel build was not repeated; voice slice from spliced master — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; playlist read-back verified
   locations: YouTube (above); Evernote archive note 47374016-50d1-4210-b351-ea146bf9d596 (Video Artifacts notebook, ZIP cfm2027-w01-hi-funnel.zip MD5 6bb0c2328e3ec5dea7a7c5bc3169e2a2, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-hi-funnel.mp4
 
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 2 — Matthew 2; Luke 2
+  language: ko
+  type: Long
+  title: '와서 나를 따르라 2027 제2주 (1월 4일–10일) | 우리가 그에게 경배하러 왔노라 — 마태복음 2장; 누가복음 2장'
+  published: '2026-12-10'
+  url: https://youtu.be/b8X0IFzrcl8
+  native_id: b8X0IFzrcl8
+  playlist: 와서 나를 따르라 2027 (한국어)
+  archive_note: 7c928d07-9c43-492f-9278-fbc908d59cfc
+  status: Live
+  machine: VM (splice, BGM mix/verify, Shorts build, upload, gates) + M1 mini (transcriptions, Remotion render, finish encode)
+  toolset: NotebookLM Audio Overview (KO expansion notebook) + frozen intro/outro splice (ko-intro-fixed.wav / fixed-outro-ko.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS (name tokens 0; two voice clusters; 22/23 pinned quotations read matching pinned 개역한글); AI self-ID block at body 67.28–87.98s excised at splice per house rule (master scan 0 AI tokens); TWO DOCUMENTED DEVIATIONS — John 10:14 scripted as verbatim quotation but not read (teaching covered narratively), closing sentence 1 not read in body (frozen outro carries the complete fixed closing exactly once; same end state as published ZH/EN W02) — see CONTENT-GATE-KOJA; LENGTH PASS (body 25:49 ≤ 28:00 multi-chapter standard); SPLICE-QC PASS (master 1540.30s exact); BGM verify 7/7 windows −8.01/−8.02 dB; brightness mean YAVG 64.41 PASS with flag (night-scene image set, same as ZH/EN); final 1550.36 s, −16.50 LUFS / TP −1.09, full decode 0 errors; captions ko; playlist read-back 6 items, membership by ID verified; AI disclosure containsSyntheticMedia set via API update (echo True ×6; field not exposed on videos.list — same as W01/W10)
+  locations: YouTube (above); Evernote archive note 7c928d07-9c43-492f-9278-fbc908d59cfc (Video Artifacts notebook, ZIP cfm2027-w02-ko-long.zip MD5 aba62cd66d0731afa3d1ab06714d3113 — production package with spliced master; finished video 599,072,744 B exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 2 — Matthew 2; Luke 2
+  language: ko
+  type: Short (hook)
+  title: '2027 제2주｜그의 별을 보고 경배하러 왔노라 #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/BtSe08VRlkY
+  native_id: BtSe08VRlkY
+  playlist: 와서 나를 따르라 2027 (한국어)
+  archive_note: 84553ef4-479d-402a-b9f3-a1fe87184acf
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (master transcription)
+  toolset: Muse motion clips (W02 clip set); Shorts build (master-audio slice + burned Korean captions + localized end card); BGM −10 dB
+  qc: W02 clip set (passed W02 motion gate); contact-sheet QC PASS by Worker 201 (Korean captions + end card render correctly); voice slice from spliced master — no AI-host declaration; BGM bed −10.01 dB under voice; full decode 0 errors; description first line links the long episode; playlist read-back verified
+  locations: YouTube (above); Evernote archive note 84553ef4-479d-402a-b9f3-a1fe87184acf (Video Artifacts notebook, ZIP cfm2027-w02-ko-hook.zip MD5 0203c85331f234bbd7cd3f25a0e83f66, contains finished video); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02/finals/cfm-2027-w02-ko-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 2 — Matthew 2; Luke 2
+  language: ko
+  type: Short (funnel)
+  title: '2027 제2주｜지혜와 키가 자라가며 #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/Ij0uCn8VOPw
+  native_id: Ij0uCn8VOPw
+  playlist: 와서 나를 따르라 2027 (한국어)
+  archive_note: 84bb943c-4031-4abf-b6bc-6e5a90e8a8a5
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (master transcription)
+  toolset: Muse motion clips (W02 clip set); Shorts build (master-audio slice + burned Korean captions + localized end card); BGM −10 dB
+  qc: W02 clip set (passed W02 motion gate); contact-sheet QC PASS by Worker 201 (Korean captions + end card render correctly); voice slice from spliced master — no AI-host declaration; BGM bed −10.01 dB under voice; full decode 0 errors; freeze scan — only ≥0.33s identical run is the 2s end card (verified); description first line links the long episode; playlist read-back verified
+  locations: YouTube (above); Evernote archive note 84bb943c-4031-4abf-b6bc-6e5a90e8a8a5 (Video Artifacts notebook, ZIP cfm2027-w02-ko-funnel.zip MD5 e5b1d3f8d7bc7fb33eb2f7a1003e3e91, contains finished video); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02/finals/cfm-2027-w02-ko-funnel.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 2 — Matthew 2; Luke 2
+  language: ja
+  type: Long
+  title: 'わたしに従ってきなさい 2027 第2週（1月4日－10日）｜わたしたちはそのかたを拝みにきました ― マタイ2章；ルカ2章'
+  published: '2026-12-10'
+  url: https://youtu.be/-4MuOt8f8No
+  native_id: -4MuOt8f8No
+  playlist: わたしに従ってきなさい 2027（日本語）
+  archive_note: 5028e45a-e7cb-4e05-8066-c9be026c89ff
+  status: Live
+  machine: VM (splice, BGM mix/verify, Shorts build, upload, gates) + M1 mini (transcriptions, Remotion render, finish encode)
+  toolset: NotebookLM Audio Overview (JA expansion notebook) + frozen intro/outro splice (ja-intro-fixed.wav / fixed-outro-ja.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate PASS (name tokens 0; two voice clusters; 16/21 pinned quotations read matching pinned 口語訳 — four low scorers are the pack-annotated paraphrase/narrated entries); no AI self-ID block (master scan 0 AI tokens); TWO DOCUMENTED DEVIATIONS — John 10:14 scripted as verbatim quotation but not read (covered narratively), closing sentence 1 not read in body (frozen outro carries the complete fixed closing exactly once; same end state as published ZH/EN W02) — see CONTENT-GATE-KOJA; LENGTH PASS (body 22:34); SPLICE-QC PASS (master 1366.92s exact); BGM verify 7/7 windows −8.01/−8.02 dB; brightness mean YAVG 66.12 PASS with flag (night-scene image set, same as ZH/EN); final 1376.98 s, −16.39 LUFS / TP −1.12, full decode 0 errors; captions ja; playlist read-back 6 items, membership by ID verified; AI disclosure containsSyntheticMedia set via API update (echo True ×6; field not exposed on videos.list — same as W01/W10)
+  locations: YouTube (above); Evernote archive note 5028e45a-e7cb-4e05-8066-c9be026c89ff (Video Artifacts notebook, ZIP cfm2027-w02-ja-long.zip MD5 9d066e61c3906ddca768867146b5e782 — production package with spliced master; finished video 531,920,198 B exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 2 — Matthew 2; Luke 2
+  language: ja
+  type: Short (hook)
+  title: '2027 第2週｜その星を見て拝みにきました #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/TuUbuc8Ips8
+  native_id: TuUbuc8Ips8
+  playlist: わたしに従ってきなさい 2027（日本語）
+  archive_note: 044c7c53-93de-46e7-a7aa-aed38a52750b
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (master transcription)
+  toolset: Muse motion clips (W02 clip set); Shorts build (master-audio slice + burned Japanese captions + localized end card); BGM −10 dB
+  qc: W02 clip set (passed W02 motion gate); contact-sheet QC PASS by Worker 201 (Japanese captions + end card render correctly); voice slice from spliced master — no AI-host declaration; BGM bed −10.01 dB under voice; full decode 0 errors (first encode truncated by an external SIGTERM, rebuilt and re-verified); freeze scan — only ≥0.33s identical run is the 2s end card (verified); description first line links the long episode; playlist read-back verified
+  locations: YouTube (above); Evernote archive note 044c7c53-93de-46e7-a7aa-aed38a52750b (Video Artifacts notebook, ZIP cfm2027-w02-ja-hook.zip MD5 a7abfb15651b61747257d1b564c93d42, contains finished video); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02/finals/cfm-2027-w02-ja-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 2 — Matthew 2; Luke 2
+  language: ja
+  type: Short (funnel)
+  title: '2027 第2週｜知恵が加わり、背たけも伸び #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/Nns_oHCHMMo
+  native_id: Nns_oHCHMMo
+  playlist: わたしに従ってきなさい 2027（日本語）
+  archive_note: 409bafc3-0c5b-4bc2-9220-3cc4f940de76
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (master transcription)
+  toolset: Muse motion clips (W02 clip set); Shorts build (master-audio slice + burned Japanese captions + localized end card); BGM −10 dB
+  qc: W02 clip set (passed W02 motion gate); contact-sheet QC PASS by Worker 201 (Japanese captions + end card render correctly); voice slice from spliced master — no AI-host declaration; BGM bed −10.01 dB under voice; full decode 0 errors; description first line links the long episode; playlist read-back verified
+  locations: YouTube (above); Evernote archive note 409bafc3-0c5b-4bc2-9220-3cc4f940de76 (Video Artifacts notebook, ZIP cfm2027-w02-ja-funnel.zip MD5 4906628f29805a8eb655c02153df296f, contains finished video); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02/finals/cfm-2027-w02-ja-funnel.mp4
+
 
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
