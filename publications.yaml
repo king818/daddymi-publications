@@ -12504,6 +12504,57 @@ replaced_or_private:
   qc: W01 clip set (passed W01 motion gate); contact-sheet QC PASS by Worker 190 (Japanese captions + end card render correctly); voice slice from spliced master — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; playlist read-back verified
   locations: YouTube (above); Evernote archive note 43a168c5-0450-4b7c-8818-9f8f801959d5 (Video Artifacts notebook, ZIP cfm2027-w01-ja-funnel.zip MD5 61b4de11340d477319858366643f08a0, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-ja-funnel.mp4
 
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: hi
+  type: Long
+  title: 'आओ, मेरा अनुसरण करो 2027 सप्ताह 1 (28 दिसं–3 जन) | तेरे वचन के अनुसार मेरे साथ हो — मत्ती 1; लूका 1'
+  published: '2026-12-10'
+  url: https://youtu.be/vZ9PygKDAwY
+  native_id: vZ9PygKDAwY
+  playlist: आओ, मेरा अनुसरण करो 2027 (हिन्दी)
+  archive_note: 4627a8c8-8f15-466e-80f7-3cd2a940adcc
+  status: Live
+  machine: VM (splice, BGM mix/verify, finish encode, Shorts build, upload, gates) + M1 mini (transcriptions, Remotion render, intro-hi render)
+  toolset: NotebookLM Audio Overview (HI expansion notebook) + frozen intro/outro splice (hi-intro-fixed.wav / fixed-outro-hi.wav); faster-whisper-small gates; Remotion dv-remotion-template (HI fonts added: bundled Noto Serif Devanagari); intro-hi.mp4 from daddymi-intro-pilot hi branch; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (name tokens 0; two voice clusters F0 110.9/188.2 Hz; 15/15 register quotations present — pinned Lk 1:37 0.93, 1:38 key 0.96, Holland 0.89; UNPINNED faithful per boss ruling 2026-12-10, deviations ASR-only); AI self-ID statement at body 33.64–40.36s excised at splice per house rule; study-aid disclaimer retained (JA precedent); LENGTH PASS (body 20:07 in focus target 18–22); SPLICE-QC PASS; BGM verify 7/7 windows −8.01 dB; brightness mean YAVG 76.3; final 1222.60 s; captions hi; playlist read-back 3/3 new items verified by ID (6 total); AI disclosure containsSyntheticMedia set via API update (echo True ×3; field not exposed on videos.list — same as W10)
+  locations: YouTube (above); Evernote archive note 4627a8c8-8f15-466e-80f7-3cd2a940adcc (Video Artifacts notebook, ZIP cfm2027-w01-hi-long.zip MD5 5e1d7bdba356b5eaaba2ed1378d2689c — production package with spliced master; finished video 472,206,727 B exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: hi
+  type: Short (hook)
+  title: '2027 सप्ताह 1｜परमेश्वर के लिए कुछ भी असंभव नहीं #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/_6ojRJK_9lM
+  native_id: _6ojRJK_9lM
+  playlist: आओ, मेरा अनुसरण करो 2027 (हिन्दी)
+  archive_note: e48f49c7-fb7f-4267-9d14-bda01dd83300
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (master transcription)
+  toolset: Muse motion clips (W01 clip set); Shorts build (master-audio slice + burned Hindi captions, Noto Sans Devanagari + raqm shaping + localized end card); BGM −10 dB
+  qc: motion W median 13.00 (gate ≥ 3.0); contact-sheet QC PASS by Worker 197 (Hindi captions + end card render correctly; end-card separator is an em dash — Noto Devanagari lacks the middle-dot glyph); voice slice from spliced master — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; playlist read-back verified
+  locations: YouTube (above); Evernote archive note e48f49c7-fb7f-4267-9d14-bda01dd83300 (Video Artifacts notebook, ZIP cfm2027-w01-hi-hook.zip MD5 9d125c3e1262e8f28f106079e889b322, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-hi-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: hi
+  type: Short (funnel)
+  title: '2027 सप्ताह 1｜जब उत्तर आने में पूरी उम्र लग जाए #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/uaIeMXkxUSU
+  native_id: uaIeMXkxUSU
+  playlist: आओ, मेरा अनुसरण करो 2027 (हिन्दी)
+  archive_note: 47374016-50d1-4210-b351-ea146bf9d596
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (master transcription)
+  toolset: Muse motion clips (W01 clip set); Shorts build (master-audio slice + burned Hindi captions, Noto Sans Devanagari + raqm shaping + localized end card); BGM −10 dB
+  qc: motion W median 9.00 (gate ≥ 3.0); contact-sheet QC PASS by Worker 197 (Hindi captions + end card render correctly); funnel beat offsets for beats 4–6 reduced to 1.05s (10s clips vs 8.95s beats) so the video stream is full-length 55.60s and the end card carries no caption overlap — a silent ~1.4s truncation present in the JA funnel build was not repeated; voice slice from spliced master — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; playlist read-back verified
+  locations: YouTube (above); Evernote archive note 47374016-50d1-4210-b351-ea146bf9d596 (Video Artifacts notebook, ZIP cfm2027-w01-hi-funnel.zip MD5 6bb0c2328e3ec5dea7a7c5bc3169e2a2, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-hi-funnel.mp4
+
 
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
