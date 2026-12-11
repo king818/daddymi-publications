@@ -12657,6 +12657,108 @@ replaced_or_private:
   qc: W02 clip set (passed W02 motion gate); contact-sheet QC PASS by Worker 201 (Japanese captions + end card render correctly); voice slice from spliced master — no AI-host declaration; BGM bed −10.01 dB under voice; full decode 0 errors; description first line links the long episode; playlist read-back verified
   locations: YouTube (above); Evernote archive note 409bafc3-0c5b-4bc2-9220-3cc4f940de76 (Video Artifacts notebook, ZIP cfm2027-w02-ja-funnel.zip MD5 4906628f29805a8eb655c02153df296f, contains finished video); VM run folder podcast-runs/2026-12-02-cfm-2027-week-02/finals/cfm-2027-w02-ja-funnel.mp4
 
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 11 — Matthew 11–12; Luke 11
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第11週（3月8日–14日）｜我就使你們得安息 · 馬太福音 11–12；路加福音 11'
+  published: '2026-12-11'
+  url: https://youtu.be/sGqznZuqvAI
+  native_id: sGqznZuqvAI
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 4e5020c3-f997-4b26-8185-b00caa1d4a42
+  status: Live
+  machine: VM (splice, BGM mix/verify, finish encode, upload, gates) + M1 mini (Remotion render, QC transcriptions)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (fixed intro zh-intro-fixed.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (name tokens 0; neither body had an AI disclosure block — no splice cut; ZH Matt 12:12 Junshi variant "做善事" recorded as-read in CONTENT-GATE); SPLICE-QC PASS (master 1084.290 s, closing blessing exactly once); BGM verify 7/7 windows −8.01/−8.02 dB; brightness mean YAVG 73.8; final 1094.377 s; captions zh-Hans + zh-Hant; API read-back verify ALL-OK 2026-12-11
+  locations: YouTube (above); Evernote archive note 4e5020c3-f997-4b26-8185-b00caa1d4a42 (Gospel notebook, ZIP cfm2027-w11-zh-long.zip MD5 ef652c30d9c7e52c8586e516d1809ff0 — full production package with spliced master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-11-cfm-2027-week-11
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 11 — Matthew 11–12; Luke 11
+  language: zh
+  type: Short (hook)
+  title: '2027 第11週｜凡勞苦擔重擔的人 #Shorts'
+  published: '2026-12-11'
+  url: https://youtu.be/o4kDgznNbnQ
+  native_id: o4kDgznNbnQ
+  playlist: 來跟隨我 2027（中文）
+  archive_note: bad875f2-fa58-4ceb-9f46-21d1ca25fa8d
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-11
+  locations: YouTube (above); Evernote archive note bad875f2-fa58-4ceb-9f46-21d1ca25fa8d (Gospel notebook, ZIP cfm2027-w11-zh-hook.zip MD5 e24a519c0740068552b365088707d73e, contains finished video); VM run folder podcast-runs/2026-12-11-cfm-2027-week-11/finals/cfm-2027-w11-zh-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 11 — Matthew 11–12; Luke 11
+  language: zh
+  type: Short (funnel)
+  title: '2027 第11週｜我就使你們得安息 #Shorts'
+  published: '2026-12-11'
+  url: https://youtu.be/eYtdSoJjcBo
+  native_id: eYtdSoJjcBo
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 207a3d3e-41b2-4a5a-a87d-24f2ebf33820
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-11
+  locations: YouTube (above); Evernote archive note 207a3d3e-41b2-4a5a-a87d-24f2ebf33820 (Gospel notebook, ZIP cfm2027-w11-zh-funnel.zip MD5 ee3557a2a00f924b2002bacd544a825e, contains finished video); VM run folder podcast-runs/2026-12-11-cfm-2027-week-11/finals/cfm-2027-w11-zh-funnel.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 11 — Matthew 11–12; Luke 11
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 11 (Mar 8–14) | I Will Give You Rest — Matthew 11–12; Luke 11'
+  published: '2026-12-11'
+  url: https://youtu.be/_L3KVOWWQ9U
+  native_id: _L3KVOWWQ9U
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 0a5b83eb-4114-4eb9-9f99-f269d3423180
+  status: Live
+  machine: VM (splice, BGM mix/verify, finish encode, upload, gates) + M1 mini (Remotion render, master re-transcription)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (fixed intro en-intro-fixed.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (name tokens 0; neither body had an AI disclosure block — no splice cut); SPLICE-QC PASS (master 1282.121 s, closing blessing exactly once); BGM verify 7/7 windows −8.00/−8.01/−8.02 dB; brightness mean YAVG 77.0; final 1292.188 s; captions en; API read-back verify ALL-OK 2026-12-11; process note — EN finish encode run 1 was truncated by a VM restart and fully re-run to completion
+  locations: YouTube (above); Evernote archive note 0a5b83eb-4114-4eb9-9f99-f269d3423180 (Video Artifacts notebook, ZIP cfm2027-w11-en-long.zip MD5 15d37b3a777a096f29d10bba92faea87 — full production package with spliced master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-11-cfm-2027-week-11
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 11 — Matthew 11–12; Luke 11
+  language: en
+  type: Short (hook)
+  title: '2027 Week 11 | Come Unto Me, All Ye That Labour #Shorts'
+  published: '2026-12-11'
+  url: https://youtu.be/0sz0N-pn0rE
+  native_id: 0sz0N-pn0rE
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 087407a5-5341-4a59-9993-3a7b9c546132
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-11
+  locations: YouTube (above); Evernote archive note 087407a5-5341-4a59-9993-3a7b9c546132 (Video Artifacts notebook, ZIP cfm2027-w11-en-hook.zip MD5 4c6d8da14fd1b444ce7868a9b9fe858e, contains finished video); VM run folder podcast-runs/2026-12-11-cfm-2027-week-11/finals/cfm-2027-w11-en-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 11 — Matthew 11–12; Luke 11
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 11 | I Will Give You Rest #Shorts'
+  published: '2026-12-11'
+  url: https://youtu.be/EXML6EJBGA8
+  native_id: EXML6EJBGA8
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: a6847730-36e0-4e0a-a4f5-645000c5bf33
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-11; process note — first publish upload died mid-transfer leaving a P0D broken upload (9Hq-UB6ptF4), API-deleted and read-back-verified (0 items) before the successful re-upload EXML6EJBGA8
+  locations: YouTube (above); Evernote archive note a6847730-36e0-4e0a-a4f5-645000c5bf33 (Video Artifacts notebook, ZIP cfm2027-w11-en-funnel.zip MD5 04516f289239c4dfb0ceadfcfdecebdf, contains finished video); VM run folder podcast-runs/2026-12-11-cfm-2027-week-11/finals/cfm-2027-w11-en-funnel.mp4
+
 
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
