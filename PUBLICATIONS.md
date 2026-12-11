@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**871 public videos** · 125 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**871 public videos** · 131 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -971,7 +971,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 98581128 | Live | `3fy28MYXJh4` |
 | 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 0b744cd5 | Live | `bC5PpC4utKY` |
 
-## Replaced / Private versions (125)
+## Replaced / Private versions (131)
 
 Same productions, kept for the record — not public.
 
@@ -1160,13 +1160,19 @@ Same productions, kept for the record — not public.
 | 2026-12-09 | [2027 第9週｜你的信救了你](https://youtu.be/Jk_lsv1gYa4) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 81be88ba | 已發布 | `Jk_lsv1gYa4` |
 | 2026-12-09 | [2027 第9週｜祂在風暴中帶來平安](https://youtu.be/AshpFJ8dt8U) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 0b3c97ae | 已發布 | `AshpFJ8dt8U` |
 
-### 已取代 / Private · Come, Follow Me 2027 — English (6)
+### 已取代 / Private · Come, Follow Me 2027 — English (12)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
 | 2026-12-10 | [Come, Follow Me 2027 Week 10 (Mar 1–7) | These Twelve Jesus Sent Forth: Matthew 9–10; Mark 5; Luke 9](https://youtu.be/zm6NcZlGMlM) | Long | Come, Follow Me 2027 (English) | Archived · f0b84fe3 | Live | `zm6NcZlGMlM` |
 | 2026-12-10 | [2027 Week 10 | Be Not Afraid, Only Believe](https://youtu.be/J6ZyDPD5pDE) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 7eb5ad38 | Live | `J6ZyDPD5pDE` |
 | 2026-12-10 | [2027 Week 10 | These Twelve Jesus Sent Forth](https://youtu.be/B3Gm7HEo-GA) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 900f1cd8 | Live | `B3Gm7HEo-GA` |
+| 2026-12-10 | [와서 나를 따르라 2027 제1주 (12월 28일–1월 3일) | 말씀대로 내게 이루어지이다 — 마태복음 1장; 누가복음 1장](https://youtu.be/X8-nsVcHmoM) | Long | 와서 나를 따르라 2027 (한국어) | Archived · 3d31c506 | Live | `X8-nsVcHmoM` |
+| 2026-12-10 | [2027 제1주｜하나님의 모든 말씀은 능하지 못하심이 없느니라](https://youtu.be/6-URExIX7o0) | Short (hook) | 와서 나를 따르라 2027 (한국어) | Archived · 956c2345 | Live | `6-URExIX7o0` |
+| 2026-12-10 | [2027 제1주｜답이 평생 걸릴 때](https://youtu.be/gxUv360rcdU) | Short (funnel) | 와서 나를 따르라 2027 (한국어) | Archived · d9825f32 | Live | `gxUv360rcdU` |
+| 2026-12-10 | [わたしに従ってきなさい 2027 第1週（12月28日－1月3日）｜お言葉どおりこの身に成りますように ― マタイ1章；ルカ1章](https://youtu.be/pya7pHYhVyA) | Long | わたしに従ってきなさい 2027（日本語） | Archived · a778df9d | Live | `pya7pHYhVyA` |
+| 2026-12-10 | [2027 第1週｜神にはできないことはない](https://youtu.be/gZUczslA-bg) | Short (hook) | わたしに従ってきなさい 2027（日本語） | Archived · 0de1fac1 | Live | `gZUczslA-bg` |
+| 2026-12-10 | [2027 第1週｜答えが一生かかるほど遅いとき](https://youtu.be/ox6m04KFoOo) | Short (funnel) | わたしに従ってきなさい 2027（日本語） | Archived · 43a168c5 | Live | `ox6m04KFoOo` |
 | 2026-12-09 | [Come, Follow Me 2027 Week 9 (Feb 22–28) | Thy Faith Hath Saved Thee — Matthew 8; Mark 2–4; Luke 7](https://youtu.be/zpl_88ie9RA) | Long | Come, Follow Me 2027 (English) | Archived · 595b2260 | Live | `zpl_88ie9RA` |
 | 2026-12-09 | [2027 Week 9 | Thy Faith Hath Saved Thee](https://youtu.be/gvMGDBbD8Zk) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 752b0da0 | Live | `gvMGDBbD8Zk` |
 | 2026-12-09 | [2027 Week 9 | Peace in the Storm](https://youtu.be/pSg4SclpUFM) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 98b13c08 | Live | `pSg4SclpUFM` |
