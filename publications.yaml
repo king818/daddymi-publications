@@ -12402,6 +12402,108 @@ replaced_or_private:
   qc: motion clips contact-sheet PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-10
   locations: YouTube (above); Evernote archive note 900f1cd8-34d4-4a82-baf6-fd09b44121f1 (Video Artifacts notebook, ZIP cfm2027-w10-en-funnel.zip MD5 7004eae0957046fd035c653a42bc2a76, contains finished video); VM run folder podcast-runs/2026-12-10-cfm-2027-week-10/finals/cfm-2027-w10-en-funnel.mp4
 
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: ko
+  type: Long
+  title: '와서 나를 따르라 2027 제1주 (12월 28일–1월 3일) | 말씀대로 내게 이루어지이다 — 마태복음 1장; 누가복음 1장'
+  published: '2026-12-10'
+  url: https://youtu.be/X8-nsVcHmoM
+  native_id: X8-nsVcHmoM
+  playlist: 와서 나를 따르라 2027 (한국어)
+  archive_note: 3d31c506-bfc6-4952-817b-2e640beaa323
+  status: Live
+  machine: VM (splice, BGM mix/verify, finish encode, Shorts build, upload, gates) + M1 mini (transcriptions, Remotion render)
+  toolset: NotebookLM Audio Overview (KO expansion notebook) + frozen intro/outro splice (ko-intro-fixed.wav / fixed-outro-ko.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (name tokens 0; two voice clusters; 14/14 pinned quotations present — ASR garbles only); AI self-ID block at body 57.44–98.84s excised at splice per house rule; LENGTH PASS under CFM length-standard multi-chapter allowance (body 26:40 ≤ 28:00; Matthew 1 + Luke 1, one unifying thread); SPLICE-QC PASS; BGM verify 7/7 windows −8.01/−8.02 dB; brightness mean YAVG 77.6; final 1579.93 s; captions ko; playlist read-back 3 items, membership by ID verified; AI disclosure containsSyntheticMedia set via API update (echo True ×6; field not exposed on videos.list — same as W10)
+  locations: YouTube (above); Evernote archive note 3d31c506-bfc6-4952-817b-2e640beaa323 (Video Artifacts notebook, ZIP cfm2027-w01-ko-long.zip MD5 f0465ac46222b638e68252f8261d14d9 — production package with spliced master; finished video 610,405,891 B exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: ko
+  type: Short (hook)
+  title: '2027 제1주｜하나님의 모든 말씀은 능하지 못하심이 없느니라 #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/6-URExIX7o0
+  native_id: 6-URExIX7o0
+  playlist: 와서 나를 따르라 2027 (한국어)
+  archive_note: 956c2345-cca6-4dca-ae79-8c6968f4730c
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (master transcription)
+  toolset: Muse motion clips (W01 clip set); Shorts build (master-audio slice + burned Korean captions + localized end card); BGM −10 dB
+  qc: W01 clip set (passed W01 motion gate); contact-sheet QC PASS by Worker 190 (Korean captions + end card render correctly); voice slice from spliced master — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; playlist read-back verified
+  locations: YouTube (above); Evernote archive note 956c2345-cca6-4dca-ae79-8c6968f4730c (Video Artifacts notebook, ZIP cfm2027-w01-ko-hook.zip MD5 b04a89ad16ed6694224326db950e836b, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-ko-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: ko
+  type: Short (funnel)
+  title: '2027 제1주｜답이 평생 걸릴 때 #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/gxUv360rcdU
+  native_id: gxUv360rcdU
+  playlist: 와서 나를 따르라 2027 (한국어)
+  archive_note: d9825f32-2b94-4f94-8043-05b8303c69ea
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (master transcription)
+  toolset: Muse motion clips (W01 clip set); Shorts build (master-audio slice + burned Korean captions + localized end card); BGM −10 dB
+  qc: W01 clip set (passed W01 motion gate); contact-sheet QC PASS by Worker 190 (Korean captions + end card render correctly); voice slice from spliced master — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; playlist read-back verified
+  locations: YouTube (above); Evernote archive note d9825f32-2b94-4f94-8043-05b8303c69ea (Video Artifacts notebook, ZIP cfm2027-w01-ko-funnel.zip MD5 6afba8a3634ea974d1d7541e0974a289, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-ko-funnel.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: ja
+  type: Long
+  title: 'わたしに従ってきなさい 2027 第1週（12月28日－1月3日）｜お言葉どおりこの身に成りますように ― マタイ1章；ルカ1章'
+  published: '2026-12-10'
+  url: https://youtu.be/pya7pHYhVyA
+  native_id: pya7pHYhVyA
+  playlist: わたしに従ってきなさい 2027（日本語）
+  archive_note: a778df9d-1956-4bb7-9f66-8020bc50c9a1
+  status: Live
+  machine: VM (splice, BGM mix/verify, finish encode, Shorts build, upload, gates) + M1 mini (transcriptions, Remotion render)
+  toolset: NotebookLM Audio Overview (JA expansion notebook) + frozen intro/outro splice (ja-intro-fixed.wav / fixed-outro-ja.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (name tokens 0; two voice clusters; 14/14 pinned quotations present — ASR garbles only); no AI self-ID (study-aid disclaimer retained per W10 precedent, documented in CONTENT-GATE-KOJA); length 18:41 in range; SPLICE-QC PASS; BGM verify 7/7 windows −8.01/−8.02 dB; brightness mean YAVG 77.2; final 1144.81 s; captions ja; playlist read-back 3 items, membership by ID verified; AI disclosure containsSyntheticMedia set via API update (echo True ×6; field not exposed on videos.list — same as W10)
+  locations: YouTube (above); Evernote archive note a778df9d-1956-4bb7-9f66-8020bc50c9a1 (Video Artifacts notebook, ZIP cfm2027-w01-ja-long.zip MD5 51636c6986d93a29278f99f47560744f — production package with spliced master; finished video 442,251,685 B exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: ja
+  type: Short (hook)
+  title: '2027 第1週｜神にはできないことはない #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/gZUczslA-bg
+  native_id: gZUczslA-bg
+  playlist: わたしに従ってきなさい 2027（日本語）
+  archive_note: 0de1fac1-a84c-4352-b9c9-2ee867c5219e
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (master transcription)
+  toolset: Muse motion clips (W01 clip set); Shorts build (master-audio slice + burned Japanese captions + localized end card); BGM −10 dB
+  qc: W01 clip set (passed W01 motion gate); contact-sheet QC PASS by Worker 190 (Japanese captions + end card render correctly); voice slice from spliced master — no AI-host declaration; BGM bed −10.02 dB under voice; description first line links the long episode; playlist read-back verified
+  locations: YouTube (above); Evernote archive note 0de1fac1-a84c-4352-b9c9-2ee867c5219e (Video Artifacts notebook, ZIP cfm2027-w01-ja-hook.zip MD5 b63a1324369529d11e86bdc108b66be1, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-ja-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 1 — Matthew 1; Luke 1
+  language: ja
+  type: Short (funnel)
+  title: '2027 第1週｜答えが一生かかるほど遅いとき #Shorts'
+  published: '2026-12-10'
+  url: https://youtu.be/ox6m04KFoOo
+  native_id: ox6m04KFoOo
+  playlist: わたしに従ってきなさい 2027（日本語）
+  archive_note: 43a168c5-0450-4b7c-8818-9f8f801959d5
+  status: Live
+  machine: VM (Shorts build, upload) + M1 mini (master transcription)
+  toolset: Muse motion clips (W01 clip set); Shorts build (master-audio slice + burned Japanese captions + localized end card); BGM −10 dB
+  qc: W01 clip set (passed W01 motion gate); contact-sheet QC PASS by Worker 190 (Japanese captions + end card render correctly); voice slice from spliced master — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; playlist read-back verified
+  locations: YouTube (above); Evernote archive note 43a168c5-0450-4b7c-8818-9f8f801959d5 (Video Artifacts notebook, ZIP cfm2027-w01-ja-funnel.zip MD5 61b4de11340d477319858366643f08a0, contains finished video); VM run folder podcast-runs/2026-12-01-cfm-2027-week-01/finals/cfm-2027-w01-ja-funnel.mp4
+
 
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
