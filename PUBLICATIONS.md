@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**883 public videos** · 146 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 445 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**888 public videos** · 146 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 445 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -982,6 +982,21 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [Come, Follow Me 2027 Week 1 (Dec 28–Jan 3) | Be It unto Me According to Thy Word — Matthew 1; Luke 1](https://youtu.be/ognW2JNHimo) | Long | Come, Follow Me 2027 (English) | Archived · feacc967 | Live | `ognW2JNHimo` |
 | 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 98581128 | Live | `3fy28MYXJh4` |
 | 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 0b744cd5 | Live | `bC5PpC4utKY` |
+
+## At Your Command Podcast — 中文（1）
+
+| 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
+|---|---|---|---|---|---|---|
+| 2026-12-12 | [《听你号令》播客 第1集｜有效的命令极其简短 · 《At Your Command》本书介绍 + 第一点](https://youtu.be/WxtNUpIzheY) | 長集 | 《听你号令》播客 · At Your Command Podcast | 已存档 · d0c44ec5 | 已發布 | `WxtNUpIzheY` |
+
+## At Your Command Podcast — English (4)
+
+| 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
+|---|---|---|---|---|---|---|
+| 2026-12-12 | [At Your Command Podcast EP01 | Why Spiritual Commands Must Be Brief](https://youtu.be/Sydo8iwchKg) | Long | 《听你号令》播客 · At Your Command Podcast | Archived · d0c44ec5 | Live | `Sydo8iwchKg` |
+| 2026-12-12 | [At Your Command ポッドキャスト 第2話｜あなたはいつも命令している · 第2ポイント](https://youtu.be/VmDsG5Q8MH8) | Long | 《听你号令》播客 · At Your Command Podcast | Archived · 020203cb | Live | `VmDsG5Q8MH8` |
+| 2026-12-12 | [At Your Command 팟캐스트 2화 | 당신은 언제나 명령하고 있다 · 2번 포인트](https://youtu.be/k5MFcIr2fiI) | Long | 《听你号令》播客 · At Your Command Podcast | Archived · 020203cb | Live | `k5MFcIr2fiI` |
+| 2026-12-12 | [At Your Command पॉडकास्ट एपिसोड 2 | आप सदैव आदेश दे रहे हैं · बिंदु 2](https://youtu.be/LqujScqNjks) | Long | 《听你号令》播客 · At Your Command Podcast | Archived · 020203cb | Live | `LqujScqNjks` |
 
 ## Replaced / Private versions (146)
 

@@ -10971,6 +10971,66 @@ publications:
   native_id: zalZBNqmU5E
   playlist: 매일의 말씀 · 한국어
   status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: EP01 — Introducing the Book + Point 1 (The Effective Command Is Brief)
+  language: zh
+  type: Long
+  title: '《听你号令》播客 第1集｜有效的命令极其简短 · 《At Your Command》本书介绍 + 第一点'
+  published: '2026-12-12'
+  url: https://youtu.be/WxtNUpIzheY
+  native_id: WxtNUpIzheY
+  playlist: 《听你号令》播客 · At Your Command Podcast
+  archive_note: d0c44ec5-ae9c-43c4-9249-e37e5c6463d2
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: EP01 — Introducing the Book + Point 1 (The Effective Command Is Brief)
+  language: en
+  type: Long
+  title: 'At Your Command Podcast EP01 | Why Spiritual Commands Must Be Brief'
+  published: '2026-12-12'
+  url: https://youtu.be/Sydo8iwchKg
+  native_id: Sydo8iwchKg
+  playlist: 《听你号令》播客 · At Your Command Podcast
+  archive_note: d0c44ec5-ae9c-43c4-9249-e37e5c6463d2
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: EP02 — Point 2 (You Are Always Decreeing)
+  language: ja
+  type: Long
+  title: 'At Your Command ポッドキャスト 第2話｜あなたはいつも命令している · 第2ポイント'
+  published: '2026-12-12'
+  url: https://youtu.be/VmDsG5Q8MH8
+  native_id: VmDsG5Q8MH8
+  playlist: 《听你号令》播客 · At Your Command Podcast
+  archive_note: 020203cb-78f9-4384-9553-4d791c08bbbe
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: EP02 — Point 2 (You Are Always Decreeing)
+  language: ko
+  type: Long
+  title: 'At Your Command 팟캐스트 2화 | 당신은 언제나 명령하고 있다 · 2번 포인트'
+  published: '2026-12-12'
+  url: https://youtu.be/k5MFcIr2fiI
+  native_id: k5MFcIr2fiI
+  playlist: 《听你号令》播客 · At Your Command Podcast
+  archive_note: 020203cb-78f9-4384-9553-4d791c08bbbe
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: EP02 — Point 2 (You Are Always Decreeing)
+  language: hi
+  type: Long
+  title: 'At Your Command पॉडकास्ट एपिसोड 2 | आप सदैव आदेश दे रहे हैं · बिंदु 2'
+  published: '2026-12-12'
+  url: https://youtu.be/LqujScqNjks
+  native_id: LqujScqNjks
+  playlist: 《听你号令》播客 · At Your Command Podcast
+  archive_note: 020203cb-78f9-4384-9553-4d791c08bbbe
+  status: Public
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026
