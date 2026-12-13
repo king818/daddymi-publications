@@ -11031,6 +11031,105 @@ publications:
   playlist: 《听你号令》播客 · At Your Command Podcast
   archive_note: 020203cb-78f9-4384-9553-4d791c08bbbe
   status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Philippians 2:13
+  language: en
+  type: Long
+  title: 'Daily Verse 2026-12-11 · Philippians 2:13 | God Works in You — To Will and to Act'
+  published: '2026-12-12'
+  url: https://youtu.be/7iEyjhxNTOw
+  native_id: 7iEyjhxNTOw
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Philippians 2:13
+  language: en
+  type: Short (short-hook)
+  title: 'Daily Verse 2026-12-11 | Philippians 2:13 The Desire Itself Is His Working #Shorts'
+  published: '2026-12-12'
+  url: https://www.youtube.com/shorts/vN_XdeOzUxo
+  native_id: vN_XdeOzUxo
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Philippians 2:13
+  language: en
+  type: Short (short-funnel)
+  title: 'Daily Verse 2026-12-11 | Philippians 2:13 What Desire Is He Working in You Today? #Shorts'
+  published: '2026-12-12'
+  url: https://www.youtube.com/shorts/31_a_xOjsgg
+  native_id: 31_a_xOjsgg
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Philippians 2:13
+  language: ja
+  type: Long
+  title: '毎日の聖句 2026-12-11 · ネヴィル解読｜ピリピ人への手紙 2:13 願いも実現も、神がうちに働かれる'
+  published: '2026-12-12'
+  url: https://youtu.be/cJT5tPhqtX8
+  native_id: cJT5tPhqtX8
+  playlist: 毎日の聖句 · 日本語
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Philippians 2:13
+  language: ja
+  type: Short (short-hook)
+  title: '毎日の聖句 2026-12-11｜ピリピ人への手紙 2:13 願いが起きること自体が神の働き #Shorts'
+  published: '2026-12-12'
+  url: https://www.youtube.com/shorts/mM5SYtKceMM
+  native_id: mM5SYtKceMM
+  playlist: 毎日の聖句 · 日本語
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Philippians 2:13
+  language: ja
+  type: Short (short-funnel)
+  title: '毎日の聖句 2026-12-11｜ピリピ人への手紙 2:13 今日、心にある願いは何ですか #Shorts'
+  published: '2026-12-12'
+  url: https://www.youtube.com/shorts/yfCcNhXrNHk
+  native_id: yfCcNhXrNHk
+  playlist: 毎日の聖句 · 日本語
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Philippians 2:13
+  language: ko
+  type: Long
+  title: '매일의 말씀 2026-12-11 · 네빌 해설｜빌립보서 2:13 소원도 행함도 하나님이 너희 안에서 행하신다'
+  published: '2026-12-12'
+  url: https://youtu.be/9fpzmTbQKgk
+  native_id: 9fpzmTbQKgk
+  playlist: 매일의 말씀 · 한국어
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Philippians 2:13
+  language: ko
+  type: Short (short-hook)
+  title: '매일의 말씀 2026-12-11｜빌립보서 2:13 소원이 일어나는 것 자체가 하나님의 일하심 #Shorts'
+  published: '2026-12-12'
+  url: https://www.youtube.com/shorts/b2Qp2uh14gQ
+  native_id: b2Qp2uh14gQ
+  playlist: 매일의 말씀 · 한국어
+  status: Public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Philippians 2:13
+  language: ko
+  type: Short (short-funnel)
+  title: '매일의 말씀 2026-12-11｜빌립보서 2:13 오늘 마음에 있는 소원은 무엇입니까 #Shorts'
+  published: '2026-12-12'
+  url: https://www.youtube.com/shorts/5W_QuuULHoA
+  native_id: 5W_QuuULHoA
+  playlist: 매일의 말씀 · 한국어
+  status: Public
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026

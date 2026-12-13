@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**888 public videos** · 146 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 445 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**897 public videos** · 146 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -489,7 +489,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/pvP-BoX9vN0)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜聖經是你自己意識的自傳</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 1f8daa60 | 已發布 | `pvP-BoX9vN0` |
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/zMRz5A8ZLyg)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜你不是等著被組裝的人</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d7f07ddb | 已發布 | `zMRz5A8ZLyg` |
 
-## Daily Verse · Neville Readings — English (286)
+## Daily Verse · Neville Readings — English (295)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
@@ -502,6 +502,15 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-12 | [2026-12-11 · Romans 3:25](https://youtu.be/JX5w4NNyEYE)<br><sub>매일의 말씀 2026-12-11 · 네빌 해설｜로마서 3:25 화목제물 — 간과된 옛 죄</sub> | Long | 매일의 말씀 · 한국어 | Not archived yet | Live | `JX5w4NNyEYE` |
 | 2026-12-12 | [2026-12-11 · Romans 3:25](https://www.youtube.com/shorts/vmgunGFAIQg)<br><sub>매일의 말씀 2026-12-11｜로마서 3:25 덮음은 하나님이 먼저 예비하셨다</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Not archived yet | Live | `vmgunGFAIQg` |
 | 2026-12-12 | [2026-12-11 · Romans 3:25](https://www.youtube.com/shorts/zalZBNqmU5E)<br><sub>매일의 말씀 2026-12-11｜로마서 3:25 마음에 남아 있는 옛 기록은 무엇입니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Not archived yet | Live | `zalZBNqmU5E` |
+| 2026-12-12 | [2026-12-11 · Philippians 2:13](https://youtu.be/7iEyjhxNTOw)<br><sub>Daily Verse 2026-12-11 · Philippians 2:13 | God Works in You — To Will and to Act</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Not archived yet | Live | `7iEyjhxNTOw` |
+| 2026-12-12 | [2026-12-11 · Philippians 2:13](https://www.youtube.com/shorts/vN_XdeOzUxo)<br><sub>Daily Verse 2026-12-11 | Philippians 2:13 The Desire Itself Is His Working</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Not archived yet | Live | `vN_XdeOzUxo` |
+| 2026-12-12 | [2026-12-11 · Philippians 2:13](https://www.youtube.com/shorts/31_a_xOjsgg)<br><sub>Daily Verse 2026-12-11 | Philippians 2:13 What Desire Is He Working in You Today?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Not archived yet | Live | `31_a_xOjsgg` |
+| 2026-12-12 | [2026-12-11 · Philippians 2:13](https://youtu.be/cJT5tPhqtX8)<br><sub>毎日の聖句 2026-12-11 · ネヴィル解読｜ピリピ人への手紙 2:13 願いも実現も、神がうちに働かれる</sub> | Long | 毎日の聖句 · 日本語 | Not archived yet | Live | `cJT5tPhqtX8` |
+| 2026-12-12 | [2026-12-11 · Philippians 2:13](https://www.youtube.com/shorts/mM5SYtKceMM)<br><sub>毎日の聖句 2026-12-11｜ピリピ人への手紙 2:13 願いが起きること自体が神の働き</sub> | Short (short-hook) | 毎日の聖句 · 日本語 | Not archived yet | Live | `mM5SYtKceMM` |
+| 2026-12-12 | [2026-12-11 · Philippians 2:13](https://www.youtube.com/shorts/yfCcNhXrNHk)<br><sub>毎日の聖句 2026-12-11｜ピリピ人への手紙 2:13 今日、心にある願いは何ですか</sub> | Short (short-funnel) | 毎日の聖句 · 日本語 | Not archived yet | Live | `yfCcNhXrNHk` |
+| 2026-12-12 | [2026-12-11 · Philippians 2:13](https://youtu.be/9fpzmTbQKgk)<br><sub>매일의 말씀 2026-12-11 · 네빌 해설｜빌립보서 2:13 소원도 행함도 하나님이 너희 안에서 행하신다</sub> | Long | 매일의 말씀 · 한국어 | Not archived yet | Live | `9fpzmTbQKgk` |
+| 2026-12-12 | [2026-12-11 · Philippians 2:13](https://www.youtube.com/shorts/b2Qp2uh14gQ)<br><sub>매일의 말씀 2026-12-11｜빌립보서 2:13 소원이 일어나는 것 자체가 하나님의 일하심</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Not archived yet | Live | `b2Qp2uh14gQ` |
+| 2026-12-12 | [2026-12-11 · Philippians 2:13](https://www.youtube.com/shorts/5W_QuuULHoA)<br><sub>매일의 말씀 2026-12-11｜빌립보서 2:13 오늘 마음에 있는 소원은 무엇입니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Not archived yet | Live | `5W_QuuULHoA` |
 | 2026-12-03 | [2026-12-03 · Matthew 24:42](https://youtu.be/sA3Av8RGau0)<br><sub>Daily Verse 2026-12-03 · Matthew 24:42 | Watch Therefore — Awake, Not Anxious</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 843750fd | Live | `sA3Av8RGau0` |
 | 2026-12-03 | [2026-12-03 · Matthew 24:42](https://www.youtube.com/shorts/b2k4n9Ktp0s)<br><sub>Daily Verse 2026-12-03 | Matthew 24:42 Watch Therefore</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 843750fd | Live | `b2k4n9Ktp0s` |
 | 2026-12-03 | [2026-12-03 · Matthew 24:42](https://www.youtube.com/shorts/bX2zkPNrIKY)<br><sub>Daily Verse 2026-12-03 | Matthew 24:42 What Feeling Will You Fall Asleep In Tonight?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 843750fd | Live | `bX2zkPNrIKY` |
