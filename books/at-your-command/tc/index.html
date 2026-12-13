@@ -70,6 +70,13 @@
   ol.pts{columns:2; column-gap:34px; margin:10px 0 4px 20px;}
   ol.pts li{margin:0 0 7px; break-inside:avoid; font-size:15.5px;}
   .mmimg{width:100%; border:1px solid var(--line); border-radius:10px; margin-top:12px; background:#fff;}
+  .gateform{max-width:440px; margin:16px auto 0; text-align:left;}
+  .gateform label{display:block; font-size:14.5px; color:var(--muted); margin:10px 0 0;}
+  .gateform input{width:100%; padding:11px 14px; margin-top:4px; border:1px solid var(--line); border-radius:10px; font-size:16px; font-family:inherit; background:#fff; color:var(--ink);}
+  .gateform .btn{width:100%; margin-top:16px;}
+  .gatenote{font-size:13.5px; color:var(--muted); margin-top:12px; text-align:center;}
+  .gatewait{display:none; font-size:14.5px; color:var(--muted); margin-top:14px; text-align:center;}
+  .gateok{display:none; text-align:center; margin-top:16px;}
   @media (max-width:560px){h1{font-size:27px;} section{padding:22px 18px 18px;}
     .langbar{gap:5px; padding:14px 12px 0;} .langbar a{font-size:12.5px; padding:4px 9px;}
     .langbar .langsep{display:none;} .backbar{padding:10px 12px 0;} .sitehead{padding:10px 12px 0;}
@@ -140,7 +147,22 @@
   <section>
     <h2>免費下載中文全譯本</h2>
     <p>《At Your Command》中文全譯本 PDF（君喜翻譯整理），免費下載，慢慢讀。</p>
-    <p style="text-align:center; margin-top:16px;"><a class="btn" href="/books/at-your-command/at-your-command-zh.pdf">下載 PDF（中文全譯本）</a></p>
+    <p>下載完全免費。先留下你的名字和郵箱，成為我們的免費會員——讓我們知道你是誰，新集和新內容出來時第一時間通知你；也歡迎你回信分享讀後感，幫我們把以後的內容做得更好。你的資料只用於通知與回饋，絕不外流。</p>
+    <form class="gateform" data-aycgate method="post" action="https://buttondown.com/api/emails/embed-subscribe/daddymi" target="_blank" rel="noopener">
+      <label>名字<input type="text" name="metadata__name" required autocomplete="name" placeholder="你的名字"></label>
+      <label>郵箱<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label>
+      <input type="hidden" name="embed" value="1">
+      <input type="hidden" name="tag" value="at-your-command">
+      <button class="btn" type="submit">成為免費會員並下載</button>
+      <p class="gatenote">提交後會打開確認頁，按提示完成確認即訂閱成功；下載按鈕會出現在本頁這裡。</p>
+      <p class="gatewait">正在提交……</p>
+    </form>
+    <noscript><p class="gatenote">此表單需要在瀏覽器中提交；也可以來信 support@daddymi777.com 索取 PDF。</p></noscript>
+    <div class="gateok">
+      <p>謝謝你，歡迎成為我們的讀者會員！</p>
+      <p style="margin-top:12px;"><a class="btn" data-aycdl href="#" download>下載 PDF（中文全譯本）</a></p>
+      <p class="gatenote">確認信已經寄出，點一下信裡的連結，新集出來我們就能通知你了。</p>
+    </div>
   </section>
   <section>
     <h2>關於作者</h2>
@@ -153,5 +175,6 @@
   </footer>
 </div>
 <script src="/assets/region-media-v1.js" defer></script>
+<script src="/assets/ayc-gate-v1.js" defer></script>
 </body>
 </html>
