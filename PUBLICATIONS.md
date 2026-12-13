@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**871 public videos** · 146 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 433 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
+**883 public videos** · 146 replaced/private versions · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 445 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 4 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -325,10 +325,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/HYBj9c6Z5EU)<br><sub>2026 Week 45 | God Goes to the Exiles | Ezekiel</sub> | Short (hook) | Come, Follow Me 2026 (English) | Archived · 777370cb | Live | `HYBj9c6Z5EU` |
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/oCqZeKxPCdE)<br><sub>2026 Week 45 | A Heart of Flesh, Not Stone | Ezekiel</sub> | Short (funnel) | Come, Follow Me 2026 (English) | Archived · f18bffbe | Live | `oCqZeKxPCdE` |
 
-## 每日經文 · Neville 解讀 — 中文（156）
+## 每日經文 · Neville 解讀 — 中文（159）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | [2026-12-11 · 羅馬書 3:25](https://youtu.be/d1b-ud8PB7s)<br><sub>每日經文 2026-12-11 · Neville 解讀｜羅馬書 3:25 神設立耶穌作挽回祭——舊帳已被寬容</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `d1b-ud8PB7s` |
+| 2026-12-12 | [2026-12-11 · 羅馬書 3:25](https://www.youtube.com/shorts/Sy8FXbh6e5I)<br><sub>每日經文 2026-12-11｜羅馬書 3:25 挽回祭是神先設立的</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `Sy8FXbh6e5I` |
+| 2026-12-12 | [2026-12-11 · 羅馬書 3:25](https://www.youtube.com/shorts/7UCgdU4-ink)<br><sub>每日經文 2026-12-11｜羅馬書 3:25 你心裡還留著哪一筆舊記錄？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `7UCgdU4-ink` |
 | 2026-12-03 | [2026-12-03 · 馬太福音 24:42](https://youtu.be/ONPSQoxC9gw)<br><sub>每日經文 2026-12-03 · Neville 解讀｜馬太福音 24:42 你們要警醒——醒著等候主來到</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 941b9c6d | 已發布 | `ONPSQoxC9gw` |
 | 2026-12-03 | [2026-12-03 · 馬太福音 24:42](https://www.youtube.com/shorts/Ka_v-WYdfcU)<br><sub>每日經文 2026-12-03｜馬太福音 24:42 你們要警醒</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 941b9c6d | 已發布 | `Ka_v-WYdfcU` |
 | 2026-12-03 | [2026-12-03 · 馬太福音 24:42](https://www.youtube.com/shorts/Ama5O0IdE1k)<br><sub>每日經文 2026-12-03｜馬太福音 24:42 今晚入睡前，你願意帶著哪一個感覺睡去？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 941b9c6d | 已發布 | `Ama5O0IdE1k` |
@@ -486,10 +489,19 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/pvP-BoX9vN0)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜聖經是你自己意識的自傳</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 1f8daa60 | 已發布 | `pvP-BoX9vN0` |
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/zMRz5A8ZLyg)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜你不是等著被組裝的人</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d7f07ddb | 已發布 | `zMRz5A8ZLyg` |
 
-## Daily Verse · Neville Readings — English (277)
+## Daily Verse · Neville Readings — English (286)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | [2026-12-11 · Romans 3:25](https://youtu.be/Llw0s3W4qBU)<br><sub>Daily Verse 2026-12-11 · Romans 3:25 | A Sacrifice of Atonement — The Old Record Passed Over</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Not archived yet | Live | `Llw0s3W4qBU` |
+| 2026-12-12 | [2026-12-11 · Romans 3:25](https://www.youtube.com/shorts/5EddbG_hsXw)<br><sub>Daily Verse 2026-12-11 | Romans 3:25 God Presented Christ</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Not archived yet | Live | `5EddbG_hsXw` |
+| 2026-12-12 | [2026-12-11 · Romans 3:25](https://www.youtube.com/shorts/uJzP-hPtA10)<br><sub>Daily Verse 2026-12-11 | Romans 3:25 What Old Record Are You Still Carrying?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Not archived yet | Live | `uJzP-hPtA10` |
+| 2026-12-12 | [2026-12-11 · Romans 3:25](https://youtu.be/ZLA5PME0qxQ)<br><sub>毎日の聖句 2026-12-11 · ネヴィル解読｜ローマ人への手紙 3:25 あがないの供え物——見のがされた罪</sub> | Long | 毎日の聖句 · 日本語 | Not archived yet | Live | `ZLA5PME0qxQ` |
+| 2026-12-12 | [2026-12-11 · Romans 3:25](https://www.youtube.com/shorts/gz6a0I9iNPI)<br><sub>毎日の聖句 2026-12-11｜ローマ人への手紙 3:25 覆いは神が先に備えられた</sub> | Short (short-hook) | 毎日の聖句 · 日本語 | Not archived yet | Live | `gz6a0I9iNPI` |
+| 2026-12-12 | [2026-12-11 · Romans 3:25](https://www.youtube.com/shorts/sBVDyAQljUA)<br><sub>毎日の聖句 2026-12-11｜ローマ人への手紙 3:25 心に残る古い記録は何ですか</sub> | Short (short-funnel) | 毎日の聖句 · 日本語 | Not archived yet | Live | `sBVDyAQljUA` |
+| 2026-12-12 | [2026-12-11 · Romans 3:25](https://youtu.be/JX5w4NNyEYE)<br><sub>매일의 말씀 2026-12-11 · 네빌 해설｜로마서 3:25 화목제물 — 간과된 옛 죄</sub> | Long | 매일의 말씀 · 한국어 | Not archived yet | Live | `JX5w4NNyEYE` |
+| 2026-12-12 | [2026-12-11 · Romans 3:25](https://www.youtube.com/shorts/vmgunGFAIQg)<br><sub>매일의 말씀 2026-12-11｜로마서 3:25 덮음은 하나님이 먼저 예비하셨다</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Not archived yet | Live | `vmgunGFAIQg` |
+| 2026-12-12 | [2026-12-11 · Romans 3:25](https://www.youtube.com/shorts/zalZBNqmU5E)<br><sub>매일의 말씀 2026-12-11｜로마서 3:25 마음에 남아 있는 옛 기록은 무엇입니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Not archived yet | Live | `zalZBNqmU5E` |
 | 2026-12-03 | [2026-12-03 · Matthew 24:42](https://youtu.be/sA3Av8RGau0)<br><sub>Daily Verse 2026-12-03 · Matthew 24:42 | Watch Therefore — Awake, Not Anxious</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived · 843750fd | Live | `sA3Av8RGau0` |
 | 2026-12-03 | [2026-12-03 · Matthew 24:42](https://www.youtube.com/shorts/b2k4n9Ktp0s)<br><sub>Daily Verse 2026-12-03 | Matthew 24:42 Watch Therefore</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived · 843750fd | Live | `b2k4n9Ktp0s` |
 | 2026-12-03 | [2026-12-03 · Matthew 24:42](https://www.youtube.com/shorts/bX2zkPNrIKY)<br><sub>Daily Verse 2026-12-03 | Matthew 24:42 What Feeling Will You Fall Asleep In Tonight?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived · 843750fd | Live | `bX2zkPNrIKY` |
