@@ -13050,6 +13050,108 @@ replaced_or_private:
   qc: motion clips PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-11; process note — first publish upload died mid-transfer leaving a P0D broken upload (9Hq-UB6ptF4), API-deleted and read-back-verified (0 items) before the successful re-upload EXML6EJBGA8
   locations: YouTube (above); Evernote archive note a6847730-36e0-4e0a-a4f5-645000c5bf33 (Video Artifacts notebook, ZIP cfm2027-w11-en-funnel.zip MD5 04516f289239c4dfb0ceadfcfdecebdf, contains finished video); VM run folder podcast-runs/2026-12-11-cfm-2027-week-11/finals/cfm-2027-w11-en-funnel.mp4
 
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 12 — Matthew 13; Luke 8; 13
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第12週（3月15日–21日）｜神的國好像什麼？ · 馬太福音 13；路加福音 8；13'
+  published: '2026-12-13'
+  url: https://youtu.be/5jydpwuHo58
+  native_id: 5jydpwuHo58
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 5c4aceea-f18f-4e62-bd94-c409a0e1bec0
+  status: Live
+  machine: VM (splice, BGM mix/verify, upload, gates) + M1 mini (Remotion render, finish encode, QC transcriptions)
+  toolset: NotebookLM Audio Overview (v2 nameless sources, ZH take v3) + frozen Gemini TTS intro/outro splice (fixed intro zh-intro-fixed.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (EN PASS all four; ZH G4 PASS-by-boss-ruling 2026-12-12 — Matt 13:31–32 missing 生 and Matt 13:29–30 first-word 不必 accepted as semantic equivalents, v3 published as-is); SPLICE-QC PASS (master 1738.250 s, closing blessing exactly once); BGM verify 7/7 windows −8.01/−8.02 dB; brightness mean YAVG 98.05; final 1748.330 s; captions zh-Hant + zh-Hans; API read-back verify ALL-OK 2026-12-14
+  locations: YouTube (above); Evernote archive note 5c4aceea-f18f-4e62-bd94-c409a0e1bec0 (Gospel notebook, ZIP cfm2027-w12-zh-long.zip MD5 6ad1b6ba69833e317251dee5a63fc253 — full production package with spliced master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-11-cfm-2027-week-12
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 12 — Matthew 13; Luke 8; 13
+  language: zh
+  type: Short (hook)
+  title: '2027 第12週｜一粒芥菜種 #Shorts'
+  published: '2026-12-13'
+  url: https://youtu.be/hQm_LIvLP18
+  native_id: hQm_LIvLP18
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 3f14527c-1a51-4aab-ba7a-9b8adaa17c7a
+  status: Live
+  machine: VM (Shorts build, upload, QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-14
+  locations: YouTube (above); Evernote archive note 3f14527c-1a51-4aab-ba7a-9b8adaa17c7a (Gospel notebook, ZIP cfm2027-w12-zh-hook.zip MD5 04d817c05c4fbf893b7b5206f8bc37c3, contains finished video); VM run folder podcast-runs/2026-12-11-cfm-2027-week-12/finals/cfm-2027-w12-zh-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 12 — Matthew 13; Luke 8; 13
+  language: zh
+  type: Short (funnel)
+  title: '2027 第12週｜神的國好像什麼？ #Shorts'
+  published: '2026-12-13'
+  url: https://youtu.be/oPTWmsEPFLk
+  native_id: oPTWmsEPFLk
+  playlist: 來跟隨我 2027（中文）
+  archive_note: a31c02e8-0dc6-440e-8371-81c32099e254
+  status: Live
+  machine: VM (Shorts build, upload, QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-14
+  locations: YouTube (above); Evernote archive note a31c02e8-0dc6-440e-8371-81c32099e254 (Gospel notebook, ZIP cfm2027-w12-zh-funnel.zip MD5 39837f8d664cd92072b85a95450700d2, contains finished video); VM run folder podcast-runs/2026-12-11-cfm-2027-week-12/finals/cfm-2027-w12-zh-funnel.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 12 — Matthew 13; Luke 8; 13
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 12 (Mar 15–21) | What Is the Kingdom of God Like? — Matthew 13; Luke 8; 13'
+  published: '2026-12-13'
+  url: https://youtu.be/-qA3JFbLZO0
+  native_id: -qA3JFbLZO0
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: b395711f-f522-4fb1-977e-e8015f31880c
+  status: Live
+  machine: VM (splice, BGM mix/verify, upload, gates) + M1 mini (Remotion render, finish encode, QC transcriptions)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (fixed intro en-intro-fixed.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (name tokens 0; neither body had an AI disclosure block — no splice cut; ZH G4 PASS-by-boss-ruling 2026-12-12); SPLICE-QC PASS (master 1516.401 s, closing blessing exactly once); BGM verify 7/7 windows −8.01/−8.02 dB; brightness mean YAVG 99.53; final 1526.463 s; captions en; API read-back verify ALL-OK 2026-12-14; process note — finish encode was moved to the M1 mini after two VM restarts truncated the VM runs (same script, inputs and parameters)
+  locations: YouTube (above); Evernote archive note b395711f-f522-4fb1-977e-e8015f31880c (Video Artifacts notebook, ZIP cfm2027-w12-en-long.zip MD5 3655586a19bbfbe2ffa86a3f81f70ec5 — full production package with spliced master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-11-cfm-2027-week-12
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 12 — Matthew 13; Luke 8; 13
+  language: en
+  type: Short (hook)
+  title: '2027 Week 12 | The Smallest Seed #Shorts'
+  published: '2026-12-13'
+  url: https://youtu.be/xImwAWhwgFk
+  native_id: xImwAWhwgFk
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 097dfd25-0cc2-405f-962f-995211aadb16
+  status: Live
+  machine: VM (Shorts build, upload, QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-14
+  locations: YouTube (above); Evernote archive note 097dfd25-0cc2-405f-962f-995211aadb16 (Video Artifacts notebook, ZIP cfm2027-w12-en-hook.zip MD5 2d741a3a897c8a6e2e26d8ae6eeedc52, contains finished video); VM run folder podcast-runs/2026-12-11-cfm-2027-week-12/finals/cfm-2027-w12-en-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 12 — Matthew 13; Luke 8; 13
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 12 | What Is the Kingdom of God Like? #Shorts'
+  published: '2026-12-13'
+  url: https://youtu.be/d7EOVq3PaSA
+  native_id: d7EOVq3PaSA
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: cd39d034-a581-496b-b63d-168c10e46efb
+  status: Live
+  machine: VM (Shorts build, upload, QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: motion clips PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-14
+  locations: YouTube (above); Evernote archive note cd39d034-a581-496b-b63d-168c10e46efb (Video Artifacts notebook, ZIP cfm2027-w12-en-funnel.zip MD5 e98846859154f73e3f28c0a1ff5c25ee, contains finished video); VM run folder podcast-runs/2026-12-11-cfm-2027-week-12/finals/cfm-2027-w12-en-funnel.mp4
+
 
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
