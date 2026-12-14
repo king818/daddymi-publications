@@ -29,6 +29,15 @@ The nav's Preview Archive and Gallery entries and the 1200x630
 share-home og card, previously hand-patched into the live HTML
 only, are generated here, as is the Music Preview section
 (PREVIEW_SONGS + the per-locale pv_* strings in content.json).
+WARNING (2026-12-14, Worker 304): this generator is BEHIND the live
+homepages. The 2026-12-09 site-wide region-media retrofit (Worker 118:
+srcsel source selectors, data-overseas/data-china attributes,
+region-media-v1 css/js includes, share-v3 teaser images) was applied to
+the built HTML only and never folded back here. DO NOT run this script
+until that retrofit is reconciled into the template + content.json —
+a rebuild today strips dual-source routing from all five homepages.
+The nav book entry and the Explore-Works book card (2026-12-14) ARE
+represented here (BOOK_PATH / NAV_BOOK / CARD5_*) and in the live HTML.
 """
 import json, os
 
@@ -91,6 +100,7 @@ TEMPLATE = """<!DOCTYPE html>
     <a href="%%MIXI_LINK%%">%%NAV_MIXI%%</a>
     <a href="%%DM_LINK%%">%%NAV_MOTIVATIONAL%%</a>
     <a href="%%LOL_LINK%%">%%NAV_LIVES%%</a>
+    <a href="%%BOOK_LINK%%">%%NAV_BOOK%%</a>
     <a href="%%HD_LINK%%">%%NAV_HISTORY%%</a>
     <a href="%%PUBS_LINK%%">%%NAV_VIDEOS%%</a>
     <a href="%%ARCHIVE_LINK%%">%%NAV_ARCHIVE%%</a>
@@ -177,6 +187,11 @@ TEMPLATE = """<!DOCTYPE html>
         <h3>%%CARD4_T%%</h3>
         <p>%%CARD4_D%%</p>
         <a href="%%ORDER_LINK%%">%%CARD4_LINK%%</a>
+      </div>
+      <div class="card">
+        <h3>%%CARD5_T%%</h3>
+        <p>%%CARD5_D%%</p>
+        <a href="%%BOOK_LINK%%">%%CARD5_LINK%%</a>
       </div>
     </div>
   </section>
@@ -284,6 +299,9 @@ LOL_PATH = {"zh-hans": "/lives-of-light/", "zh-hant": "/lives-of-light/tc/",
 HD_PATH = {"zh-hans": "/history-drama/", "zh-hant": "/history-drama/tc/",
            "en": "/history-drama/en/", "ja": "/history-drama/ja/",
            "ko": "/history-drama/ko/"}
+BOOK_PATH = {"zh-hans": "/books/at-your-command/", "zh-hant": "/books/at-your-command/tc/",
+             "en": "/books/at-your-command/en/", "ja": "/books/at-your-command/ja/",
+             "ko": "/books/at-your-command/ko/"}
 MX005_PATH = {"zh-hans": "/music/mx005/", "zh-hant": "/music/mx005/tc/",
               "en": "/music/mx005/en/", "ja": "/music/mx005/ja/",
               "ko": "/music/mx005/ko/"}
@@ -421,6 +439,7 @@ def render(code, page, site, pages):
         "CARD2_T": page["card2_t"], "CARD2_D": page["card2_d"], "CARD2_LINK": page["card2_link"],
         "CARD3_T": page["card3_t"], "CARD3_D": page["card3_d"], "CARD3_LINK": page["card3_link"],
         "CARD4_T": page["card4_t"], "CARD4_D": page["card4_d"], "CARD4_LINK": page["card4_link"],
+        "CARD5_T": page["card5_t"], "CARD5_D": page["card5_d"], "CARD5_LINK": page["card5_link"],
         "ORDER_FOOTER": page["order_footer"],
         "ABOUT_H": page["about_h"], "ABOUT_P": page["about_p"],
         "ABOUT_FAITH": page["about_faith"],
@@ -440,7 +459,8 @@ def render(code, page, site, pages):
         "NAV_COMMUNITY": page["nav_community"],
         "NAV_ARCHIVE": page["nav_archive"], "NAV_GALLERY": page["nav_gallery"],
         "NAV_MOTIVATIONAL": page["nav_motivational"], "NAV_LIVES": page["nav_lives"], "NAV_HISTORY": page["nav_history"],
-        "ARCHIVE_LINK": ARCHIVE_PATH[code], "GALLERY_LINK": GALLERY_PATH[code], "DM_LINK": DM_PATH[code], "LOL_LINK": LOL_PATH[code], "HD_LINK": HD_PATH[code],
+        "NAV_BOOK": page["nav_book"],
+        "ARCHIVE_LINK": ARCHIVE_PATH[code], "GALLERY_LINK": GALLERY_PATH[code], "DM_LINK": DM_PATH[code], "LOL_LINK": LOL_PATH[code], "HD_LINK": HD_PATH[code], "BOOK_LINK": BOOK_PATH[code],
         "PREVIEW_SECTION": _preview_section(page, code, "/" + ORDER_PATH[code]),
         "LISTEN_IMG_ALT": page["listen_img_alt"],
         "COVER": prefix + site["cover_path"],

@@ -98,7 +98,11 @@
    "works_h": "Explore our work",
    "yt_channel": "Daddy Mi on YouTube ↗ (requires network access outside mainland China)",
    "yt_mv": "Music Videos playlist ↗ (requires network access outside mainland China)",
-   "nav_history": "Historical Drama"
+   "nav_history": "Historical Drama",
+   "nav_book": "At Your Command",
+   "card5_t": "At Your Command · Book Podcast",
+   "card5_d": "Neville Goddard's 1939 classic, walked through point by point in a 24-episode podcast in five languages — free to listen and read.",
+   "card5_link": "Start reading →"
   },
   "ja": {
    "about_faith": "このすべての土台は、天の父とイエス・キリストへの信仰です。私たちがお届けする美と光が、すべて神の栄光となりますように。",
@@ -198,7 +202,11 @@
    "works_h": "作品のご案内",
    "yt_channel": "Daddy MiのYouTubeチャンネル ↗（視聴には中国本土の外のネットワークが必要です）",
    "yt_mv": "ミュージックビデオのプレイリスト ↗（視聴には中国本土の外のネットワークが必要です）",
-   "nav_history": "歴史ドラマ"
+   "nav_history": "歴史ドラマ",
+   "nav_book": "At Your Command",
+   "card5_t": "At Your Command · ブックポッドキャスト",
+   "card5_d": "Neville Goddardが1939年に著した古典を、24エピソードのポッドキャストで一点ずつ解説。5言語で無料配信中。",
+   "card5_link": "読み始める →"
   },
   "ko": {
    "about_faith": "이 모든 것의 뿌리는 하늘 아버지와 예수 그리스도에 대한 우리의 신앙입니다. 우리가 전하는 아름다움과 빛이 모두 그분께 영광이 되기를 바랍니다.",
@@ -298,7 +306,11 @@
    "works_h": "작품 안내",
    "yt_channel": "Daddy Mi 유튜브 채널 ↗ (중국 본토 밖의 네트워크가 필요합니다)",
    "yt_mv": "뮤직비디오 재생목록 ↗ (중국 본토 밖의 네트워크가 필요합니다)",
-   "nav_history": "역사 드라마"
+   "nav_history": "역사 드라마",
+   "nav_book": "At Your Command",
+   "card5_t": "At Your Command · 북 팟캐스트",
+   "card5_d": "Neville Goddard의 1939년 고전을 24개 에피소드 팟캐스트로 한 포인트씩 풀어 갑니다. 5개 언어로 무료 제공됩니다.",
+   "card5_link": "읽기 시작 →"
   },
   "zh-hans": {
    "about_faith": "这一切的根基，是我们对天父和耶稣基督的信仰；愿我们所呈现的美与光，都归荣耀给祂。",
@@ -398,7 +410,11 @@
    "works_h": "探索作品",
    "yt_channel": "米老爸 YouTube 频道 ↗（需境外网络）",
    "yt_mv": "音乐录影带 MV 清单 ↗（需境外网络）",
-   "nav_history": "历史人物短剧"
+   "nav_history": "历史人物短剧",
+   "nav_book": "听你号令",
+   "card5_t": "《听你号令》· 读书播客",
+   "card5_d": "Neville Goddard 1939 年的经典短篇，24 集播客逐点讲解，五种语言，中文全译本免费下载。",
+   "card5_link": "开始读书 →"
   },
   "zh-hant": {
    "about_faith": "這一切的根基，是我們對天父和耶穌基督的信仰；願我們所呈現的美與光，都歸榮耀給祂。",
@@ -498,7 +514,11 @@
    "works_h": "探索作品",
    "yt_channel": "米老爸 YouTube 頻道 ↗（需境外網絡）",
    "yt_mv": "音樂錄影帶 MV 清單 ↗（需境外網絡）",
-   "nav_history": "歷史人物短劇"
+   "nav_history": "歷史人物短劇",
+   "nav_book": "聽你號令",
+   "card5_t": "《聽你號令》· 讀書播客",
+   "card5_d": "Neville Goddard 1939 年的經典短篇，24 集播客逐點講解，五種語言，中文全譯本免費下載。",
+   "card5_link": "開始讀書 →"
   }
  },
  "site": {
