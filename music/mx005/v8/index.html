@@ -312,9 +312,9 @@
     for(var i=0;i<28;i++){s+='<span>试听版 PREVIEW</span>';} wm.innerHTML=s;})();
 
   var TRACKS = {
-    "s808": {src: "/music/mx005/v8/s808.mp3", dur: "4:23", name: "s808 \u00b7 草稿"},
-    "s909": {src: "/music/mx005/v8/s909.mp3", dur: "4:39", name: "s909 \u00b7 草稿"},
-    "s1010": {src: "/music/mx005/v8/s1010.mp3", dur: "4:58", name: "s1010 \u00b7 草稿"}
+    "s808": {src: "/music/mx005/v8/s808.mp3", srcCn: "https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx005/v8/s808.mp3", dur: "4:23", name: "s808 \u00b7 草稿"},
+    "s909": {src: "/music/mx005/v8/s909.mp3", srcCn: "https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx005/v8/s909.mp3", dur: "4:39", name: "s909 \u00b7 草稿"},
+    "s1010": {src: "/music/mx005/v8/s1010.mp3", srcCn: "https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx005/v8/s1010.mp3", dur: "4:58", name: "s1010 \u00b7 草稿"}
   };
   var active = "s808";
   var audio = document.getElementById('audio');
@@ -344,7 +344,10 @@
     active = id;
     var tr = TRACKS[id];
     audio.pause();
-    audio.src = tr.src;
+    var cnNow = (audio.getAttribute('src') || '').indexOf('cos.ap-guangzhou.myqcloud.com') >= 0;
+    audio.setAttribute('data-overseas', tr.src);
+    audio.setAttribute('data-china', tr.srcCn);
+    audio.src = cnNow ? tr.srcCn : tr.src;
     audio.load();
     trackName.textContent = tr.name;
     tDur.textContent = tr.dur; tCur.textContent = '0:00'; pfill.style.width = '0%';
