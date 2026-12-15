@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta property="og:type" content="website">
+<meta property="og:title" content="心の中で先に出会う — 米曦 Mi Xi · 愛の歌">
+<meta property="og:description" content="海を隔て、画面を隔て、先に心の中で出会う——信じさえすれば、きっと叶う。想い合う二人のための歌：心に願うことが叶い、有情の人が結ばれますように。｜米曦 Mi Xi 歌唱 · 作詞 君喜 Junshi · アルバム第13曲">
+<meta property="og:url" content="https://daddymi777.com/music/mx016/ja/">
+<meta property="og:image" content="https://daddymi777.com/music/mx016/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="心の中で先に出会う — 米曦 Mi Xi · 愛の歌">
+<meta name="twitter:description" content="海を隔て、画面を隔て、先に心の中で出会う——信じさえすれば、きっと叶う。想い合う二人のための歌：心に願うことが叶い、有情の人が結ばれますように。｜米曦 Mi Xi 歌唱 · 作詞 君喜 Junshi · アルバム第13曲">
+<meta name="twitter:image" content="https://daddymi777.com/music/mx016/share.jpg">
+<title>心の中で先に出会う — 米曦 Mi Xi · 愛の歌</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<style>
+  :root{
+    --ink:#1E2A38; --muted:#7E8698; --paper:#F8F4EA; --card:#FFFDF6;
+    --accent:#C9A227; --accent-dark:#8A6D1F; --line:#E0D7BE;
+    --badge-bg:#F3EDDD; --radius:14px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family:"Noto Serif SC","Songti SC","STSong",Georgia,"Times New Roman",serif;
+    background:linear-gradient(180deg,#F3EDDD 0%,#F8F4EA 460px); color:var(--ink); line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 20px 64px;}
+  .langbar{display:flex; justify-content:flex-end; align-items:center; gap:8px; max-width:760px; margin:0 auto; padding:18px 20px 0; flex-wrap:wrap;}
+  .langbar a{font-size:14.5px; padding:5px 14px; border-radius:999px; color:var(--muted); border:1px solid var(--line); text-decoration:none; background:transparent; white-space:nowrap;}
+  .langbar a.active{background:var(--accent); color:#fff; border-color:var(--accent); font-weight:700;}
+  .langbar .langsep{color:var(--muted); font-size:14px;}
+  .backbar{max-width:760px; margin:0 auto; padding:12px 20px 0;}
+  .backbar a{color:var(--accent-dark); text-decoration:none; font-size:15px;}
+  .sitehead{max-width:760px; margin:0 auto; padding:14px 20px 0;}
+  .sitehead a{display:inline-flex; align-items:center; gap:8px; text-decoration:none; color:var(--muted);}
+  .sitehead img{width:28px; height:28px;}
+  .sitehead span{font-size:13px; letter-spacing:.22em;}
+  .footmark{text-align:center; margin:0 0 10px;}
+  .footmark img{width:46px; height:46px;}
+  header{padding:22px 0 8px; text-align:center;}
+  .kicker{letter-spacing:.3em; font-size:13px; color:var(--accent); text-transform:uppercase;}
+  h1{font-size:34px; line-height:1.35; margin:14px 0 6px; font-weight:700;}
+  h1 .sub{display:block; font-size:19px; font-weight:400; color:var(--muted); letter-spacing:.06em; margin-top:6px;}
+  .tagline{color:var(--muted); font-size:16px; margin-top:10px;}
+  .heroimg{width:100%; border-radius:12px; display:block; border:1px solid var(--line); margin-top:14px;}
+  section{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:28px 28px 24px; margin-top:26px;}
+  h2{font-size:22px; margin-bottom:10px; color:var(--accent-dark);}
+  p{margin:8px 0;}
+  .muted{color:var(--muted); font-size:15px;}
+  .playerline{font-size:16.5px; margin-top:4px;}
+  audio.song{width:100%; margin-top:8px;}
+  .lyrics{max-height:46vh; overflow-y:auto; padding:6px 2px; scroll-behavior:smooth;}
+  .lyrics p{margin:0; padding:5px 10px; font-size:17.5px; line-height:1.55; color:var(--muted); text-align:center; border-radius:8px; transition:color .35s ease, background .35s ease, font-size .35s ease, opacity .35s ease; cursor:pointer;}
+  .lyrics p.past{opacity:.48;}
+  .lyrics p.next{color:var(--ink); font-weight:600; opacity:.82;}
+  .lyrics p.on{color:var(--accent-dark); font-weight:700; background:var(--line); font-size:21px; opacity:1;}
+  .lyrics p.seg{font-size:13px; letter-spacing:.3em; color:var(--accent); text-align:center; padding:0 10px 2px; cursor:default; margin-top:14px;}
+  .lyrics p.seg:first-child{margin-top:0;}
+  .lyrics p .tr{display:block; font-size:14px; line-height:1.5; color:var(--muted); font-weight:400; margin-top:1px; letter-spacing:.02em;}
+  .lyrics p.on .tr{color:var(--accent-dark);}
+  .credit{background:rgba(127,110,80,.07); border:1px solid var(--line); border-radius:10px; padding:12px 16px; font-size:15px; margin-top:14px; white-space:pre-line; text-align:center;}
+  footer{text-align:center; color:var(--muted); font-size:13.5px; margin-top:36px;}
+  footer a{color:var(--accent-dark);}
+  .btn{display:inline-block; padding:12px 26px; border-radius:999px; text-decoration:none; font-size:16px; font-weight:700; background:var(--accent); color:#fff; box-shadow:0 2px 8px rgba(30,42,56,.25);}
+  .btn.secondary{background:transparent; color:var(--accent-dark); border:2px solid var(--accent); box-shadow:none;}
+  .aj-utility{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:26px;}
+  .videowrap{position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;border:1px solid var(--line);margin-top:12px;background:#000;}
+  .videowrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  video.mv{width:100%;display:block;border-radius:12px;border:1px solid var(--line);margin-top:12px;background:#000;}
+  .mvlabel{font-size:15.5px;font-weight:700;color:var(--accent-dark);margin-top:18px;}
+  .gallery{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:12px;}
+  .gallery figure{margin:0;}
+  .gallery img{width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:12px; display:block; border:1px solid var(--line);}
+  .gallery figcaption{font-size:13.5px; color:var(--muted); text-align:center; margin-top:4px;}
+  .gallery.single{grid-template-columns:1fr; justify-items:center;}
+  .gallery.single figure{max-width:340px; width:100%;}
+  .dedication{font-size:17.5px; color:var(--accent-dark); margin-top:12px; line-height:1.9; text-align:center;}
+  @media (max-width:560px){
+    h1{font-size:27px;}
+    section{padding:22px 18px 18px;}
+    .lyrics p{font-size:16.5px;}
+    .lyrics p.on{font-size:19.5px;}
+    .langbar{gap:5px; padding:14px 12px 0;}
+    .langbar a{font-size:12.5px; padding:4px 9px;}
+    .langbar .langsep{display:none;}
+    .backbar{padding:10px 12px 0;}
+    .sitehead{padding:10px 12px 0;}
+  }
+</style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
+</head>
+<body>
+<div class="sitehead"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"><span>米老爸 Daddy Mi</span></a></div>
+<div class="langbar" role="group" aria-label="Language"><a href="/music/mx016/">简体</a><span class="langsep">|</span><a href="/music/mx016/tc/">繁體</a><span class="langsep">|</span><a href="/music/mx016/en/">English</a><span class="langsep">|</span><a href="/music/mx016/ja/" class="active" aria-current="true">日本語</a><span class="langsep">|</span><a href="/music/mx016/ko/">한국어</a></div>
+<div class="backbar"><a href="/music/">← 全ての曲</a></div>
+<div class="wrap">
+  <header>
+    <div class="kicker">米曦 Mi Xi · 愛の歌</div>
+    <h1>心の中で先に出会う
+      <span class="sub">《先在心里相遇》 · 米曦 Mi Xi 歌唱 · アルバム第 13 曲</span>
+    </h1>
+    <p class="tagline">正式リリース · 2026年12月15日</p>
+    <img class="heroimg" src="/music/mx016/poster.jpg" alt="心の中で先に出会う — 雨の窓辺、心の中で先に朝が灯る">
+  </header>
+  <section>
+    <h2>歌の背景にある物語</h2>
+    <p>出会いの中には、先に心の中で起こるものがある。海を隔て、画面を隔て、目に見えるのはまだ古い世界——けれど心はもう、互いを認め合っている。雨の夜、彼女は彼のために灯りを残し、彼は画面の光の中で、想いを深まる夜に一言ずつ語りかける。</p>
+    <p>この曲が歌うのは、まだ会っていないのに、もう始まっている愛：言い終わらない言葉を、心はもう聞いている。まだ扉の前に立っていないのに、心の中ではノックの音が聞こえた。信じさえすれば、きっと叶う——まず優しさを毎朝の暮らしに生き、会いたい笑顔を瞳に宿しておけば、残りの道は日々がゆっくり歩いてくれる。</p>
+    <p>いつか扉が開く日、その「久しぶり」はもう画面越しじゃなくていい。心の中では、とうにあなたと出会っていた。待っているすべての人に、自分の朝が訪れますように——心に願うことが叶い、想い合う二人が最後に結ばれますように。</p>
+  </section>
+  <!-- GALLERY: mx016 dedicated portrait set (Worker 379, commit 1ac6c1b) + the two boss-praised classics (front-v2 / halfbody-v2). -->
+  <section>
+    <h2>スチール · 彼女</h2>
+      <div class="gallery">
+        <figure><img src="/gospel-wisdom/mixi/mixi-mx016-window-dawn.jpg" alt="Mi Xi" loading="lazy"><figcaption>窓辺、朝の光が差す頃</figcaption></figure>
+        <figure><img src="/gospel-wisdom/mixi/mixi-mx016-front-smile.jpg" alt="Mi Xi" loading="lazy"><figcaption>朝の光の中の微笑み</figcaption></figure>
+        <figure><img src="/gospel-wisdom/mixi/mixi-mx016-after-rain.jpg" alt="Mi Xi" loading="lazy"><figcaption>雨上がりの晴れ間</figcaption></figure>
+        <figure><img src="/gospel-wisdom/mixi/mixi-mx016-bay-morning.jpg" alt="Mi Xi" loading="lazy"><figcaption>湾の朝</figcaption></figure>
+        <figure><img src="/gospel-wisdom/mixi/mixi-mx016-study-window.jpg" alt="Mi Xi" loading="lazy"><figcaption>書斎の窓辺</figcaption></figure>
+        <figure><img src="/gospel-wisdom/mixi/mixi-mx016-bay-sunset.jpg" alt="Mi Xi" loading="lazy"><figcaption>湾の夕暮れ</figcaption></figure>
+        <figure><img src="/gospel-wisdom/mixi/mixi-front-v2.jpg" alt="Mi Xi" loading="lazy" style="object-position:50% 22%"><figcaption>微笑み、初めて会った日のように</figcaption></figure>
+        <figure><img src="/gospel-wisdom/mixi/mixi-halfbody-v2.jpg" alt="Mi Xi" loading="lazy" style="object-position:50% 28%"><figcaption>窓辺の朝の光</figcaption></figure>
+      </div>
+  </section>
+  <section id="listen">
+    <h2>聴く · 歌詞全文</h2>
+    <p class="playerline"><strong>米曦 Mi Xi 歌唱 🎶 ／ 作詞 君喜 Junshi</strong></p>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">ソース：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio class="song" id="songAudio" controls preload="metadata" src="/music/mx016/song.mp3" data-overseas="/music/mx016/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx016/song.mp3" controlsList="nodownload"></audio>
+    <p class="muted">歌詞全文（中国語原詞・日本語訳付き）· 再生に合わせてご覧ください。</p>
+    <div class="lyrics">
+        <p class="seg">ヴァース</p>
+        <p>雨落在窗上，一声一声<span class="tr">雨が窓を打つ、ひとつひとつ</span></p>
+        <p>屏幕的光，陪夜深了几分<span class="tr">画面の光が、深まる夜に寄り添う</span></p>
+        <p>你那边的天，还没有亮<span class="tr">あなたのいる空は、まだ明けない</span></p>
+        <p>我这边，已替你留了一盏灯<span class="tr">こちらでは、あなたのために灯りを残しておいた</span></p>
+        <p>隔着海洋，轻轻说一声<span class="tr">海を隔てて、そっとひとこと</span></p>
+        <p>有些话没说，心却听得真<span class="tr">言えなかった言葉も、心には確かに届いている</span></p>
+        <p>还没走到你面前<span class="tr">まだあなたの前に立っていないのに</span></p>
+        <p>已在心里，听见你敲门<span class="tr">心の中では、もうあなたのノックが聞こえた</span></p>
+        <p class="seg">コーラス</p>
+        <p>只要相信，就会成真<span class="tr">信じさえすれば、きっと叶う</span></p>
+        <p>闭上眼，我先认出我们<span class="tr">目を閉じれば、まず私たちだと分かる</span></p>
+        <p>眼前的雨，是昨天的回声<span class="tr">目の前の雨は、昨日の残響</span></p>
+        <p>我让心里的天，亮起清晨<span class="tr">心の中の空に、朝を灯そう</span></p>
+        <p>只要相信，就会成真<span class="tr">信じさえすれば、きっと叶う</span></p>
+        <p>先把温柔，活成每个日晨<span class="tr">まず優しさを、毎朝の暮らしに生きよう</span></p>
+        <p>有一天推开门<span class="tr">いつか扉を開ける日</span></p>
+        <p>那句好久不见，终于不用隔着屏<span class="tr">その「久しぶり」は、もう画面越しじゃなくていい</span></p>
+        <p class="seg">ブリッジ</p>
+        <p>有人把牵挂，一句句写成歌<span class="tr">想いを一節ごとに歌に綴る人がいる</span></p>
+        <p>让没说完的话，越过海的风<span class="tr">言い残した言葉を、海の風に越えさせて</span></p>
+        <p>我在心里轻轻说：让光进来<span class="tr">心の中でそっと言う：光よ、入っておいで</span></p>
+        <p>便把紧握的双手，慢慢松开<span class="tr">固く握った両手を、ゆっくりとほどく</span></p>
+        <p>不用等雨停，才向明天转身<span class="tr">雨が止むのを待たずに、明日へ向き直ろう</span></p>
+        <p>新的世界，从心里亮起一寸<span class="tr">新しい世界は、心から一寸ずつ灯っていく</span></p>
+        <p class="seg">ラストコーラス</p>
+        <p>只要相信，就会成真<span class="tr">信じさえすれば、きっと叶う</span></p>
+        <p>闭上眼，我先认出我们<span class="tr">目を閉じれば、まず私たちだと分かる</span></p>
+        <p>不让旧日的雨，替明天留痕<span class="tr">昔の雨に、明日の跡を残させない</span></p>
+        <p>我让心里的光，照进这一程<span class="tr">心の光を、この道のりに灯そう</span></p>
+        <p>只要相信，就会成真<span class="tr">信じさえすれば、きっと叶う</span></p>
+        <p>把想见的笑，先放进眼神<span class="tr">会いたい笑顔を、先に瞳に宿しておく</span></p>
+        <p>等到相见的清晨<span class="tr">再会の朝が来たら</span></p>
+        <p>我会轻轻说——<span class="tr">そっと言うよ——</span></p>
+        <p>原来心里，早已与你相逢<span class="tr">心の中では、とうにあなたと出会っていた</span></p>
+    </div>
+  </section>
+  <section id="mv">
+    <h2>ミュージックビデオ · MV</h2>
+    <p>歌の物語を映像にしました——雨の夜に灯しておいた明かりから、再会の朝まで。歌詞は画面とともに一節ずつ現れます。</p>
+    <p class="mvlabel">このページでそのまま再生</p>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">ソース：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<video id="mvvideo" class="mv" controls preload="metadata" playsinline poster="/music/mx016/poster.jpg" src="/music/mx016/mtv.mp4" data-overseas="/music/mx016/mtv.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx016/mv.mp4" controlsList="nodownload" disablePictureInPicture></video>
+    <p class="mvlabel">YouTube で観る</p>
+    <div class="videowrap"><iframe src="https://www.youtube.com/embed/dxPf-byvK_s" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  </section>
+  <section>
+    <h2>制作ノート</h2>
+    <p>MV は雨の夜から朝へと歩いていきます：窓を打つ雨、夜に寄り添う画面の光、そして心の中の空が少しずつ明るくなっていく。出会う前の待ち時間だけでなく、信じることそのものを撮りました——心の中で先に出会った二人は、いつか扉の前で出会います。</p>
+    <div class="credit">監製 米老爸 Daddy Mi
+作詞 君喜 Junshi
+歌唱 米曦 Mi Xi
+製作 Amani Team</div>
+  </section>
+  <div class="aj-utility">
+    <a class="btn secondary" href="/gospel-wisdom/mixi/">米曦を知る · 歌手ページ</a>
+    <a class="btn secondary" href="/music/">全ての曲 · All Songs</a>
+    <a class="btn secondary" href="https://daddymi777.com/">ホーム · Home</a>
+  </div>
+  <footer>
+    <div class="footmark"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"></a></div>
+    <p>信じることと出会いを歌う愛の歌 · 2026年12月15日正式リリース。<br>お問い合わせ：<a href="mailto:support@daddymi777.com">support@daddymi777.com</a></p>
+    <p><a href="https://daddymi777.com/">ホーム · Home</a></p>
+    <p>© 2026 米老爸 Daddy Mi</p>
+  </footer>
+</div>
+<script>
+(function () {
+  var audio = document.getElementById('songAudio');
+  if (!audio) { return; }
+  var cues = [22.84, 28.58, 32.96, 35.98, 45.52, 50.28, 55.92, 59.12, 66.64, 72.3, 77.52, 82.48, 88.46, 94.62, 100.44, 104.14, 113.42, 116.42, 124.68, 125.6, 134.3, 140.52, 150.96, 156.78, 161.3, 167.5, 173.42, 178.62, 185.82, 188.42, 194.18];
+  var box = document.querySelector('.lyrics');
+  var lines = box.querySelectorAll('p:not(.seg)');
+  var cur = -2, holdUntil = 0;
+  ['wheel', 'touchstart', 'pointerdown'].forEach(function (ev) {
+    box.addEventListener(ev, function () { holdUntil = Date.now() + 4000; }, { passive: true });
+  });
+  lines.forEach(function (p, n) {
+    p.addEventListener('click', function () {
+      if (cues[n] != null) { audio.currentTime = cues[n]; if (audio.paused) { audio.play(); } }
+    });
+  });
+  function idxAt(t) {
+    var lo = 0, hi = cues.length - 1, ans = -1;
+    while (lo <= hi) { var mid = (lo + hi) >> 1; if (cues[mid] <= t) { ans = mid; lo = mid + 1; } else { hi = mid - 1; } }
+    return ans;
+  }
+  function sync() {
+    var i = idxAt(audio.currentTime);
+    if (i === cur) { return; }
+    cur = i;
+    for (var j = 0; j < lines.length; j++) {
+      lines[j].classList.toggle('past', j < i);
+      lines[j].classList.toggle('on', j === i);
+      lines[j].classList.toggle('next', j === i + 1);
+    }
+    if (i >= 0 && lines[i] && Date.now() > holdUntil) {
+      var boxRect = box.getBoundingClientRect();
+      var lineRect = lines[i].getBoundingClientRect();
+      var target = box.scrollTop + (lineRect.top - boxRect.top) - (box.clientHeight - lineRect.height) / 2;
+      box.scrollTo({ top: Math.max(0, target), behavior: 'smooth' });
+    }
+  }
+  audio.addEventListener('timeupdate', sync);
+  (function tick() { if (!audio.paused && !audio.ended) { sync(); } requestAnimationFrame(tick); })();
+  audio.addEventListener('seeked', sync);
+  audio.addEventListener('ended', function () { audio.currentTime = 0; sync(); });
+})();
+</script>
+<script src="/assets/loop-btn-v2.js" defer></script>
+<script src="/assets/region-media-v1.js" defer></script>
+</body>
+</html>

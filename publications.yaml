@@ -4221,6 +4221,21 @@ publications:
   note: Fixed v2 of the 2026-11-17 temp MV (lyrics re-aligned to the Take 1 master, new ending still, full credits card, four-shot aspect correction; QC-REPORT-FIX.md section 8; approved by the boss 2026-11-18). Uploaded via the YouTube Data API on 2026-11-19 and verified Public by API read-back (channel UCiXkX_gXe7QqSJpNC5ymfuA); custom thumbnail set and membership in the 音樂錄影帶 MV playlist (PLSxnHgZ_KCSI) verified by playlistItems listing. Supersedes 8JNVQ6gEuZs (set Private 2026-11-19, kept, not deleted); the v1 fixed version aEOw0R1SrIs stays Private as backup.
 - platform: YouTube
   series: Music Videos
+  topic: 先在心里相遇 — 米曦 Mi Xi 單曲 MTV（專輯《光，慢慢成為路》第十三首 mx016）
+  language: zh-Hant
+  type: MTV
+  title: 先在心里相遇 | 米曦 Mi Xi
+  published: '2026-12-15'
+  url: https://www.youtube.com/watch?v=dxPf-byvK_s
+  native_id: dxPf-byvK_s
+  playlist: 音樂錄影帶 MV
+  playlist_id: PLSxnHgZ_KCSI
+  playlist_url: https://www.youtube.com/playlist?list=PLSxnHgZ_KCSI
+  dedicated_page: https://daddymi777.com/music/mx016/
+  status: Public
+  note: Version 1 (Worker 369 redo + Worker 373 no-backing subtitle reburn; master MD5 a873332319d78b4cd0f0fba98f9cbd16, full-decode verified). Boss approved the cut 2026-12-15 ('the main line is good, an acceptable MV, the story is very good') and ordered YouTube release + a dedicated song page; version 1 stays live permanently, a version 2 will be published alongside when ready. Uploaded via the YouTube Data API on 2026-12-15 and verified Public by API read-back (channel UCiXkX_gXe7QqSJpNC5ymfuA); custom thumbnail (poster 1280x720) set and membership in the 音樂錄影帶 MV playlist (PLSxnHgZ_KCSI) verified by playlistItems listing; first comment posted via API pointing to the dedicated page. Full credits in the description — vocals 米曦 Mi Xi, lyrics 君喜 Junshi, executive producer 米老爸 Daddy Mi, production Amani Team.
+- platform: YouTube
+  series: Music Videos
   topic: 燈下擂茶 — 米曦 Mi Xi 感恩單曲故事版 MTV
   language: zh-Hant
   type: MTV
