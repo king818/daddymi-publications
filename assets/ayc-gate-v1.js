@@ -8,11 +8,15 @@
    and the unlock is remembered in localStorage for returning readers. */
 (function () {
   var KEY = 'ayc-dl-ok';
-  /* Edition routing (boss's rule): the Traditional-Chinese pages (/tc/)
-     download the Traditional edition; every other page downloads the
-     Simplified edition. */
-  var isTC = window.location.pathname.indexOf('/tc/') !== -1;
-  var pdf = ['/books/at-your-command/', 'at-your-command', '-full-zh', isTC ? '-tc' : '', '.pdf'].join('');
+  /* Edition routing (boss's rule): each locale page downloads its own
+     edition — /tc/ Traditional, /ja/ Japanese, /ko/ Korean; every other
+     page downloads the Simplified edition. */
+  var path = window.location.pathname;
+  var suffix = '-full-zh';
+  if (path.indexOf('/tc/') !== -1) { suffix = '-full-zh-tc'; }
+  else if (path.indexOf('/ja/') !== -1) { suffix = '-full-ja'; }
+  else if (path.indexOf('/ko/') !== -1) { suffix = '-full-ko'; }
+  var pdf = '/books/at-your-command/at-your-command' + suffix + '.pdf';
   function unlock() {
     var links = document.querySelectorAll('[data-aycdl]');
     for (var i = 0; i < links.length; i++) { links[i].href = pdf; }
