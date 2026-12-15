@@ -54,10 +54,12 @@
           padding:18px;margin-top:22px;backdrop-filter:blur(3px)}
   .player .cover{display:block;width:100%;border-radius:10px}
   .player audio{width:100%;display:block;margin-top:14px}
+  .player video{width:100%;display:block;margin-top:14px;border-radius:10px;background:#10161d}
   .meta{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:14px}
   .meta .t{font-size:19px;letter-spacing:.03em}
   .chip{font-size:12px;padding:3px 11px;border-radius:999px;border:1px solid var(--gold-soft);
         color:var(--gold-deep);background:rgba(233,212,138,.18);letter-spacing:.08em}
+  .credits{margin-top:14px;text-align:center;color:var(--ink-soft);font-size:15px;letter-spacing:.06em}
   .lyrics{margin-top:26px;background:var(--card);border:1px solid var(--hairline);border-radius:16px;
           padding:22px 22px 12px;backdrop-filter:blur(3px)}
   .lyrics h2{font-size:17px;letter-spacing:.14em;color:var(--gold-deep);text-align:center;font-weight:600}
@@ -239,6 +241,18 @@
 <div class="line">我會輕輕說——</div>
 <div class="line">原來心裡，早已與你相逢</div>
     </div>
+  </section>
+
+  <h2 class="takes-h">MV · 音樂影片</h2>
+  <section class="player">
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">來源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中國</button></div>
+    <video controls preload="metadata" playsinline poster="/music/mx016/preview/poster.jpg" src="/music/mx016/preview/mv-take1.mp4" data-overseas="/music/mx016/preview/mv-take1.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx016/mv-take1.mp4" controlsList="nodownload" disablePictureInPicture></video>
+    <div class="meta">
+      <span class="t">先在心裡相遇 — MV · Take 1</span>
+      <span class="chip">3:51</span>
+      <span class="chip">Take 1</span>
+    </div>
+    <p class="credits">監製：米老爸 Daddy Mi · 製作：Amani Team</p>
   </section>
 
   <nav class="back">
