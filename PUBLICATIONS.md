@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**898 public videos** · 152 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**898 public videos** · 158 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -1008,7 +1008,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-12 | [At Your Command 팟캐스트 2화 | 당신은 언제나 명령하고 있다 · 2번 포인트](https://youtu.be/k5MFcIr2fiI) | Long | 《听你号令》播客 · At Your Command Podcast | Archived · 020203cb | Live | `k5MFcIr2fiI` |
 | 2026-12-12 | [At Your Command पॉडकास्ट एपिसोड 2 | आप सदैव आदेश दे रहे हैं · बिंदु 2](https://youtu.be/LqujScqNjks) | Long | 《听你号令》播客 · At Your Command Podcast | Archived · 020203cb | Live | `LqujScqNjks` |
 
-## Replaced / Private versions (152)
+## Replaced / Private versions (158)
 
 Same productions, kept for the record — not public.
 
@@ -1186,10 +1186,13 @@ Same productions, kept for the record — not public.
 | 2026-12-08 | [刈り取りの時は来る | ガラテヤ人への手紙 6:9 — Daily Motivational](https://www.youtube.com/shorts/GxdoOigA-54) | Short | Daily Motivational | Archived · 133c3647 | Live | `GxdoOigA-54` |
 | 2026-12-08 | [거둘 때가 반드시 온다 | 갈라디아서 6:9 — Daily Motivational](https://www.youtube.com/shorts/lNAOxuCjdm0) | Short | Daily Motivational | Archived · 133c3647 | Live | `lNAOxuCjdm0` |
 
-### 已取代 / Private · 來跟隨我 2027 — 中文（12）
+### 已取代 / Private · 來跟隨我 2027 — 中文（15）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | [來跟隨我 2027 第13週（3月29日–4月4日）｜不要怕 · 馬太福音 14；馬可福音 6；約翰福音 5–6](https://youtu.be/gZOD5Rpwyus) | 長集 | 來跟隨我 2027（中文） | 已存档 · a3f0fef8 | 已發布 | `gZOD5Rpwyus` |
+| 2026-12-15 | [2027 第13週｜彼得踏出船外](https://youtu.be/1QjhAjyXQFI) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 5790feaf | 已發布 | `1QjhAjyXQFI` |
+| 2026-12-15 | [2027 第13週｜不要怕](https://youtu.be/0ZZ6gYN2Jns) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 04ca6390 | 已發布 | `0ZZ6gYN2Jns` |
 | 2026-12-13 | [來跟隨我 2027 第12週（3月15日–21日）｜神的國好像什麼？ · 馬太福音 13；路加福音 8；13](https://youtu.be/5jydpwuHo58) | 長集 | 來跟隨我 2027（中文） | 已存档 · 5c4aceea | 已發布 | `5jydpwuHo58` |
 | 2026-12-13 | [2027 第12週｜一粒芥菜種](https://youtu.be/hQm_LIvLP18) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 3f14527c | 已發布 | `hQm_LIvLP18` |
 | 2026-12-13 | [2027 第12週｜神的國好像什麼？](https://youtu.be/oPTWmsEPFLk) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · a31c02e8 | 已發布 | `oPTWmsEPFLk` |
@@ -1203,10 +1206,13 @@ Same productions, kept for the record — not public.
 | 2026-12-09 | [2027 第9週｜你的信救了你](https://youtu.be/Jk_lsv1gYa4) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 81be88ba | 已發布 | `Jk_lsv1gYa4` |
 | 2026-12-09 | [2027 第9週｜祂在風暴中帶來平安](https://youtu.be/AshpFJ8dt8U) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 0b3c97ae | 已發布 | `AshpFJ8dt8U` |
 
-### 已取代 / Private · Come, Follow Me 2027 — English (27)
+### 已取代 / Private · Come, Follow Me 2027 — English (30)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | [Come, Follow Me 2027 Week 13 (Mar 29–Apr 4) | Be Not Afraid — Matthew 14; Mark 6; John 5–6](https://youtu.be/C1qeGosT0rI) | Long | Come, Follow Me 2027 (English) | Archived · 58469957 | Live | `C1qeGosT0rI` |
+| 2026-12-15 | [2027 Week 13 | Peter Stepped Out of the Boat](https://youtu.be/I6PyROTCCuE) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 718b904d | Live | `I6PyROTCCuE` |
+| 2026-12-15 | [2027 Week 13 | Be Not Afraid](https://youtu.be/SVB_kDP_3b8) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 057fbfc4 | Live | `SVB_kDP_3b8` |
 | 2026-12-13 | [Come, Follow Me 2027 Week 12 (Mar 15–21) | What Is the Kingdom of God Like? — Matthew 13; Luke 8; 13](https://youtu.be/-qA3JFbLZO0) | Long | Come, Follow Me 2027 (English) | Archived · b395711f | Live | `-qA3JFbLZO0` |
 | 2026-12-13 | [2027 Week 12 | The Smallest Seed](https://youtu.be/xImwAWhwgFk) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 097dfd25 | Live | `xImwAWhwgFk` |
 | 2026-12-13 | [2027 Week 12 | What Is the Kingdom of God Like?](https://youtu.be/d7EOVq3PaSA) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · cd39d034 | Live | `d7EOVq3PaSA` |

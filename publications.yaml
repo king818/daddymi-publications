@@ -13167,6 +13167,108 @@ replaced_or_private:
   qc: motion clips PASS (CLIPS-REPORT 6/6); full-audio transcription — no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-14
   locations: YouTube (above); Evernote archive note cd39d034-a581-496b-b63d-168c10e46efb (Video Artifacts notebook, ZIP cfm2027-w12-en-funnel.zip MD5 e98846859154f73e3f28c0a1ff5c25ee, contains finished video); VM run folder podcast-runs/2026-12-11-cfm-2027-week-12/finals/cfm-2027-w12-en-funnel.mp4
 
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 13 — Matthew 14; Mark 6; John 5–6
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第13週（3月29日–4月4日）｜不要怕 · 馬太福音 14；馬可福音 6；約翰福音 5–6'
+  published: '2026-12-15'
+  url: https://youtu.be/gZOD5Rpwyus
+  native_id: gZOD5Rpwyus
+  playlist: 來跟隨我 2027（中文）
+  archive_note: a3f0fef8-d651-41e4-a69d-28ded2512692
+  status: Live
+  machine: VM (splice, BGM mix/verify, Shorts build, upload, gates) + M1 mini (Remotion render, finish encode, QC transcriptions)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (fixed intro zh-intro-fixed.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (ZH deviations all ASR homophone-type; EN PASS-with-flags — archaic variants at John 5:6 / 6:9 / Matt 14:31 recorded per boss 2026-12-12 W12 ruling, published as-is); SPLICE-QC PASS (master 1262.150 s, closing blessing exactly once); BGM verify 7/7 windows −8.01/−8.02 dB; brightness mean YAVG 102.97; final 1272.234 s; captions zh-Hant + zh-Hans; API read-back verify ALL-OK 2026-12-15
+  locations: YouTube (above); Evernote archive note a3f0fef8-d651-41e4-a69d-28ded2512692 (Gospel notebook, ZIP cfm2027-w13-zh-long.zip MD5 4b24ae15cc4e4e2ae7b5ca3e2546e869 — full production package with spliced master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-15-cfm-2027-week-13
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 13 — Matthew 14; Mark 6; John 5–6
+  language: zh
+  type: Short (hook)
+  title: '2027 第13週｜彼得踏出船外 #Shorts'
+  published: '2026-12-15'
+  url: https://youtu.be/1QjhAjyXQFI
+  native_id: 1QjhAjyXQFI
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 5790feaf-2bde-40fd-b416-e3a19a4b4814
+  status: Live
+  machine: VM (Shorts build, upload, QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: dynamic-motion gate M PASS (W median 15.16–17.90 band across the four Shorts, 100% samples ≥ 1.5); full-audio transcription matches master span, no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-15
+  locations: YouTube (above); Evernote archive note 5790feaf-2bde-40fd-b416-e3a19a4b4814 (Gospel notebook, ZIP cfm2027-w13-zh-hook.zip MD5 3d28a1c255b9c38b61c08efc35cd7341, contains finished video); VM run folder podcast-runs/2026-12-15-cfm-2027-week-13/finals/cfm-2027-w13-zh-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 13 — Matthew 14; Mark 6; John 5–6
+  language: zh
+  type: Short (funnel)
+  title: '2027 第13週｜不要怕 #Shorts'
+  published: '2026-12-15'
+  url: https://youtu.be/0ZZ6gYN2Jns
+  native_id: 0ZZ6gYN2Jns
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 04ca6390-44ef-4fbe-b43d-4c506ba17905
+  status: Live
+  machine: VM (Shorts build, upload, QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: dynamic-motion gate M PASS; full-audio transcription matches master span, no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-15; process note — the first publish pass lost its connection mid-upload after this video had already completed server-side; its ID was recovered from the channel uploads playlist (exactly one copy, no duplicate) and the round-robin finisher completed comment/playlist/disclosure
+  locations: YouTube (above); Evernote archive note 04ca6390-44ef-4fbe-b43d-4c506ba17905 (Gospel notebook, ZIP cfm2027-w13-zh-funnel.zip MD5 94997ec2c585198f3d8d4e51fa3d1e3c, contains finished video); VM run folder podcast-runs/2026-12-15-cfm-2027-week-13/finals/cfm-2027-w13-zh-funnel.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 13 — Matthew 14; Mark 6; John 5–6
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 13 (Mar 29–Apr 4) | Be Not Afraid — Matthew 14; Mark 6; John 5–6'
+  published: '2026-12-15'
+  url: https://youtu.be/C1qeGosT0rI
+  native_id: C1qeGosT0rI
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 58469957-8f1d-43d1-9a7a-0527f12db492
+  status: Live
+  machine: VM (splice, BGM mix/verify, Shorts build, upload, gates) + M1 mini (Remotion render, finish encode, QC transcriptions)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (fixed intro en-intro-fixed.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS-with-flags EN (archaic variants, see zh-long row; ZH PASS); SPLICE-QC PASS (master 1251.841 s, closing blessing exactly once); BGM verify 7/7 windows −8.01/−8.02 dB; brightness mean YAVG 105.16; final 1261.887 s; captions en; API read-back verify ALL-OK 2026-12-15; process note — finish encode ran on the M1 mini (same script, inputs and parameters; VM memory-tight, mini idle after render; recorded in runsheet by Worker 382)
+  locations: YouTube (above); Evernote archive note 58469957-8f1d-43d1-9a7a-0527f12db492 (Video Artifacts notebook, ZIP cfm2027-w13-en-long.zip MD5 8b6218f211f64bdb14193654963365b3 — full production package with spliced master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-15-cfm-2027-week-13
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 13 — Matthew 14; Mark 6; John 5–6
+  language: en
+  type: Short (hook)
+  title: '2027 Week 13 | Peter Stepped Out of the Boat #Shorts'
+  published: '2026-12-15'
+  url: https://youtu.be/I6PyROTCCuE
+  native_id: I6PyROTCCuE
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 718b904d-45df-48a8-be18-61cafbd29980
+  status: Live
+  machine: VM (Shorts build, upload, QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: dynamic-motion gate M PASS; full-audio transcription matches master span, no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-15
+  locations: YouTube (above); Evernote archive note 718b904d-45df-48a8-be18-61cafbd29980 (Video Artifacts notebook, ZIP cfm2027-w13-en-hook.zip MD5 02b6e7efffbabbdf9d68ab78bd0f8483, contains finished video); VM run folder podcast-runs/2026-12-15-cfm-2027-week-13/finals/cfm-2027-w13-en-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 13 — Matthew 14; Mark 6; John 5–6
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 13 | Be Not Afraid #Shorts'
+  published: '2026-12-15'
+  url: https://youtu.be/SVB_kDP_3b8
+  native_id: SVB_kDP_3b8
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 057fbfc4-9c4b-47c1-af29-a188618179b5
+  status: Live
+  machine: VM (Shorts build, upload, QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: dynamic-motion gate M PASS; full-audio transcription matches master span, no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-15
+  locations: YouTube (above); Evernote archive note 057fbfc4-9c4b-47c1-af29-a188618179b5 (Video Artifacts notebook, ZIP cfm2027-w13-en-funnel.zip MD5 34691d15cf519261fe284f0245a906f7, contains finished video); VM run folder podcast-runs/2026-12-15-cfm-2027-week-13/finals/cfm-2027-w13-en-funnel.mp4
+
 
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
