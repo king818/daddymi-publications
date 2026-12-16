@@ -17,7 +17,7 @@ is members-only (paid membership on our own site).
 - **Gospel is NEVER paywalled.** Daily Verse, Gospel Wisdom, Come
   Follow Me and all devotional material are free ministry, permanently
   outside the wall. The wall applies ONLY to commercial singer content:
-  米悠 Mi Yo, 米希 Mi Xi, 米初 Mi Chu song pages under `/music/` and
+  米悠 Mi Yo, 米曦 Mi Xi, 米初 Mi Chu song pages under `/music/` and
   their related MV pages.
 - **Stripe clarification (boss, 2026-12-15):** the existing Stripe
   account was set up for a DIFFERENT service, not for music. The music
