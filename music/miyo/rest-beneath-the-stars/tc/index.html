@@ -95,6 +95,7 @@
   .lyrbox .line.on .tr{color:var(--ink-soft)}
   .videowrap{position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;border:1px solid var(--hairline);margin-top:12px;background:#000;}
   .videowrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  video.mv{width:100%;display:block;border-radius:12px;border:1px solid var(--hairline);margin-top:12px;background:#000;}
   .mvlabel{font-size:15.5px;font-weight:700;color:var(--gold-deep);letter-spacing:.06em}
 </style>
 <link rel="stylesheet" href="/assets/region-media-v1.css">
@@ -123,7 +124,10 @@
   </section>
 
   <section class="player">
-    <p class="mvlabel">音樂視頻 · MV</p>
+    <p class="mvlabel">音樂視頻 · MV — 正式版（真人照片版）</p>
+    <video id="mvvideo" class="mv" controls preload="metadata" playsinline poster="/music/miyo/rest-beneath-the-stars/poster-clean-v1.jpg" src="/music/miyo/rest-beneath-the-stars/mv-v2.mp4" data-overseas="/music/miyo/rest-beneath-the-stars/mv-v2.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/miyo/rest-beneath-the-stars-mv-v2.mp4" controlsList="nodownload" disablePictureInPicture></video>
+    <div class="videowrap"><iframe src="https://www.youtube.com/embed/wiQELtcipBI" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <p class="mvlabel">音樂視頻 · MV — 試拍版</p>
     <div class="videowrap"><iframe src="https://www.youtube.com/embed/xwZnDvy9wao" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   </section>
 
