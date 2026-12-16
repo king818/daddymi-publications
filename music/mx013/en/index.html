@@ -117,13 +117,13 @@
       </div>
   </section>
   <section id="listen">
-    <h2>Listen · Full Lyrics</h2>
+    <h2>Listen · Lyrics</h2>
     <p class="playerline"><strong>Performed by Mi Xi 🎶 / Lyrics by Junshi</strong></p>
     <div class="srcsel" role="group" aria-label="Source"><span class="sl">Source:</span><button type="button" class="srcbtn" data-setregion="overseas">Overseas</button><button type="button" class="srcbtn" data-setregion="china">China</button></div>
 <audio class="song" id="songAudio" controls preload="metadata" src="/music/mx013/song.mp3" data-overseas="/music/mx013/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx013/song.mp3" controlsList="nodownload"></audio>
-    <p class="muted">Full lyrics (original Chinese) with English translation · Follow along as the song plays.</p>
+    <p class="muted">Lyrics (original Chinese) with English translation · Follow along as the song plays.</p>
     <div class="lyrics">
-        <p class="seg">Verse</p>
+        <p class="seg">Verse 1</p>
         <p>有些夜，长得望不见天明<span class="tr">Some nights stretch on, with no dawn in sight</span></p>
         <p>有些泪，落下却无人听<span class="tr">Some tears fall, but no one hears them</span></p>
         <p>走过人海，也走过冷清<span class="tr">I've walked through crowds and lonely places</span></p>
@@ -146,7 +146,7 @@
         <p>让那道光，照亮每一步前行<span class="tr">Let that light shine on every step I take</span></p>
         <p>纵然岁月有风，人生有雨<span class="tr">Though the years bring wind and life brings rain</span></p>
         <p>我仍凭着信心，走向光明<span class="tr">I walk by faith into the light</span></p>
-        <p class="seg">Verse</p>
+        <p class="seg">Verse 2</p>
         <p>有些路，走着走着就失去<span class="tr">Some roads lead us on until we lose our way</span></p>
         <p>有些梦，等了多年无回音<span class="tr">Some dreams wait for years without an answer</span></p>
         <p>那些无人知晓的叹息<span class="tr">Those sighs that no one else has ever known</span></p>
@@ -155,7 +155,7 @@
         <p>不让眼泪，模糊心中异象<span class="tr">I won't let tears obscure the vision in my heart</span></p>
         <p>当我在心里种下一束光<span class="tr">When I plant a ray of light within my heart</span></p>
         <p>每一步，都有了新的方向<span class="tr">Every step takes on a new direction</span></p>
-        <p class="seg">Pre-Chorus</p>
+        <p class="seg">Pre-Chorus 2</p>
         <p>我不必等到伤口痊愈<span class="tr">I don't have to wait for my wounds to heal</span></p>
         <p>才相信生命依然美丽<span class="tr">To believe that life is beautiful still</span></p>
         <p>哪怕双手还一无所有<span class="tr">Even if my hands are empty still</span></p>
@@ -189,10 +189,6 @@
         <p>有祢同行，我就不失去信心<span class="tr">With You beside me, I will not lose faith</span></p>
         <p class="seg">Outro</p>
         <p>未见，仍相信<span class="tr">Unseen, yet I believe</span></p>
-        <p>未到，仍前行<span class="tr">Not there, yet I press on</span></p>
-        <p>因为祢在我心里<span class="tr">Because You are here in my heart</span></p>
-        <p>黑夜之中<span class="tr">In the midst of the night</span></p>
-        <p>我已看见黎明<span class="tr">I can already see the dawn</span></p>
     </div>
   </section>
   <section>
@@ -200,6 +196,7 @@
     <p>By the eighth song, the album walks from seeing into believing. The earlier songs sang of how the light comes in; this one sings of how we keep walking, step by step, before we can see. May everyone still in the valley find the strength to stand up again in this song.</p>
     <div class="credit">Executive Producer: Daddy Mi 米老爸
 Lyrics: Junshi 君喜
+Composition: Co-created by the Amani Team
 Vocals: Mi Xi 米曦
 Production: Amani Team</div>
   </section>
@@ -219,7 +216,7 @@ Production: Amani Team</div>
 (function () {
   var audio = document.getElementById('songAudio');
   if (!audio) { return; }
-  var cues = [14.99, 21.24, 26.97, 33.34, 40.65, 44.77, 50.0, 59.97, 62.0, 70.09, 73.7, 76.91, 83.05, 85.96, 89.34, 93.16, 95.96, 99.3, 102.72, 106.02, 120.7, 120.7, 126.69, 132.0, 139.58, 146.12, 152.82, 158.8, 165.82, 169.0, 173.16, 176.0, 181.62, 185.57, 189.38, 192.44, 193.28, 198.66, 202.04, 205.24, 213.76, 219.86, 225.98, 229.66, 232.76, 235.8, 241.7, 244.95, 248.47, 252.01, null, null, 261.7, 265.02, 268.88, 279.0, 284.0, null, null, null, null];
+  var cues = [14.66, 21.26, 26.46, 32.88, 40.2, 46.54, 53.06, 59.32, 66.36, 70.12, 73.12, 76.94, 82.86, 85.96, 89.42, 92.62, 95.96, 99.76, 102.72, 106.0, 113.92, 120.5, 127.0, 132.2, 139.48, 146.08, 152.78, 158.78, 165.82, 169.38, 172.46, 176.0, 182.33, 185.28, 188.7, 191.96, 195.46, 198.68, 202.04, 205.3, 213.36, 219.98, 225.72, 229.62, 232.8, 235.78, 241.64, 244.96, 248.72, 251.97, 255.14, 258.2, 261.7, 264.94, 268.16, 275.28, 284.16];
   var box = document.querySelector('.lyrics');
   var lines = box.querySelectorAll('p:not(.seg)');
   var cur = -2, holdUntil = 0;
