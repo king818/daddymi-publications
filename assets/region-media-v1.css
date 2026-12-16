@@ -9,3 +9,5 @@
   color:inherit;border-radius:999px;padding:.28rem .95rem;font:inherit;cursor:pointer;line-height:1.25}
 .srcsel .srcbtn.on{background:#b98a1c;border-color:#b98a1c;color:#fff;font-weight:600}
 .srcsel .srcbtn:focus-visible{outline:2px solid #b98a1c;outline-offset:2px}
+
+.srcnote{margin:8px auto 14px;max-width:720px;text-align:center;color:var(--muted);font-size:13px;line-height:1.7}
