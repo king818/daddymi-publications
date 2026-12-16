@@ -117,13 +117,13 @@
       </div>
   </section>
   <section id="listen">
-    <h2>聆听 · 完整歌词</h2>
+    <h2>聆听 · 歌词</h2>
     <p class="playerline"><strong>米曦 Mi Xi 演唱 🎶 ／ 作词 君喜 Junshi</strong></p>
     <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
 <audio class="song" id="songAudio" controls preload="metadata" src="/music/mx014/song.mp3" data-overseas="/music/mx014/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx014/song.mp3" controlsList="nodownload"></audio>
-    <p class="muted">完整歌词（原文）· 播放时可对照聆听。</p>
+    <p class="muted">歌词（原文）· 播放时可对照聆听。</p>
     <div class="lyrics">
-        <p class="seg">主歌</p>
+        <p class="seg">主歌一</p>
         <p>又是一个，喧嚣的夜晚</p>
         <p>太多声音，让心无处安放</p>
         <p>为了明天，还在辗转不安</p>
@@ -146,7 +146,7 @@
         <p>我的心不必跟着流浪</p>
         <p>因为祢赐下的平安</p>
         <p>不是这世界能够夺走的光</p>
-        <p class="seg">主歌</p>
+        <p class="seg">主歌二</p>
         <p>有些话语，不必放在心上</p>
         <p>有些风雨，不必独自抵挡</p>
         <p>有些得失，不必紧握不放</p>
@@ -155,7 +155,7 @@
         <p>让未完的梦，安睡在祢手上</p>
         <p>即使明天，还有未知的风浪</p>
         <p>今夜的我，仍能安心梦乡</p>
-        <p class="seg">预副歌</p>
+        <p class="seg">预副歌二</p>
         <p>当我无法改变世界</p>
         <p>我仍可以仰望</p>
         <p>当我再次转向祢</p>
@@ -178,7 +178,7 @@
         <p>我何必让恐惧，占据我的夜</p>
         <p>原来不是我，独自守着微光</p>
         <p>是祢的爱，一直将我守望</p>
-        <p class="seg">尾副歌</p>
+        <p class="seg">最终副歌</p>
         <p>我要珍藏，祢留下的平安</p>
         <p>让它陪我走过，岁月的漫长</p>
         <p>纵然风雨，还在敲打着窗</p>
@@ -203,6 +203,7 @@
     <p>一盏灯，从这首歌的开头守到结尾。录这首歌的时候，我们只想留住一件很简单的事：夜里辗转的人听完，心可以轻轻放下。世界再喧嚣，心也可以不流浪。</p>
     <div class="credit">监制 米老爸 Daddy Mi
 作词 君喜 Junshi
+作曲 由 Amani 团队共同创作
 演唱 米曦 Mi Xi
 制作 Amani Team</div>
   </section>
@@ -222,7 +223,7 @@
 (function () {
   var audio = document.getElementById('songAudio');
   if (!audio) { return; }
-  var cues = [14.09, 17.53, 21.4, 27.1, 30.8, 34.1, 39.0, 45.3, 50.4, 55.5, 57.3, 62.2, 68.6, 71.8, 75.23, 79.0, 82.1, 85.1, 87.6, 92.4, 96.78, 106.8, 110.5, 116.7, 120.3, 123.1, 130.1, 137.5, 141.5, 147.8, 151.4, 153.6, 157.7, 161.5, 166.5, 168.4, 172.0, 173.9, 178.3, 182.1, null, null, null, null, null, null, null, null, 219.2, 222.8, 226.0, 229.4, 232.9, 235.7, 238.5, 242.7, 246.4, 248.2, 250.0, 251.5, 256.8, 260.9, 265.5, 269.2];
+  var cues = [14.06, 17.96, 21.06, 27.14, 30.74, 34.12, 41.1, 44.92, 50.41, 54.84, 57.28, 62.17, 68.26, 71.81, 75.22, 78.63, 82.08, 85.13, 88.47, 91.43, 103.32, 107.1, 110.5, 116.72, 120.24, 123.14, 130.66, 137.54, 143.94, 147.14, 150.1, 153.62, 157.36, 158.98, 164.54, 168.91, 171.91, 173.01, 178.34, 181.54, 189.06, 191.98, 195.3, 198.86, 201.92, 205.04, 208.8, 212.56, 219.18, 222.63, 226.08, 229.94, 232.82, 235.75, 238.48, 242.26, 249.76, 251.54, 253.18, 255.0, 256.8, 260.92, 265.1, 268.76];
   var box = document.querySelector('.lyrics');
   var lines = box.querySelectorAll('p:not(.seg)');
   var cur = -2, holdUntil = 0;

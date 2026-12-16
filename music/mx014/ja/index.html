@@ -117,13 +117,13 @@
       </div>
   </section>
   <section id="listen">
-    <h2>聴く · 歌詞全文</h2>
+    <h2>聴く · 歌詞</h2>
     <p class="playerline"><strong>米曦 Mi Xi 歌唱 🎶 ／ 作詞 君喜 Junshi</strong></p>
     <div class="srcsel" role="group" aria-label="Source"><span class="sl">ソース：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
 <audio class="song" id="songAudio" controls preload="metadata" src="/music/mx014/song.mp3" data-overseas="/music/mx014/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx014/song.mp3" controlsList="nodownload"></audio>
-    <p class="muted">歌詞全文（中国語原詞・日本語訳付き）· 再生に合わせてご覧ください。</p>
+    <p class="muted">歌詞（中国語原詞・日本語訳付き）· 再生に合わせてご覧ください。</p>
     <div class="lyrics">
-        <p class="seg">ヴァース</p>
+        <p class="seg">ヴァース1</p>
         <p>又是一个，喧嚣的夜晚<span class="tr">またひとつ、騒がしい夜</span></p>
         <p>太多声音，让心无处安放<span class="tr">あふれる声に、心の居場所もなく</span></p>
         <p>为了明天，还在辗转不安<span class="tr">明日を思い、眠れずにいる</span></p>
@@ -146,7 +146,7 @@
         <p>我的心不必跟着流浪<span class="tr">私の心はさまよわなくていい</span></p>
         <p>因为祢赐下的平安<span class="tr">あなたがくださった平安は</span></p>
         <p>不是这世界能够夺走的光<span class="tr">この世界には奪えない光だから</span></p>
-        <p class="seg">ヴァース</p>
+        <p class="seg">ヴァース2</p>
         <p>有些话语，不必放在心上<span class="tr">心に留めなくてもいい言葉がある</span></p>
         <p>有些风雨，不必独自抵挡<span class="tr">ひとりで立ち向かわなくていい嵐がある</span></p>
         <p>有些得失，不必紧握不放<span class="tr">握りしめなくてもいい損得がある</span></p>
@@ -155,7 +155,7 @@
         <p>让未完的梦，安睡在祢手上<span class="tr">まだ叶わぬ夢を、あなたの手で眠らせて</span></p>
         <p>即使明天，还有未知的风浪<span class="tr">たとえ明日、未知の嵐が待っていても</span></p>
         <p>今夜的我，仍能安心梦乡<span class="tr">今夜の私は、安らかに夢を見られる</span></p>
-        <p class="seg">プレコーラス</p>
+        <p class="seg">プレコーラス2</p>
         <p>当我无法改变世界<span class="tr">世界を変えられなくても</span></p>
         <p>我仍可以仰望<span class="tr">私はなお見上げられる</span></p>
         <p>当我再次转向祢<span class="tr">もう一度あなたに向き直れば</span></p>
@@ -203,6 +203,7 @@
     <p>一つの灯火が、この曲の最初から最後まで守られている。制作にあたって大切にしたのは、ひとつのシンプルな願い——夜に眠れずにいる人が聴き終えたとき、心をそっと下ろせますように。世界がどんなに騒がしくても、心はさまよわなくていい。</p>
     <div class="credit">監製 米老爸 Daddy Mi
 作詞 君喜 Junshi
+作曲 Amani Team 共同創作
 歌唱 米曦 Mi Xi
 製作 Amani Team</div>
   </section>
@@ -222,7 +223,7 @@
 (function () {
   var audio = document.getElementById('songAudio');
   if (!audio) { return; }
-  var cues = [14.09, 17.53, 21.4, 27.1, 30.8, 34.1, 39.0, 45.3, 50.4, 55.5, 57.3, 62.2, 68.6, 71.8, 75.23, 79.0, 82.1, 85.1, 87.6, 92.4, 96.78, 106.8, 110.5, 116.7, 120.3, 123.1, 130.1, 137.5, 141.5, 147.8, 151.4, 153.6, 157.7, 161.5, 166.5, 168.4, 172.0, 173.9, 178.3, 182.1, null, null, null, null, null, null, null, null, 219.2, 222.8, 226.0, 229.4, 232.9, 235.7, 238.5, 242.7, 246.4, 248.2, 250.0, 251.5, 256.8, 260.9, 265.5, 269.2];
+  var cues = [14.06, 17.96, 21.06, 27.14, 30.74, 34.12, 41.1, 44.92, 50.41, 54.84, 57.28, 62.17, 68.26, 71.81, 75.22, 78.63, 82.08, 85.13, 88.47, 91.43, 103.32, 107.1, 110.5, 116.72, 120.24, 123.14, 130.66, 137.54, 143.94, 147.14, 150.1, 153.62, 157.36, 158.98, 164.54, 168.91, 171.91, 173.01, 178.34, 181.54, 189.06, 191.98, 195.3, 198.86, 201.92, 205.04, 208.8, 212.56, 219.18, 222.63, 226.08, 229.94, 232.82, 235.75, 238.48, 242.26, 249.76, 251.54, 253.18, 255.0, 256.8, 260.92, 265.1, 268.76];
   var box = document.querySelector('.lyrics');
   var lines = box.querySelectorAll('p:not(.seg)');
   var cur = -2, holdUntil = 0;
