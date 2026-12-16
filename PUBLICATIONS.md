@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**898 public videos** · 158 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**898 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -1008,7 +1008,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-12 | [At Your Command 팟캐스트 2화 | 당신은 언제나 명령하고 있다 · 2번 포인트](https://youtu.be/k5MFcIr2fiI) | Long | 《听你号令》播客 · At Your Command Podcast | Archived · 020203cb | Live | `k5MFcIr2fiI` |
 | 2026-12-12 | [At Your Command पॉडकास्ट एपिसोड 2 | आप सदैव आदेश दे रहे हैं · बिंदु 2](https://youtu.be/LqujScqNjks) | Long | 《听你号令》播客 · At Your Command Podcast | Archived · 020203cb | Live | `LqujScqNjks` |
 
-## Replaced / Private versions (158)
+## Replaced / Private versions (167)
 
 Same productions, kept for the record — not public.
 
@@ -1050,10 +1050,13 @@ Same productions, kept for the record — not public.
 | 2026-10-31 | [Week 45 · Ezekiel](https://youtu.be/JzzgF_aBsJI)<br><sub>Come, Follow Me 2026 Week 45 (Nov 2–8) | A New Spirit Will I Put within You · Ezekiel</sub> | Long | Come, Follow Me 2026 (English) | Archived · ad4308cb | Private | `JzzgF_aBsJI` |
 | 2026-10-31 | [Week 44 · Jeremiah](https://youtu.be/yxyH7p0gs0Y)<br><sub>Come, Follow Me 2026 Week 44 (Oct 26–Nov 1) | I Will Turn Their Mourning into Joy · Jeremiah</sub> | Long | Come, Follow Me 2026 (English) | Archived · 77aeaa26 | Private · replaced | `yxyH7p0gs0Y` |
 
-### 已取代 / Private · 每日經文 · Neville 解讀 — 中文（31）
+### 已取代 / Private · 每日經文 · Neville 解讀 — 中文（34）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | [2026-12-11 · 腓立比書 2:13](https://youtu.be/FQZC3kmdVa0)<br><sub>每日經文 2026-12-11 · Neville 解讀｜腓立比書 2:13 立志行事，都是神在你心裡運行</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · f9408ae1 | 已發布 | `FQZC3kmdVa0` |
+| 2026-12-15 | [2026-12-11 · 腓立比書 2:13](https://www.youtube.com/shorts/6X4Z5q745oU)<br><sub>每日經文 2026-12-11｜腓立比書 2:13 願望本身就是祂在動工</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · f9408ae1 | 已發布 | `6X4Z5q745oU` |
+| 2026-12-15 | [2026-12-11 · 腓立比書 2:13](https://www.youtube.com/shorts/7v1776ytGwc)<br><sub>每日經文 2026-12-11｜腓立比書 2:13 今天你心裡那個想改變的願望是什麼？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · f9408ae1 | 已發布 | `7v1776ytGwc` |
 | 2026-11-13 | [2026-11-14 · 詩篇 139:10](https://youtu.be/2wu6ckRFzcc)<br><sub>每日經文 2026-11-14 · Neville 解讀｜詩篇 139:10 即使在那裡，祂的手仍然扶持我</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | Private · 重複上傳 | `2wu6ckRFzcc` |
 | 2026-11-13 | [2026-11-14 · 詩篇 139:10](https://youtu.be/Fbhq9Uq1dX0)<br><sub>每日經文 2026-11-14 · Neville 解讀｜詩篇 139:10 即使在那裡，祂的手仍然扶持我</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | Private · 重複上傳 | `Fbhq9Uq1dX0` |
 | 2026-11-06 | [2026-11-03 · 詩篇 119:11](https://youtu.be/uDl-ul3x5PM)<br><sub>每日經文 2026-11-03 · Neville 解讀｜詩篇 119:11 把話藏在心裏——先立容器，再種下應許</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d1658cf7 | Private | `uDl-ul3x5PM` |
@@ -1186,10 +1189,13 @@ Same productions, kept for the record — not public.
 | 2026-12-08 | [刈り取りの時は来る | ガラテヤ人への手紙 6:9 — Daily Motivational](https://www.youtube.com/shorts/GxdoOigA-54) | Short | Daily Motivational | Archived · 133c3647 | Live | `GxdoOigA-54` |
 | 2026-12-08 | [거둘 때가 반드시 온다 | 갈라디아서 6:9 — Daily Motivational](https://www.youtube.com/shorts/lNAOxuCjdm0) | Short | Daily Motivational | Archived · 133c3647 | Live | `lNAOxuCjdm0` |
 
-### 已取代 / Private · 來跟隨我 2027 — 中文（15）
+### 已取代 / Private · 來跟隨我 2027 — 中文（18）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | [來跟隨我 2027 第14週（3月22日–28日）｜墳墓啊，你得勝的權勢在哪裡？ · 復活節週](https://youtu.be/CUyFmprn_co) | 長集 | 來跟隨我 2027（中文） | 已存档 · b6ff6eeb | 已發布 | `CUyFmprn_co` |
+| 2026-12-16 | [2027 第14週｜祂不在這裡，祂已經復活了](https://youtu.be/U7tWLahieAw) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · cac8b5a6 | 已發布 | `U7tWLahieAw` |
+| 2026-12-16 | [2027 第14週｜八站復活節研讀](https://youtu.be/EliJS89Foeo) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 9671175a | 已發布 | `EliJS89Foeo` |
 | 2026-12-15 | [來跟隨我 2027 第13週（3月29日–4月4日）｜不要怕 · 馬太福音 14；馬可福音 6；約翰福音 5–6](https://youtu.be/gZOD5Rpwyus) | 長集 | 來跟隨我 2027（中文） | 已存档 · a3f0fef8 | 已發布 | `gZOD5Rpwyus` |
 | 2026-12-15 | [2027 第13週｜彼得踏出船外](https://youtu.be/1QjhAjyXQFI) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 5790feaf | 已發布 | `1QjhAjyXQFI` |
 | 2026-12-15 | [2027 第13週｜不要怕](https://youtu.be/0ZZ6gYN2Jns) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 04ca6390 | 已發布 | `0ZZ6gYN2Jns` |
@@ -1206,10 +1212,13 @@ Same productions, kept for the record — not public.
 | 2026-12-09 | [2027 第9週｜你的信救了你](https://youtu.be/Jk_lsv1gYa4) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 81be88ba | 已發布 | `Jk_lsv1gYa4` |
 | 2026-12-09 | [2027 第9週｜祂在風暴中帶來平安](https://youtu.be/AshpFJ8dt8U) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 0b3c97ae | 已發布 | `AshpFJ8dt8U` |
 
-### 已取代 / Private · Come, Follow Me 2027 — English (30)
+### 已取代 / Private · Come, Follow Me 2027 — English (33)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | [Come, Follow Me 2027 Week 14 (Mar 22–28) | O Grave, Where Is Thy Victory? — Easter Week](https://youtu.be/X6TmX7aXI-o) | Long | Come, Follow Me 2027 (English) | Archived · 2c903f7e | Live | `X6TmX7aXI-o` |
+| 2026-12-16 | [2027 Week 14 | He Is Not Here, for He Is Risen](https://youtu.be/GDOEUOPJS0M) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 83e2d639 | Live | `GDOEUOPJS0M` |
+| 2026-12-16 | [2027 Week 14 | I Know That He Lives](https://youtu.be/0Wiy11N-4Sk) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 5694cfff | Live | `0Wiy11N-4Sk` |
 | 2026-12-15 | [Come, Follow Me 2027 Week 13 (Mar 29–Apr 4) | Be Not Afraid — Matthew 14; Mark 6; John 5–6](https://youtu.be/C1qeGosT0rI) | Long | Come, Follow Me 2027 (English) | Archived · 58469957 | Live | `C1qeGosT0rI` |
 | 2026-12-15 | [2027 Week 13 | Peter Stepped Out of the Boat](https://youtu.be/I6PyROTCCuE) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 718b904d | Live | `I6PyROTCCuE` |
 | 2026-12-15 | [2027 Week 13 | Be Not Afraid](https://youtu.be/SVB_kDP_3b8) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 057fbfc4 | Live | `SVB_kDP_3b8` |

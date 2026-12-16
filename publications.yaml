@@ -13306,6 +13306,108 @@ replaced_or_private:
   playlist: 每日經文 · Neville 解讀 2026（中文）
   archive_note: f9408ae1-20a9-4de4-a408-11ef569ccbe8
   status: Public
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 14 — Matthew 21–28; 1 Peter 3; D&C 138 (Easter)
+  language: zh
+  type: Long
+  title: '來跟隨我 2027 第14週（3月22日–28日）｜墳墓啊，你得勝的權勢在哪裡？ · 復活節週'
+  published: '2026-12-16'
+  url: https://youtu.be/CUyFmprn_co
+  native_id: CUyFmprn_co
+  playlist: 來跟隨我 2027（中文）
+  archive_note: b6ff6eeb-0a72-483a-9f25-4803a1281f04
+  status: Live
+  machine: VM (splice, BGM mix/verify, Shorts build, upload, gates) + M1 mini (Remotion render, finish encode, QC transcriptions)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (fixed intro zh-intro-fixed.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (ZH anchor deviations all ASR homophone-class — 和散那/祂/權勢/毒鉤 — recorded per boss 2026-12-12 W12 ruling; EN anchors all exact; neither body had an AI disclosure block); SPLICE-QC PASS (master 1071.370 s, closing blessing exactly once); BGM verify 7/7 windows −8.01/−8.02 dB; brightness sampled mean YAVG 81.32 (seek-sampled, no dark frames); final 1081.429 s; captions zh-Hant + zh-Hans; API read-back verify ALL-OK 2026-12-16
+  locations: YouTube (above); Evernote archive note b6ff6eeb-0a72-483a-9f25-4803a1281f04 (Gospel notebook, ZIP cfm2027-w14-zh-long.zip MD5 3906a29026def5f273eea235954241fd — full production package with spliced master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-16-cfm-2027-week-13
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 14 — Matthew 21–28; 1 Peter 3; D&C 138 (Easter)
+  language: zh
+  type: Short (hook)
+  title: '2027 第14週｜祂不在這裡，祂已經復活了 #Shorts'
+  published: '2026-12-16'
+  url: https://youtu.be/U7tWLahieAw
+  native_id: U7tWLahieAw
+  playlist: 來跟隨我 2027（中文）
+  archive_note: cac8b5a6-45d2-4483-a889-25945efa57e4
+  status: Live
+  machine: VM (Shorts build, upload, QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: dynamic-motion gate M PASS (W median 18.13–27.50 band across the four Shorts, 100% samples ≥ 1.5); full-audio transcription matches master span, no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-16
+  locations: YouTube (above); Evernote archive note cac8b5a6-45d2-4483-a889-25945efa57e4 (Gospel notebook, ZIP cfm2027-w14-zh-hook.zip MD5 4760db9eb86b83449540ecbfce6a7c26, contains finished video); VM run folder podcast-runs/2026-12-16-cfm-2027-week-13/finals/cfm-2027-w14-zh-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 14 — Matthew 21–28; 1 Peter 3; D&C 138 (Easter)
+  language: zh
+  type: Short (funnel)
+  title: '2027 第14週｜八站復活節研讀 #Shorts'
+  published: '2026-12-16'
+  url: https://youtu.be/EliJS89Foeo
+  native_id: EliJS89Foeo
+  playlist: 來跟隨我 2027（中文）
+  archive_note: 9671175a-2acb-4076-9f83-9e4630230d35
+  status: Live
+  machine: VM (Shorts build, upload, QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: dynamic-motion gate M PASS; full-audio transcription matches master span, no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-16
+  locations: YouTube (above); Evernote archive note 9671175a-2acb-4076-9f83-9e4630230d35 (Gospel notebook, ZIP cfm2027-w14-zh-funnel.zip MD5 39bf23ffacde3cf77fa0b4e4efc75804, contains finished video); VM run folder podcast-runs/2026-12-16-cfm-2027-week-13/finals/cfm-2027-w14-zh-funnel.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 14 — Matthew 21–28; 1 Peter 3; D&C 138 (Easter)
+  language: en
+  type: Long
+  title: 'Come, Follow Me 2027 Week 14 (Mar 22–28) | O Grave, Where Is Thy Victory? — Easter Week'
+  published: '2026-12-16'
+  url: https://youtu.be/X6TmX7aXI-o
+  native_id: X6TmX7aXI-o
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 2c903f7e-a0b8-47fa-9daa-ac05d81b9227
+  status: Live
+  machine: VM (splice, BGM mix/verify, Shorts build, upload, gates) + M1 mini (Remotion render, finish encode, QC transcriptions)
+  toolset: NotebookLM Audio Overview (v2 nameless sources) + frozen Gemini TTS intro/outro splice (fixed intro en-intro-fixed.wav); faster-whisper-small gates; Remotion dv-remotion-template; BGM Gymnopédie No. 1 mix −8 dB
+  qc: content gate G1–G4 PASS (EN anchors all exact; ZH PASS with ASR homophone-class flags, see zh-long row); SPLICE-QC PASS (master 1425.221 s, closing blessing exactly once); BGM verify 7/7 windows −8.00/−8.02 dB; brightness sampled mean YAVG 84.96 (seek-sampled, no dark frames); final 1435.285 s; captions en; API read-back verify ALL-OK 2026-12-16; process notes — first EN Remotion render hit the render.mjs 30-min timeout at 97% and was re-rendered with RENDER_TIMEOUT_MS=5400000 (exit 0, MD5-verified); the first EN BGM transfer to the mini arrived byte-corrupted at identical size (MD5 mismatch) and its finish encode was killed and re-run from an MD5-verified copy
+  locations: YouTube (above); Evernote archive note 2c903f7e-a0b8-47fa-9daa-ac05d81b9227 (Video Artifacts notebook, ZIP cfm2027-w14-en-long.zip MD5 c7da335edb0fa93205b4b14f9383d82c — full production package with spliced master; finished video exceeds the Evernote 200 MiB attachment limit and is preserved in the VM run folder); VM run folder podcast-runs/2026-12-16-cfm-2027-week-13
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 14 — Matthew 21–28; 1 Peter 3; D&C 138 (Easter)
+  language: en
+  type: Short (hook)
+  title: '2027 Week 14 | He Is Not Here, for He Is Risen #Shorts'
+  published: '2026-12-16'
+  url: https://youtu.be/GDOEUOPJS0M
+  native_id: GDOEUOPJS0M
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 83e2d639-0d7e-4597-a2a5-9406dc84c337
+  status: Live
+  machine: VM (Shorts build, upload, QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: dynamic-motion gate M PASS; full-audio transcription matches master span, no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-16
+  locations: YouTube (above); Evernote archive note 83e2d639-0d7e-4597-a2a5-9406dc84c337 (Video Artifacts notebook, ZIP cfm2027-w14-en-hook.zip MD5 130d7b917a000492d2850d2f10b79f71, contains finished video); VM run folder podcast-runs/2026-12-16-cfm-2027-week-13/finals/cfm-2027-w14-en-hook.mp4
+
+- platform: YouTube
+  series: Come, Follow Me 2027
+  topic: Week 14 — Matthew 21–28; 1 Peter 3; D&C 138 (Easter)
+  language: en
+  type: Short (funnel)
+  title: '2027 Week 14 | I Know That He Lives #Shorts'
+  published: '2026-12-16'
+  url: https://youtu.be/0Wiy11N-4Sk
+  native_id: 0Wiy11N-4Sk
+  playlist: Come, Follow Me 2027 (English)
+  archive_note: 5694cfff-9efa-4f57-9759-489669847e6c
+  status: Live
+  machine: VM (Shorts build, upload, QC transcription)
+  toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
+  qc: dynamic-motion gate M PASS; full-audio transcription matches master span, no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-16
+  locations: YouTube (above); Evernote archive note 5694cfff-9efa-4f57-9759-489669847e6c (Video Artifacts notebook, ZIP cfm2027-w14-en-funnel.zip MD5 4f466173772306ea21de4f1faa89d0fa, contains finished video); VM run folder podcast-runs/2026-12-16-cfm-2027-week-13/finals/cfm-2027-w14-en-funnel.mp4
+
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
   reason: The 2026-11-19 packs lane published Lessons 23 ZH, 23 EN and 24 ZH (9 pieces) and then hit the exhausted generic quota pool (403 quotaExceeded on a captions list call during the Lesson 24 ZH finalize verify) and stopped per protocol. Not yet uploaded — Lesson 24 EN, Lesson 30 ZH, Lesson 30 EN, and the EN sets of Lessons 25–29 (8 sets, 24 pieces; all upload-packs authored and builder-verified 2026-11-19). Also pending — the pinned comment on the Lesson 24 ZH long R6UD0txPBK4, the post-reset read-back verify of the two Lesson 24 ZH Shorts, and the Evernote archive notes for Lessons 23 ZH, 23 EN and 24 ZH.
