@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta property="og:type" content="website">
+<meta property="og:title" content="《留在心裡的平安》— 米曦 Mi Xi · 平安之歌">
+<meta property="og:description" content="耶穌留下的平安，像黑夜裡的一盞燈——世界可以喧囂，我的心不必跟著流浪。｜米曦 Mi Xi 演唱 · 作詞 君喜 Junshi · 專輯第 9 首">
+<meta property="og:url" content="https://daddymi777.com/music/mx014/tc/">
+<meta property="og:image" content="https://daddymi777.com/music/mx014/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="《留在心裡的平安》— 米曦 Mi Xi · 平安之歌">
+<meta name="twitter:description" content="耶穌留下的平安，像黑夜裡的一盞燈——世界可以喧囂，我的心不必跟著流浪。｜米曦 Mi Xi 演唱 · 作詞 君喜 Junshi · 專輯第 9 首">
+<meta name="twitter:image" content="https://daddymi777.com/music/mx014/share.jpg">
+<title>《留在心裡的平安》— 米曦 Mi Xi · 平安之歌</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<style>
+  :root{
+    --ink:#1E2A38; --muted:#7E8698; --paper:#F8F4EA; --card:#FFFDF6;
+    --accent:#C9A227; --accent-dark:#8A6D1F; --line:#E0D7BE;
+    --badge-bg:#F3EDDD; --radius:14px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family:"Noto Serif SC","Songti SC","STSong",Georgia,"Times New Roman",serif;
+    background:linear-gradient(180deg,#F3EDDD 0%,#F8F4EA 460px); color:var(--ink); line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 20px 64px;}
+  .langbar{display:flex; justify-content:flex-end; align-items:center; gap:8px; max-width:760px; margin:0 auto; padding:18px 20px 0; flex-wrap:wrap;}
+  .langbar a{font-size:14.5px; padding:5px 14px; border-radius:999px; color:var(--muted); border:1px solid var(--line); text-decoration:none; background:transparent; white-space:nowrap;}
+  .langbar a.active{background:var(--accent); color:#fff; border-color:var(--accent); font-weight:700;}
+  .langbar .langsep{color:var(--muted); font-size:14px;}
+  .backbar{max-width:760px; margin:0 auto; padding:12px 20px 0;}
+  .backbar a{color:var(--accent-dark); text-decoration:none; font-size:15px;}
+  .sitehead{max-width:760px; margin:0 auto; padding:14px 20px 0;}
+  .sitehead a{display:inline-flex; align-items:center; gap:8px; text-decoration:none; color:var(--muted);}
+  .sitehead img{width:28px; height:28px;}
+  .sitehead span{font-size:13px; letter-spacing:.22em;}
+  .footmark{text-align:center; margin:0 0 10px;}
+  .footmark img{width:46px; height:46px;}
+  header{padding:22px 0 8px; text-align:center;}
+  .kicker{letter-spacing:.3em; font-size:13px; color:var(--accent); text-transform:uppercase;}
+  h1{font-size:34px; line-height:1.35; margin:14px 0 6px; font-weight:700;}
+  h1 .sub{display:block; font-size:19px; font-weight:400; color:var(--muted); letter-spacing:.06em; margin-top:6px;}
+  .tagline{color:var(--muted); font-size:16px; margin-top:10px;}
+  .heroimg{width:100%; border-radius:12px; display:block; border:1px solid var(--line); margin-top:14px;}
+  section{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:28px 28px 24px; margin-top:26px;}
+  h2{font-size:22px; margin-bottom:10px; color:var(--accent-dark);}
+  p{margin:8px 0;}
+  .muted{color:var(--muted); font-size:15px;}
+  .playerline{font-size:16.5px; margin-top:4px;}
+  audio.song{width:100%; margin-top:8px;}
+  .lyrics{max-height:46vh; overflow-y:auto; padding:6px 2px; scroll-behavior:smooth;}
+  .lyrics p{margin:0; padding:5px 10px; font-size:17.5px; line-height:1.55; color:var(--muted); text-align:center; border-radius:8px; transition:color .35s ease, background .35s ease, font-size .35s ease, opacity .35s ease; cursor:pointer;}
+  .lyrics p.past{opacity:.48;}
+  .lyrics p.next{color:var(--ink); font-weight:600; opacity:.82;}
+  .lyrics p.on{color:var(--accent-dark); font-weight:700; background:var(--line); font-size:21px; opacity:1;}
+  .lyrics p.seg{font-size:13px; letter-spacing:.3em; color:var(--accent); text-align:center; padding:0 10px 2px; cursor:default; margin-top:14px;}
+  .lyrics p.seg:first-child{margin-top:0;}
+  .lyrics p .tr{display:block; font-size:14px; line-height:1.5; color:var(--muted); font-weight:400; margin-top:1px; letter-spacing:.02em;}
+  .lyrics p.on .tr{color:var(--accent-dark);}
+  .credit{background:rgba(127,110,80,.07); border:1px solid var(--line); border-radius:10px; padding:12px 16px; font-size:15px; margin-top:14px; white-space:pre-line; text-align:center;}
+  footer{text-align:center; color:var(--muted); font-size:13.5px; margin-top:36px;}
+  footer a{color:var(--accent-dark);}
+  .btn{display:inline-block; padding:12px 26px; border-radius:999px; text-decoration:none; font-size:16px; font-weight:700; background:var(--accent); color:#fff; box-shadow:0 2px 8px rgba(30,42,56,.25);}
+  .btn.secondary{background:transparent; color:var(--accent-dark); border:2px solid var(--accent); box-shadow:none;}
+  .aj-utility{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:26px;}
+  .videowrap{position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;border:1px solid var(--line);margin-top:12px;background:#000;}
+  .videowrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  video.mv{width:100%;display:block;border-radius:12px;border:1px solid var(--line);margin-top:12px;background:#000;}
+  .mvlabel{font-size:15.5px;font-weight:700;color:var(--accent-dark);margin-top:18px;}
+  .gallery{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:12px;}
+  .gallery figure{margin:0;}
+  .gallery img{width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:12px; display:block; border:1px solid var(--line);}
+  .gallery figcaption{font-size:13.5px; color:var(--muted); text-align:center; margin-top:4px;}
+  .gallery.single{grid-template-columns:1fr; justify-items:center;}
+  .gallery.single figure{max-width:340px; width:100%;}
+  .dedication{font-size:17.5px; color:var(--accent-dark); margin-top:12px; line-height:1.9; text-align:center;}
+  @media (max-width:560px){
+    h1{font-size:27px;}
+    section{padding:22px 18px 18px;}
+    .lyrics p{font-size:16.5px;}
+    .lyrics p.on{font-size:19.5px;}
+    .langbar{gap:5px; padding:14px 12px 0;}
+    .langbar a{font-size:12.5px; padding:4px 9px;}
+    .langbar .langsep{display:none;}
+    .backbar{padding:10px 12px 0;}
+    .sitehead{padding:10px 12px 0;}
+  }
+</style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
+</head>
+<body>
+<div class="sitehead"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"><span>米老爸 Daddy Mi</span></a></div>
+<div class="langbar" role="group" aria-label="Language"><a href="/music/mx014/">简体</a><span class="langsep">|</span><a href="/music/mx014/tc/" class="active" aria-current="true">繁體</a><span class="langsep">|</span><a href="/music/mx014/en/">English</a><span class="langsep">|</span><a href="/music/mx014/ja/">日本語</a><span class="langsep">|</span><a href="/music/mx014/ko/">한국어</a></div>
+<div class="backbar"><a href="/music/">← 全部歌曲</a></div>
+<div class="wrap">
+  <header>
+    <div class="kicker">米曦 Mi Xi · 平安之歌</div>
+    <h1>《留在心裡的平安》
+      <span class="sub">米曦 Mi Xi 演唱 · 專輯《光，慢慢成為路》第 9 首</span>
+    </h1>
+    <p class="tagline">正式發行 · 2026-12-15</p>
+    <img class="heroimg" src="/music/mx014/poster.jpg" alt="《留在心裡的平安》— 深夜裡的一盞燈">
+  </header>
+  <section>
+    <h2>歌曲背後的故事</h2>
+    <p>平安，不是等世界安靜下來才擁有的禮物，而是耶穌已經留在我們心中的珍寶。這首歌以一盞燈火貫穿全曲：守住祢留下的平安，像守著黑夜裡那一盞溫暖。</p>
+    <p>世界可以喧囂，我的心不必跟著流浪。唱給被生活消耗、被憂慮纏繞的人——不要求你立刻堅強，只願你重新想起：祂留下的平安，一直都在。</p>
+  </section>
+  <section>
+    <h2>光影 · 她</h2>
+      <div class="gallery single">
+        <figure><img src="/gospel-wisdom/album-thumbs/song9-mixi.webp" alt="Mi Xi" loading="lazy"><figcaption>深夜的燈</figcaption></figure>
+      </div>
+  </section>
+  <section id="listen">
+    <h2>聆聽 · 完整歌詞</h2>
+    <p class="playerline"><strong>米曦 Mi Xi 演唱 🎶 ／ 作詞 君喜 Junshi</strong></p>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">來源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中國</button></div>
+<audio class="song" id="songAudio" controls preload="metadata" src="/music/mx014/song.mp3" data-overseas="/music/mx014/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx014/song.mp3" controlsList="nodownload"></audio>
+    <p class="muted">完整歌詞（原文）· 播放時可對照聆聽。</p>
+    <div class="lyrics">
+        <p class="seg">主歌</p>
+        <p>又是一个，喧嚣的夜晚</p>
+        <p>太多声音，让心无处安放</p>
+        <p>为了明天，还在辗转不安</p>
+        <p>忘了有人，曾为我点亮温暖</p>
+        <p>多少心事，藏在微笑背后</p>
+        <p>多少委屈，不知向谁诉说</p>
+        <p>当我安静，轻轻呼唤祢</p>
+        <p>才想起祢，曾留下的应许</p>
+        <p class="seg">預副歌</p>
+        <p>不是等到风停了</p>
+        <p>才能拥有平安</p>
+        <p>不是等到雨过了</p>
+        <p>才能卸下重担</p>
+        <p class="seg">副歌</p>
+        <p>我要守住，祢留下的平安</p>
+        <p>像守着黑夜里，那一盏温暖</p>
+        <p>不让忧虑，偷走心中的光</p>
+        <p>不让纷争，使爱迷失方向</p>
+        <p>世界可以喧嚣</p>
+        <p>我的心不必跟着流浪</p>
+        <p>因为祢赐下的平安</p>
+        <p>不是这世界能够夺走的光</p>
+        <p class="seg">主歌</p>
+        <p>有些话语，不必放在心上</p>
+        <p>有些风雨，不必独自抵挡</p>
+        <p>有些得失，不必紧握不放</p>
+        <p>有些眼泪，可以交给祢珍藏</p>
+        <p>让疲惫的心，慢慢地归航</p>
+        <p>让未完的梦，安睡在祢手上</p>
+        <p>即使明天，还有未知的风浪</p>
+        <p>今夜的我，仍能安心梦乡</p>
+        <p class="seg">預副歌</p>
+        <p>当我无法改变世界</p>
+        <p>我仍可以仰望</p>
+        <p>当我再次转向祢</p>
+        <p>心便有了归港</p>
+        <p class="seg">副歌</p>
+        <p>我要守住，祢留下的平安</p>
+        <p>像守着黑夜里，那一盏温暖</p>
+        <p>不让忧虑，偷走心中的光</p>
+        <p>不让纷争，使爱迷失方向</p>
+        <p>世界可以喧嚣</p>
+        <p>我的心不必跟着流浪</p>
+        <p>因为祢赐下的平安</p>
+        <p>不是这世界能够夺走的光</p>
+        <p class="seg">橋段</p>
+        <p>耶稣，当我的心忧伤</p>
+        <p>是祢拥抱我所有的不安</p>
+        <p>祢从未应许，此生没有风浪</p>
+        <p>却应许在祢里面，我有平安</p>
+        <p>祢已胜过，这喧嚣的世界</p>
+        <p>我何必让恐惧，占据我的夜</p>
+        <p>原来不是我，独自守着微光</p>
+        <p>是祢的爱，一直将我守望</p>
+        <p class="seg">尾副歌</p>
+        <p>我要珍藏，祢留下的平安</p>
+        <p>让它陪我走过，岁月的漫长</p>
+        <p>纵然风雨，还在敲打着窗</p>
+        <p>我的心里，仍有一盏灯亮</p>
+        <p>世界可以喧嚣</p>
+        <p>我的心不必跟着流浪</p>
+        <p>因为祢与我同在</p>
+        <p>我已拥有世界给不了的安详</p>
+        <p class="seg">尾聲</p>
+        <p>夜再深</p>
+        <p>心有光</p>
+        <p>风再大</p>
+        <p>有祢在身旁</p>
+        <p>祢留下的平安</p>
+        <p>我会好好珍藏</p>
+        <p>今夜</p>
+        <p>我在祢里面安详</p>
+    </div>
+  </section>
+  <section>
+    <h2>製作手記</h2>
+    <p>一盞燈，從這首歌的開頭守到結尾。錄這首歌的時候，我們只想留住一件很簡單的事：夜裡輾轉的人聽完，心可以輕輕放下。世界再喧囂，心也可以不流浪。</p>
+    <div class="credit">監製 米老爸 Daddy Mi
+作詞 君喜 Junshi
+演唱 米曦 Mi Xi
+製作 Amani Team</div>
+  </section>
+  <div class="aj-utility">
+    <a class="btn secondary" href="/gospel-wisdom/mixi/">認識米曦 · 歌手主頁</a>
+    <a class="btn secondary" href="/music/">全部歌曲 · All Songs</a>
+    <a class="btn secondary" href="https://daddymi777.com/">回首頁 · Home</a>
+  </div>
+  <footer>
+    <div class="footmark"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"></a></div>
+    <p>一首關於平安的歌 · 已正式發行（2026-12-15）。<br>客服郵箱：<a href="mailto:support@daddymi777.com">support@daddymi777.com</a></p>
+    <p><a href="https://daddymi777.com/">回首頁 · Home</a></p>
+    <p>© 2026 米老爸 Daddy Mi</p>
+  </footer>
+</div>
+<script>
+(function () {
+  var audio = document.getElementById('songAudio');
+  if (!audio) { return; }
+  var cues = [14.09, 17.53, 21.4, 27.1, 30.8, 34.1, 39.0, 45.3, 50.4, 55.5, 57.3, 62.2, 68.6, 71.8, 75.23, 79.0, 82.1, 85.1, 87.6, 92.4, 96.78, 106.8, 110.5, 116.7, 120.3, 123.1, 130.1, 137.5, 141.5, 147.8, 151.4, 153.6, 157.7, 161.5, 166.5, 168.4, 172.0, 173.9, 178.3, 182.1, null, null, null, null, null, null, null, null, 219.2, 222.8, 226.0, 229.4, 232.9, 235.7, 238.5, 242.7, 246.4, 248.2, 250.0, 251.5, 256.8, 260.9, 265.5, 269.2];
+  var box = document.querySelector('.lyrics');
+  var lines = box.querySelectorAll('p:not(.seg)');
+  var cur = -2, holdUntil = 0;
+  ['wheel', 'touchstart', 'pointerdown'].forEach(function (ev) {
+    box.addEventListener(ev, function () { holdUntil = Date.now() + 4000; }, { passive: true });
+  });
+  lines.forEach(function (p, n) {
+    p.addEventListener('click', function () {
+      if (cues[n] != null) { audio.currentTime = cues[n]; if (audio.paused) { audio.play(); } }
+    });
+  });
+  function idxAt(t) {
+    var ans = -1;
+    for (var i = 0; i < cues.length; i++) { if (cues[i] != null && cues[i] <= t) { ans = i; } }
+    return ans;
+  }
+  function sync() {
+    var i = idxAt(audio.currentTime);
+    if (i === cur) { return; }
+    cur = i;
+    for (var j = 0; j < lines.length; j++) {
+      lines[j].classList.toggle('past', j < i);
+      lines[j].classList.toggle('on', j === i);
+      lines[j].classList.toggle('next', j === i + 1);
+    }
+    if (i >= 0 && lines[i] && Date.now() > holdUntil) {
+      var boxRect = box.getBoundingClientRect();
+      var lineRect = lines[i].getBoundingClientRect();
+      var target = box.scrollTop + (lineRect.top - boxRect.top) - (box.clientHeight - lineRect.height) / 2;
+      box.scrollTo({ top: Math.max(0, target), behavior: 'smooth' });
+    }
+  }
+  audio.addEventListener('timeupdate', sync);
+  (function tick() { if (!audio.paused && !audio.ended) { sync(); } requestAnimationFrame(tick); })();
+  audio.addEventListener('seeked', sync);
+  audio.addEventListener('ended', function () { audio.currentTime = 0; sync(); });
+})();
+</script>
+<script src="/assets/loop-btn-v2.js" defer></script>
+<script src="/assets/region-media-v1.js" defer></script>
+</body>
+</html>
