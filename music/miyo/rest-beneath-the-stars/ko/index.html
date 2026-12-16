@@ -94,6 +94,9 @@
 
   .lyrbox .line .tr{display:block;font-size:13px;line-height:1.55;color:var(--muted);font-weight:400;margin-top:2px;letter-spacing:.02em}
   .lyrbox .line.on .tr{color:var(--ink-soft)}
+  .videowrap{position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;border:1px solid var(--hairline);margin-top:12px;background:#000;}
+  .videowrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  .mvlabel{font-size:15.5px;font-weight:700;color:var(--gold-deep);letter-spacing:.06em}
 </style>
 <link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
@@ -120,6 +123,11 @@
 <audio class="fo-audio" data-song="rest" controls preload="metadata" src="/music/miyo/rest-beneath-the-stars/rest-beneath-the-stars-take1.mp3" data-overseas="/music/miyo/rest-beneath-the-stars/rest-beneath-the-stars-take1.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/miyo/rest-beneath-the-stars-take1.mp3" controlsList="nodownload"></audio>
     <p class="fo-msg" hidden>오디오를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</p>
     <p class="qc"><span class="ql">제작 QC 메모</span><br>Take 1 · 제작 QC 선정: 34줄 전체가 완비되었고, 후렴의 훅이 세 번 모두 정확하며, 딕션은 거의 원문 그대로이고, 다이내믹스가 세 Take 중 가장 넓습니다(LRA 12.3). 상태: 최종 확정 대기 중 — 미확정, 미발매입니다.</p>
+  </section>
+
+  <section class="player">
+    <p class="mvlabel">뮤직비디오 · MV</p>
+    <div class="videowrap"><iframe src="https://www.youtube.com/embed/xwZnDvy9wao" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   </section>
 
   <section class="lyrics">

@@ -94,6 +94,9 @@
 
   .lyrbox .line .tr{display:block;font-size:13px;line-height:1.55;color:var(--muted);font-weight:400;margin-top:2px;letter-spacing:.02em}
   .lyrbox .line.on .tr{color:var(--ink-soft)}
+  .videowrap{position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;border:1px solid var(--hairline);margin-top:12px;background:#000;}
+  .videowrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  .mvlabel{font-size:15.5px;font-weight:700;color:var(--gold-deep);letter-spacing:.06em}
 </style>
 <link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
@@ -120,6 +123,11 @@
 <audio class="fo-audio" data-song="rest" controls preload="metadata" src="/music/miyo/rest-beneath-the-stars/rest-beneath-the-stars-take1.mp3" data-overseas="/music/miyo/rest-beneath-the-stars/rest-beneath-the-stars-take1.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/miyo/rest-beneath-the-stars-take1.mp3" controlsList="nodownload"></audio>
     <p class="fo-msg" hidden>音声を読み込めませんでした。しばらくしてから、もう一度お試しください。</p>
     <p class="qc"><span class="ql">制作QCメモ</span><br>Take 1 · 制作QCで選出：全34行が揃い、コーラスのフックは3回とも正確、発音はほぼ逐語通り、ダイナミクスは3テイク中最も広い（LRA 12.3）。状態：定版は決定待ち——未確定・未リリースです。</p>
+  </section>
+
+  <section class="player">
+    <p class="mvlabel">ミュージックビデオ · MV</p>
+    <div class="videowrap"><iframe src="https://www.youtube.com/embed/xwZnDvy9wao" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   </section>
 
   <section class="lyrics">
