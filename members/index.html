@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>会员中心 · 米老爸 Daddy Mi</title>
+<meta name="description" content="米老爸 Daddy Mi 会员中心：会员可收听米悠、米希、米初歌曲完整版。">
+<link rel="canonical" href="https://daddymi777.com/members/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="米老爸 Daddy Mi">
+<meta property="og:title" content="会员中心 · 米老爸 Daddy Mi">
+<meta property="og:description" content="米老爸 Daddy Mi 会员中心：会员可收听米悠、米希、米初歌曲完整版。">
+<meta property="og:url" content="https://daddymi777.com/members/">
+<meta property="og:image" content="https://daddymi777.com/assets/share-music.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="会员中心 · 米老爸 Daddy Mi">
+<meta name="twitter:description" content="米老爸 Daddy Mi 会员中心：会员可收听米悠、米希、米初歌曲完整版。">
+<meta name="twitter:image" content="https://daddymi777.com/assets/share-music.jpg">
+<style>
+  :root{--ink:#2b2620;--muted:#7a6f5f;--line:#d8cfc0;--gold:#b98a1c}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:#fdfbf7;line-height:1.7}
+  .sitehead{padding:14px 18px;border-bottom:1px solid var(--line)}
+  .sitehead a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700}
+  .sitehead img{height:28px;width:auto}
+  .wrap{max-width:720px;margin:0 auto;padding:24px 18px 40px}
+  h1{font-size:26px;margin:10px 0 6px}
+  h2{font-size:19px;margin:28px 0 8px}
+  p{margin:8px 0}
+  .card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff;margin-top:14px}
+  input[type=email]{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:16px;margin:8px 0}
+  button{font-size:15px;padding:9px 20px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#fff;cursor:pointer}
+  button[disabled]{background:#cbbf9f;border-color:#cbbf9f;cursor:not-allowed}
+  button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .note{color:var(--muted);font-size:14px}
+  .status{font-weight:700}
+  nav.back{margin-top:30px;display:flex;gap:18px;flex-wrap:wrap}
+  nav.back a{color:var(--gold);text-decoration:none;font-weight:600}
+  footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;text-align:center;color:var(--muted);font-size:14px}
+  .footmark img{height:28px;width:auto}
+</style>
+</head>
+<body>
+<div class="sitehead"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"><span>米老爸 Daddy Mi</span></a></div>
+<div class="wrap">
+  <h1>米老爸会员</h1>
+  <p>会员可收听米悠 Mi Yo、米希 Mi Xi、米初 Mi Chu 歌曲的完整版；公开页面只提供 45 秒试听。福音内容（每日经文、福音智慧、来跟从我）永远免费，永不在会员墙内。</p>
+
+  <div class="card" id="signinCard">
+    <h2 style="margin-top:0">会员登录</h2>
+    <p class="note">正式会员注册即将开放。当前为演示登录：输入任意邮箱，即可在这台设备上模拟会员状态，体验完整版播放。</p>
+    <form id="signinForm">
+      <input type="email" id="email" required placeholder="电子邮箱" autocomplete="email">
+      <button type="submit">登录（演示）</button>
+    </form>
+    <p class="status" id="memberStatus" hidden>已登录 · 会员状态有效（演示）</p>
+    <p id="signoutRow" hidden><button type="button" class="ghost" id="signoutBtn">退出登录</button></p>
+    <p>体验演示： <a href="/music/mx012/">《你留下的光》歌曲页</a></p>
+  </div>
+
+  <div class="card">
+    <h2 style="margin-top:0">成为会员</h2>
+    <button type="button" disabled>成为会员（即将开放）</button>
+    <p class="note">付费会员开通前会另行公布价格与会员条款。</p>
+  </div>
+
+  <nav class="back">
+    <a href="/music/">音乐</a>
+    <a href="/">首页</a>
+  </nav>
+
+  <footer>
+    <div class="footmark"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"></a></div>
+    <p>© 2026 米老爸 Daddy Mi</p>
+  </footer>
+</div>
+<script src="/assets/member-config-v1.js"></script>
+<script>
+(function(){
+  var KEY = (window.DADDYMI_MEMBER && window.DADDYMI_MEMBER.memberKey) || "daddymi-member";
+  var form = document.getElementById("signinForm");
+  var status = document.getElementById("memberStatus");
+  var outRow = document.getElementById("signoutRow");
+  function paint(){
+    var on = false;
+    try { on = localStorage.getItem(KEY) === "active"; } catch (e) {}
+    status.hidden = !on; outRow.hidden = !on; form.hidden = on;
+  }
+  form.addEventListener("submit", function(ev){
+    ev.preventDefault();
+    try { localStorage.setItem(KEY, "active"); } catch (e) {}
+    paint();
+  });
+  document.getElementById("signoutBtn").addEventListener("click", function(){
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    paint();
+  });
+  paint();
+})();
+</script>
+</body>
+</html>

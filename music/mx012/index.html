@@ -105,6 +105,7 @@
   .dedication{font-size:17.5px; color:var(--accent-dark); margin-top:12px; line-height:1.9;}
 </style>
 <link rel="stylesheet" href="/assets/region-media-v1.css">
+<link rel="stylesheet" href="/assets/member-wall-v1.css">
 </head>
 <body>
 <div class="sitehead"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi — 回到首页"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"><span>米老爸 Daddy Mi</span></a></div>
@@ -137,7 +138,7 @@
     <h2>聆听 · 完整歌词</h2>
     <p class="playerline"><strong>米曦 Mi Xi 演唱 🎶 ／ AI 虚拟歌手 · 音乐及演唱由 AI 辅助生成</strong></p>
     <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
-<audio class="song" id="songAudio" controls preload="metadata" src="/music/mx012/song.mp3" data-overseas="/music/mx012/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx012/song.mp3" controlsList="nodownload"></audio>
+<audio class="song" id="songAudio" controls preload="metadata" src="/music/mx012/song.mp3" data-memberwall data-preview-overseas="/music/mx012/song-preview-v1.mp3" data-preview-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx012/song-preview-v1.mp3" data-overseas="/music/mx012/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx012/song.mp3" controlsList="nodownload"></audio>
     <p class="muted">完整歌词（原文）· 播放时可对照聆听。</p>
     <div class="lyrics">
         <p class="seg">主歌一</p>
@@ -209,7 +210,7 @@
     <p>这首歌的故事，拍成了影像——从黄昏的光，到留在身旁的那份爱；歌词随画面逐句呈现。</p>
     <p class="mvlabel">本站直接播放（无需跳转）</p>
     <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
-<video id="mvvideo" class="mv" controls preload="metadata" playsinline poster="/music/mx012/poster.jpg" src="/music/mx012/mtv.mp4" data-overseas="/music/mx012/mtv.mp4" data-cn-hls="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx012/master.m3u8" controlsList="nodownload" disablePictureInPicture></video>
+<video id="mvvideo" class="mv" controls preload="metadata" playsinline poster="/music/mx012/poster.jpg" src="/music/mx012/mtv.mp4" data-memberwall data-preview-overseas="/music/mx012/mtv-preview-v1.mp4" data-preview-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx012/mtv-preview-v1.mp4" data-overseas="/music/mx012/mtv.mp4" data-cn-hls="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx012/master.m3u8" controlsList="nodownload" disablePictureInPicture></video>
     <p class="mvlabel">在 YouTube 观看</p>
     <div class="videowrap"><iframe src="https://www.youtube.com/embed/P5Hy-CuWLgE" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   </section>
@@ -349,6 +350,8 @@
 
 
 <script src="/assets/loop-btn-v2.js" defer></script>
+<script src="/assets/member-config-v1.js" defer></script>
+<script src="/assets/member-wall-v1.js" defer></script>
 <script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>
