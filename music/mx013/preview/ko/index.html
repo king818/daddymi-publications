@@ -131,7 +131,7 @@
     <div class="srcsel" role="group" aria-label="Source"><span class="sl">소스:</span><button type="button" class="srcbtn" data-setregion="overseas">해외</button><button type="button" class="srcbtn" data-setregion="china">중국</button></div>
 <audio class="fo-audio" data-take="take1" controls preload="metadata" src="/music/mx013/preview/track8-take1.mp3" data-overseas="/music/mx013/preview/track8-take1.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/mx013/track8-take1.mp3" controlsList="nodownload"></audio>
     <p class="fo-msg" hidden>오디오를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</p>
-    <p class="qc"><span class="ql">제작 QC 메모</span><br>구조 검사 <b>미통과</b>: 2절 후반, 프리코러스 2, 두 번째 후렴의 대부분이 누락되거나 압축되었습니다. 브리지는 마지막 두 줄만 남았고 아웃트로가 불완전합니다. Take 2에서 수정 중입니다.</p>
+    <p class="qc"><span class="ql">제작 QC 메모</span><br>구조 재검증(2026-12-16): <b>전곡이 온전히 불렸습니다</b>. 2절, 프리코러스 2, 두 번째 후렴, 브리지가 모두 완전합니다. 이전 메모의 '누락' 판정은 전사 검출 누락에 의한 오류였음을 정정합니다. 부르지 않은 부분은 아웃트로 마지막 네 줄뿐으로, 아웃트로는 '未见，仍相信' 한 줄을 부른 뒤 기악 꼬리로 이어집니다. 이 페이지의 Take 1 가사 싱크는 실제 가창에 맞춰 다시 만들었습니다. Take 1이 확정 버전입니다.</p>
   </section>
 
   <section class="player">
@@ -315,20 +315,50 @@
   for (var i = 0; i < list.length; i++) wire(list[i]);
 })();
 </script>
-<script>var TAKE_CUES = {"take1": [14.99, 21.24, 26.97, 33.34, 40.65, 44.77, 50.0, 59.97, 62.0, 70.09, 73.7, 76.91, 83.05, 85.96, 89.34, 93.16, 95.96, 99.3, 102.72, 106.02, 120.7, 120.7, 126.69, 132.0, 139.58, 146.12, 152.82, 158.8, 165.82, 169.0, 173.16, 176.0, 181.62, 185.57, 189.38, 192.44, 193.28, 198.66, 202.04, 205.24, 213.76, 219.86, 225.98, 229.66, 232.76, 235.8, 241.7, 244.95, 248.47, 252.01, null, null, 261.7, 265.02, 268.88, 279.0, 284.0, null, null, null, null], "take2": [25.74, 32.07, 38.47, 45.1, 51.79, 58.0, 64.34, 71.24, 78.0, 81.81, 84.39, 88.15, 95.0, 98.67, 101.39, 104.43, 108.09, 111.43, 114.55, 117.87, 127.38, 130.0, 140.46, 140.46, 143.0, 150.42, 153.68, 157.64, 160.84, 163.52, 167.26, 170.16, 176.0, 180.95, 183.59, 186.0, 190.31, 193.65, 196.73, 200.05, 208.33, 214.24, 218.67, 225.0, 233.26, 236.26, 239.64, 242.92, 249.96, 252.51, 255.96, 259.0, 262.94, 265.84, 268.96, 272.0, 278.6, null, 291.0, 298.88, null]};</script>
+<script>var TAKE_CUES = {"take1": [14.66, 21.26, 26.46, 32.88, 40.2, 46.54, 53.06, 59.32, 66.36, 70.12, 73.12, 76.94, 82.86, 85.96, 89.42, 92.62, 95.96, 99.76, 102.72, 106.0, 113.92, 120.5, 127.0, 132.2, 139.48, 146.08, 152.78, 158.78, 165.82, 169.38, 172.46, 176.0, 182.33, 185.28, 188.7, 191.96, 195.46, 198.68, 202.04, 205.3, 213.36, 219.98, 225.72, 229.62, 232.8, 235.78, 241.64, 244.96, 248.72, 251.97, 255.14, 258.2, 261.7, 264.94, 268.16, 275.28, 284.16], "take2": [25.74, 32.07, 38.47, 45.1, 51.79, 58.0, 64.34, 71.24, 78.0, 81.81, 84.39, 88.15, 95.0, 98.67, 101.39, 104.43, 108.09, 111.43, 114.55, 117.87, 127.38, 130.0, 140.46, 140.46, 143.0, 150.42, 153.68, 157.64, 160.84, 163.52, 167.26, 170.16, 176.0, 180.95, 183.59, 186.0, 190.31, 193.65, 196.73, 200.05, 208.33, 214.24, 218.67, 225.0, 233.26, 236.26, 239.64, 242.92, 249.96, 252.51, 255.96, 259.0, 262.94, 265.84, 268.96, 272.0, 278.6, null, 291.0, 298.88, null]};</script>
+<script>var TAKE_LINES = {"take1": {"hint": "Take 1 실창 가사: Take 1 재생 시 이 테이크에서 실제로 부른 가사가 실제 시간에 맞춰 하이라이트됩니다(전곡 완창, 아웃트로 마지막 네 줄만 부르지 않음). 다른 Take에서는 전체 가사를 표시합니다.", "seq": [{"s": "1절"}, {"w": 0}, {"w": 1}, {"w": 2}, {"w": 3}, {"w": 4}, {"w": 5}, {"w": 6}, {"w": 7}, {"s": "프리코러스"}, {"w": 8}, {"w": 9}, {"w": 10}, {"w": 11}, {"s": "후렴"}, {"w": 12}, {"w": 13}, {"w": 14}, {"w": 15}, {"w": 16}, {"w": 17}, {"w": 18}, {"w": 19}, {"s": "2절"}, {"w": 20}, {"w": 21}, {"w": 22}, {"w": 23}, {"w": 24}, {"w": 25}, {"w": 26}, {"w": 27}, {"s": "프리코러스 2"}, {"w": 28}, {"w": 29}, {"w": 30}, {"w": 31}, {"s": "후렴"}, {"w": 32}, {"w": 33}, {"w": 34}, {"w": 35}, {"w": 36}, {"w": 37}, {"w": 38}, {"w": 39}, {"s": "브리지"}, {"w": 40}, {"w": 41}, {"w": 42}, {"w": 43}, {"w": 44}, {"w": 45}, {"w": 46}, {"w": 47}, {"s": "마지막 후렴"}, {"w": 48}, {"w": 49}, {"w": 50}, {"w": 51}, {"w": 52}, {"w": 53}, {"w": 54}, {"w": 55}, {"s": "아웃트로"}, {"w": 56}], "html": ["有些夜，长得望不见天明<span class=\"tr\">어떤 밤은 새벽이 보이지 않을 만큼 길고</span>", "有些泪，落下却无人听<span class=\"tr\">어떤 눈물은 흘러도 듣는 이 없네</span>", "走过人海，也走过冷清<span class=\"tr\">사람의 물결도 고요한 적막도 지나</span>", "曾经的梦，是否还在心底<span class=\"tr\">한때의 꿈은 아직 마음에 남아 있을까</span>", "一粒种子，沉睡在泥土里<span class=\"tr\">한 알의 씨앗이 흙 속에 잠들어</span>", "看不见春天，却藏着生命<span class=\"tr\">봄은 보이지 않아도 생명을 품고 있네</span>", "当我把破碎的心交给祢<span class=\"tr\">내 깨어진 마음을 주께 드리고서야</span>", "才懂得黑夜，不是结局<span class=\"tr\">이 밤이 끝이 아님을 알았네</span>", "我不必等到风浪平息<span class=\"tr\">나는 풍랑이 잦아들 때까지</span>", "才相信祢与我同行<span class=\"tr\">주가 함께하심을 믿으려 기다리지 않네</span>", "哪怕世界还没有改变<span class=\"tr\">세상이 아직 변하지 않았어도</span>", "我的心，已迎向黎明<span class=\"tr\">내 마음은 이미 새벽을 향하네</span>", "我还未看见，却仍然相信<span class=\"tr\">아직 보지 못해도 나는 여전히 믿네</span>", "漫长的黑夜，遮不住晨曦<span class=\"tr\">긴긴 밤도 새벽빛을 가릴 순 없네</span>", "纵然脚下的路，曲折不定<span class=\"tr\">발아래 놓인 길이 굽이치고 험해도</span>", "祢的爱是我不灭的信心<span class=\"tr\">주의 사랑은 내 꺼지지 않는 믿음</span>", "我还未抵达，心已有风景<span class=\"tr\">아직 닿지 못해도 마음엔 풍경이 있네</span>", "让那道光，照亮每一步前行<span class=\"tr\">그 빛이 내딛는 걸음마다 비추게 하리</span>", "纵然岁月有风，人生有雨<span class=\"tr\">세월에 바람 불고 인생에 비가 와도</span>", "我仍凭着信心，走向光明<span class=\"tr\">나는 믿음으로 빛을 향해 걸어가리</span>", "有些路，走着走着就失去<span class=\"tr\">어떤 길은 걷고 걷다 잃어버리고</span>", "有些梦，等了多年无回音<span class=\"tr\">어떤 꿈은 오래 기다려도 소식 없네</span>", "那些无人知晓的叹息<span class=\"tr\">아무도 알지 못하는 그 한숨까지</span>", "祢都听见，也都曾怜惜<span class=\"tr\">주께서는 들으시고 어여삐 여기셨네</span>", "不让昨日，写完我的故事<span class=\"tr\">어제가 내 이야기를 다 쓰게 하지 않으리</span>", "不让眼泪，模糊心中异象<span class=\"tr\">눈물이 마음속 비전을 흐리게 하지 않으리</span>", "当我在心里种下一束光<span class=\"tr\">내 마음에 한 줄기 빛을 심을 때</span>", "每一步，都有了新的方向<span class=\"tr\">걸음마다 새로운 방향이 생겼네</span>", "我不必等到伤口痊愈<span class=\"tr\">나는 상처가 아물 때까지</span>", "才相信生命依然美丽<span class=\"tr\">삶이 여전히 아름답다 믿으려 기다리지 않네</span>", "哪怕双手还一无所有<span class=\"tr\">두 손에 아직 아무것도 없어도</span>", "我的心，仍安息在祢怀里<span class=\"tr\">내 마음은 여전히 주 품에 쉬네</span>", "我还未看见，却仍然相信<span class=\"tr\">아직 보지 못해도 나는 여전히 믿네</span>", "漫长的黑夜，遮不住晨曦<span class=\"tr\">긴긴 밤도 새벽빛을 가릴 순 없네</span>", "纵然脚下的路，曲折不定<span class=\"tr\">발아래 놓인 길이 굽이치고 험해도</span>", "祢的爱是我不灭的信心<span class=\"tr\">주의 사랑은 내 꺼지지 않는 믿음</span>", "我还未抵达，心已有风景<span class=\"tr\">아직 닿지 못해도 마음엔 풍경이 있네</span>", "让那道光，照亮每一步前行<span class=\"tr\">그 빛이 내딛는 걸음마다 비추게 하리</span>", "纵然岁月有风，人生有雨<span class=\"tr\">세월에 바람 불고 인생에 비가 와도</span>", "我仍凭着信心，走向光明<span class=\"tr\">나는 믿음으로 빛을 향해 걸어가리</span>", "耶稣，当我无力再前行<span class=\"tr\">예수님, 더 걸을 힘이 없을 때</span>", "是祢托住我破碎的心<span class=\"tr\">주께서 깨어진 내 마음을 붙드셨네</span>", "即使祢的道路，我还不能看清<span class=\"tr\">주님의 길이 아직 선명히 보이지 않아도</span>", "我仍愿将明天，交托给祢<span class=\"tr\">나는 기꺼이 내일을 주께 맡기리</span>", "风可以吹散昨日的落叶<span class=\"tr\">바람은 어제의 낙엽을 흩어도</span>", "却吹不灭心中盼望的火焰<span class=\"tr\">마음속 희망의 불꽃은 끌 수 없네</span>", "我所相信的，不只是一个明天<span class=\"tr\">내가 믿는 것은 그저 내일만이 아닌</span>", "是祢的爱，从未离开我身边<span class=\"tr\">언제나 내 곁을 떠나지 않은 주의 사랑</span>", "我还未看见，却仍然相信<span class=\"tr\">아직 보지 못해도 나는 여전히 믿네</span>", "每一个黑夜，都有尽头的黎明<span class=\"tr\">모든 밤의 끝에는 새벽이 오네</span>", "即使曾经跌倒，伤痕未平<span class=\"tr\">넘어진 상처가 아직 아물지 않아도</span>", "祢的爱仍是我不灭的信心<span class=\"tr\">주의 사랑은 여전히 내 꺼지지 않는 믿음</span>", "我还未抵达，心已有风景<span class=\"tr\">아직 닿지 못해도 마음엔 풍경이 있네</span>", "带着那道光，走过四季阴晴<span class=\"tr\">그 빛을 품고 맑고 흐린 사계절을 지나</span>", "纵然此生还有，千万里风雨<span class=\"tr\">이 생에 수많은 비바람이 남아 있어도</span>", "有祢同行，我就不失去信心<span class=\"tr\">주와 함께라면 나는 믿음을 잃지 않으리</span>", "未见，仍相信<span class=\"tr\">보지 못해도 여전히 믿네</span>", "未到，仍前行<span class=\"tr\">닿지 못해도 계속 걸어가리</span>", "因为祢在我心里<span class=\"tr\">주께서 내 마음에 계시기에</span>", "黑夜之中<span class=\"tr\">깊은 밤중에</span>", "我已看见黎明<span class=\"tr\">나는 이미 새벽을 보았네</span>"]}};</script>
 <script>
 (function(){
   var box = document.querySelector('.lyrbox');
   if (!box || typeof TAKE_CUES === 'undefined') return;
-  var lines = box.querySelectorAll('.line');
   var players = Array.prototype.slice.call(document.querySelectorAll('audio.fo-audio[data-take]'));
-  if (!players.length || !lines.length) return;
+  if (!players.length) return;
+  var hint = document.querySelector('.lyrhint');
+  var defaultHTML = box.innerHTML;
+  var defaultHint = hint ? hint.textContent : null;
+  var lines = [];
   var active = players[0];
   var cur = -2, holdUntil = 0;
   ['wheel', 'touchstart', 'pointerdown'].forEach(function (ev) {
     box.addEventListener(ev, function () { holdUntil = Date.now() + 4000; }, { passive: true });
   });
   function cues(){ return TAKE_CUES[active.getAttribute('data-take')] || []; }
+  function bindLines(){
+    lines = Array.prototype.slice.call(box.querySelectorAll('.line'));
+    lines.forEach(function (el, n) {
+      el.addEventListener('click', function () {
+        var cs = cues();
+        if (cs[n] != null) { active.currentTime = cs[n]; if (active.paused) active.play(); }
+      });
+    });
+  }
+  function setTake(take){
+    var spec = (typeof TAKE_LINES !== 'undefined' && TAKE_LINES) ? TAKE_LINES[take] : null;
+    if (spec && spec.seq && spec.html) {
+      var html = '';
+      spec.seq.forEach(function (it) {
+        if (it.s != null) html += '<div class="sec">' + it.s + '</div>';
+        else if (it.w != null && spec.html[it.w] != null) html += '<div class="line">' + spec.html[it.w] + '</div>';
+      });
+      box.innerHTML = html;
+      if (hint && spec.hint) hint.textContent = spec.hint;
+    } else {
+      box.innerHTML = defaultHTML;
+      if (hint && defaultHint != null) hint.textContent = defaultHint;
+    }
+    bindLines();
+    cur = -2;
+  }
   function idxAt(t){
     var cs = cues(), ans = -1;
     for (var i = 0; i < cs.length; i++){ if (cs[i] != null && cs[i] <= t) ans = i; }
@@ -353,19 +383,14 @@
   players.forEach(function (p) {
     p.addEventListener('play', function () {
       players.forEach(function (q) { if (q !== p && !q.paused) q.pause(); });
-      if (active !== p) { active = p; cur = -2; }
+      if (active !== p) { active = p; setTake(p.getAttribute('data-take')); }
       sync();
     });
     p.addEventListener('timeupdate', function () { if (p === active) sync(); });
     p.addEventListener('seeked', function () { if (p === active) sync(); });
     p.addEventListener('ended', function () { p.currentTime = 0; if (p === active) sync(); });
   });
-  lines.forEach(function (el, n) {
-    el.addEventListener('click', function () {
-      var cs = cues();
-      if (cs[n] != null) { active.currentTime = cs[n]; if (active.paused) active.play(); }
-    });
-  });
+  setTake(active.getAttribute('data-take'));
   (function tick() { if (active && !active.paused && !active.ended) sync(); requestAnimationFrame(tick); })();
 })();
 </script>
