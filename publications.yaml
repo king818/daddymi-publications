@@ -13443,3 +13443,147 @@ unverified:
 - item: Daily Verse Jeremiah 29:11 EN hook Short (2026-11-26 episode) — held, never uploaded
   reason: 'Registered in publications with no URL or video ID and status ''Held — not uploaded (To Do #91 API-demo vehicle)''; the episode''s other 11 pieces were published Public on 2026-11-28. Episode archive note 2278c3a5-6a69-41f0-80de-ed51cb213094 covers the published set. Moved out of the public list on 2026-12-03 so the index no longer counts an un-uploaded video among public videos.'
   action: Upload the EN hook Short and register it as a publication, or formally close the gap.
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: 1 John 5:14
+  language: zh
+  type: Long
+  title: '每日經文 2026-12-14 · Neville 解讀｜約翰一書 5:14 照祂的旨意求——祂就聽我們'
+  published: '2026-12-17'
+  url: https://youtu.be/jRS4rgoc8PI
+  native_id: jRS4rgoc8PI
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: '每日經文 2026-12-14 · 約翰一書 5:14（中文）· 以兒女身份坦然禱告'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: 1 John 5:14
+  language: zh
+  type: Short (short-hook)
+  title: '每日經文 2026-12-14｜約翰一書 5:14 向祂所存坦然無懼的心 #Shorts'
+  published: '2026-12-17'
+  url: https://youtu.be/QCo8a3sdel0
+  native_id: QCo8a3sdel0
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: '每日經文 2026-12-14 · 約翰一書 5:14（中文）· 以兒女身份坦然禱告'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: 1 John 5:14
+  language: zh
+  type: Short (short-funnel)
+  title: '每日經文 2026-12-14｜約翰一書 5:14 你最想帶到祂面前的祈求是什麼？ #Shorts'
+  published: '2026-12-17'
+  url: https://youtu.be/qdjnuHo7Xdw
+  native_id: qdjnuHo7Xdw
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: '每日經文 2026-12-14 · 約翰一書 5:14（中文）· 以兒女身份坦然禱告'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: 1 John 5:14
+  language: en
+  type: Long
+  title: 'Daily Verse 2026-12-14 · 1 John 5:14 | If We Ask According to His Will, He Hears Us'
+  published: '2026-12-17'
+  url: https://youtu.be/xexsJ9vYOYQ
+  native_id: xexsJ9vYOYQ
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 'Daily Verse 2026-12-14 · 1 John 5:14 (English) | Praying with Boldness Instead of Fear'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: 1 John 5:14
+  language: en
+  type: Short (short-hook)
+  title: 'Daily Verse 2026-12-14 | 1 John 5:14 The Confidence We Have in Approaching God #Shorts'
+  published: '2026-12-17'
+  url: https://youtu.be/CKTJuhVD4gM
+  native_id: CKTJuhVD4gM
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 'Daily Verse 2026-12-14 · 1 John 5:14 (English) | Praying with Boldness Instead of Fear'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: 1 John 5:14
+  language: en
+  type: Short (short-funnel)
+  title: 'Daily Verse 2026-12-14 | 1 John 5:14 What Would You Ask, Knowing He Hears You? #Shorts'
+  published: '2026-12-17'
+  url: https://youtu.be/K23kFa0gXi0
+  native_id: K23kFa0gXi0
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 'Daily Verse 2026-12-14 · 1 John 5:14 (English) | Praying with Boldness Instead of Fear'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: 1 John 5:14
+  language: ja
+  type: Long
+  title: '毎日の聖句 2026-12-14 · ネヴィル解読｜ヨハネの手紙第一 5:14 御旨に従って願うなら——神は聞きいれて下さる'
+  published: '2026-12-17'
+  url: https://youtu.be/_wb7u9LlC0A
+  native_id: _wb7u9LlC0A
+  playlist: 毎日の聖句 · 日本語
+  archive_note: '毎日の聖句 2026-12-14 · ヨハネの手紙第一 5:14（日本語）· 面接ではなく愛された子供として祈る'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: 1 John 5:14
+  language: ja
+  type: Short (short-hook)
+  title: '毎日の聖句 2026-12-14｜ヨハネの手紙第一 5:14 神に対していだく確信 #Shorts'
+  published: '2026-12-17'
+  url: https://youtu.be/5DnItT0Jgec
+  native_id: 5DnItT0Jgec
+  playlist: 毎日の聖句 · 日本語
+  archive_note: '毎日の聖句 2026-12-14 · ヨハネの手紙第一 5:14（日本語）· 面接ではなく愛された子供として祈る'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: 1 John 5:14
+  language: ja
+  type: Short (short-funnel)
+  title: '毎日の聖句 2026-12-14｜ヨハネの手紙第一 5:14 聞いて下さると知って、何を願いますか #Shorts'
+  published: '2026-12-17'
+  url: https://youtu.be/TyzyTEYnEyY
+  native_id: TyzyTEYnEyY
+  playlist: 毎日の聖句 · 日本語
+  archive_note: '毎日の聖句 2026-12-14 · ヨハネの手紙第一 5:14（日本語）· 面接ではなく愛された子供として祈る'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: 1 John 5:14
+  language: ko
+  type: Long
+  title: '매일의 말씀 2026-12-14 · 네빌 해설｜요한일서 5:14 그의 뜻대로 구하면 들으심이라'
+  published: '2026-12-17'
+  url: https://youtu.be/pMWSyj2Z6cM
+  native_id: pMWSyj2Z6cM
+  playlist: 매일의 말씀 · 한국어
+  archive_note: '매일의 말씀 2026-12-14 · 요한일서 5:14 (한국어) · 기도는 거래가 아니라 정체성이다'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: 1 John 5:14
+  language: ko
+  type: Short (short-hook)
+  title: '매일의 말씀 2026-12-14｜요한일서 5:14 그를 향하여 가진 바 담대함 #Shorts'
+  published: '2026-12-17'
+  url: https://youtu.be/TisSEbx3FIU
+  native_id: TisSEbx3FIU
+  playlist: 매일의 말씀 · 한국어
+  archive_note: '매일의 말씀 2026-12-14 · 요한일서 5:14 (한국어) · 기도는 거래가 아니라 정체성이다'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: 1 John 5:14
+  language: ko
+  type: Short (short-funnel)
+  title: '매일의 말씀 2026-12-14｜요한일서 5:14 들으심을 안다면 무엇을 구하시겠습니까 #Shorts'
+  published: '2026-12-17'
+  url: https://youtu.be/PysHuryuh3s
+  native_id: PysHuryuh3s
+  playlist: 매일의 말씀 · 한국어
+  archive_note: '매일의 말씀 2026-12-14 · 요한일서 5:14 (한국어) · 기도는 거래가 아니라 정체성이다'
+  status: public
