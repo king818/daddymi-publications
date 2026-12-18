@@ -354,7 +354,10 @@ def main():
     if UNV:
         md.append("\n## Unverified / pending\n")
         for u in UNV:
-            md.append(f"- **{u['item']}** — {u['reason']} Next: {u['action']}")
+            if 'item' in u:
+                md.append(f"- **{u['item']}** — {u['reason']} Next: {u['action']}")
+            else:
+                md.append(f"- **{u.get('title', u.get('native_id', 'untitled'))}** — registered, pending verification. {u.get('url', '')}")
     md.append("")
     open("PUBLICATIONS.md", "w", encoding="utf-8").write("\n".join(md))
 
@@ -645,7 +648,11 @@ window.gwApplyLang();
 
     unv_html = ""
     if UNV:
-        items = "".join(f"<p><b>{html.escape(u['item'])}</b> — {html.escape(u['reason'])} Next: {html.escape(u['action'])}</p>" for u in UNV)
+        def _unv_item(u):
+            if 'item' in u:
+                return f"<p><b>{html.escape(u['item'])}</b> — {html.escape(u['reason'])} Next: {html.escape(u['action'])}</p>"
+            return f"<p><b>{html.escape(u.get('title', u.get('native_id', 'untitled')))}</b> — registered, pending verification. {html.escape(u.get('url', ''))}</p>"
+        items = "".join(_unv_item(u) for u in UNV)
         unv_html = f"<h2 id='unvTitle'>Unverified / pending</h2><div class='unv'>{items}</div>"
 
     html_doc = (html_doc

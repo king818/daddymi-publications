@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**898 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 48 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**904 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 54 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -935,10 +935,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## 來跟隨我 2027 — 中文（24）
+## 來跟隨我 2027 — 中文（27）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | [來跟隨我 2027 第15週（4月5日–11日）｜你是基督 · 馬太福音 15–17章；馬可福音 7–9章](https://youtu.be/PF41-bb-eOE) | 長集 | 來跟隨我 2027（中文） | 已存档 · 0389f649 | 已發布 | `PF41-bb-eOE` |
+| 2026-12-18 | [2027 第15週｜你是基督，是永生神的兒子](https://youtu.be/svY-rcoREnk) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 8c8186d7 | 已發布 | `svY-rcoREnk` |
+| 2026-12-18 | [2027 第15週｜每天五分鐘，從已有的信心開始](https://youtu.be/Zsu7Fa9HuV0) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · b048425d | 已發布 | `Zsu7Fa9HuV0` |
 | 2026-12-08 | [來跟隨我 2027 第8週（2月15日–21日）｜他教訓他們，正像有權柄的人 · 馬太福音 6–7](https://youtu.be/--OoWbgm0DA) | 長集 | 來跟隨我 2027（中文） | 已存档 · 309101d4 | 已發布 | `--OoWbgm0DA` |
 | 2026-12-08 | [2027 第8週｜他教訓他們，正像有權柄的人](https://youtu.be/Qi-FrBiZLls) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 87f7575d | 已發布 | `Qi-FrBiZLls` |
 | 2026-12-08 | [2027 第8週｜把房子蓋在磐石上](https://youtu.be/J4Y9w7kkqK8) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · b59711c4 | 已發布 | `J4Y9w7kkqK8` |
@@ -964,10 +967,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d8e22ea3 | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 22e70fa6 | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (24)
+## Come, Follow Me 2027 — English (27)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | [Come, Follow Me 2027 Week 15 (Apr 5–11) | Thou Art the Christ — Matthew 15–17; Mark 7–9](https://youtu.be/CSj6935qr_w) | Long | Come, Follow Me 2027 (English) | Archived · 7e2564c7 | Live | `CSj6935qr_w` |
+| 2026-12-18 | [2027 Week 15 | Thou Art the Christ](https://youtu.be/-xwwLkp_Rts) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 78104f3d | Live | `-xwwLkp_Rts` |
+| 2026-12-18 | [2027 Week 15 | Lord, I Believe; Help Thou Mine Unbelief](https://youtu.be/w13HK4zNcxw) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 02e86a69 | Live | `w13HK4zNcxw` |
 | 2026-12-08 | [Come, Follow Me 2027 Week 8 (Feb 15–21) | He Taught Them as One Having Authority — Matthew 6–7](https://youtu.be/8ehpYe1rWqQ) | Long | Come, Follow Me 2027 (English) | Archived · 078b7764 | Live | `8ehpYe1rWqQ` |
 | 2026-12-08 | [2027 Week 8 | He Taught Them as One Having Authority](https://youtu.be/2GfHO0MmkoE) | Short (hook) | Come, Follow Me 2027 (English) | Archived · b2a19509 | Live | `2GfHO0MmkoE` |
 | 2026-12-08 | [2027 Week 8 | Build Your House upon the Rock](https://youtu.be/ukdQjJx6HBk) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 2c265020 | Live | `ukdQjJx6HBk` |
@@ -1261,3 +1267,15 @@ Same productions, kept for the record — not public.
 - **Daily Motivational pilot-001 Isaiah 40:31 (1 video, published 2026-11-19) — Evernote archive note missing** — New content line registered at publish time; archive note not yet created, archive_note left empty deliberately. Next: Create the archive note for mWTY6CMdKPc, then backfill the archive_note GUID here.
 - **Lives of Light Ep.1 Arnold Shorts S1-S3 (12 videos, published 2026-11-26) — Evernote archive notes not yet created** — Registered 2026-11-26 at publish time; the Video Artifacts archive notes for the Arnold episode (longs + Shorts) have not been built yet, so archive_note is absent on the twelve Shorts rows (and on the Ep.1 long rows), deliberately. Next: Build the Video Artifacts archive note(s) for Lives of Light Ep.1 (4 longs + 12 Shorts), verify landed, then backfill archive_note GUIDs on all Ep.1 rows.
 - **Daily Verse Jeremiah 29:11 EN hook Short (2026-11-26 episode) — held, never uploaded** — Registered in publications with no URL or video ID and status 'Held — not uploaded (To Do #91 API-demo vehicle)'; the episode's other 11 pieces were published Public on 2026-11-28. Episode archive note 2278c3a5-6a69-41f0-80de-ed51cb213094 covers the published set. Moved out of the public list on 2026-12-03 so the index no longer counts an un-uploaded video among public videos. Next: Upload the EN hook Short and register it as a publication, or formally close the gap.
+- **每日經文 2026-12-14 · Neville 解讀｜約翰一書 5:14 照祂的旨意求——祂就聽我們** — registered, pending verification. https://youtu.be/jRS4rgoc8PI
+- **每日經文 2026-12-14｜約翰一書 5:14 向祂所存坦然無懼的心 #Shorts** — registered, pending verification. https://youtu.be/QCo8a3sdel0
+- **每日經文 2026-12-14｜約翰一書 5:14 你最想帶到祂面前的祈求是什麼？ #Shorts** — registered, pending verification. https://youtu.be/qdjnuHo7Xdw
+- **Daily Verse 2026-12-14 · 1 John 5:14 | If We Ask According to His Will, He Hears Us** — registered, pending verification. https://youtu.be/xexsJ9vYOYQ
+- **Daily Verse 2026-12-14 | 1 John 5:14 The Confidence We Have in Approaching God #Shorts** — registered, pending verification. https://youtu.be/CKTJuhVD4gM
+- **Daily Verse 2026-12-14 | 1 John 5:14 What Would You Ask, Knowing He Hears You? #Shorts** — registered, pending verification. https://youtu.be/K23kFa0gXi0
+- **毎日の聖句 2026-12-14 · ネヴィル解読｜ヨハネの手紙第一 5:14 御旨に従って願うなら——神は聞きいれて下さる** — registered, pending verification. https://youtu.be/_wb7u9LlC0A
+- **毎日の聖句 2026-12-14｜ヨハネの手紙第一 5:14 神に対していだく確信 #Shorts** — registered, pending verification. https://youtu.be/5DnItT0Jgec
+- **毎日の聖句 2026-12-14｜ヨハネの手紙第一 5:14 聞いて下さると知って、何を願いますか #Shorts** — registered, pending verification. https://youtu.be/TyzyTEYnEyY
+- **매일의 말씀 2026-12-14 · 네빌 해설｜요한일서 5:14 그의 뜻대로 구하면 들으심이라** — registered, pending verification. https://youtu.be/pMWSyj2Z6cM
+- **매일의 말씀 2026-12-14｜요한일서 5:14 그를 향하여 가진 바 담대함 #Shorts** — registered, pending verification. https://youtu.be/TisSEbx3FIU
+- **매일의 말씀 2026-12-14｜요한일서 5:14 들으심을 안다면 무엇을 구하시겠습니까 #Shorts** — registered, pending verification. https://youtu.be/PysHuryuh3s
