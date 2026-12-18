@@ -76,7 +76,9 @@
   .videowrap{position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;border:1px solid var(--hairline);margin-top:12px;background:#000}
   .videowrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .mvlabel{font-size:15.5px;font-weight:700;color:var(--gold-deep);letter-spacing:.06em;margin-top:18px}
+  video.mv{width:100%;display:block;border-radius:12px;border:1px solid var(--hairline);margin-top:12px;background:#000}
 </style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
 <body>
 <div class="langbar" role="group" aria-label="Language"><a href="/music/miyo/">简体</a><span class="langsep">|</span><a href="/music/miyo/tc/">繁體</a><span class="langsep">|</span><a href="/music/miyo/en/">English</a><span class="langsep">|</span><a href="/music/miyo/ja/" class="active" aria-current="true">日本語</a><span class="langsep">|</span><a href="/music/miyo/ko/">한국어</a></div>
@@ -100,10 +102,19 @@
   <section>
     <h2><span class="dot">✦</span>ミュージックビデオ</h2>
     <p class="mvlabel">Rest Beneath the Stars — 公式版（写真版）</p>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">ソース：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+    <video id="mvvideo" class="mv" controls preload="metadata" playsinline poster="/music/miyo/rest-beneath-the-stars/poster-clean-v1.jpg" src="/music/miyo/rest-beneath-the-stars/mv-v2.mp4" data-overseas="/music/miyo/rest-beneath-the-stars/mv-v2.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/miyo/rest-beneath-the-stars-mv-v2.mp4" controlsList="nodownload" disablePictureInPicture></video>
+    <p class="srcnote">サイト内プレーヤー · 配信元は地域により自動切替：中国本土は広州ミラー、その他は海外ソース（上部の「来源」で切替可能）</p>
     <div class="videowrap"><iframe src="https://www.youtube.com/embed/wiQELtcipBI" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
     <p class="mvlabel">별빛이 남은 밤 — 公式版（写真版）</p>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">ソース：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+    <video id="mvvideo-ko" class="mv" controls preload="metadata" playsinline poster="/music/miyo/starlit-night/poster-clean-v1.jpg" src="/music/miyo/starlit-night/mv.mp4" data-overseas="/music/miyo/starlit-night/mv.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/miyo/starlit-night-mv.mp4" controlsList="nodownload" disablePictureInPicture></video>
+    <p class="srcnote">サイト内プレーヤー · 配信元は地域により自動切替：中国本土は広州ミラー、その他は海外ソース（上部の「来源」で切替可能）</p>
     <div class="videowrap"><iframe src="https://www.youtube.com/embed/hD5BL3s-VNY" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
     <p class="mvlabel">Rest Beneath the Stars — 試作版</p>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">ソース：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+    <video id="mvvideo-v1" class="mv" controls preload="metadata" playsinline poster="/music/miyo/rest-beneath-the-stars/poster-v1.jpg" src="/music/miyo/rest-beneath-the-stars/mv-v1.mp4" data-overseas="/music/miyo/rest-beneath-the-stars/mv-v1.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/miyo/rest-beneath-the-stars-mv-v1.mp4" controlsList="nodownload" disablePictureInPicture></video>
+    <p class="srcnote">サイト内プレーヤー · 配信元は地域により自動切替：中国本土は広州ミラー、その他は海外ソース（上部の「来源」で切替可能）</p>
     <div class="videowrap"><iframe src="https://www.youtube.com/embed/xwZnDvy9wao" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   </section>
 
@@ -138,5 +149,6 @@
     <div class="fline">© 2026 米老爸 Daddy Mi</div>
   </footer>
 </div>
+<script src="/assets/region-media-v1.js" defer></script>
 </body>
 </html>
