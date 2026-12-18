@@ -13407,6 +13407,91 @@ replaced_or_private:
   toolset: Muse motion clips; Shorts build (master-audio slice + burned captions); BGM −10 dB
   qc: dynamic-motion gate M PASS; full-audio transcription matches master span, no AI-host declaration; BGM bed −10.01 dB under voice; description first line links the long episode; API read-back verify ALL-OK 2026-12-16
   locations: YouTube (above); Evernote archive note 5694cfff-9efa-4f57-9759-489669847e6c (Video Artifacts notebook, ZIP cfm2027-w14-en-funnel.zip MD5 4f466173772306ea21de4f1faa89d0fa, contains finished video); VM run folder podcast-runs/2026-12-16-cfm-2027-week-13/finals/cfm-2027-w14-en-funnel.mp4
+  - title: "來跟隨我 2027 第15週（4月5日–11日）｜你是基督 · 馬太福音 15–17章；馬可福音 7–9章"
+    url: "https://youtu.be/PF41-bb-eOE"
+    type: video
+    platform: youtube
+    category: podcast
+    language: zh
+    date: 2026-12-18
+    status: published
+    archive_note: "0389f649-1c4a-4230-8d71-8467845eec65"
+    provenance:
+      script_source: "CFM 2027 W15 ZH source by Junshi; content gate G1-G4 PASS"
+      audio_source: "NotebookLM ZH"
+      thumbnail: "none (text-card sections)"
+      qc: "SPLICE-QC PASS (master 1393.929s, blessing x1); BGM 7/7 -8.01/-8.02 dB; brightness YAVG 90.25; final 542821275 B / MD5 182546768aecd46cb8d1dd8ce2774b42"
+  - title: "Come, Follow Me 2027 Week 15 (Apr 5–11) | Thou Art the Christ — Matthew 15–17; Mark 7–9"
+    url: "https://youtu.be/CSj6935qr_w"
+    type: video
+    platform: youtube
+    category: podcast
+    language: en
+    date: 2026-12-18
+    status: published
+    archive_note: "7e2564c7-1967-4cc6-98c3-07f2f417646b"
+    provenance:
+      script_source: "CFM 2027 W15 EN source by Junshi; content gate PASS-with-flags (recorded)"
+      audio_source: "NotebookLM EN"
+      thumbnail: "none (text-card sections)"
+      qc: "SPLICE-QC PASS after mini re-splice (master 1231.601s, body closing cut, blessing x1); BGM 7/7 -7.92..-8.02 dB; brightness YAVG 89.83; final 479998168 B / MD5 9f2633964ba401c411916a555165c757"
+  - title: "2027 第15週｜你是基督，是永生神的兒子 #Shorts"
+    url: "https://youtu.be/svY-rcoREnk"
+    type: video
+    platform: youtube
+    category: podcast
+    language: zh
+    date: 2026-12-18
+    status: published
+    archive_note: "8c8186d7-f3d3-4ccc-a3a5-bf2cba2a36e5"
+    provenance:
+      script_source: "CFM 2027 W15 ZH master span 560.66-617.92"
+      audio_source: "ZH master voice stem"
+      thumbnail: "n/a (short)"
+      qc: "motion W median 6.95, 89% samples >=1.5; BGM -10.01 dB; contact-sheet QC PASS"
+  - title: "2027 第15週｜每天五分鐘，從已有的信心開始 #Shorts"
+    url: "https://youtu.be/Zsu7Fa9HuV0"
+    type: video
+    platform: youtube
+    category: podcast
+    language: zh
+    date: 2026-12-18
+    status: published
+    archive_note: "b048425d-bed6-422b-b180-0a2c4fc1833f"
+    provenance:
+      script_source: "CFM 2027 W15 ZH master span 1273.47-1330.17"
+      audio_source: "ZH master voice stem"
+      thumbnail: "n/a (short)"
+      qc: "motion W median 8.24, 100% samples >=1.5; BGM -10.01 dB; contact-sheet QC PASS; upload completed server-side despite client disconnect (adopted via uploads list, no duplicate)"
+  - title: "2027 Week 15 | Thou Art the Christ #Shorts"
+    url: "https://youtu.be/-xwwLkp_Rts"
+    type: video
+    platform: youtube
+    category: podcast
+    language: en
+    date: 2026-12-18
+    status: published
+    archive_note: "78104f3d-dc8e-4588-87fe-c9921e98feb4"
+    provenance:
+      script_source: "CFM 2027 W15 EN master span 443.16-499.74"
+      audio_source: "EN master voice stem"
+      thumbnail: "n/a (short)"
+      qc: "motion W median 7.17, 89% samples >=1.5; BGM -10.01 dB; captions rebuilt after truncation fix, frame-verified"
+  - title: "2027 Week 15 | Lord, I Believe; Help Thou Mine Unbelief #Shorts"
+    url: "https://youtu.be/w13HK4zNcxw"
+    type: video
+    platform: youtube
+    category: podcast
+    language: en
+    date: 2026-12-18
+    status: published
+    archive_note: "02e86a69-162b-4b2c-b929-d1f4b50ddbda"
+    provenance:
+      script_source: "CFM 2027 W15 EN master span 1098.12-1151.00"
+      audio_source: "EN master voice stem"
+      thumbnail: "n/a (short)"
+      qc: "motion W median 6.42, 100% samples >=1.5; BGM -10.01 dB; captions rebuilt after truncation fix, frame-verified; tail speech verified by window re-transcription"
+
 
 unverified:
 - item: CFM packs lane quota stop (2026-11-19) — 24 pieces plus 1 pinned comment resume after the quota reset
