@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**904 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 54 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 5 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**905 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 54 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 6 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -874,10 +874,11 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-12 | [《燈下擂茶》米曦 Mi Xi 原創單曲 MTV｜謝謝你，媽媽](https://www.youtube.com/watch?v=gRbiXvJxEic) | MTV | 音樂錄影帶 MV | 待存档 | 已發布 | `gRbiXvJxEic` |
 | 2026-11-08 | [「換我們為妳點燈」米曦 Mi Xi 原創單曲 MTV](https://www.youtube.com/watch?v=w3UkV2G7Tl8) | MTV | 音樂錄影帶 MV | 待存档 | 已發布 | `w3UkV2G7Tl8` |
 
-## 認識米曦 · 米曦介紹播客 — 中文（1）
+## 認識米曦 · 米曦介紹播客 — 中文（2）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | [《認識米曦：後六首——光，慢慢成為路》](https://youtu.be/HDdaSFdyiHA) | 長集 | 认识米曦 · 米曦介绍播客（中文） | 待存档 | 已發布 | `HDdaSFdyiHA` |
 | 2026-11-13 | [《認識米曦：五首歌，一個聲音》](https://youtu.be/3XNuNjqh2aw) | 長集 | 认识米曦 · 米曦介绍播客（中文） | 待存档 | 已發布 | `3XNuNjqh2aw` |
 
 ## Mi Xi Intro Podcast — English (4)
