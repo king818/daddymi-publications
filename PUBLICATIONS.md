@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**908 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 54 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**911 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 57 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -939,10 +939,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## 來跟隨我 2027 — 中文（27）
+## 來跟隨我 2027 — 中文（30）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | [來跟隨我 2027 第16週（4月12日–18日）｜我該做什麼才能承受永生？ · 馬太福音 18章；路加福音 10章](https://youtu.be/rrfZcP2SoCU) | Long episode | PLT1wALp9gPAQ | 已存档 · 8d240996 | published | `rrfZcP2SoCU` |
+| 2026-12-19 | [2027 第16週｜你去照樣行吧](https://youtu.be/EbxmSt0E9WM) | Short | PLT1wALp9gPAQ | 已存档 · a728de5a | published | `EbxmSt0E9WM` |
+| 2026-12-19 | [2027 第16週｜每天十分鐘，為那個人求福](https://youtu.be/zpf8mPEjNUk) | Short | PLT1wALp9gPAQ | 已存档 · 07a1f40e | published | `zpf8mPEjNUk` |
 | 2026-12-18 | [來跟隨我 2027 第15週（4月5日–11日）｜你是基督 · 馬太福音 15–17章；馬可福音 7–9章](https://youtu.be/PF41-bb-eOE) | 長集 | 來跟隨我 2027（中文） | 已存档 · 0389f649 | 已發布 | `PF41-bb-eOE` |
 | 2026-12-18 | [2027 第15週｜你是基督，是永生神的兒子](https://youtu.be/svY-rcoREnk) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · 8c8186d7 | 已發布 | `svY-rcoREnk` |
 | 2026-12-18 | [2027 第15週｜每天五分鐘，從已有的信心開始](https://youtu.be/Zsu7Fa9HuV0) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · b048425d | 已發布 | `Zsu7Fa9HuV0` |

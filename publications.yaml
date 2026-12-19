@@ -11307,6 +11307,63 @@ publications:
   qc: master span 1098.12–1151.00; dynamic-motion gate M PASS (W median 6.42, 100% samples ≥1.5); full-audio transcription matches master span, no AI-host declaration (tail speech verified by window re-transcription after an ASR drop); BGM bed −10.01 dB under voice; burned captions rebuilt after a truncation fix, frame-verified complete; API read-back verify ALL-OK 2026-12-18
   locations: YouTube (above); Evernote archive note 02e86a69-162b-4b2c-b929-d1f4b50ddbda (Video Artifacts notebook, ZIP cfm2027-w15-en-funnel.zip MD5 6975c231bb16c8e6bb12aa0b96d70f73, contains finished video); VM run folder podcast-runs/2026-12-17-cfm-2027-week-15
 
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "What Shall I Do to Inherit Eternal Life? (Matthew 18; Luke 10)"
+  language: zh-Hant
+  type: "Long episode"
+  title: "來跟隨我 2027 第16週（4月12日–18日）｜我該做什麼才能承受永生？ · 馬太福音 18章；路加福音 10章"
+  published: '2026-12-19'
+  url: https://youtu.be/rrfZcP2SoCU
+  native_id: rrfZcP2SoCU
+  playlist: PLT1wALp9gPAQ
+  archive_note: "8d240996-87b5-4d1d-931a-487be03334b2"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-19 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-19-cfm-2027-week-16/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "What Shall I Do to Inherit Eternal Life? (Matthew 18; Luke 10)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第16週｜你去照樣行吧 #Shorts"
+  published: '2026-12-19'
+  url: https://youtu.be/EbxmSt0E9WM
+  native_id: EbxmSt0E9WM
+  playlist: PLT1wALp9gPAQ
+  archive_note: "a728de5a-fbfc-47f2-a52a-1ae87e13376b"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-19 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-19-cfm-2027-week-16/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "What Shall I Do to Inherit Eternal Life? (Matthew 18; Luke 10)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第16週｜每天十分鐘，為那個人求福 #Shorts"
+  published: '2026-12-19'
+  url: https://youtu.be/zpf8mPEjNUk
+  native_id: zpf8mPEjNUk
+  playlist: PLT1wALp9gPAQ
+  archive_note: "07a1f40e-316f-43b4-ac27-03ce70aaf241"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-19 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-19-cfm-2027-week-16/finals/
+  - YouTube
+  - Evernote archive ZIP
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026
