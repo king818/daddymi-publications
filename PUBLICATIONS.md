@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**905 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 54 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 6 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**906 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 54 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 7 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -881,10 +881,11 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-18 | [《認識米曦：後六首——光，慢慢成為路》](https://youtu.be/HDdaSFdyiHA) | 長集 | 认识米曦 · 米曦介绍播客（中文） | 待存档 | 已發布 | `HDdaSFdyiHA` |
 | 2026-11-13 | [《認識米曦：五首歌，一個聲音》](https://youtu.be/3XNuNjqh2aw) | 長集 | 认识米曦 · 米曦介绍播客（中文） | 待存档 | 已發布 | `3XNuNjqh2aw` |
 
-## Mi Xi Intro Podcast — English (4)
+## Mi Xi Intro Podcast — English (5)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | [ミーシーを知る：最後の六曲――光、ゆっくりと道になる](https://youtu.be/Gy1Y1Ha6MTY) | Long | ミーシーを知る · ミーシー紹介ポッドキャスト（日本語） | Not archived yet | Live | `Gy1Y1Ha6MTY` |
 | 2026-11-13 | [Meet Mi Xi: Five Songs, One Voice](https://youtu.be/q8bIHJpzNQ4) | Long | Meet Mi Xi · Mi Xi Podcast (English) | Not archived yet | Live | `q8bIHJpzNQ4` |
 | 2026-11-13 | [미시를 만나다: 다섯 곡, 하나의 목소리](https://youtu.be/ib1S4Nn_Cdc) | Long | PLeLVX1PwZr8g | Not archived yet | Live | `ib1S4Nn_Cdc` |
 | 2026-11-13 | [ミーシーを知る：五つの歌、一つの声](https://youtu.be/sYU1VqoLeNA) | Long | PLXi8P8Db85T4 | Not archived yet | Live | `sYU1VqoLeNA` |
