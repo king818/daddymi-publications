@@ -3772,6 +3772,21 @@ publications:
   note: 'Mi Xi intro podcast, Korean episode: podcast-style video built from the finished episode audio - Mi Xi portrait for opening and closing, each song segment carries its own cover art. Uploaded via the YouTube Data API on 2026-11-13 and published Public the same day (API-verified: public, embeddable, not made for kids, category Music). At registration time the ko captions, the custom thumbnail, the Korean playlist and the AI-content disclosure submission were still pending: the shared YouTube Data API quota pool was exhausted by the video insert itself (403 quotaExceeded on captions.insert). All four resume after the quota reset at 2026-11-14 00:00 PST via the staged steps recorded in the production package upload-state.json; playlist fields will be added when the playlist exists.'
 - platform: YouTube
   series: Mi Xi Intro Podcast
+  topic: 미시를 만나다 - 마지막 여섯 곡 — 빛, 천천히 길이 되다
+  language: ko
+  type: Long
+  title: '미시를 만나다: 마지막 여섯 곡 — 빛, 천천히 길이 되다'
+  published: '2026-12-18'
+  url: https://youtu.be/jneYRs-uK1s
+  native_id: jneYRs-uK1s
+  playlist: 미시를 만나다 · 미시 소개 팟캐스트 (한국어)
+  playlist_id: PLeLVX1PwZr8g
+  playlist_url: https://www.youtube.com/playlist?list=PLeLVX1PwZr8g
+  dedicated_page: https://daddymi777.com/gospel-wisdom/mixi/
+  status: Public
+  note: 'Mi Xi intro podcast Part 2, Korean episode: the album''s last six songs (mx011-mx016), each introduced with its story and a ~41 s teaser; podcast-style video built from the finished episode audio (10:50) - Mi Xi portrait for opening and closing, each song segment carries its own cover art; ko captions and a custom thumbnail attached. Uploaded via the YouTube Data API on 2026-12-18 and published Public the same day (API-verified); the description links the Mi Xi album page first, then the six song pages in canonical order; playlist position 2, right after Part 1. AI-content disclosure submitted via API (containsSyntheticMedia=True accepted). Host script verified line by line; the Seg 5 cue title is spoken in Korean rather than the pinned Mandarin title and the episode runs long at 10:50, both accepted by the boss on 2026-12-18, who delegated the Korean-language check to Amani.'
+- platform: YouTube
+  series: Mi Xi Intro Podcast
   topic: ミーシーを知る - 五つの歌、一つの声
   language: ja
   type: Long
