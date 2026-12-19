@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**914 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 60 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**915 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 60 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 1 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -892,6 +892,12 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-13 | [미시를 만나다: 다섯 곡, 하나의 목소리](https://youtu.be/ib1S4Nn_Cdc) | Long | PLeLVX1PwZr8g | Not archived yet | Live | `ib1S4Nn_Cdc` |
 | 2026-11-13 | [ミーシーを知る：五つの歌、一つの声](https://youtu.be/sYU1VqoLeNA) | Long | PLXi8P8Db85T4 | Not archived yet | Live | `sYU1VqoLeNA` |
 | 2026-11-13 | [ミーシーを知る：五つの歌、一つの声](https://youtu.be/kbMqv2f3VCQ) | Long | PLXi8P8Db85T4 | Not archived yet | Live | `kbMqv2f3VCQ` |
+
+## Mi Yo Intro Podcast — 中文（1）
+
+| 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
+|---|---|---|---|---|---|---|
+| 2026-12-19 | [《認識米悠：兩首歌，一片星空》](https://youtu.be/vgIFaEPneSo) | 長集 | 认识米悠 · 米悠介绍播客（中文） | 待存档 | 已發布 | `vgIFaEPneSo` |
 
 ## 每日勵志 — 中文（3）
 
