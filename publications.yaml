@@ -11364,6 +11364,63 @@ publications:
   - VM podcast-runs/2026-12-19-cfm-2027-week-16/finals/
   - YouTube
   - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "What Shall I Do to Inherit Eternal Life? (Matthew 18; Luke 10)"
+  language: en
+  type: "Long episode"
+  title: "CFM 2027 Week 16 (Apr 12–18) | What Shall I Do to Inherit Eternal Life? — Matthew 18; Luke 10"
+  published: '2026-12-19'
+  url: https://youtu.be/GkMnVAV9c-M
+  native_id: GkMnVAV9c-M
+  playlist: PLab4LWeGLbrg
+  archive_note: "cdb4c58a-aa6d-4b4c-9eab-880fb3b72f93"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-19 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-19-cfm-2027-week-16/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "What Shall I Do to Inherit Eternal Life? (Matthew 18; Luke 10)"
+  language: en
+  type: "Short"
+  title: "2027 Week 16 | Go, and Do Thou Likewise #Shorts"
+  published: '2026-12-19'
+  url: https://youtu.be/ENHku976Fr8
+  native_id: ENHku976Fr8
+  playlist: PLab4LWeGLbrg
+  archive_note: "a4853433-8960-40d5-aa2b-23b673c98408"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-19 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-19-cfm-2027-week-16/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "What Shall I Do to Inherit Eternal Life? (Matthew 18; Luke 10)"
+  language: en
+  type: "Short"
+  title: "2027 Week 16 | Let Go, Draw Near, Sit Down #Shorts"
+  published: '2026-12-19'
+  url: https://youtu.be/XAhv80aMxyo
+  native_id: XAhv80aMxyo
+  playlist: PLab4LWeGLbrg
+  archive_note: "5ebfc01a-38f0-44b0-a7cc-58ed05c4e658"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-19 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-19-cfm-2027-week-16/finals/
+  - YouTube
+  - Evernote archive ZIP
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026

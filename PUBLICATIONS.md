@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**911 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 57 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**914 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 60 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -974,10 +974,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d8e22ea3 | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 22e70fa6 | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (27)
+## Come, Follow Me 2027 — English (30)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | [CFM 2027 Week 16 (Apr 12–18) | What Shall I Do to Inherit Eternal Life? — Matthew 18; Luke 10](https://youtu.be/GkMnVAV9c-M) | Long episode | PLab4LWeGLbrg | Archived · cdb4c58a | published | `GkMnVAV9c-M` |
+| 2026-12-19 | [2027 Week 16 | Go, and Do Thou Likewise](https://youtu.be/ENHku976Fr8) | Short | PLab4LWeGLbrg | Archived · a4853433 | published | `ENHku976Fr8` |
+| 2026-12-19 | [2027 Week 16 | Let Go, Draw Near, Sit Down](https://youtu.be/XAhv80aMxyo) | Short | PLab4LWeGLbrg | Archived · 5ebfc01a | published | `XAhv80aMxyo` |
 | 2026-12-18 | [Come, Follow Me 2027 Week 15 (Apr 5–11) | Thou Art the Christ — Matthew 15–17; Mark 7–9](https://youtu.be/CSj6935qr_w) | Long | Come, Follow Me 2027 (English) | Archived · 7e2564c7 | Live | `CSj6935qr_w` |
 | 2026-12-18 | [2027 Week 15 | Thou Art the Christ](https://youtu.be/-xwwLkp_Rts) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 78104f3d | Live | `-xwwLkp_Rts` |
 | 2026-12-18 | [2027 Week 15 | Lord, I Believe; Help Thou Mine Unbelief](https://youtu.be/w13HK4zNcxw) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 02e86a69 | Live | `w13HK4zNcxw` |
@@ -1286,3 +1289,8 @@ Same productions, kept for the record — not public.
 - **매일의 말씀 2026-12-14 · 네빌 해설｜요한일서 5:14 그의 뜻대로 구하면 들으심이라** — registered, pending verification. https://youtu.be/pMWSyj2Z6cM
 - **매일의 말씀 2026-12-14｜요한일서 5:14 그를 향하여 가진 바 담대함 #Shorts** — registered, pending verification. https://youtu.be/TisSEbx3FIU
 - **매일의 말씀 2026-12-14｜요한일서 5:14 들으심을 안다면 무엇을 구하시겠습니까 #Shorts** — registered, pending verification. https://youtu.be/PysHuryuh3s
+- **《听你号令》播客 第9集｜先有意识，后有征兆 · 《At Your Command》第九点** — registered, pending verification. https://youtu.be/SGsLfETpOeY
+- **At Your Command Podcast EP09 | Signs Follow, They Do Not Precede** — registered, pending verification. https://youtu.be/VMWs_SWGQt8
+- **At Your Command ポッドキャスト 第9話｜まず意識、その後にしるし · 第9ポイント** — registered, pending verification. https://youtu.be/UWTSex6N51c
+- **At Your Command 팟캐스트 9화 | 의식이 먼저, 표징은 그다음 · 9번 포인트** — registered, pending verification. https://youtu.be/TV7DDX0JHXs
+- **At Your Command पॉडकास्ट एपिसोड 9 | पहले चेतना, फिर संकेत · बिंदु 9** — registered, pending verification. https://youtu.be/C5uNkm52_3k
