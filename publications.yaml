@@ -3787,6 +3787,21 @@ publications:
   note: 'Mi Xi intro podcast Part 2, Korean episode: the album''s last six songs (mx011-mx016), each introduced with its story and a ~41 s teaser; podcast-style video built from the finished episode audio (10:50) - Mi Xi portrait for opening and closing, each song segment carries its own cover art; ko captions and a custom thumbnail attached. Uploaded via the YouTube Data API on 2026-12-18 and published Public the same day (API-verified); the description links the Mi Xi album page first, then the six song pages in canonical order; playlist position 2, right after Part 1. AI-content disclosure submitted via API (containsSyntheticMedia=True accepted). Host script verified line by line; the Seg 5 cue title is spoken in Korean rather than the pinned Mandarin title and the episode runs long at 10:50, both accepted by the boss on 2026-12-18, who delegated the Korean-language check to Amani.'
 - platform: YouTube
   series: Mi Xi Intro Podcast
+  topic: Getting to Know Mi Xi - The Last Six Songs — Light, Slowly Becoming the Road
+  language: en
+  type: Long
+  title: 'Getting to Know Mi Xi: The Last Six Songs — Light, Slowly Becoming the Road'
+  published: '2026-12-19'
+  url: https://youtu.be/heT698iavVM
+  native_id: heT698iavVM
+  playlist: Meet Mi Xi · Mi Xi Podcast (English)
+  playlist_id: PLUf8wVhplJyQ
+  playlist_url: https://www.youtube.com/playlist?list=PLUf8wVhplJyQ
+  dedicated_page: https://daddymi777.com/gospel-wisdom/mixi/
+  status: Public
+  note: 'Mi Xi intro podcast Part 2, English episode: the album''s last six songs (mx011-mx016), each introduced with its story and a teaser; podcast-style video built from the finished episode audio (9:48) - Mi Xi portrait for opening and closing, each song segment carries its own cover art; en captions and a custom thumbnail attached. Uploaded via the YouTube Data API on 2026-12-19 and published Public the same day (API-verified); the description links the Mi Xi album page first, then the six song pages in canonical order; playlist position 2, right after Part 1. AI-content disclosure submitted via API (containsSyntheticMedia=True accepted). Full-episode re-transcription QC passed (Worker 800); the boss approved direct publication on 2026-12-19 and delegated the English-language check to the team.'
+- platform: YouTube
+  series: Mi Xi Intro Podcast
   topic: ミーシーを知る - 五つの歌、一つの声
   language: ja
   type: Long
