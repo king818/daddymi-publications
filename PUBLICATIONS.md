@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**915 public videos** · 167 replaced/private versions · At Your Command Podcast: 5 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 60 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 1 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**930 public videos** · 167 replaced/private versions · At Your Command Podcast: 20 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 60 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 1 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -1015,16 +1015,31 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 98581128 | Live | `3fy28MYXJh4` |
 | 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 0b744cd5 | Live | `bC5PpC4utKY` |
 
-## At Your Command Podcast — 中文（1）
+## At Your Command Podcast — 中文（4）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | [《听你号令》播客 第11集｜太初有道：愿望必须与意识结合 · 《At Your Command》第十一点](https://youtu.be/u5M5roGqtyA) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 26ce4bf2 | 已發布 | `u5M5roGqtyA` |
+| 2026-12-19 | [《听你号令》播客 第9集｜先有意识，后有征兆 · 《At Your Command》第九点](https://youtu.be/SGsLfETpOeY) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 3b66962b | 已發布 | `SGsLfETpOeY` |
+| 2026-12-19 | [《听你号令》播客 第10集｜圣母马利亚：意识与愿望的结合 · 《At Your Command》第十点](https://youtu.be/YkYuxOL0xF4) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · a0536c1a | 已發布 | `YkYuxOL0xF4` |
 | 2026-12-12 | [《听你号令》播客 第1集｜有效的命令极其简短 · 《At Your Command》本书介绍 + 第一点](https://youtu.be/WxtNUpIzheY) | 長集 | 《听你号令》播客 · At Your Command Podcast | 已存档 · d0c44ec5 | 已發布 | `WxtNUpIzheY` |
 
-## At Your Command Podcast — English (4)
+## At Your Command Podcast — English (16)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | [At Your Command Podcast EP11 | In the Beginning Was the Word: Desire Must Unite with Consciousness](https://youtu.be/Nu4G_fbJbr8) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · 26ce4bf2 | Live | `Nu4G_fbJbr8` |
+| 2026-12-20 | [At Your Command ポッドキャスト 第11話｜初めに言があった：願いは意識と一つにならなければならない · 第11ポイント](https://youtu.be/s-tTZgYrRn0) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · 26ce4bf2 | Live | `s-tTZgYrRn0` |
+| 2026-12-20 | [At Your Command 팟캐스트 11화 | 태초에 말씀이 계셨다: 소망은 의식과 결합해야 한다 · 11번 포인트](https://youtu.be/XoHCdslaxcI) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · 26ce4bf2 | Live | `XoHCdslaxcI` |
+| 2026-12-20 | [At Your Command पॉडकास्ट एपिसोड 11 | आदि में वचन था: इच्छा का चेतना के साथ एक होना आवश्यक है](https://youtu.be/zZL2N4xeKc4) | Long | At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo) | Archived · 26ce4bf2 | Live | `zZL2N4xeKc4` |
+| 2026-12-19 | [At Your Command Podcast EP09 | Signs Follow, They Do Not Precede](https://youtu.be/VMWs_SWGQt8) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · 3b66962b | Live | `VMWs_SWGQt8` |
+| 2026-12-19 | [At Your Command ポッドキャスト 第9話｜まず意識、その後にしるし · 第9ポイント](https://youtu.be/UWTSex6N51c) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · 3b66962b | Live | `UWTSex6N51c` |
+| 2026-12-19 | [At Your Command 팟캐스트 9화 | 의식이 먼저, 표징은 그다음 · 9번 포인트](https://youtu.be/TV7DDX0JHXs) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · 3b66962b | Live | `TV7DDX0JHXs` |
+| 2026-12-19 | [At Your Command पॉडकास्ट एपिसोड 9 | पहले चेतना, फिर संकेत · बिंदु 9](https://youtu.be/C5uNkm52_3k) | Long | At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo) | Archived · 3b66962b | Live | `C5uNkm52_3k` |
+| 2026-12-19 | [At Your Command Podcast EP10 | Mary: The Union of Consciousness and Desire](https://youtu.be/dX_AvF_QfHQ) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · a0536c1a | Live | `dX_AvF_QfHQ` |
+| 2026-12-19 | [At Your Command ポッドキャスト 第10話｜聖母マリア：意識と願いの結合 · 第10ポイント](https://youtu.be/1lBNH03--aY) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · a0536c1a | Live | `1lBNH03--aY` |
+| 2026-12-19 | [At Your Command 팟캐스트 10화 | 성모 마리아: 의식과 소망의 결합 · 10번 포인트](https://youtu.be/pdxCAp2j3z4) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · a0536c1a | Live | `pdxCAp2j3z4` |
+| 2026-12-19 | [At Your Command पॉडकास्ट एपिसोड 10 | पवित्र माता मरियम: चेतना और इच्छा का मिलन · बिंदु 10](https://youtu.be/wRYgUcjQL4o) | Long | At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo) | Archived · a0536c1a | Live | `wRYgUcjQL4o` |
 | 2026-12-12 | [At Your Command Podcast EP01 | Why Spiritual Commands Must Be Brief](https://youtu.be/Sydo8iwchKg) | Long | 《听你号令》播客 · At Your Command Podcast | Archived · d0c44ec5 | Live | `Sydo8iwchKg` |
 | 2026-12-12 | [At Your Command ポッドキャスト 第2話｜あなたはいつも命令している · 第2ポイント](https://youtu.be/VmDsG5Q8MH8) | Long | 《听你号令》播客 · At Your Command Podcast | Archived · 020203cb | Live | `VmDsG5Q8MH8` |
 | 2026-12-12 | [At Your Command 팟캐스트 2화 | 당신은 언제나 명령하고 있다 · 2번 포인트](https://youtu.be/k5MFcIr2fiI) | Long | 《听你号令》播客 · At Your Command Podcast | Archived · 020203cb | Live | `k5MFcIr2fiI` |
@@ -1295,8 +1310,16 @@ Same productions, kept for the record — not public.
 - **매일의 말씀 2026-12-14 · 네빌 해설｜요한일서 5:14 그의 뜻대로 구하면 들으심이라** — registered, pending verification. https://youtu.be/pMWSyj2Z6cM
 - **매일의 말씀 2026-12-14｜요한일서 5:14 그를 향하여 가진 바 담대함 #Shorts** — registered, pending verification. https://youtu.be/TisSEbx3FIU
 - **매일의 말씀 2026-12-14｜요한일서 5:14 들으심을 안다면 무엇을 구하시겠습니까 #Shorts** — registered, pending verification. https://youtu.be/PysHuryuh3s
-- **《听你号令》播客 第9集｜先有意识，后有征兆 · 《At Your Command》第九点** — registered, pending verification. https://youtu.be/SGsLfETpOeY
-- **At Your Command Podcast EP09 | Signs Follow, They Do Not Precede** — registered, pending verification. https://youtu.be/VMWs_SWGQt8
-- **At Your Command ポッドキャスト 第9話｜まず意識、その後にしるし · 第9ポイント** — registered, pending verification. https://youtu.be/UWTSex6N51c
-- **At Your Command 팟캐스트 9화 | 의식이 먼저, 표징은 그다음 · 9번 포인트** — registered, pending verification. https://youtu.be/TV7DDX0JHXs
-- **At Your Command पॉडकास्ट एपिसोड 9 | पहले चेतना, फिर संकेत · बिंदु 9** — registered, pending verification. https://youtu.be/C5uNkm52_3k
+- **每日經文 2026-12-15 · Neville 解讀｜以弗所書 4:29 污穢的言語一句不可出口——只要說造就人的好話** — registered, pending verification. https://youtu.be/mcYGUYXxY_Y
+- **每日經文 2026-12-15｜以弗所書 4:29 叫聽見的人得益處 #Shorts** — registered, pending verification. https://youtu.be/rFWZn-forrQ
+- **每日經文 2026-12-15｜以弗所書 4:29 你今天的話，造就人嗎？ #Shorts** — registered, pending verification. https://youtu.be/-bNakuhoVuc
+- **Daily Verse 2026-12-15 · Ephesians 4:29 | Only What Is Helpful for Building Others Up** — registered, pending verification. https://youtu.be/VaZOiP7AN-U
+- **Daily Verse 2026-12-15 | Ephesians 4:29 No Unwholesome Talk — Words That Give Grace #Shorts** — registered, pending verification. https://youtu.be/2uj6vU7EJts
+- **Daily Verse 2026-12-15 | Ephesians 4:29 Did Your Words Today Build Someone Up? #Shorts** — registered, pending verification. https://youtu.be/Fj_60TEpgVc
+- **毎日の聖句 2026-12-15 · ネヴィル解読｜エペソ人への手紙 4:29 悪い言葉をいっさい口から出してはいけない** — registered, pending verification. https://youtu.be/7yUai7F9cGs
+- **毎日の聖句 2026-12-15｜エペソ人への手紙 4:29 聞いている者の益になる言葉 #Shorts** — registered, pending verification. https://youtu.be/EI12cED8y50
+- **毎日の聖句 2026-12-15｜エペソ人への手紙 4:29 今日のあなたの言葉は人を高めましたか #Shorts** — registered, pending verification. https://youtu.be/g594guP8-64
+- **매일의 말씀 2026-12-15 · 네빌 해설｜에베소서 4:29 더러운 말은 입 밖에도 내지 말고** — registered, pending verification. https://youtu.be/Q-LO3UlrvSA
+- **매일의 말씀 2026-12-15｜에베소서 4:29 듣는 자들에게 은혜를 끼치게 하라 #Shorts** — registered, pending verification. https://youtu.be/tWUaSb8gDUA
+- **매일의 말씀 2026-12-15｜에베소서 4:29 오늘 당신의 말은 덕을 세웠습니까 #Shorts** — registered, pending verification. https://youtu.be/sYsONWnUJhY
+- **快遞員在陌生人門廊唱歌，網友湊了5000美元** — registered, pending verification. https://youtu.be/GttvIPPR9JA

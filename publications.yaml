@@ -14057,7 +14057,8 @@ unverified:
   native_id: PysHuryuh3s
   playlist: 매일의 말씀 · 한국어
   archive_note: '매일의 말씀 2026-12-14 · 요한일서 5:14 (한국어) · 기도는 거래가 아니라 정체성이다'
-  status: public- platform: YouTube
+  status: public
+- platform: YouTube
   series: Daily Verse · Neville Readings
   topic: Ephesians 4:29
   language: zh
@@ -14200,4 +14201,16 @@ unverified:
   native_id: sYsONWnUJhY
   playlist: 매일의 말씀 · 한국어
   archive_note: '매일의 말씀 2026-12-15 · 에베소서 4:29 (한국어) · 말은 씨앗이다 — 덕을 세우고 은혜를 끼치는 말'
+  status: public
+- platform: YouTube
+  series: 暖心故事 2026-12-20 · 門廊歌手
+  topic: The Porch Singer (Amos Jackson, Canton GA)
+  language: zh
+  type: Long
+  title: '快遞員在陌生人門廊唱歌，網友湊了5000美元'
+  published: '2026-12-20'
+  url: https://youtu.be/GttvIPPR9JA
+  native_id: GttvIPPR9JA
+  playlist: 暖心故事 Heartwarming Stories
+  archive_note: '暖心故事 2026-12-20 · 門廊歌手（中文）· 快遞員在門廊唱歌，網友湊了 5,170 美元'
   status: public
