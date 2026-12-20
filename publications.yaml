@@ -11556,6 +11556,66 @@ publications:
   playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
   archive_note: a0536c1a-e8aa-4253-9933-a91f0c4d13b6
   status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP11 — Point 11 (In the Beginning Was the Word: Desire Must Unite with Consciousness)'
+  language: zh
+  type: Long
+  title: '《听你号令》播客 第11集｜太初有道：愿望必须与意识结合 · 《At Your Command》第十一点'
+  published: '2026-12-20'
+  url: https://youtu.be/u5M5roGqtyA
+  native_id: u5M5roGqtyA
+  playlist: 《听你号令》播客 · 中文版 (PLRaG2rURxc_c)
+  archive_note: 26ce4bf2-df2e-4478-9dd0-a701eb0c00fb
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP11 — Point 11 (In the Beginning Was the Word: Desire Must Unite with Consciousness)'
+  language: en
+  type: Long
+  title: 'At Your Command Podcast EP11 | In the Beginning Was the Word: Desire Must Unite with Consciousness'
+  published: '2026-12-20'
+  url: https://youtu.be/Nu4G_fbJbr8
+  native_id: Nu4G_fbJbr8
+  playlist: At Your Command Podcast — English (PLUZ_gMKp_ZUM)
+  archive_note: 26ce4bf2-df2e-4478-9dd0-a701eb0c00fb
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP11 — Point 11 (In the Beginning Was the Word: Desire Must Unite with Consciousness)'
+  language: ja
+  type: Long
+  title: 'At Your Command ポッドキャスト 第11話｜初めに言があった：願いは意識と一つにならなければならない · 第11ポイント'
+  published: '2026-12-20'
+  url: https://youtu.be/s-tTZgYrRn0
+  native_id: s-tTZgYrRn0
+  playlist: At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM)
+  archive_note: 26ce4bf2-df2e-4478-9dd0-a701eb0c00fb
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP11 — Point 11 (In the Beginning Was the Word: Desire Must Unite with Consciousness)'
+  language: ko
+  type: Long
+  title: 'At Your Command 팟캐스트 11화 | 태초에 말씀이 계셨다: 소망은 의식과 결합해야 한다 · 11번 포인트'
+  published: '2026-12-20'
+  url: https://youtu.be/XoHCdslaxcI
+  native_id: XoHCdslaxcI
+  playlist: At Your Command Podcast — 한국어판 (PLWXhATNk44kU)
+  archive_note: 26ce4bf2-df2e-4478-9dd0-a701eb0c00fb
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP11 — Point 11 (In the Beginning Was the Word: Desire Must Unite with Consciousness)'
+  language: hi
+  type: Long
+  title: 'At Your Command पॉडकास्ट एपिसोड 11 | आदि में वचन था: इच्छा का चेतना के साथ एक होना आवश्यक है'
+  published: '2026-12-20'
+  url: https://youtu.be/zZL2N4xeKc4
+  native_id: zZL2N4xeKc4
+  playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
+  archive_note: 26ce4bf2-df2e-4478-9dd0-a701eb0c00fb
+  status: Public
 
 replaced_or_private:
 - platform: YouTube
