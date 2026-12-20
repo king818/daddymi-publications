@@ -91,6 +91,11 @@ h1.brand-en {
   font-size: 16px; letter-spacing: .08em; line-height: 1.9;
   margin: 26px auto 0; max-width: 660px;
 }
+.mission {
+  font-family: var(--serif-zh); text-align: center; color: var(--ink);
+  font-size: 17px; letter-spacing: .05em; line-height: 1.9;
+  margin: 16px auto 0; max-width: 700px;
+}
 .heroimg {
   width: 100%; height: clamp(200px, 34vw, 320px);
   object-fit: cover; object-position: 50% 18%;
