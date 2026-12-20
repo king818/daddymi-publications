@@ -11436,6 +11436,127 @@ publications:
   - VM podcast-runs/2026-12-19-cfm-2027-week-16/finals/
   - YouTube
   - Evernote archive ZIP
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP09 — Point 9 (Signs Follow, They Do Not Precede)'
+  language: zh
+  type: Long
+  title: '《听你号令》播客 第9集｜先有意识，后有征兆 · 《At Your Command》第九点'
+  published: '2026-12-19'
+  url: https://youtu.be/SGsLfETpOeY
+  native_id: SGsLfETpOeY
+  playlist: 《听你号令》播客 · 中文版 (PLRaG2rURxc_c)
+  archive_note: 3b66962b-ea5f-43d8-8c22-1cfd154ea9d9
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP09 — Point 9 (Signs Follow, They Do Not Precede)'
+  language: en
+  type: Long
+  title: 'At Your Command Podcast EP09 | Signs Follow, They Do Not Precede'
+  published: '2026-12-19'
+  url: https://youtu.be/VMWs_SWGQt8
+  native_id: VMWs_SWGQt8
+  playlist: At Your Command Podcast — English (PLUZ_gMKp_ZUM)
+  archive_note: 3b66962b-ea5f-43d8-8c22-1cfd154ea9d9
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP09 — Point 9 (Signs Follow, They Do Not Precede)'
+  language: ja
+  type: Long
+  title: 'At Your Command ポッドキャスト 第9話｜まず意識、その後にしるし · 第9ポイント'
+  published: '2026-12-19'
+  url: https://youtu.be/UWTSex6N51c
+  native_id: UWTSex6N51c
+  playlist: At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM)
+  archive_note: 3b66962b-ea5f-43d8-8c22-1cfd154ea9d9
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP09 — Point 9 (Signs Follow, They Do Not Precede)'
+  language: ko
+  type: Long
+  title: 'At Your Command 팟캐스트 9화 | 의식이 먼저, 표징은 그다음 · 9번 포인트'
+  published: '2026-12-19'
+  url: https://youtu.be/TV7DDX0JHXs
+  native_id: TV7DDX0JHXs
+  playlist: At Your Command Podcast — 한국어판 (PLWXhATNk44kU)
+  archive_note: 3b66962b-ea5f-43d8-8c22-1cfd154ea9d9
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP09 — Point 9 (Signs Follow, They Do Not Precede)'
+  language: hi
+  type: Long
+  title: 'At Your Command पॉडकास्ट एपिसोड 9 | पहले चेतना, फिर संकेत · बिंदु 9'
+  published: '2026-12-19'
+  url: https://youtu.be/C5uNkm52_3k
+  native_id: C5uNkm52_3k
+  playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
+  archive_note: 3b66962b-ea5f-43d8-8c22-1cfd154ea9d9
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP10 — Point 10 (Mary: The Union of Consciousness and Desire)'
+  language: zh
+  type: Long
+  title: '《听你号令》播客 第10集｜圣母马利亚：意识与愿望的结合 · 《At Your Command》第十点'
+  published: '2026-12-19'
+  url: https://youtu.be/YkYuxOL0xF4
+  native_id: YkYuxOL0xF4
+  playlist: 《听你号令》播客 · 中文版 (PLRaG2rURxc_c)
+  archive_note: a0536c1a-e8aa-4253-9933-a91f0c4d13b6
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP10 — Point 10 (Mary: The Union of Consciousness and Desire)'
+  language: en
+  type: Long
+  title: 'At Your Command Podcast EP10 | Mary: The Union of Consciousness and Desire'
+  published: '2026-12-19'
+  url: https://youtu.be/dX_AvF_QfHQ
+  native_id: dX_AvF_QfHQ
+  playlist: At Your Command Podcast — English (PLUZ_gMKp_ZUM)
+  archive_note: a0536c1a-e8aa-4253-9933-a91f0c4d13b6
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP10 — Point 10 (Mary: The Union of Consciousness and Desire)'
+  language: ja
+  type: Long
+  title: 'At Your Command ポッドキャスト 第10話｜聖母マリア：意識と願いの結合 · 第10ポイント'
+  published: '2026-12-19'
+  url: https://youtu.be/1lBNH03--aY
+  native_id: 1lBNH03--aY
+  playlist: At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM)
+  archive_note: a0536c1a-e8aa-4253-9933-a91f0c4d13b6
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP10 — Point 10 (Mary: The Union of Consciousness and Desire)'
+  language: ko
+  type: Long
+  title: 'At Your Command 팟캐스트 10화 | 성모 마리아: 의식과 소망의 결합 · 10번 포인트'
+  published: '2026-12-19'
+  url: https://youtu.be/pdxCAp2j3z4
+  native_id: pdxCAp2j3z4
+  playlist: At Your Command Podcast — 한국어판 (PLWXhATNk44kU)
+  archive_note: a0536c1a-e8aa-4253-9933-a91f0c4d13b6
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: 'EP10 — Point 10 (Mary: The Union of Consciousness and Desire)'
+  language: hi
+  type: Long
+  title: 'At Your Command पॉडकास्ट एपिसोड 10 | पवित्र माता मरियम: चेतना और इच्छा का मिलन · बिंदु 10'
+  published: '2026-12-19'
+  url: https://youtu.be/wRYgUcjQL4o
+  native_id: wRYgUcjQL4o
+  playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
+  archive_note: a0536c1a-e8aa-4253-9933-a91f0c4d13b6
+  status: Public
+
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026
@@ -13877,63 +13998,3 @@ unverified:
   playlist: 매일의 말씀 · 한국어
   archive_note: '매일의 말씀 2026-12-14 · 요한일서 5:14 (한국어) · 기도는 거래가 아니라 정체성이다'
   status: public
-- platform: YouTube
-  series: At Your Command Podcast
-  topic: 'EP09 — Point 9 (Signs Follow, They Do Not Precede)'
-  language: zh
-  type: Long
-  title: '《听你号令》播客 第9集｜先有意识，后有征兆 · 《At Your Command》第九点'
-  published: '2026-12-19'
-  url: https://youtu.be/SGsLfETpOeY
-  native_id: SGsLfETpOeY
-  playlist: 《听你号令》播客 · 中文版 (PLRaG2rURxc_c)
-  archive_note: 3b66962b-ea5f-43d8-8c22-1cfd154ea9d9
-  status: Public
-- platform: YouTube
-  series: At Your Command Podcast
-  topic: 'EP09 — Point 9 (Signs Follow, They Do Not Precede)'
-  language: en
-  type: Long
-  title: 'At Your Command Podcast EP09 | Signs Follow, They Do Not Precede'
-  published: '2026-12-19'
-  url: https://youtu.be/VMWs_SWGQt8
-  native_id: VMWs_SWGQt8
-  playlist: At Your Command Podcast — English (PLUZ_gMKp_ZUM)
-  archive_note: 3b66962b-ea5f-43d8-8c22-1cfd154ea9d9
-  status: Public
-- platform: YouTube
-  series: At Your Command Podcast
-  topic: 'EP09 — Point 9 (Signs Follow, They Do Not Precede)'
-  language: ja
-  type: Long
-  title: 'At Your Command ポッドキャスト 第9話｜まず意識、その後にしるし · 第9ポイント'
-  published: '2026-12-19'
-  url: https://youtu.be/UWTSex6N51c
-  native_id: UWTSex6N51c
-  playlist: At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM)
-  archive_note: 3b66962b-ea5f-43d8-8c22-1cfd154ea9d9
-  status: Public
-- platform: YouTube
-  series: At Your Command Podcast
-  topic: 'EP09 — Point 9 (Signs Follow, They Do Not Precede)'
-  language: ko
-  type: Long
-  title: 'At Your Command 팟캐스트 9화 | 의식이 먼저, 표징은 그다음 · 9번 포인트'
-  published: '2026-12-19'
-  url: https://youtu.be/TV7DDX0JHXs
-  native_id: TV7DDX0JHXs
-  playlist: At Your Command Podcast — 한국어판 (PLWXhATNk44kU)
-  archive_note: 3b66962b-ea5f-43d8-8c22-1cfd154ea9d9
-  status: Public
-- platform: YouTube
-  series: At Your Command Podcast
-  topic: 'EP09 — Point 9 (Signs Follow, They Do Not Precede)'
-  language: hi
-  type: Long
-  title: 'At Your Command पॉडकास्ट एपिसोड 9 | पहले चेतना, फिर संकेत · बिंदु 9'
-  published: '2026-12-19'
-  url: https://youtu.be/C5uNkm52_3k
-  native_id: C5uNkm52_3k
-  playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
-  archive_note: 3b66962b-ea5f-43d8-8c22-1cfd154ea9d9
-  status: Public
