@@ -37,6 +37,8 @@ figure { margin: 0; }
 figcaption { font-family: var(--serif-zh); color: var(--muted); font-size: 14px; line-height: 1.9; letter-spacing: .05em; margin-top: 10px; text-align: center; }
 .gallery { display: grid; grid-template-columns: 1fr; gap: 34px; margin-top: 40px; }
 .gallery img { width: 100%; border-radius: 10px; border: 1px solid var(--hairline); box-shadow: 0 14px 34px rgba(30, 42, 56, .12); }
+.film-frame { aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; border: 1px solid var(--hairline); border-radius: 10px; background: #FDFBF4; color: var(--muted); font-family: var(--serif-zh); font-size: 15px; letter-spacing: .08em; line-height: 1.9; padding: 20px; text-align: center; margin-top: 26px; }
+.film-frame iframe { width: 100%; height: 100%; border: 0; border-radius: 10px; }
 </style>
 </head>
 <body>
@@ -67,6 +69,12 @@ figcaption { font-family: var(--serif-zh); color: var(--muted); font-size: 14px;
     <p class="mission">私たちは仕えます——イエス・キリストからいただいたもので、人々に仕え、すべての旅人に仕えます。</p>
     <figure class="hotel-hero"><img src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/hotel/hero-v2.jpg" alt="米老爸ホテルアパートメント外観——コンセプト図"><figcaption>コンセプト図 · 米老爸ホテルアパートメント外観（ビジョンの描写であり、実在の建物の写真ではありません）</figcaption></figure>
   </header>
+
+  <!-- CONCEPT FILM: YouTube embed L4pj03uSU10 (boss approved the cut 2026-12-21 03:15). Section sits directly below the hero. -->
+  <section id="film">
+    <h2 style="text-align:center">コンセプトフィルム</h2>
+    <div class="film-frame"><iframe src="https://www.youtube.com/embed/L4pj03uSU10" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  </section>
 
   <section class="about" id="vision">
     <h2>これはビジョンです</h2>
@@ -104,6 +112,7 @@ figcaption { font-family: var(--serif-zh); color: var(--muted); font-size: 14px;
     <div class="gallery">
       <figure><img src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/construction/site.jpg" alt="米老爸営造の建設現場——コンセプト図" loading="lazy"><figcaption>米老爸営造 · 建設現場（コンセプト図）</figcaption></figure>
       <figure><img src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/construction/office.jpg" alt="米老爸営造のオフィス——コンセプト図" loading="lazy"><figcaption>米老爸営造 · オフィス（コンセプト図）</figcaption></figure>
+      <figure><img src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/construction/daan-no1.jpg" alt="米老爸大安一号——コンセプト図" loading="lazy"><figcaption>米老爸営造 · 米老爸大安一号（コンセプト図）</figcaption></figure>
     </div>
   </section>
 

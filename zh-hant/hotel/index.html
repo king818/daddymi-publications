@@ -37,6 +37,8 @@ figure { margin: 0; }
 figcaption { font-family: var(--serif-zh); color: var(--muted); font-size: 14px; line-height: 1.9; letter-spacing: .05em; margin-top: 10px; text-align: center; }
 .gallery { display: grid; grid-template-columns: 1fr; gap: 34px; margin-top: 40px; }
 .gallery img { width: 100%; border-radius: 10px; border: 1px solid var(--hairline); box-shadow: 0 14px 34px rgba(30, 42, 56, .12); }
+.film-frame { aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; border: 1px solid var(--hairline); border-radius: 10px; background: #FDFBF4; color: var(--muted); font-family: var(--serif-zh); font-size: 15px; letter-spacing: .08em; line-height: 1.9; padding: 20px; text-align: center; margin-top: 26px; }
+.film-frame iframe { width: 100%; height: 100%; border: 0; border-radius: 10px; }
 </style>
 </head>
 <body>
@@ -67,6 +69,12 @@ figcaption { font-family: var(--serif-zh); color: var(--muted); font-size: 14px;
     <p class="mission">我們要服務——用耶穌基督所賜的，服務人群，服務每一位旅人。</p>
     <figure class="hotel-hero"><img src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/hotel/hero-v2.jpg" alt="米老爸酒店公寓外觀——概念圖"><figcaption>概念圖 · 米老爸酒店公寓外觀（願景描繪，非實景照片）</figcaption></figure>
   </header>
+
+  <!-- CONCEPT FILM: YouTube embed L4pj03uSU10 (boss approved the cut 2026-12-21 03:15). Section sits directly below the hero. -->
+  <section id="film">
+    <h2 style="text-align:center">概念影片</h2>
+    <div class="film-frame"><iframe src="https://www.youtube.com/embed/L4pj03uSU10" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  </section>
 
   <section class="about" id="vision">
     <h2>這是一個願景</h2>
@@ -104,6 +112,7 @@ figcaption { font-family: var(--serif-zh); color: var(--muted); font-size: 14px;
     <div class="gallery">
       <figure><img src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/construction/site.jpg" alt="米老爸營造建設現場——概念圖" loading="lazy"><figcaption>米老爸營造 · 建設現場（概念圖）</figcaption></figure>
       <figure><img src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/construction/office.jpg" alt="米老爸營造辦公室——概念圖" loading="lazy"><figcaption>米老爸營造 · 辦公室（概念圖）</figcaption></figure>
+      <figure><img src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/construction/daan-no1.jpg" alt="米老爸大安一號——概念圖" loading="lazy"><figcaption>米老爸營造 · 米老爸大安一號（概念圖）</figcaption></figure>
     </div>
   </section>
 
