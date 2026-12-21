@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**938 public videos** · 167 replaced/private versions · At Your Command Podcast: 20 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 66 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**941 public videos** · 167 replaced/private versions · At Your Command Podcast: 20 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 69 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -952,10 +952,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## 來跟隨我 2027 — 中文（33）
+## 來跟隨我 2027 — 中文（36）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | [來跟隨我 2027 第18週（4月26日–5月2日）｜你們和我一同歡喜吧 · 路加福音 12–17章；約翰福音 11章](https://youtu.be/bDxHq8CBwwE) | Long episode | PLT1wALp9gPAQ | 已存档 · 37d8f28f | published | `bDxHq8CBwwE` |
+| 2026-12-21 | [2027 第18週｜誰站在門外？](https://youtu.be/ddZJEwEAhKo) | Short | PLT1wALp9gPAQ | 已存档 · 47964131 | published | `ddZJEwEAhKo` |
+| 2026-12-21 | [2027 第18週｜一個邀請，三件恩典](https://youtu.be/ULgqUn3wlJg) | Short | PLT1wALp9gPAQ | 已存档 · 927ca2c9 | published | `ULgqUn3wlJg` |
 | 2026-12-20 | [來跟隨我 2027 第17週（4月19日–25日）｜我是好牧人 · 約翰福音 7–10章](https://youtu.be/vdErrlgg4Uc) | Long episode | PLT1wALp9gPAQ | 已存档 · 52eacb6e | published | `vdErrlgg4Uc` |
 | 2026-12-20 | [2027 第17週｜我是好牧人](https://youtu.be/vy828i1Dni0) | Short | PLT1wALp9gPAQ | 已存档 · 9757a32f | published | `vy828i1Dni0` |
 | 2026-12-20 | [2027 第17週｜每天十分鐘，聽主的聲音](https://youtu.be/8orVLJv2Yo4) | Short | PLT1wALp9gPAQ | 已存档 · 7182882d | published | `8orVLJv2Yo4` |

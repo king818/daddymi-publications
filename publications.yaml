@@ -11206,6 +11206,63 @@ publications:
   - YouTube
   - Evernote archive ZIP
 - platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "Rejoice with Me; for I Have Found My Sheep Which Was Lost (Luke 12–17; John 11)"
+  language: zh-Hant
+  type: "Long episode"
+  title: "來跟隨我 2027 第18週（4月26日–5月2日）｜你們和我一同歡喜吧 · 路加福音 12–17章；約翰福音 11章"
+  published: '2026-12-21'
+  url: https://youtu.be/bDxHq8CBwwE
+  native_id: bDxHq8CBwwE
+  playlist: PLT1wALp9gPAQ
+  archive_note: "37d8f28f-72c4-48a7-8110-52a171fc2c69"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-21 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-21-cfm-2027-week-18/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "Rejoice with Me; for I Have Found My Sheep Which Was Lost (Luke 12–17; John 11)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第18週｜誰站在門外？ #Shorts"
+  published: '2026-12-21'
+  url: https://youtu.be/ddZJEwEAhKo
+  native_id: ddZJEwEAhKo
+  playlist: PLT1wALp9gPAQ
+  archive_note: "47964131-1f44-4d8c-a817-e24bbb438e0a"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-21 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-21-cfm-2027-week-18/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "Rejoice with Me; for I Have Found My Sheep Which Was Lost (Luke 12–17; John 11)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第18週｜一個邀請，三件恩典 #Shorts"
+  published: '2026-12-21'
+  url: https://youtu.be/ULgqUn3wlJg
+  native_id: ULgqUn3wlJg
+  playlist: PLT1wALp9gPAQ
+  archive_note: "927ca2c9-c263-4c7c-87a3-165b08dc22c8"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-21 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-21-cfm-2027-week-18/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
   series: At Your Command Podcast
   topic: EP01 — Introducing the Book + Point 1 (The Effective Command Is Brief)
   language: zh
