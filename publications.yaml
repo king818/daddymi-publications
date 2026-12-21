@@ -3758,6 +3758,21 @@ publications:
   status: Public
   note: 'Mi Yo intro podcast, Chinese episode introducing both debut singles (Rest Beneath the Stars EN + 별빛이 남은 밤 KO) in one episode: podcast-style video built from the finished episode audio (4:26) - Mi Yo portrait cards and each song segment carries its own cover art; zh-Hans captions and a custom thumbnail attached. Uploaded via the YouTube Data API on 2026-12-19 and published Public the same day (API-verified), after both singles went live on streaming platforms (Apple Music, YouTube Music, Deezer, QQ Music, 2026-12-19); the description links the Mi Yo artist page first, then the two song pages. AI-content disclosure submitted via API (containsSyntheticMedia=True accepted). Full-episode re-transcription QC passed (Worker 772); the episode was held from 2026-12-18 until the singles were actually live.'
 - platform: YouTube
+  series: Mi Yo Intro Podcast
+  topic: 'Getting to Know Mi Yo: Two Songs, One Starry Sky'
+  language: en
+  type: Long
+  title: 'Getting to Know Mi Yo: Two Songs, One Starry Sky'
+  published: '2026-12-20'
+  url: https://youtu.be/rGautYbCdO0
+  native_id: rGautYbCdO0
+  playlist: Getting to Know Mi Yo · Mi Yo Intro Podcast (English)
+  playlist_id: PLETDHC8ZCIBA
+  playlist_url: https://www.youtube.com/playlist?list=PLETDHC8ZCIBA
+  dedicated_page: https://daddymi777.com/music/miyo/
+  status: Public
+  note: 'Mi Yo intro podcast, English episode introducing both debut singles (Rest Beneath the Stars EN + 별빛이 남은 밤 KO) in one episode: podcast-style video built from the finished episode audio (4:15) - Mi Yo portrait cards and each song segment carries its own cover art; English captions and a custom thumbnail attached. Uploaded via the YouTube Data API on 2026-12-20 and published Public the same day (API-verified), after both singles went live on streaming platforms (Spotify, Apple Music, YouTube Music, Deezer, 2026-12-18); the description links the Mi Yo artist page first, then the two song pages. AI-content disclosure submitted via API (containsSyntheticMedia=True accepted). Host narration passed the segment gate on the regenerated v2 take (Worker 1069); full-episode re-transcription QC passed (Worker 1072). English twin of the Chinese episode vgIFaEPneSo.'
+- platform: YouTube
   series: Mi Xi Intro Podcast
   topic: Meet Mi Xi - Five Songs, One Voice
   language: en

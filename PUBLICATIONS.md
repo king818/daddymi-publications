@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**936 public videos** · 167 replaced/private versions · At Your Command Podcast: 20 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 66 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 1 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**937 public videos** · 167 replaced/private versions · At Your Command Podcast: 20 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 66 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 2 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -898,6 +898,12 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
 | 2026-12-19 | [《認識米悠：兩首歌，一片星空》](https://youtu.be/vgIFaEPneSo) | 長集 | 认识米悠 · 米悠介绍播客（中文） | 待存档 | 已發布 | `vgIFaEPneSo` |
+
+## Mi Yo Intro Podcast — English (1)
+
+| 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | [Getting to Know Mi Yo: Two Songs, One Starry Sky](https://youtu.be/rGautYbCdO0) | Long | Getting to Know Mi Yo · Mi Yo Intro Podcast (English) | Not archived yet | Live | `rGautYbCdO0` |
 
 ## 每日勵志 — 中文（3）
 
