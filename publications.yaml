@@ -11062,6 +11062,120 @@ publications:
   playlist: 매일의 말씀 · 한국어
   status: Public
 - platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "I Am the Good Shepherd (John 7–10)"
+  language: zh-Hant
+  type: "Long episode"
+  title: "來跟隨我 2027 第17週（4月19日–25日）｜我是好牧人 · 約翰福音 7–10章"
+  published: '2026-12-20'
+  url: https://youtu.be/vdErrlgg4Uc
+  native_id: vdErrlgg4Uc
+  playlist: PLT1wALp9gPAQ
+  archive_note: "52eacb6e-6a13-4f82-9709-8f69ba8fb74a"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-20 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-20-cfm-2027-week-17/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "I Am the Good Shepherd (John 7–10)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第17週｜我是好牧人 #Shorts"
+  published: '2026-12-20'
+  url: https://youtu.be/vy828i1Dni0
+  native_id: vy828i1Dni0
+  playlist: PLT1wALp9gPAQ
+  archive_note: "9757a32f-f7bf-4e86-b678-8ad8d8c8856a"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-20 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-20-cfm-2027-week-17/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "I Am the Good Shepherd (John 7–10)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第17週｜每天十分鐘，聽主的聲音 #Shorts"
+  published: '2026-12-20'
+  url: https://youtu.be/8orVLJv2Yo4
+  native_id: 8orVLJv2Yo4
+  playlist: PLT1wALp9gPAQ
+  archive_note: "7182882d-c77b-4155-a0bd-dc167630989e"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-20 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-20-cfm-2027-week-17/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "I Am the Good Shepherd (John 7–10)"
+  language: en
+  type: "Long episode"
+  title: "Come, Follow Me 2027 Week 17 (Apr 19–25) | I Am the Good Shepherd — John 7–10"
+  published: '2026-12-20'
+  url: https://youtu.be/7jAgxSLQA_Q
+  native_id: 7jAgxSLQA_Q
+  playlist: PLab4LWeGLbrg
+  archive_note: "b7aa09d7-8c75-4389-a73d-4c9ae6cbd924"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-20 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-20-cfm-2027-week-17/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "I Am the Good Shepherd (John 7–10)"
+  language: en
+  type: "Short"
+  title: "2027 Week 17 | I Am the Good Shepherd #Shorts"
+  published: '2026-12-20'
+  url: https://youtu.be/CfSi4Tx8eHw
+  native_id: CfSi4Tx8eHw
+  playlist: PLab4LWeGLbrg
+  archive_note: "aedaa2b9-0a30-4e99-aac3-1f774c3ec240"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-20 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-20-cfm-2027-week-17/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "I Am the Good Shepherd (John 7–10)"
+  language: en
+  type: "Short"
+  title: "2027 Week 17 | Ten Quiet Minutes a Day #Shorts"
+  published: '2026-12-20'
+  url: https://youtu.be/xr7j9U5RD3k
+  native_id: xr7j9U5RD3k
+  playlist: PLab4LWeGLbrg
+  archive_note: "abb63e35-0983-4cb0-afcd-308f00e9da3f"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-20 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-20-cfm-2027-week-17/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
   series: At Your Command Podcast
   topic: EP01 — Introducing the Book + Point 1 (The Effective Command Is Brief)
   language: zh

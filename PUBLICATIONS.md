@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**930 public videos** · 167 replaced/private versions · At Your Command Podcast: 20 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 60 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 1 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**936 public videos** · 167 replaced/private versions · At Your Command Podcast: 20 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 66 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 1 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -945,10 +945,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## 來跟隨我 2027 — 中文（30）
+## 來跟隨我 2027 — 中文（33）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | [來跟隨我 2027 第17週（4月19日–25日）｜我是好牧人 · 約翰福音 7–10章](https://youtu.be/vdErrlgg4Uc) | Long episode | PLT1wALp9gPAQ | 已存档 · 52eacb6e | published | `vdErrlgg4Uc` |
+| 2026-12-20 | [2027 第17週｜我是好牧人](https://youtu.be/vy828i1Dni0) | Short | PLT1wALp9gPAQ | 已存档 · 9757a32f | published | `vy828i1Dni0` |
+| 2026-12-20 | [2027 第17週｜每天十分鐘，聽主的聲音](https://youtu.be/8orVLJv2Yo4) | Short | PLT1wALp9gPAQ | 已存档 · 7182882d | published | `8orVLJv2Yo4` |
 | 2026-12-19 | [來跟隨我 2027 第16週（4月12日–18日）｜我該做什麼才能承受永生？ · 馬太福音 18章；路加福音 10章](https://youtu.be/rrfZcP2SoCU) | Long episode | PLT1wALp9gPAQ | 已存档 · 8d240996 | published | `rrfZcP2SoCU` |
 | 2026-12-19 | [2027 第16週｜你去照樣行吧](https://youtu.be/EbxmSt0E9WM) | Short | PLT1wALp9gPAQ | 已存档 · a728de5a | published | `EbxmSt0E9WM` |
 | 2026-12-19 | [2027 第16週｜每天十分鐘，為那個人求福](https://youtu.be/zpf8mPEjNUk) | Short | PLT1wALp9gPAQ | 已存档 · 07a1f40e | published | `zpf8mPEjNUk` |
@@ -980,10 +983,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d8e22ea3 | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 22e70fa6 | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (30)
+## Come, Follow Me 2027 — English (33)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | [Come, Follow Me 2027 Week 17 (Apr 19–25) | I Am the Good Shepherd — John 7–10](https://youtu.be/7jAgxSLQA_Q) | Long episode | PLab4LWeGLbrg | Archived · b7aa09d7 | published | `7jAgxSLQA_Q` |
+| 2026-12-20 | [2027 Week 17 | I Am the Good Shepherd](https://youtu.be/CfSi4Tx8eHw) | Short | PLab4LWeGLbrg | Archived · aedaa2b9 | published | `CfSi4Tx8eHw` |
+| 2026-12-20 | [2027 Week 17 | Ten Quiet Minutes a Day](https://youtu.be/xr7j9U5RD3k) | Short | PLab4LWeGLbrg | Archived · abb63e35 | published | `xr7j9U5RD3k` |
 | 2026-12-19 | [CFM 2027 Week 16 (Apr 12–18) | What Shall I Do to Inherit Eternal Life? — Matthew 18; Luke 10](https://youtu.be/GkMnVAV9c-M) | Long episode | PLab4LWeGLbrg | Archived · cdb4c58a | published | `GkMnVAV9c-M` |
 | 2026-12-19 | [2027 Week 16 | Go, and Do Thou Likewise](https://youtu.be/ENHku976Fr8) | Short | PLab4LWeGLbrg | Archived · a4853433 | published | `ENHku976Fr8` |
 | 2026-12-19 | [2027 Week 16 | Let Go, Draw Near, Sit Down](https://youtu.be/XAhv80aMxyo) | Short | PLab4LWeGLbrg | Archived · 5ebfc01a | published | `XAhv80aMxyo` |
