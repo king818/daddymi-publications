@@ -39,6 +39,13 @@ figcaption { font-family: var(--serif-zh); color: var(--muted); font-size: 14px;
 .gallery img { width: 100%; border-radius: 10px; border: 1px solid var(--hairline); box-shadow: 0 14px 34px rgba(30, 42, 56, .12); }
 .film-frame { aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; border: 1px solid var(--hairline); border-radius: 10px; background: #FDFBF4; color: var(--muted); font-family: var(--serif-zh); font-size: 15px; letter-spacing: .08em; line-height: 1.9; padding: 20px; text-align: center; margin-top: 26px; }
 .film-frame iframe { width: 100%; height: 100%; border: 0; border-radius: 10px; }
+.film-stage { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; border: 1px solid var(--hairline); margin-top: 26px; background: #000; }
+.film-auto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.film-play { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); appearance: none; border: 1px solid rgba(255,255,255,.65); background: rgba(20,16,8,.55); color: #fff; border-radius: 999px; padding: .55rem 1.4rem; font: inherit; font-size: 15px; letter-spacing: .06em; cursor: pointer; white-space: nowrap; }
+.film-play:hover { background: #b98a1c; border-color: #b98a1c; }
+.film-full { margin-top: 26px; }
+.film-frame video { width: 100%; height: 100%; border: 0; border-radius: 10px; background: #000; }
+
 </style>
 </head>
 <body>
@@ -62,6 +69,49 @@ figcaption { font-family: var(--serif-zh); color: var(--muted); font-size: 14px;
     <a href="/ko/about/">Daddy Mi 소개</a>
   </nav>
 
+
+  <!-- CONCEPT FILM HERO (boss 2026-12-21 03:24): muted autoplay loop (COS) at the very top of the page; the play button opens the full film with sound — YouTube overseas / COS for mainland China, region switcher above the full player. -->
+  <section id="film">
+    <div class="film-stage">
+      <video class="film-auto" autoplay muted loop playsinline preload="auto" poster="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/hotel/concept-film-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/hotel/concept-film-hero.mp4"></video>
+      <button class="film-play" type="button" id="filmPlayBtn">▶ 전체 영상 재생 (소리 포함)</button>
+    </div>
+    <div class="film-full" id="filmFull" hidden>
+      <div class="srcsel" role="group" aria-label="Source"><span class="sl">소스:</span><button type="button" class="srcbtn" data-setregion="overseas">해외</button><button type="button" class="srcbtn" data-setregion="china">중국</button></div>
+      <div class="film-frame"><video class="mvvideo" controls preload="none" playsinline poster="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/hotel/concept-film-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/hotel/concept-film.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/hotel/concept-film.mp4" controlsList="nodownload" disablePictureInPicture data-yt="https://www.youtube.com/embed/L4pj03uSU10"></video><iframe class="dm-yt" src="https://www.youtube.com/embed/L4pj03uSU10" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    </div>
+  </section>
+  <script>
+  (function () {
+    var btn = document.getElementById('filmPlayBtn');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var stage = document.querySelector('.film-stage');
+      var full = document.getElementById('filmFull');
+      var auto = document.querySelector('.film-auto');
+      if (auto) { try { auto.pause(); } catch (e) {} }
+      if (stage) stage.style.display = 'none';
+      if (!full) return;
+      full.hidden = false;
+      var region = '';
+      try { region = localStorage.getItem('daddymi-src-region') || ''; } catch (e) {}
+      if (region !== 'china' && region !== 'overseas') {
+        var tz = '';
+        try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+        region = ['Asia/Shanghai','Asia/Chongqing','Asia/Chungking','Asia/Harbin','Asia/Urumqi','Asia/Kashgar'].indexOf(tz) >= 0 ? 'china' : 'overseas';
+      }
+      var vid = full.querySelector('video.mvvideo');
+      var frame = full.querySelector('iframe.dm-yt');
+      if (region === 'china') {
+        if (frame) frame.style.display = 'none';
+        if (vid) { vid.style.display = ''; var p = vid.play(); if (p && p.catch) p.catch(function () {}); }
+      } else {
+        if (vid) { try { vid.pause(); } catch (e) {} vid.style.display = 'none'; }
+        if (frame) { frame.style.display = ''; frame.setAttribute('src', 'https://www.youtube.com/embed/L4pj03uSU10?autoplay=1&rel=0'); }
+      }
+    });
+  })();
+  </script>
   <header>
     <img class="heromark" src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi">
     <h1 class="brand-en">米老爸 호텔 아파트먼트</h1>
@@ -70,11 +120,6 @@ figcaption { font-family: var(--serif-zh); color: var(--muted); font-size: 14px;
     <figure class="hotel-hero"><img src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/hotel/hero-v2.jpg" alt="米老爸 호텔 아파트먼트 외관 — 콘셉트 이미지"><figcaption>콘셉트 이미지 · 米老爸 호텔 아파트먼트 외관 (비전을 그린 것으로, 실제 건물의 사진이 아닙니다)</figcaption></figure>
   </header>
 
-  <!-- CONCEPT FILM: YouTube embed L4pj03uSU10 (boss approved the cut 2026-12-21 03:15). Section sits directly below the hero. -->
-  <section id="film">
-    <h2 style="text-align:center">콘셉트 필름</h2>
-    <div class="film-frame"><iframe src="https://www.youtube.com/embed/L4pj03uSU10" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-  </section>
 
   <section class="about" id="vision">
     <h2>이것은 비전입니다</h2>
@@ -128,6 +173,7 @@ figcaption { font-family: var(--serif-zh); color: var(--muted); font-size: 14px;
     <div>© 2026 米老爸 Daddy Mi</div>
   </footer>
 </div>
+<script src="/assets/region-media-v1.js" defer></script>
 <script>
 (function () {
   if (!('IntersectionObserver' in window)) return;
