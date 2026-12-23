@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**941 public videos** · 167 replaced/private versions · At Your Command Podcast: 20 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 69 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**954 public videos** · 167 replaced/private versions · At Your Command Podcast: 30 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 72 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -993,10 +993,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d8e22ea3 | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 22e70fa6 | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (33)
+## Come, Follow Me 2027 — English (36)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | [CFM 2027 Week 18 | Rejoice with Me; for I Have Found My Sheep Which Was Lost — Luke 12–17; John 11](https://youtu.be/VFAZT39wXMY) | Long episode | PLab4LWeGLbrg | Archived · 51d883da | published | `VFAZT39wXMY` |
+| 2026-12-23 | [2027 Week 18 | Who Is Standing Outside?](https://youtu.be/ZaZH41hUDdI) | Short | PLab4LWeGLbrg | Archived · e6306359 | published | `ZaZH41hUDdI` |
+| 2026-12-23 | [2027 Week 18 | One Invitation, Three Gifts](https://youtu.be/z2lQtg3_lys) | Short | PLab4LWeGLbrg | Archived · 5570e69a | published | `z2lQtg3_lys` |
 | 2026-12-20 | [Come, Follow Me 2027 Week 17 (Apr 19–25) | I Am the Good Shepherd — John 7–10](https://youtu.be/7jAgxSLQA_Q) | Long episode | PLab4LWeGLbrg | Archived · b7aa09d7 | published | `7jAgxSLQA_Q` |
 | 2026-12-20 | [2027 Week 17 | I Am the Good Shepherd](https://youtu.be/CfSi4Tx8eHw) | Short | PLab4LWeGLbrg | Archived · aedaa2b9 | published | `CfSi4Tx8eHw` |
 | 2026-12-20 | [2027 Week 17 | Ten Quiet Minutes a Day](https://youtu.be/xr7j9U5RD3k) | Short | PLab4LWeGLbrg | Archived · abb63e35 | published | `xr7j9U5RD3k` |
@@ -1031,19 +1034,29 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 98581128 | Live | `3fy28MYXJh4` |
 | 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 0b744cd5 | Live | `bC5PpC4utKY` |
 
-## At Your Command Podcast — 中文（4）
+## At Your Command Podcast — 中文（6）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | [《听你号令》播客 第13集｜世界是镜子：重新评价自己 · 《At Your Command》第十三点](https://youtu.be/gIDKySQkvuA) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · c499c881 | 已發布 | `gIDKySQkvuA` |
+| 2026-12-21 | [《听你号令》播客 第12集｜新酒不能装在旧皮袋：先回到纯粹的 I AM · 《At Your Command》第十二点](https://youtu.be/RBjQi90nWng) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 7d561fb3 | 已發布 | `RBjQi90nWng` |
 | 2026-12-20 | [《听你号令》播客 第11集｜太初有道：愿望必须与意识结合 · 《At Your Command》第十一点](https://youtu.be/u5M5roGqtyA) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 26ce4bf2 | 已發布 | `u5M5roGqtyA` |
 | 2026-12-19 | [《听你号令》播客 第9集｜先有意识，后有征兆 · 《At Your Command》第九点](https://youtu.be/SGsLfETpOeY) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 3b66962b | 已發布 | `SGsLfETpOeY` |
 | 2026-12-19 | [《听你号令》播客 第10集｜圣母马利亚：意识与愿望的结合 · 《At Your Command》第十点](https://youtu.be/YkYuxOL0xF4) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · a0536c1a | 已發布 | `YkYuxOL0xF4` |
 | 2026-12-12 | [《听你号令》播客 第1集｜有效的命令极其简短 · 《At Your Command》本书介绍 + 第一点](https://youtu.be/WxtNUpIzheY) | 長集 | 《听你号令》播客 · At Your Command Podcast | 已存档 · d0c44ec5 | 已發布 | `WxtNUpIzheY` |
 
-## At Your Command Podcast — English (16)
+## At Your Command Podcast — English (24)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | [At Your Command Podcast EP13 | The World Is a Mirror: Re-evaluate Yourself](https://youtu.be/cfpSzV9BWMc) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · c499c881 | Live | `cfpSzV9BWMc` |
+| 2026-12-23 | [At Your Command ポッドキャスト 第13話｜世界は鏡である：自分自身を改めて評価する · 第13ポイント](https://youtu.be/a5me2W9ywOE) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · c499c881 | Live | `a5me2W9ywOE` |
+| 2026-12-23 | [At Your Command 팟캐스트 13화 | 세상은 거울이다: 자신을 새롭게 평가하라 · 13번 포인트](https://youtu.be/lK20W0txXWU) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · c499c881 | Live | `lK20W0txXWU` |
+| 2026-12-23 | [At Your Command पॉडकास्ट एपिसोड 13 | संसार एक दर्पण है: अपना पुनर्मूल्यांकन कीजिए](https://youtu.be/L221a8X-tX4) | Long | At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo) | Archived · c499c881 | Live | `L221a8X-tX4` |
+| 2026-12-21 | [At Your Command Podcast EP12 | New Wine in Old Bottles: Return First to the Pure I AM](https://youtu.be/PVfDj8zg0AU) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · 7d561fb3 | Live | `PVfDj8zg0AU` |
+| 2026-12-21 | [At Your Command ポッドキャスト 第12話｜新しいぶどう酒を古い皮袋に入れてはならない：まず純粋な I AM に立ち戻る · 第12ポイント](https://youtu.be/mlRpaMb74tc) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · 7d561fb3 | Live | `mlRpaMb74tc` |
+| 2026-12-21 | [At Your Command 팟캐스트 12화 | 새 포도주를 낡은 가죽 부대에 담을 수 없다: 먼저 순수한 I AM으로 돌아가라 · 12번 포인트](https://youtu.be/up2afzbkRi0) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · 7d561fb3 | Live | `up2afzbkRi0` |
+| 2026-12-21 | [At Your Command पॉडकास्ट एपिसोड 12 | नया दाखरस पुरानी मशकों में नहीं: पहले शुद्ध I AM की ओर लौटिए](https://youtu.be/DOaGGNbHKPg) | Long | At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo) | Archived · 7d561fb3 | Live | `DOaGGNbHKPg` |
 | 2026-12-20 | [At Your Command Podcast EP11 | In the Beginning Was the Word: Desire Must Unite with Consciousness](https://youtu.be/Nu4G_fbJbr8) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · 26ce4bf2 | Live | `Nu4G_fbJbr8` |
 | 2026-12-20 | [At Your Command ポッドキャスト 第11話｜初めに言があった：願いは意識と一つにならなければならない · 第11ポイント](https://youtu.be/s-tTZgYrRn0) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · 26ce4bf2 | Live | `s-tTZgYrRn0` |
 | 2026-12-20 | [At Your Command 팟캐스트 11화 | 태초에 말씀이 계셨다: 소망은 의식과 결합해야 한다 · 11번 포인트](https://youtu.be/XoHCdslaxcI) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · 26ce4bf2 | Live | `XoHCdslaxcI` |
