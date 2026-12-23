@@ -11878,6 +11878,67 @@ publications:
   archive_note: 7d561fb3-eb47-460d-96b3-42cd73ce5dbe
   status: Public
 
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP13 — Point 13 (The World Is a Mirror: Re-evaluate Yourself)"
+  language: zh
+  type: Long
+  title: 《听你号令》播客 第13集｜世界是镜子：重新评价自己 · 《At Your Command》第十三点
+  published: "2026-12-23"
+  url: https://youtu.be/gIDKySQkvuA
+  native_id: gIDKySQkvuA
+  playlist: 《听你号令》播客 · 中文版 (PLRaG2rURxc_c)
+  archive_note: c499c881-f4b2-4ab8-a755-91a514fff525
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP13 — Point 13 (The World Is a Mirror: Re-evaluate Yourself)"
+  language: en
+  type: Long
+  title: "At Your Command Podcast EP13 | The World Is a Mirror: Re-evaluate Yourself"
+  published: "2026-12-23"
+  url: https://youtu.be/cfpSzV9BWMc
+  native_id: cfpSzV9BWMc
+  playlist: At Your Command Podcast — English (PLUZ_gMKp_ZUM)
+  archive_note: c499c881-f4b2-4ab8-a755-91a514fff525
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP13 — Point 13 (The World Is a Mirror: Re-evaluate Yourself)"
+  language: ja
+  type: Long
+  title: At Your Command ポッドキャスト 第13話｜世界は鏡である：自分自身を改めて評価する · 第13ポイント
+  published: "2026-12-23"
+  url: https://youtu.be/a5me2W9ywOE
+  native_id: a5me2W9ywOE
+  playlist: At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM)
+  archive_note: c499c881-f4b2-4ab8-a755-91a514fff525
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP13 — Point 13 (The World Is a Mirror: Re-evaluate Yourself)"
+  language: ko
+  type: Long
+  title: "At Your Command 팟캐스트 13화 | 세상은 거울이다: 자신을 새롭게 평가하라 · 13번 포인트"
+  published: "2026-12-23"
+  url: https://youtu.be/lK20W0txXWU
+  native_id: lK20W0txXWU
+  playlist: At Your Command Podcast — 한국어판 (PLWXhATNk44kU)
+  archive_note: c499c881-f4b2-4ab8-a755-91a514fff525
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP13 — Point 13 (The World Is a Mirror: Re-evaluate Yourself)"
+  language: hi
+  type: Long
+  title: "At Your Command पॉडकास्ट एपिसोड 13 | संसार एक दर्पण है: अपना पुनर्मूल्यांकन कीजिए"
+  published: "2026-12-23"
+  url: https://youtu.be/L221a8X-tX4
+  native_id: L221a8X-tX4
+  playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
+  archive_note: c499c881-f4b2-4ab8-a755-91a514fff525
+  status: Public
+
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026
