@@ -11995,6 +11995,66 @@ publications:
   playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
   archive_note: c499c881-f4b2-4ab8-a755-91a514fff525
   status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP14 — Point 14 (Desire Is Knocking at the Door: Do Not Let 'Impossible' Be the Final Verdict)"
+  language: zh
+  type: Long
+  title: 《听你号令》播客 第14集｜愿望在敲门：不要把不可能当作最终判决 · 《At Your Command》第十四点
+  published: "2026-12-23"
+  url: https://youtu.be/MNUpz6hjnHc
+  native_id: MNUpz6hjnHc
+  playlist: 《听你号令》播客 · 中文版 (PLRaG2rURxc_c)
+  archive_note: 3ea5914e-3737-4d2a-b63f-61aadb62a033
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP14 — Point 14 (Desire Is Knocking at the Door: Do Not Let 'Impossible' Be the Final Verdict)"
+  language: en
+  type: Long
+  title: "At Your Command EP14 | Desire Is Knocking at the Door: Do Not Let 'Impossible' Be the Final Verdict"
+  published: "2026-12-23"
+  url: https://youtu.be/amVukJEiNJ8
+  native_id: amVukJEiNJ8
+  playlist: At Your Command Podcast — English (PLUZ_gMKp_ZUM)
+  archive_note: 3ea5914e-3737-4d2a-b63f-61aadb62a033
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP14 — Point 14 (Desire Is Knocking at the Door: Do Not Let 'Impossible' Be the Final Verdict)"
+  language: ja
+  type: Long
+  title: At Your Command ポッドキャスト 第14話｜願いが扉をたたいている：不可能を最終的な判決にしてはいけない · 第14ポイント
+  published: "2026-12-23"
+  url: https://youtu.be/7RebQ_AddUk
+  native_id: 7RebQ_AddUk
+  playlist: At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM)
+  archive_note: 3ea5914e-3737-4d2a-b63f-61aadb62a033
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP14 — Point 14 (Desire Is Knocking at the Door: Do Not Let 'Impossible' Be the Final Verdict)"
+  language: ko
+  type: Long
+  title: "At Your Command 팟캐스트 14화 | 소망이 문을 두드리고 있다: 불가능을 최종 판결로 여기지 말라 · 14번 포인트"
+  published: "2026-12-23"
+  url: https://youtu.be/t4oHP7ZYZ9w
+  native_id: t4oHP7ZYZ9w
+  playlist: At Your Command Podcast — 한국어판 (PLWXhATNk44kU)
+  archive_note: 3ea5914e-3737-4d2a-b63f-61aadb62a033
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP14 — Point 14 (Desire Is Knocking at the Door: Do Not Let 'Impossible' Be the Final Verdict)"
+  language: hi
+  type: Long
+  title: "At Your Command पॉडकास्ट एपिसोड 14 | इच्छा द्वार खटखटा रही है — असंभव को अंतिम निर्णय मत बनने दीजिए"
+  published: "2026-12-23"
+  url: https://youtu.be/JFxv0ZwlTKM
+  native_id: JFxv0ZwlTKM
+  playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
+  archive_note: 3ea5914e-3737-4d2a-b63f-61aadb62a033
+  status: Public
 
 replaced_or_private:
 - platform: YouTube
