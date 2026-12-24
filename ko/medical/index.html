@@ -75,7 +75,7 @@ figcaption { font-family: var(--serif-zh); color: var(--muted); font-size: 14px;
   <!-- CONCEPT FILM HERO (boss 2026-12-21 03:24): muted autoplay loop (COS) at the very top of the page; the play button opens the full film with sound — YouTube overseas / COS for mainland China, region switcher above the full player. -->
   <section id="film">
     <div class="film-stage">
-      <video class="film-auto" autoplay muted loop playsinline preload="auto" poster="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/medical/concept-film-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/medical/concept-film-hero.mp4"></video>
+      <video class="film-auto" autoplay muted loop playsinline preload="auto" poster="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/medical/concept-film-poster.jpg" src="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/assets/medical/concept-film-hero.mp4" data-media-path="assets/medical/concept-film-hero.mp4" data-media-base="cn"></video>
       <button class="film-play" type="button" id="filmPlayBtn">▶ 전체 영상 재생 (소리 포함)</button>
     </div>
     <div class="film-full" id="filmFull" hidden>
@@ -191,5 +191,6 @@ figcaption { font-family: var(--serif-zh); color: var(--muted); font-size: 14px;
   }
 })();
 </script>
+<script src="/assets/site-config.js"></script>
 </body>
 </html>
