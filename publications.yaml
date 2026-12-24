@@ -12056,6 +12056,67 @@ publications:
   archive_note: 3ea5914e-3737-4d2a-b63f-61aadb62a033
   status: Public
 
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP15 — Point 15 (Gratitude Is the Proof of Having Already Received)"
+  language: zh
+  type: Long
+  title: 《听你号令》播客 第15集｜感恩是已经接受的证明 · 《At Your Command》第十五点
+  published: "2026-12-24"
+  url: https://youtu.be/QgOKaFXUxw4
+  native_id: QgOKaFXUxw4
+  playlist: 《听你号令》播客 · 中文版 (PLRaG2rURxc_c)
+  archive_note: 68ed870f-77a4-42b0-8436-e294deeea109
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP15 — Point 15 (Gratitude Is the Proof of Having Already Received)"
+  language: en
+  type: Long
+  title: "At Your Command Podcast EP15 | Gratitude Is the Proof of Having Already Received"
+  published: "2026-12-24"
+  url: https://youtu.be/x-tbBUIKQQw
+  native_id: x-tbBUIKQQw
+  playlist: At Your Command Podcast — English (PLUZ_gMKp_ZUM)
+  archive_note: 68ed870f-77a4-42b0-8436-e294deeea109
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP15 — Point 15 (Gratitude Is the Proof of Having Already Received)"
+  language: ja
+  type: Long
+  title: At Your Command ポッドキャスト 第15話｜感謝はすでに受けた証し · 第15ポイント
+  published: "2026-12-24"
+  url: https://youtu.be/pg8FsMuld8A
+  native_id: pg8FsMuld8A
+  playlist: At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM)
+  archive_note: 68ed870f-77a4-42b0-8436-e294deeea109
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP15 — Point 15 (Gratitude Is the Proof of Having Already Received)"
+  language: ko
+  type: Long
+  title: "At Your Command 팟캐스트 15화 | 감사는 이미 받았음의 증거 · 15번 포인트"
+  published: "2026-12-24"
+  url: https://youtu.be/UXr-YR0MPWs
+  native_id: UXr-YR0MPWs
+  playlist: At Your Command Podcast — 한국어판 (PLWXhATNk44kU)
+  archive_note: 68ed870f-77a4-42b0-8436-e294deeea109
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP15 — Point 15 (Gratitude Is the Proof of Having Already Received)"
+  language: hi
+  type: Long
+  title: "At Your Command पॉडकास्ट एपिसोड 15 | कृतज्ञता पहले से प्राप्त होने का प्रमाण है"
+  published: "2026-12-24"
+  url: https://youtu.be/bO22ta_Ub8U
+  native_id: bO22ta_Ub8U
+  playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
+  archive_note: 68ed870f-77a4-42b0-8436-e294deeea109
+  status: Public
+
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026
