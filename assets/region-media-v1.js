@@ -36,6 +36,7 @@
       if (u.indexOf(KNOWN_MEDIA_HOSTS[i] + '/') === 0) { key = u.slice(KNOWN_MEDIA_HOSTS[i].length + 1); break; }
     }
     if (key === null) return u;
+    if ((CFG.MEDIA_LOCAL_PATHS || []).indexOf(key) !== -1) return u;
     return (role === 'china' ? CN_MEDIA_BASE : OV_MEDIA_BASE) + '/' + key;
   }
   var TIMEOUT = 12000;

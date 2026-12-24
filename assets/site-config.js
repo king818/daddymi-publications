@@ -9,7 +9,14 @@
    these two values — nothing else on the site changes. */
 window.SITE_CONFIG = {
   MEDIA_BASE_OVERSEAS: 'https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com',
-  MEDIA_BASE_CN: 'https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com'
+  MEDIA_BASE_CN: 'https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com',
+
+  /* Paths deliberately served by the site itself, NEVER by a media host —
+     e.g. private pieces that must not be published to COS. The region
+     engine and the plain resolver leave these untouched. */
+  MEDIA_LOCAL_PATHS: [
+    'for-mother/3a65fb4b8e0c6eb8/mtv-private.mp4'
+  ]
 };
 
 /* ---------- plain-media resolver (simple <audio>/<video>/<source>/<a> tags
@@ -42,6 +49,7 @@ window.SITE_CONFIG = {
   function resolveEl(el) {
     var key = el.getAttribute('data-media-path');
     if (!key) return;
+    if ((window.SITE_CONFIG.MEDIA_LOCAL_PATHS || []).indexOf(key) !== -1) return;
     var url = baseFor(el) + '/' + key.replace(/^\/+/, '');
     var tag = el.tagName.toLowerCase();
     if (tag === 'a') {
