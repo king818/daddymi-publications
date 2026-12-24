@@ -11320,6 +11320,114 @@ publications:
   - YouTube
   - Evernote archive ZIP
 - platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "What Lack I Yet? (Matthew 19–20; Mark 10; Luke 18)"
+  language: zh-Hant
+  type: "Long episode"
+  title: "來跟隨我 2027 第19週（5月3日–9日）｜還缺少什麼呢？ · 馬太福音 19–20章；馬可福音 10章；路加福音 18章"
+  published: '2026-12-24'
+  url: https://youtu.be/5oKXVADIKh0
+  native_id: 5oKXVADIKh0
+  playlist: PLT1wALp9gPAQ
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set)
+  locations:
+  - VM podcast-runs/2026-12-24-cfm-2027-week-19/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "What Lack I Yet? (Matthew 19–20; Mark 10; Luke 18)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第19週｜還缺少什麼呢？ #Shorts"
+  published: '2026-12-24'
+  url: https://youtu.be/2YbsrQhjoxQ
+  native_id: 2YbsrQhjoxQ
+  playlist: PLT1wALp9gPAQ
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set)
+  locations:
+  - VM podcast-runs/2026-12-24-cfm-2027-week-19/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "What Lack I Yet? (Matthew 19–20; Mark 10; Luke 18)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第19週｜為晚進葡萄園的人感恩 #Shorts"
+  published: '2026-12-24'
+  url: https://youtu.be/XG5BTZb2xe8
+  native_id: XG5BTZb2xe8
+  playlist: PLT1wALp9gPAQ
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set)
+  locations:
+  - VM podcast-runs/2026-12-24-cfm-2027-week-19/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "What Lack I Yet? (Matthew 19–20; Mark 10; Luke 18)"
+  language: en
+  type: "Long episode"
+  title: "Come, Follow Me 2027 Week 19 (May 3–9) | What Lack I Yet? — Matthew 19–20; Mark 10; Luke 18"
+  published: '2026-12-24'
+  url: https://youtu.be/VoQ8oAYzYME
+  native_id: VoQ8oAYzYME
+  playlist: PLab4LWeGLbrg
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set)
+  locations:
+  - VM podcast-runs/2026-12-24-cfm-2027-week-19/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "What Lack I Yet? (Matthew 19–20; Mark 10; Luke 18)"
+  language: en
+  type: "Short"
+  title: "2027 Week 19 | What Lack I Yet? #Shorts"
+  published: '2026-12-24'
+  url: https://youtu.be/gFZlHnW5VF0
+  native_id: gFZlHnW5VF0
+  playlist: PLab4LWeGLbrg
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set)
+  locations:
+  - VM podcast-runs/2026-12-24-cfm-2027-week-19/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "What Lack I Yet? (Matthew 19–20; Mark 10; Luke 18)"
+  language: en
+  type: "Short"
+  title: "2027 Week 19 | Celebrate Their Full Penny #Shorts"
+  published: '2026-12-24'
+  url: https://youtu.be/Z0VsWJjwGBg
+  native_id: Z0VsWJjwGBg
+  playlist: PLab4LWeGLbrg
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set)
+  locations:
+  - VM podcast-runs/2026-12-24-cfm-2027-week-19/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
   series: At Your Command Podcast
   topic: EP01 — Introducing the Book + Point 1 (The Effective Command Is Brief)
   language: zh
