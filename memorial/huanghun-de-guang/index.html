@@ -70,6 +70,7 @@
   /* ===== Cinematic first screen ===== */
   .hero{max-width:1020px; margin:16px auto 0; padding:0 20px;}
   .hero-frame{position:relative; border-radius:18px; overflow:hidden; border:1px solid var(--line); box-shadow:0 18px 50px rgba(62,48,16,.28); background:#2A2118;}
+  .hero-frame picture{display:block}
   .hero-frame img{display:block; width:100%; height:min(94svh,760px); min-height:430px; object-fit:cover; object-position:center 30%; animation:heroIn 1.6s ease both;}
   .hero-veil{position:absolute; inset:0; background:linear-gradient(180deg, rgba(24,18,8,0) 52%, rgba(24,18,8,.30) 78%, rgba(24,18,8,.58) 100%); pointer-events:none;}
   .hero-text{position:absolute; left:0; right:0; bottom:0; padding:0 34px 26px; text-align:center; color:#FBF6E9;}
@@ -141,7 +142,7 @@
 
 <div class="hero">
   <div class="hero-frame">
-    <img src="/memorial/huanghun-de-guang/hero-window.jpg" alt="米曦坐在窗边，侧脸望着光，嘴角带着轻轻的笑">
+    <picture><source media="(max-width:640px)" srcset="/memorial/huanghun-de-guang/hero-window-phone.jpg"><img src="/memorial/huanghun-de-guang/hero-window.jpg" alt="米曦坐在窗边，侧脸望着光，嘴角带着轻轻的笑"></picture>
     <div class="hero-veil" aria-hidden="true"></div>
     <div class="hero-text">
       <div class="hero-kicker">献给薛叔叔</div>
