@@ -6,8 +6,9 @@
    localStorage 'daddymi-src-region' (same key as the Mi Chu preview pages).
    Detection (RUNBOOK section 6): mainland time zones first, zh-CN language as
    the fallback signal when no time zone is reported.
-   Portability law: the China host lives in this ONE config variable —
-   switching providers = sync the file tree + change CN_MEDIA_BASE.
+   Portability law: the media hosts live in ONE config file —
+   assets/site-config.js (window.SITE_CONFIG). Switching providers =
+   sync the file tree + change the two base URLs there.
    Element contract (set by the page transformer):
      data-overseas  overseas (site) URL for this media
      data-china     COS Guangzhou URL (progressive file), if one exists
@@ -17,7 +18,26 @@
                     switcher): engine only sets the initial region source and
                     answers selector clicks; no fallback winding.            */
 (function(){
-  var CN_MEDIA_BASE = 'https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com';
+  /* Media hosts live in ONE place: assets/site-config.js (window.SITE_CONFIG).
+     The literals below are only a fallback if that file failed to load. */
+  var CFG = window.SITE_CONFIG || {};
+  var OV_MEDIA_BASE = CFG.MEDIA_BASE_OVERSEAS || 'https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com';
+  var CN_MEDIA_BASE = CFG.MEDIA_BASE_CN || 'https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com';
+  var KNOWN_MEDIA_HOSTS = ['https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com',
+    'https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com',
+    'https://daddymi-stage-1542185912.cos.na-siliconvalley.myqcloud.com'];
+  /* Rebase any media URL (root-relative path, or an older known media host)
+     onto the config base for its role — the host is never hardcoded. */
+  function resolveMedia(u, role){
+    if (!u) return u;
+    var key = null;
+    if (u.charAt(0) === '/' && u.charAt(1) !== '/') key = u.slice(1);
+    else for (var i = 0; i < KNOWN_MEDIA_HOSTS.length; i++) {
+      if (u.indexOf(KNOWN_MEDIA_HOSTS[i] + '/') === 0) { key = u.slice(KNOWN_MEDIA_HOSTS[i].length + 1); break; }
+    }
+    if (key === null) return u;
+    return (role === 'china' ? CN_MEDIA_BASE : OV_MEDIA_BASE) + '/' + key;
+  }
   var TIMEOUT = 12000;
   var TZ_CN = {'Asia/Shanghai':1,'Asia/Chongqing':1,'Asia/Chungking':1,
                'Asia/Harbin':1,'Asia/Urumqi':1,'Asia/Kashgar':1};
@@ -110,8 +130,9 @@
 
     /* ordered candidate list for the current REGION */
     function candidates(){
-      var ov = el.getAttribute('data-overseas'), cn = el.getAttribute('data-china');
-      var cnHls = el.getAttribute('data-cn-hls');
+      var ov = resolveMedia(el.getAttribute('data-overseas'), 'overseas');
+      var cn = resolveMedia(el.getAttribute('data-china'), 'china');
+      var cnHls = resolveMedia(el.getAttribute('data-cn-hls'), 'china');
       var list = [];
       if (REGION === 'china') {
         if (cnHls) list.push({type:'hls', url:cnHls});
@@ -194,8 +215,8 @@
       }
       if (passive) {
         /* page owns resilience/switching; engine sets base + low URLs only */
-        var target = REGION === 'china' ? el.getAttribute('data-china') : el.getAttribute('data-overseas');
-        var lowT = REGION === 'china' ? el.getAttribute('data-china-low') : el.getAttribute('data-overseas-low');
+        var target = resolveMedia(REGION === 'china' ? el.getAttribute('data-china') : el.getAttribute('data-overseas'), REGION);
+        var lowT = resolveMedia(REGION === 'china' ? el.getAttribute('data-china-low') : el.getAttribute('data-overseas-low'), REGION);
         if (lowT) el.setAttribute('data-low', lowT);
         if (target && curFile() !== target) {
           var t = el.currentTime || 0, was = !el.paused && !el.ended;
