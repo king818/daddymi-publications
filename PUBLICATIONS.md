@@ -956,9 +956,9 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
-| 2026-12-24 | [來跟隨我 2027 第19週（5月3日–9日）｜還缺少什麼呢？ · 馬太福音 19–20章；馬可福音 10章；路加福音 18章](https://youtu.be/5oKXVADIKh0) | Long episode | PLT1wALp9gPAQ | 待存档 | published | `5oKXVADIKh0` |
-| 2026-12-24 | [2027 第19週｜還缺少什麼呢？](https://youtu.be/2YbsrQhjoxQ) | Short | PLT1wALp9gPAQ | 待存档 | published | `2YbsrQhjoxQ` |
-| 2026-12-24 | [2027 第19週｜為晚進葡萄園的人感恩](https://youtu.be/XG5BTZb2xe8) | Short | PLT1wALp9gPAQ | 待存档 | published | `XG5BTZb2xe8` |
+| 2026-12-24 | [來跟隨我 2027 第19週（5月3日–9日）｜還缺少什麼呢？ · 馬太福音 19–20章；馬可福音 10章；路加福音 18章](https://youtu.be/5oKXVADIKh0) | Long episode | PLT1wALp9gPAQ | 已存档 · 6e4c05bc | published | `5oKXVADIKh0` |
+| 2026-12-24 | [2027 第19週｜還缺少什麼呢？](https://youtu.be/2YbsrQhjoxQ) | Short | PLT1wALp9gPAQ | 已存档 · e84f1bb6 | published | `2YbsrQhjoxQ` |
+| 2026-12-24 | [2027 第19週｜為晚進葡萄園的人感恩](https://youtu.be/XG5BTZb2xe8) | Short | PLT1wALp9gPAQ | 已存档 · 4c8c8e44 | published | `XG5BTZb2xe8` |
 | 2026-12-21 | [來跟隨我 2027 第18週（4月26日–5月2日）｜你們和我一同歡喜吧 · 路加福音 12–17章；約翰福音 11章](https://youtu.be/bDxHq8CBwwE) | Long episode | PLT1wALp9gPAQ | 已存档 · 37d8f28f | published | `bDxHq8CBwwE` |
 | 2026-12-21 | [2027 第18週｜誰站在門外？](https://youtu.be/ddZJEwEAhKo) | Short | PLT1wALp9gPAQ | 已存档 · 47964131 | published | `ddZJEwEAhKo` |
 | 2026-12-21 | [2027 第18週｜一個邀請，三件恩典](https://youtu.be/ULgqUn3wlJg) | Short | PLT1wALp9gPAQ | 已存档 · 927ca2c9 | published | `ULgqUn3wlJg` |
@@ -1000,9 +1000,9 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
-| 2026-12-24 | [Come, Follow Me 2027 Week 19 (May 3–9) | What Lack I Yet? — Matthew 19–20; Mark 10; Luke 18](https://youtu.be/VoQ8oAYzYME) | Long episode | PLab4LWeGLbrg | Not archived yet | published | `VoQ8oAYzYME` |
-| 2026-12-24 | [2027 Week 19 | What Lack I Yet?](https://youtu.be/gFZlHnW5VF0) | Short | PLab4LWeGLbrg | Not archived yet | published | `gFZlHnW5VF0` |
-| 2026-12-24 | [2027 Week 19 | Celebrate Their Full Penny](https://youtu.be/Z0VsWJjwGBg) | Short | PLab4LWeGLbrg | Not archived yet | published | `Z0VsWJjwGBg` |
+| 2026-12-24 | [Come, Follow Me 2027 Week 19 (May 3–9) | What Lack I Yet? — Matthew 19–20; Mark 10; Luke 18](https://youtu.be/VoQ8oAYzYME) | Long episode | PLab4LWeGLbrg | Archived · 5d663e58 | published | `VoQ8oAYzYME` |
+| 2026-12-24 | [2027 Week 19 | What Lack I Yet?](https://youtu.be/gFZlHnW5VF0) | Short | PLab4LWeGLbrg | Archived · ac896e17 | published | `gFZlHnW5VF0` |
+| 2026-12-24 | [2027 Week 19 | Celebrate Their Full Penny](https://youtu.be/Z0VsWJjwGBg) | Short | PLab4LWeGLbrg | Archived · 29b29aea | published | `Z0VsWJjwGBg` |
 | 2026-12-23 | [CFM 2027 Week 18 | Rejoice with Me; for I Have Found My Sheep Which Was Lost — Luke 12–17; John 11](https://youtu.be/VFAZT39wXMY) | Long episode | PLab4LWeGLbrg | Archived · 51d883da | published | `VFAZT39wXMY` |
 | 2026-12-23 | [2027 Week 18 | Who Is Standing Outside?](https://youtu.be/ZaZH41hUDdI) | Short | PLab4LWeGLbrg | Archived · e6306359 | published | `ZaZH41hUDdI` |
 | 2026-12-23 | [2027 Week 18 | One Invitation, Three Gifts](https://youtu.be/z2lQtg3_lys) | Short | PLab4LWeGLbrg | Archived · 5570e69a | published | `z2lQtg3_lys` |

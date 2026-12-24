@@ -11329,10 +11329,11 @@ publications:
   url: https://youtu.be/5oKXVADIKh0
   native_id: 5oKXVADIKh0
   playlist: PLT1wALp9gPAQ
+  archive_note: "6e4c05bc-7c25-4de4-9e74-8b1808a8a1b1"
   status: published
   machine: M1 mini + VM
   toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
-  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set)
+  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
   locations:
   - VM podcast-runs/2026-12-24-cfm-2027-week-19/finals/
   - YouTube
@@ -11347,10 +11348,11 @@ publications:
   url: https://youtu.be/2YbsrQhjoxQ
   native_id: 2YbsrQhjoxQ
   playlist: PLT1wALp9gPAQ
+  archive_note: "e84f1bb6-a08a-4610-825b-d27136c3901d"
   status: published
   machine: M1 mini + VM
   toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
-  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set)
+  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
   locations:
   - VM podcast-runs/2026-12-24-cfm-2027-week-19/finals/
   - YouTube
@@ -11365,10 +11367,11 @@ publications:
   url: https://youtu.be/XG5BTZb2xe8
   native_id: XG5BTZb2xe8
   playlist: PLT1wALp9gPAQ
+  archive_note: "4c8c8e44-d745-4a22-936d-016da0750bf2"
   status: published
   machine: M1 mini + VM
   toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
-  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set)
+  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
   locations:
   - VM podcast-runs/2026-12-24-cfm-2027-week-19/finals/
   - YouTube
@@ -11383,10 +11386,11 @@ publications:
   url: https://youtu.be/VoQ8oAYzYME
   native_id: VoQ8oAYzYME
   playlist: PLab4LWeGLbrg
+  archive_note: "5d663e58-2ee3-4c0f-aa3e-43cb7214031a"
   status: published
   machine: M1 mini + VM
   toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
-  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set)
+  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
   locations:
   - VM podcast-runs/2026-12-24-cfm-2027-week-19/finals/
   - YouTube
@@ -11401,10 +11405,11 @@ publications:
   url: https://youtu.be/gFZlHnW5VF0
   native_id: gFZlHnW5VF0
   playlist: PLab4LWeGLbrg
+  archive_note: "ac896e17-45d2-4618-9a9f-203ed97448a2"
   status: published
   machine: M1 mini + VM
   toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
-  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set)
+  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
   locations:
   - VM podcast-runs/2026-12-24-cfm-2027-week-19/finals/
   - YouTube
@@ -11419,10 +11424,11 @@ publications:
   url: https://youtu.be/Z0VsWJjwGBg
   native_id: Z0VsWJjwGBg
   playlist: PLab4LWeGLbrg
+  archive_note: "29b29aea-3e94-41e5-aa6a-05d3944a2cfb"
   status: published
   machine: M1 mini + VM
   toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
-  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set)
+  qc: API read-back verify ALL-OK 2026-12-24 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
   locations:
   - VM podcast-runs/2026-12-24-cfm-2027-week-19/finals/
   - YouTube
