@@ -12230,6 +12230,66 @@ publications:
   playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
   archive_note: 68ed870f-77a4-42b0-8436-e294deeea109
   status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP16 — Point 16 (Asking in His Name: The Name Is the Nature)"
+  language: zh
+  type: Long
+  title: 《听你号令》播客 第16集｜奉其名祈求：Name 就是 Nature · 《At Your Command》第十六点
+  published: "2026-12-24"
+  url: https://youtu.be/rDDigSzihEM
+  native_id: rDDigSzihEM
+  playlist: 《听你号令》播客 · 中文版 (PLRaG2rURxc_c)
+  archive_note: 8a0ff81c-a1c8-4592-b72f-e7d023a590b1
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP16 — Point 16 (Asking in His Name: The Name Is the Nature)"
+  language: en
+  type: Long
+  title: At Your Command Podcast EP16 | Asking in His Name: The Name Is the Nature
+  published: "2026-12-24"
+  url: https://youtu.be/XE2BJBAoOoI
+  native_id: XE2BJBAoOoI
+  playlist: At Your Command Podcast — English (PLUZ_gMKp_ZUM)
+  archive_note: 8a0ff81c-a1c8-4592-b72f-e7d023a590b1
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP16 — Point 16 (Asking in His Name: The Name Is the Nature)"
+  language: ja
+  type: Long
+  title: At Your Command ポッドキャスト 第16話｜御名によって求めるとは、名は本質であるということ · 第16ポイント
+  published: "2026-12-24"
+  url: https://youtu.be/iwIyUq3fJNM
+  native_id: iwIyUq3fJNM
+  playlist: At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM)
+  archive_note: 8a0ff81c-a1c8-4592-b72f-e7d023a590b1
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP16 — Point 16 (Asking in His Name: The Name Is the Nature)"
+  language: ko
+  type: Long
+  title: At Your Command 팟캐스트 16화 | 그분의 이름으로 구하라, 이름이 곧 본성이다 · 16번 포인트
+  published: "2026-12-24"
+  url: https://youtu.be/YhIROJRrJAc
+  native_id: YhIROJRrJAc
+  playlist: At Your Command Podcast — 한국어판 (PLWXhATNk44kU)
+  archive_note: 8a0ff81c-a1c8-4592-b72f-e7d023a590b1
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP16 — Point 16 (Asking in His Name: The Name Is the Nature)"
+  language: hi
+  type: Long
+  title: At Your Command पॉडकास्ट एपिसोड 16 | उनके नाम में माँगना, नाम ही स्वभाव है
+  published: "2026-12-24"
+  url: https://youtu.be/owyQIHWF6Fw
+  native_id: owyQIHWF6Fw
+  playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
+  archive_note: 8a0ff81c-a1c8-4592-b72f-e7d023a590b1
+  status: Public
 
 replaced_or_private:
 - platform: YouTube
