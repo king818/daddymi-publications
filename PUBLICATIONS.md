@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**987 public videos** · 167 replaced/private versions · At Your Command Podcast: 45 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 78 · Daily Motivational: 13 · Daily Verse · Neville Readings: 466 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**1004 public videos** · 167 replaced/private versions · At Your Command Podcast: 50 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 78 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -325,13 +325,16 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/HYBj9c6Z5EU)<br><sub>2026 Week 45 | God Goes to the Exiles | Ezekiel</sub> | Short (hook) | Come, Follow Me 2026 (English) | Archived · 777370cb | Live | `HYBj9c6Z5EU` |
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/oCqZeKxPCdE)<br><sub>2026 Week 45 | A Heart of Flesh, Not Stone | Ezekiel</sub> | Short (funnel) | Come, Follow Me 2026 (English) | Archived · f18bffbe | Live | `oCqZeKxPCdE` |
 
-## 每日經文 · Neville 解讀 — 中文（162）
+## 每日經文 · Neville 解讀 — 中文（165）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
 | 2026-12-26 | [2026-12-25 · 馬太福音 1:21](https://youtu.be/c_ApPiRzki4)<br><sub>每日經文 2026-12-25 · Neville 解讀｜馬太福音 1:21 起名叫耶穌——他要將自己的百姓從罪惡裏救出來</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 | public | `c_ApPiRzki4` |
 | 2026-12-26 | [2026-12-25 · 馬太福音 1:21](https://youtu.be/H2kFraJX_e0)<br><sub>每日經文 2026-12-25｜馬太福音 1:21 她將要生一個兒子，你要給他起名叫耶穌</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 | public | `H2kFraJX_e0` |
 | 2026-12-26 | [2026-12-25 · 馬太福音 1:21](https://youtu.be/l9A_KxZcYxs)<br><sub>每日經文 2026-12-25｜馬太福音 1:21 你還住在哪個舊狀態裡？他要把你救出來</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 | public | `l9A_KxZcYxs` |
+| 2026-12-26 | [2026-12-24 · 詩篇 51:17](https://youtu.be/YHVoDJzazc4)<br><sub>每日經文 2026-12-24 · Neville 解讀｜詩篇 51:17 憂傷痛悔的心——上帝所要的祭，是破碎的靈</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 | public | `YHVoDJzazc4` |
+| 2026-12-26 | [2026-12-24 · 詩篇 51:17](https://youtu.be/9ZqjH_Wb2y8)<br><sub>每日經文 2026-12-24｜詩篇 51:17 上帝所要的祭就是憂傷的靈</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 | public | `9ZqjH_Wb2y8` |
+| 2026-12-26 | [2026-12-24 · 詩篇 51:17](https://youtu.be/lY4kVCELFHE)<br><sub>每日經文 2026-12-24｜詩篇 51:17 你緊抓不放的舊身份，是今天要獻上的祭嗎？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 | public | `lY4kVCELFHE` |
 | 2026-12-12 | [2026-12-11 · 羅馬書 3:25](https://youtu.be/d1b-ud8PB7s)<br><sub>每日經文 2026-12-11 · Neville 解讀｜羅馬書 3:25 神設立耶穌作挽回祭——舊帳已被寬容</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `d1b-ud8PB7s` |
 | 2026-12-12 | [2026-12-11 · 羅馬書 3:25](https://www.youtube.com/shorts/Sy8FXbh6e5I)<br><sub>每日經文 2026-12-11｜羅馬書 3:25 挽回祭是神先設立的</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `Sy8FXbh6e5I` |
 | 2026-12-12 | [2026-12-11 · 羅馬書 3:25](https://www.youtube.com/shorts/7UCgdU4-ink)<br><sub>每日經文 2026-12-11｜羅馬書 3:25 你心裡還留著哪一筆舊記錄？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `7UCgdU4-ink` |
@@ -492,7 +495,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/pvP-BoX9vN0)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜聖經是你自己意識的自傳</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 1f8daa60 | 已發布 | `pvP-BoX9vN0` |
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/zMRz5A8ZLyg)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜你不是等著被組裝的人</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d7f07ddb | 已發布 | `zMRz5A8ZLyg` |
 
-## Daily Verse · Neville Readings — English (304)
+## Daily Verse · Neville Readings — English (313)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
@@ -505,6 +508,15 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-26 | [2026-12-25 · Matthew 1:21](https://youtu.be/OgkGUcw_7C0)<br><sub>매일의 말씀 2026-12-25 · 네빌 해설｜마태복음 1:21 이름을 예수라 하라 — 자기 백성을 그들의 죄에서 구원할 자</sub> | Long | 매일의 말씀 · 한국어 | Archived | public | `OgkGUcw_7C0` |
 | 2026-12-26 | [2026-12-25 · Matthew 1:21](https://youtu.be/xLYDGKEfrB4)<br><sub>매일의 말씀 2026-12-25｜마태복음 1:21 아들을 낳으리니 이름을 예수라 하라</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Archived | public | `xLYDGKEfrB4` |
 | 2026-12-26 | [2026-12-25 · Matthew 1:21](https://youtu.be/zlC1BSU6iTU)<br><sub>매일의 말씀 2026-12-25｜마태복음 1:21 당신은 아직 어떤 옛 상태 안에 살고 있습니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Archived | public | `zlC1BSU6iTU` |
+| 2026-12-26 | [2026-12-24 · Psalm 51:17](https://youtu.be/vXAqaNSdAEM)<br><sub>Daily Verse 2026-12-24 · Psalm 51:17 | A Broken and Contrite Heart God Will Not Despise</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived | public | `vXAqaNSdAEM` |
+| 2026-12-26 | [2026-12-24 · Psalm 51:17](https://youtu.be/mA0XGgHjJVw)<br><sub>Daily Verse 2026-12-24 | Psalm 51:17 My Sacrifice, O God, Is a Broken Spirit</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived | public | `mA0XGgHjJVw` |
+| 2026-12-26 | [2026-12-24 · Psalm 51:17](https://youtu.be/Jpp6np9OlgA)<br><sub>Daily Verse 2026-12-24 | Psalm 51:17 What Old Self Are You Still Holding On To?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived | public | `Jpp6np9OlgA` |
+| 2026-12-26 | [2026-12-24 · Psalm 51:17](https://youtu.be/SEOBkinKrTc)<br><sub>毎日の聖句 2026-12-24 · ネヴィル解読｜詩篇 51:17 砕けた魂——神の受けられるいけにえ</sub> | Long | 毎日の聖句 · 日本語 | Archived | public | `SEOBkinKrTc` |
+| 2026-12-26 | [2026-12-24 · Psalm 51:17](https://youtu.be/InkxgCAzttQ)<br><sub>毎日の聖句 2026-12-24｜詩篇 51:17 神の受けられるいけにえは砕けた魂です</sub> | Short (short-hook) | 毎日の聖句 · 日本語 | Archived | public | `InkxgCAzttQ` |
+| 2026-12-26 | [2026-12-24 · Psalm 51:17](https://youtu.be/vIr6ykMifow)<br><sub>毎日の聖句 2026-12-24｜詩篇 51:17 握りしめている古い自分を、祭壇に置きますか</sub> | Short (short-funnel) | 毎日の聖句 · 日本語 | Archived | public | `vIr6ykMifow` |
+| 2026-12-26 | [2026-12-24 · Psalm 51:17](https://youtu.be/Usbrxv-Jny0)<br><sub>매일의 말씀 2026-12-24 · 네빌 해설｜시편 51:17 상한 심령 — 하나님께서 구하시는 제사</sub> | Long | 매일의 말씀 · 한국어 | Archived | public | `Usbrxv-Jny0` |
+| 2026-12-26 | [2026-12-24 · Psalm 51:17](https://youtu.be/6LMI-7IgoKE)<br><sub>매일의 말씀 2026-12-24｜시편 51:17 하나님께서 구하시는 제사는 상한 심령이라</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Archived | public | `6LMI-7IgoKE` |
+| 2026-12-26 | [2026-12-24 · Psalm 51:17](https://youtu.be/jUY-2KXoMaw)<br><sub>매일의 말씀 2026-12-24｜시편 51:17 놓지 못하는 옛 자아, 오늘 제단에 올려놓으시겠습니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Archived | public | `jUY-2KXoMaw` |
 | 2026-12-12 | [2026-12-11 · Romans 3:25](https://youtu.be/Llw0s3W4qBU)<br><sub>Daily Verse 2026-12-11 · Romans 3:25 | A Sacrifice of Atonement — The Old Record Passed Over</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Not archived yet | Live | `Llw0s3W4qBU` |
 | 2026-12-12 | [2026-12-11 · Romans 3:25](https://www.youtube.com/shorts/5EddbG_hsXw)<br><sub>Daily Verse 2026-12-11 | Romans 3:25 God Presented Christ</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Not archived yet | Live | `5EddbG_hsXw` |
 | 2026-12-12 | [2026-12-11 · Romans 3:25](https://www.youtube.com/shorts/uJzP-hPtA10)<br><sub>Daily Verse 2026-12-11 | Romans 3:25 What Old Record Are You Still Carrying?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Not archived yet | Live | `uJzP-hPtA10` |
@@ -1052,10 +1064,11 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 98581128 | Live | `3fy28MYXJh4` |
 | 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 0b744cd5 | Live | `bC5PpC4utKY` |
 
-## At Your Command Podcast — 中文（9）
+## At Your Command Podcast — 中文（10）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | [《听你号令》播客 第17集｜宽恕：释放仍然占据意识的旧冲突 · 《At Your Command》第十七点](https://youtu.be/NJE4T2KdFJo) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 60a03f51 | 已發布 | `NJE4T2KdFJo` |
 | 2026-12-24 | [《听你号令》播客 第15集｜感恩是已经接受的证明 · 《At Your Command》第十五点](https://youtu.be/QgOKaFXUxw4) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 68ed870f | 已發布 | `QgOKaFXUxw4` |
 | 2026-12-24 | [《听你号令》播客 第16集｜奉其名祈求：Name 就是 Nature · 《At Your Command》第十六点](https://youtu.be/rDDigSzihEM) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 8a0ff81c | 已發布 | `rDDigSzihEM` |
 | 2026-12-23 | [《听你号令》播客 第13集｜世界是镜子：重新评价自己 · 《At Your Command》第十三点](https://youtu.be/gIDKySQkvuA) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · c499c881 | 已發布 | `gIDKySQkvuA` |
@@ -1066,10 +1079,14 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-19 | [《听你号令》播客 第10集｜圣母马利亚：意识与愿望的结合 · 《At Your Command》第十点](https://youtu.be/YkYuxOL0xF4) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · a0536c1a | 已發布 | `YkYuxOL0xF4` |
 | 2026-12-12 | [《听你号令》播客 第1集｜有效的命令极其简短 · 《At Your Command》本书介绍 + 第一点](https://youtu.be/WxtNUpIzheY) | 長集 | 《听你号令》播客 · At Your Command Podcast | 已存档 · d0c44ec5 | 已發布 | `WxtNUpIzheY` |
 
-## At Your Command Podcast — English (36)
+## At Your Command Podcast — English (40)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | [At Your Command EP17 | Forgiveness: Releasing the Old Conflicts That Still Occupy Consciousness](https://youtu.be/cjIo4AR1rho) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · 60a03f51 | Live | `cjIo4AR1rho` |
+| 2026-12-26 | [At Your Command ポッドキャスト 第17話｜赦し――今も意識を占める過去の葛藤を手放す · 第17ポイント](https://youtu.be/P0tn9fNOcJA) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · 60a03f51 | Live | `P0tn9fNOcJA` |
+| 2026-12-26 | [At Your Command 팟캐스트 17화 | 용서, 아직도 의식을 차지하고 있는 지난날의 갈등을 내려놓기 · 17번 포인트](https://youtu.be/wZg9nT_B6MY) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · 60a03f51 | Live | `wZg9nT_B6MY` |
+| 2026-12-26 | [At Your Command EP17 | क्षमा — उन पुराने द्वंद्वों को छोड़ देना जो अब भी हमारी चेतना को घेरे हुए हैं](https://youtu.be/or8dAlB5Yt8) | Long | At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo) | Archived · 60a03f51 | Live | `or8dAlB5Yt8` |
 | 2026-12-24 | [At Your Command Podcast EP15 | Gratitude Is the Proof of Having Already Received](https://youtu.be/x-tbBUIKQQw) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · 68ed870f | Live | `x-tbBUIKQQw` |
 | 2026-12-24 | [At Your Command ポッドキャスト 第15話｜感謝はすでに受けた証し · 第15ポイント](https://youtu.be/pg8FsMuld8A) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · 68ed870f | Live | `pg8FsMuld8A` |
 | 2026-12-24 | [At Your Command 팟캐스트 15화 | 감사는 이미 받았음의 증거 · 15번 포인트](https://youtu.be/UXr-YR0MPWs) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · 68ed870f | Live | `UXr-YR0MPWs` |
