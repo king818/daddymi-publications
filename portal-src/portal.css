@@ -92,10 +92,11 @@ h1.brand-en {
   margin: 26px auto 0; max-width: 660px;
 }
 .heroimg {
-  width: 100%; height: clamp(200px, 34vw, 320px);
-  object-fit: cover; object-position: 50% 18%;
-  border-radius: 10px; border: 1px solid var(--hairline);
-  margin: 42px 0 0; box-shadow: 0 18px 44px rgba(30, 42, 56, .14);
+  display: block;
+  width: min(340px, 80vw); height: auto;
+  aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 18%;
+  border-radius: 14px; border: 1px solid var(--hairline);
+  margin: 42px auto 0; box-shadow: 0 18px 44px rgba(30, 42, 56, .14);
 }
 
 /* ---------- song card (listen) ---------- */
