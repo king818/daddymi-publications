@@ -15,10 +15,7 @@ window.SITE_CONFIG = {
      e.g. private pieces that must not be published to COS. The region
      engine and the plain resolver leave these untouched. */
   MEDIA_LOCAL_PATHS: [
-    'for-mother/3a65fb4b8e0c6eb8/mtv-private.mp4',
-    'daily-verse/2026-12-25-matthew-1-21/matt121-zh-web.mp4',
-    'daily-verse/2026-12-25-matthew-1-21/matt121-en-web.mp4',
-    'daily-verse/2026-12-25-matthew-1-21/matt121-ja-web.mp4'
+    'for-mother/3a65fb4b8e0c6eb8/mtv-private.mp4'
   ]
 };
 
