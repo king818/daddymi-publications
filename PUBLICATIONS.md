@@ -1402,3 +1402,15 @@ Same productions, kept for the record — not public.
 - **매일의 말씀 2026-12-15｜에베소서 4:29 듣는 자들에게 은혜를 끼치게 하라 #Shorts** — registered, pending verification. https://youtu.be/tWUaSb8gDUA
 - **매일의 말씀 2026-12-15｜에베소서 4:29 오늘 당신의 말은 덕을 세웠습니까 #Shorts** — registered, pending verification. https://youtu.be/sYsONWnUJhY
 - **快遞員在陌生人門廊唱歌，網友湊了5000美元** — registered, pending verification. https://youtu.be/GttvIPPR9JA
+- **每日經文 2026-12-26 · Neville 解讀｜歌羅西書 3:23 無論做甚麼，都要從心裏做，像是給主做的** — registered, pending verification. https://youtu.be/JauTjVSAJMU
+- **每日經文 2026-12-26｜歌羅西書 3:23 無論做甚麼，都要從心裏做，像是給主做的，不是給人做的 #Shorts** — registered, pending verification. https://youtu.be/nwrDyZk_oGM
+- **每日經文 2026-12-26｜歌羅西書 3:23 你手邊這件最普通的工作，一直是做給誰看的？ #Shorts** — registered, pending verification. https://youtu.be/qSHQcXwOYaY
+- **Daily Verse 2026-12-26 · Colossians 3:23 | Whatever You Do, Do It Heartily, As to the Lord** — registered, pending verification. https://youtu.be/0GeJz-FMTYk
+- **Daily Verse 2026-12-26 | Colossians 3:23 Whatever You Do, Work at It With All Your Heart #Shorts** — registered, pending verification. https://youtu.be/L7MtqzTSFL4
+- **Daily Verse 2026-12-26 | Colossians 3:23 Whose Eyes Have You Been Working For? #Shorts** — registered, pending verification. https://youtu.be/DqFj9zySJAI
+- **毎日の聖句 2026-12-26 · ネヴィル解読｜コロサイ 3:23 何をするにも、主に対してするように、心から働きなさい** — registered, pending verification. https://youtu.be/yGqth5oXC0E
+- **毎日の聖句 2026-12-26｜コロサイ 3:23 何をするにも、人に対してではなく、主に対してするように #Shorts** — registered, pending verification. https://youtu.be/wRjo5ivOFFc
+- **毎日の聖句 2026-12-26｜コロサイ 3:23 あなたはその仕事を、誰の目に向けてしてきましたか #Shorts** — registered, pending verification. https://youtu.be/rgBnCOjf3O4
+- **매일의 말씀 2026-12-26 · 네빌 해설｜골로새서 3:23 무슨 일을 하든지 마음을 다하여 주께 하듯 하라** — registered, pending verification. https://youtu.be/0AWT99d-cIw
+- **매일의 말씀 2026-12-26｜골로새서 3:23 무슨 일을 하든지 마음을 다하여 주께 하듯 하고 #Shorts** — registered, pending verification. https://youtu.be/F6RG50H0FKA
+- **매일의 말씀 2026-12-26｜골로새서 3:23 당신은 그 일을 누구의 눈을 위해 해 왔습니까 #Shorts** — registered, pending verification. https://youtu.be/hEIphMosl6A

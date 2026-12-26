@@ -15237,3 +15237,147 @@ unverified:
   playlist: 暖心故事 Heartwarming Stories
   archive_note: '暖心故事 2026-12-20 · 門廊歌手（中文）· 快遞員在門廊唱歌，網友湊了 5,170 美元'
   status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Colossians 3:23
+  language: zh
+  type: Long
+  title: '每日經文 2026-12-26 · Neville 解讀｜歌羅西書 3:23 無論做甚麼，都要從心裏做，像是給主做的'
+  published: '2026-12-26'
+  url: https://youtu.be/JauTjVSAJMU
+  native_id: JauTjVSAJMU
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: '每日經文 2026-12-26 · 歌羅西書 3:23（中文）· 無論做甚麼，都要從心裏做，像是給主做的，不是給人做的'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Colossians 3:23
+  language: zh
+  type: Short (short-hook)
+  title: '每日經文 2026-12-26｜歌羅西書 3:23 無論做甚麼，都要從心裏做，像是給主做的，不是給人做的 #Shorts'
+  published: '2026-12-26'
+  url: https://youtu.be/nwrDyZk_oGM
+  native_id: nwrDyZk_oGM
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: '每日經文 2026-12-26 · 歌羅西書 3:23（中文）· 無論做甚麼，都要從心裏做，像是給主做的，不是給人做的'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Colossians 3:23
+  language: zh
+  type: Short (short-funnel)
+  title: '每日經文 2026-12-26｜歌羅西書 3:23 你手邊這件最普通的工作，一直是做給誰看的？ #Shorts'
+  published: '2026-12-26'
+  url: https://youtu.be/qSHQcXwOYaY
+  native_id: qSHQcXwOYaY
+  playlist: 每日經文 · Neville 解讀 2026（中文）
+  archive_note: '每日經文 2026-12-26 · 歌羅西書 3:23（中文）· 無論做甚麼，都要從心裏做，像是給主做的，不是給人做的'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Colossians 3:23
+  language: en
+  type: Long
+  title: 'Daily Verse 2026-12-26 · Colossians 3:23 | Whatever You Do, Do It Heartily, As to the Lord'
+  published: '2026-12-26'
+  url: https://youtu.be/0GeJz-FMTYk
+  native_id: 0GeJz-FMTYk
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 'Daily Verse 2026-12-26 · Colossians 3:23 (English) · Whatever You Do, Do It Heartily, As to the Lord'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Colossians 3:23
+  language: en
+  type: Short (short-hook)
+  title: 'Daily Verse 2026-12-26 | Colossians 3:23 Whatever You Do, Work at It With All Your Heart #Shorts'
+  published: '2026-12-26'
+  url: https://youtu.be/L7MtqzTSFL4
+  native_id: L7MtqzTSFL4
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 'Daily Verse 2026-12-26 · Colossians 3:23 (English) · Whatever You Do, Do It Heartily, As to the Lord'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Colossians 3:23
+  language: en
+  type: Short (short-funnel)
+  title: 'Daily Verse 2026-12-26 | Colossians 3:23 Whose Eyes Have You Been Working For? #Shorts'
+  published: '2026-12-26'
+  url: https://youtu.be/DqFj9zySJAI
+  native_id: DqFj9zySJAI
+  playlist: Daily Verse · Neville Readings 2026 (English)
+  archive_note: 'Daily Verse 2026-12-26 · Colossians 3:23 (English) · Whatever You Do, Do It Heartily, As to the Lord'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Colossians 3:23
+  language: ja
+  type: Long
+  title: '毎日の聖句 2026-12-26 · ネヴィル解読｜コロサイ 3:23 何をするにも、主に対してするように、心から働きなさい'
+  published: '2026-12-26'
+  url: https://youtu.be/yGqth5oXC0E
+  native_id: yGqth5oXC0E
+  playlist: 毎日の聖句 · 日本語
+  archive_note: '毎日の聖句 2026-12-26 · コロサイ人への手紙 3:23 (日本語) · 何をするにも、心を込めて働きなさい'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Colossians 3:23
+  language: ja
+  type: Short (short-hook)
+  title: '毎日の聖句 2026-12-26｜コロサイ 3:23 何をするにも、人に対してではなく、主に対してするように #Shorts'
+  published: '2026-12-26'
+  url: https://youtu.be/wRjo5ivOFFc
+  native_id: wRjo5ivOFFc
+  playlist: 毎日の聖句 · 日本語
+  archive_note: '毎日の聖句 2026-12-26 · コロサイ人への手紙 3:23 (日本語) · 何をするにも、心を込めて働きなさい'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Colossians 3:23
+  language: ja
+  type: Short (short-funnel)
+  title: '毎日の聖句 2026-12-26｜コロサイ 3:23 あなたはその仕事を、誰の目に向けてしてきましたか #Shorts'
+  published: '2026-12-26'
+  url: https://youtu.be/rgBnCOjf3O4
+  native_id: rgBnCOjf3O4
+  playlist: 毎日の聖句 · 日本語
+  archive_note: '毎日の聖句 2026-12-26 · コロサイ人への手紙 3:23 (日本語) · 何をするにも、心を込めて働きなさい'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Colossians 3:23
+  language: ko
+  type: Long
+  title: '매일의 말씀 2026-12-26 · 네빌 해설｜골로새서 3:23 무슨 일을 하든지 마음을 다하여 주께 하듯 하라'
+  published: '2026-12-26'
+  url: https://youtu.be/0AWT99d-cIw
+  native_id: 0AWT99d-cIw
+  playlist: 매일의 말씀 · 한국어
+  archive_note: '매일의 말씀 2026-12-26 · 골로새서 3:23 (한국어) · 무슨 일을 하든지 마음을 다하여 주께 하듯 하라'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Colossians 3:23
+  language: ko
+  type: Short (short-hook)
+  title: '매일의 말씀 2026-12-26｜골로새서 3:23 무슨 일을 하든지 마음을 다하여 주께 하듯 하고 #Shorts'
+  published: '2026-12-26'
+  url: https://youtu.be/F6RG50H0FKA
+  native_id: F6RG50H0FKA
+  playlist: 매일의 말씀 · 한국어
+  archive_note: '매일의 말씀 2026-12-26 · 골로새서 3:23 (한국어) · 무슨 일을 하든지 마음을 다하여 주께 하듯 하라'
+  status: public
+- platform: YouTube
+  series: Daily Verse · Neville Readings
+  topic: Colossians 3:23
+  language: ko
+  type: Short (short-funnel)
+  title: '매일의 말씀 2026-12-26｜골로새서 3:23 당신은 그 일을 누구의 눈을 위해 해 왔습니까 #Shorts'
+  published: '2026-12-26'
+  url: https://youtu.be/hEIphMosl6A
+  native_id: hEIphMosl6A
+  playlist: 매일의 말씀 · 한국어
+  archive_note: '매일의 말씀 2026-12-26 · 골로새서 3:23 (한국어) · 무슨 일을 하든지 마음을 다하여 주께 하듯 하라'
+  status: public
