@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**970 public videos** · 167 replaced/private versions · At Your Command Podcast: 40 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 78 · Daily Motivational: 13 · Daily Verse · Neville Readings: 454 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**987 public videos** · 167 replaced/private versions · At Your Command Podcast: 45 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 78 · Daily Motivational: 13 · Daily Verse · Neville Readings: 466 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -325,10 +325,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/HYBj9c6Z5EU)<br><sub>2026 Week 45 | God Goes to the Exiles | Ezekiel</sub> | Short (hook) | Come, Follow Me 2026 (English) | Archived · 777370cb | Live | `HYBj9c6Z5EU` |
 | 2026-10-31 | [Week 45 · Ezekiel](https://www.youtube.com/shorts/oCqZeKxPCdE)<br><sub>2026 Week 45 | A Heart of Flesh, Not Stone | Ezekiel</sub> | Short (funnel) | Come, Follow Me 2026 (English) | Archived · f18bffbe | Live | `oCqZeKxPCdE` |
 
-## 每日經文 · Neville 解讀 — 中文（159）
+## 每日經文 · Neville 解讀 — 中文（162）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | [2026-12-25 · 馬太福音 1:21](https://youtu.be/c_ApPiRzki4)<br><sub>每日經文 2026-12-25 · Neville 解讀｜馬太福音 1:21 起名叫耶穌——他要將自己的百姓從罪惡裏救出來</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 已存档 | public | `c_ApPiRzki4` |
+| 2026-12-26 | [2026-12-25 · 馬太福音 1:21](https://youtu.be/H2kFraJX_e0)<br><sub>每日經文 2026-12-25｜馬太福音 1:21 她將要生一個兒子，你要給他起名叫耶穌</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 | public | `H2kFraJX_e0` |
+| 2026-12-26 | [2026-12-25 · 馬太福音 1:21](https://youtu.be/l9A_KxZcYxs)<br><sub>每日經文 2026-12-25｜馬太福音 1:21 你還住在哪個舊狀態裡？他要把你救出來</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 | public | `l9A_KxZcYxs` |
 | 2026-12-12 | [2026-12-11 · 羅馬書 3:25](https://youtu.be/d1b-ud8PB7s)<br><sub>每日經文 2026-12-11 · Neville 解讀｜羅馬書 3:25 神設立耶穌作挽回祭——舊帳已被寬容</sub> | 長集 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `d1b-ud8PB7s` |
 | 2026-12-12 | [2026-12-11 · 羅馬書 3:25](https://www.youtube.com/shorts/Sy8FXbh6e5I)<br><sub>每日經文 2026-12-11｜羅馬書 3:25 挽回祭是神先設立的</sub> | Short · 短鉤子 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `Sy8FXbh6e5I` |
 | 2026-12-12 | [2026-12-11 · 羅馬書 3:25](https://www.youtube.com/shorts/7UCgdU4-ink)<br><sub>每日經文 2026-12-11｜羅馬書 3:25 你心裡還留著哪一筆舊記錄？</sub> | Short · 短導入 | 每日經文 · Neville 解讀 2026（中文） | 待存档 | 已發布 | `7UCgdU4-ink` |
@@ -489,10 +492,19 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/pvP-BoX9vN0)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜聖經是你自己意識的自傳</sub> | Short · 鉤子 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · 1f8daa60 | 已發布 | `pvP-BoX9vN0` |
 | 2026-10-31 | [2026-10-31 · 提摩太後書 3:16-17](https://www.youtube.com/shorts/zMRz5A8ZLyg)<br><sub>每日經文 2026-10-31｜提摩太後書 3:16-17｜你不是等著被組裝的人</sub> | Short · 導入 | 每日經文 · Neville 解讀 2026（中文） | 已存档 · d7f07ddb | 已發布 | `zMRz5A8ZLyg` |
 
-## Daily Verse · Neville Readings — English (295)
+## Daily Verse · Neville Readings — English (304)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | [2026-12-25 · Matthew 1:21](https://youtu.be/2XbECvjVC5M)<br><sub>Daily Verse 2026-12-25 · Matthew 1:21 | Give Him the Name Jesus, For He Will Save His People</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Archived | public | `2XbECvjVC5M` |
+| 2026-12-26 | [2026-12-25 · Matthew 1:21](https://youtu.be/I3PBlsfqarI)<br><sub>Daily Verse 2026-12-25 | Matthew 1:21 She Will Give Birth to a Son</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Archived | public | `I3PBlsfqarI` |
+| 2026-12-26 | [2026-12-25 · Matthew 1:21](https://youtu.be/G3LYB45-bjc)<br><sub>Daily Verse 2026-12-25 | Matthew 1:21 What Old State Is He Saving You Out Of?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Archived | public | `G3LYB45-bjc` |
+| 2026-12-26 | [2026-12-25 · Matthew 1:21](https://youtu.be/XrldwSZJSxs)<br><sub>毎日の聖句 2026-12-25 · ネヴィル解読｜マタイ 1:21 その名をイエスと名づけなさい——おのれの民を罪から救う者</sub> | Long | 毎日の聖句 · 日本語 | Archived | public | `XrldwSZJSxs` |
+| 2026-12-26 | [2026-12-25 · Matthew 1:21](https://youtu.be/AAgH_3E2hFA)<br><sub>毎日の聖句 2026-12-25｜マタイ 1:21 彼女は男の子を産むであろう、その名をイエスと名づけなさい</sub> | Short (short-hook) | 毎日の聖句 · 日本語 | Archived | public | `AAgH_3E2hFA` |
+| 2026-12-26 | [2026-12-25 · Matthew 1:21](https://youtu.be/jolRID8b55g)<br><sub>毎日の聖句 2026-12-25｜マタイ 1:21 あなたはまだ、どの古い状態に住んでいますか</sub> | Short (short-funnel) | 毎日の聖句 · 日本語 | Archived | public | `jolRID8b55g` |
+| 2026-12-26 | [2026-12-25 · Matthew 1:21](https://youtu.be/OgkGUcw_7C0)<br><sub>매일의 말씀 2026-12-25 · 네빌 해설｜마태복음 1:21 이름을 예수라 하라 — 자기 백성을 그들의 죄에서 구원할 자</sub> | Long | 매일의 말씀 · 한국어 | Archived | public | `OgkGUcw_7C0` |
+| 2026-12-26 | [2026-12-25 · Matthew 1:21](https://youtu.be/xLYDGKEfrB4)<br><sub>매일의 말씀 2026-12-25｜마태복음 1:21 아들을 낳으리니 이름을 예수라 하라</sub> | Short (short-hook) | 매일의 말씀 · 한국어 | Archived | public | `xLYDGKEfrB4` |
+| 2026-12-26 | [2026-12-25 · Matthew 1:21](https://youtu.be/zlC1BSU6iTU)<br><sub>매일의 말씀 2026-12-25｜마태복음 1:21 당신은 아직 어떤 옛 상태 안에 살고 있습니까</sub> | Short (short-funnel) | 매일의 말씀 · 한국어 | Archived | public | `zlC1BSU6iTU` |
 | 2026-12-12 | [2026-12-11 · Romans 3:25](https://youtu.be/Llw0s3W4qBU)<br><sub>Daily Verse 2026-12-11 · Romans 3:25 | A Sacrifice of Atonement — The Old Record Passed Over</sub> | Long | Daily Verse · Neville Readings 2026 (English) | Not archived yet | Live | `Llw0s3W4qBU` |
 | 2026-12-12 | [2026-12-11 · Romans 3:25](https://www.youtube.com/shorts/5EddbG_hsXw)<br><sub>Daily Verse 2026-12-11 | Romans 3:25 God Presented Christ</sub> | Short (short-hook) | Daily Verse · Neville Readings 2026 (English) | Not archived yet | Live | `5EddbG_hsXw` |
 | 2026-12-12 | [2026-12-11 · Romans 3:25](https://www.youtube.com/shorts/uJzP-hPtA10)<br><sub>Daily Verse 2026-12-11 | Romans 3:25 What Old Record Are You Still Carrying?</sub> | Short (short-funnel) | Daily Verse · Neville Readings 2026 (English) | Not archived yet | Live | `uJzP-hPtA10` |
@@ -1040,11 +1052,12 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 98581128 | Live | `3fy28MYXJh4` |
 | 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 0b744cd5 | Live | `bC5PpC4utKY` |
 
-## At Your Command Podcast — 中文（8）
+## At Your Command Podcast — 中文（9）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
 | 2026-12-24 | [《听你号令》播客 第15集｜感恩是已经接受的证明 · 《At Your Command》第十五点](https://youtu.be/QgOKaFXUxw4) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 68ed870f | 已發布 | `QgOKaFXUxw4` |
+| 2026-12-24 | [《听你号令》播客 第16集｜奉其名祈求：Name 就是 Nature · 《At Your Command》第十六点](https://youtu.be/rDDigSzihEM) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 8a0ff81c | 已發布 | `rDDigSzihEM` |
 | 2026-12-23 | [《听你号令》播客 第13集｜世界是镜子：重新评价自己 · 《At Your Command》第十三点](https://youtu.be/gIDKySQkvuA) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · c499c881 | 已發布 | `gIDKySQkvuA` |
 | 2026-12-23 | [《听你号令》播客 第14集｜愿望在敲门：不要把不可能当作最终判决 · 《At Your Command》第十四点](https://youtu.be/MNUpz6hjnHc) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 3ea5914e | 已發布 | `MNUpz6hjnHc` |
 | 2026-12-21 | [《听你号令》播客 第12集｜新酒不能装在旧皮袋：先回到纯粹的 I AM · 《At Your Command》第十二点](https://youtu.be/RBjQi90nWng) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 7d561fb3 | 已發布 | `RBjQi90nWng` |
@@ -1053,7 +1066,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-19 | [《听你号令》播客 第10集｜圣母马利亚：意识与愿望的结合 · 《At Your Command》第十点](https://youtu.be/YkYuxOL0xF4) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · a0536c1a | 已發布 | `YkYuxOL0xF4` |
 | 2026-12-12 | [《听你号令》播客 第1集｜有效的命令极其简短 · 《At Your Command》本书介绍 + 第一点](https://youtu.be/WxtNUpIzheY) | 長集 | 《听你号令》播客 · At Your Command Podcast | 已存档 · d0c44ec5 | 已發布 | `WxtNUpIzheY` |
 
-## At Your Command Podcast — English (32)
+## At Your Command Podcast — English (36)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
@@ -1061,6 +1074,10 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-24 | [At Your Command ポッドキャスト 第15話｜感謝はすでに受けた証し · 第15ポイント](https://youtu.be/pg8FsMuld8A) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · 68ed870f | Live | `pg8FsMuld8A` |
 | 2026-12-24 | [At Your Command 팟캐스트 15화 | 감사는 이미 받았음의 증거 · 15번 포인트](https://youtu.be/UXr-YR0MPWs) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · 68ed870f | Live | `UXr-YR0MPWs` |
 | 2026-12-24 | [At Your Command पॉडकास्ट एपिसोड 15 | कृतज्ञता पहले से प्राप्त होने का प्रमाण है](https://youtu.be/bO22ta_Ub8U) | Long | At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo) | Archived · 68ed870f | Live | `bO22ta_Ub8U` |
+| 2026-12-24 | [At Your Command Podcast EP16 | Asking in His Name: The Name Is the Nature](https://youtu.be/XE2BJBAoOoI) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · 8a0ff81c | Live | `XE2BJBAoOoI` |
+| 2026-12-24 | [At Your Command ポッドキャスト 第16話｜御名によって求めるとは、名は本質であるということ · 第16ポイント](https://youtu.be/iwIyUq3fJNM) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · 8a0ff81c | Live | `iwIyUq3fJNM` |
+| 2026-12-24 | [At Your Command 팟캐스트 16화 | 그분의 이름으로 구하라, 이름이 곧 본성이다 · 16번 포인트](https://youtu.be/YhIROJRrJAc) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · 8a0ff81c | Live | `YhIROJRrJAc` |
+| 2026-12-24 | [At Your Command पॉडकास्ट एपिसोड 16 | उनके नाम में माँगना, नाम ही स्वभाव है](https://youtu.be/owyQIHWF6Fw) | Long | At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo) | Archived · 8a0ff81c | Live | `owyQIHWF6Fw` |
 | 2026-12-23 | [At Your Command Podcast EP13 | The World Is a Mirror: Re-evaluate Yourself](https://youtu.be/cfpSzV9BWMc) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · c499c881 | Live | `cfpSzV9BWMc` |
 | 2026-12-23 | [At Your Command ポッドキャスト 第13話｜世界は鏡である：自分自身を改めて評価する · 第13ポイント](https://youtu.be/a5me2W9ywOE) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · c499c881 | Live | `a5me2W9ywOE` |
 | 2026-12-23 | [At Your Command 팟캐스트 13화 | 세상은 거울이다: 자신을 새롭게 평가하라 · 13번 포인트](https://youtu.be/lK20W0txXWU) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · c499c881 | Live | `lK20W0txXWU` |
