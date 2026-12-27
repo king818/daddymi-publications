@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A Little More Like Light — Mi Xi · 영어 주제가 정식 버전">
+<meta property="og:description" content="米曦 Mi Xi의 영어 주제가 《A Little More Like Light》 정식 버전: 앨범 《光，慢慢成為路》 두 번째 곡 — 하루하루, 조금 더 빛처럼. | 정식 발매 · Available in English, Traditional Chinese, Simplified Chinese, Japanese and Korean.">
+<meta property="og:url" content="https://daddymi777.com/music/mx002/ko/">
+<meta property="og:image" content="https://daddymi777.com/music/mx002/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A Little More Like Light — Mi Xi · 영어 주제가 정식 버전">
+<meta name="twitter:description" content="米曦 Mi Xi의 영어 주제가 《A Little More Like Light》 정식 버전: 앨범 《光，慢慢成為路》 두 번째 곡 — 하루하루, 조금 더 빛처럼. | 정식 발매 · Available in English, Traditional Chinese, Simplified Chinese, Japanese and Korean.">
+<meta name="twitter:image" content="https://daddymi777.com/music/mx002/share.jpg">
+<title>A Little More Like Light — Mi Xi · 영어 주제가 정식 버전</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<style>
+  :root{
+    --ink:#1E2A38; --muted:#7E8698; --paper:#F8F4EA; --card:#FFFDF6;
+    --accent:#C9A227; --accent-dark:#8A6D1F; --line:#E0D7BE;
+    --badge-bg:#F3EDDD; --radius:14px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family:"Noto Serif SC","Songti SC","STSong",Georgia,"Times New Roman",serif;
+    background:linear-gradient(180deg,#F3EDDD 0%,#F8F4EA 460px); color:var(--ink); line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 20px 64px;}
+  .langbar{display:flex; justify-content:flex-end; align-items:center; gap:8px; max-width:760px; margin:0 auto; padding:18px 20px 0; flex-wrap:wrap;}
+  .langbar a{font-size:14.5px; padding:5px 14px; border-radius:999px; color:var(--muted); border:1px solid var(--line); text-decoration:none; background:transparent; white-space:nowrap;}
+  .langbar a.active{background:var(--accent); color:#fff; border-color:var(--accent); font-weight:700;}
+  .langbar .langsep{color:var(--muted); font-size:14px;}
+  .backbar{max-width:760px; margin:0 auto; padding:12px 20px 0;}
+  .backbar a{color:var(--accent-dark); text-decoration:none; font-size:15px;}
+  .sitehead{max-width:760px; margin:0 auto; padding:14px 20px 0;}
+  .sitehead a{display:inline-flex; align-items:center; gap:8px; text-decoration:none; color:var(--muted);}
+  .sitehead img{width:28px; height:28px;}
+  .sitehead span{font-size:13px; letter-spacing:.22em;}
+  .footmark{text-align:center; margin:0 0 10px;}
+  .footmark img{width:46px; height:46px;}
+  header{padding:22px 0 8px; text-align:center;}
+  .kicker{letter-spacing:.3em; font-size:13px; color:var(--accent); text-transform:uppercase;}
+  h1{font-size:34px; line-height:1.35; margin:14px 0 6px; font-weight:700;}
+  h1 .sub{display:block; font-size:19px; font-weight:400; color:var(--muted); letter-spacing:.06em; margin-top:6px;}
+  .tagline{color:var(--muted); font-size:16px; margin-top:10px;}
+  .heroimg{width:100%; border-radius:12px; display:block; border:1px solid var(--line); margin-top:14px;}
+  section{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:28px 28px 24px; margin-top:26px;}
+  h2{font-size:22px; margin-bottom:10px; color:var(--accent-dark);}
+  p{margin:8px 0;}
+  .muted{color:var(--muted); font-size:15px;}
+  .playerline{font-size:16.5px; margin-top:4px;}
+  audio.song{width:100%; margin-top:8px;}
+  .lyrics{max-height:46vh; overflow-y:auto; padding:6px 2px; scroll-behavior:smooth;}
+  .lyrics p{margin:0; padding:5px 10px; font-size:17.5px; line-height:1.55; color:var(--muted); text-align:center; border-radius:8px; transition:color .35s ease, background .35s ease, font-size .35s ease, opacity .35s ease; cursor:pointer;}
+  .lyrics p.past{opacity:.48;}
+  .lyrics p.next{color:var(--ink); font-weight:600; opacity:.82;}
+  .lyrics p.on{color:var(--accent-dark); font-weight:700; background:var(--line); font-size:21px; opacity:1;}
+  .lyrics p.seg{font-size:13px; letter-spacing:.3em; color:var(--accent); text-align:center; padding:0 10px 2px; cursor:default; margin-top:14px;}
+  .lyrics p.seg:first-child{margin-top:0;}
+  .credit{background:rgba(127,110,80,.07); border:1px solid var(--line); border-radius:10px; padding:12px 16px; font-size:15px; margin-top:14px; white-space:pre-line; text-align:center;}
+  footer{text-align:center; color:var(--muted); font-size:13.5px; margin-top:36px;}
+  footer a{color:var(--accent-dark);}
+  .btn{display:inline-block; padding:12px 26px; border-radius:999px; text-decoration:none; font-size:16px; font-weight:700; background:var(--accent); color:#fff; box-shadow:0 2px 8px rgba(30,42,56,.25);}
+  .btn.secondary{background:transparent; color:var(--accent-dark); border:2px solid var(--accent); box-shadow:none;}
+  .aj-rule{height:2px; background:linear-gradient(90deg,transparent,var(--accent),transparent); opacity:.55; margin:4px 0 18px;}
+  .aj-progress{color:var(--muted); font-size:14.5px; margin:-2px 0 14px;}
+  .aj-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+  .aj-card{display:block; text-decoration:none; color:var(--ink); border-radius:10px; padding:8px 8px 10px;}
+  .aj-card img{width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; display:block; border-radius:6px; border:1px solid var(--line); transition:transform .25s ease, filter .25s ease;}
+  a.aj-card:hover img{filter:brightness(1.07); transform:translateY(-2px);}
+  a.aj-card:hover .aj-title{text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:3px;}
+  .aj-card:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
+  .aj-num{display:block; margin-top:10px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:700;}
+  .aj-title{display:block; font-size:16.5px; line-height:1.45; margin-top:2px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;}
+  .aj-kind{display:block; color:var(--muted); font-size:13.5px; margin-top:2px;}
+  .aj-current{background:var(--badge-bg); border:1px solid var(--accent);}
+  .aj-current img{border-color:var(--accent);}
+  .aj-here{display:inline-block; margin-top:6px; font-size:12.5px; letter-spacing:.08em; color:var(--accent-dark); font-weight:700;}
+  .aj-utility{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:26px;}
+  @media (max-width:719px){ .aj-grid{grid-template-columns:repeat(2,1fr); gap:16px;} }
+  @media (prefers-reduced-motion:reduce){ .aj-card img{transition:none;} a.aj-card:hover img{transform:none;} }
+  @media (max-width:560px){
+    h1{font-size:27px;}
+    section{padding:22px 18px 18px;}
+    .lyrics p{font-size:16.5px;}
+    .lyrics p.on{font-size:19.5px;}
+    .langbar{gap:5px; padding:14px 12px 0;}
+    .langbar a{font-size:12.5px; padding:4px 9px;}
+    .langbar .langsep{display:none;}
+    .backbar{padding:10px 12px 0;}
+    .sitehead{padding:10px 12px 0;}
+  }
+
+  .videowrap{position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;border:1px solid var(--line);margin-top:12px;background:#000;}
+  .videowrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  video.mv{width:100%;display:block;border-radius:12px;border:1px solid var(--line);margin-top:12px;background:#000;}
+  .mvlabel{font-size:15.5px;font-weight:700;color:var(--accent-dark);margin-top:18px;}
+
+  .gallery{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px;}
+  .gallery figure{margin:0;}
+  .gallery img{width:100%; border-radius:12px; display:block; border:1px solid var(--line);}
+  .gallery figcaption{font-size:13.5px; color:var(--muted); text-align:center; margin-top:4px;}
+  .dedication{font-size:17.5px; color:var(--accent-dark); margin-top:12px; line-height:1.9;}
+</style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
+</head>
+<body>
+<div class="sitehead"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"><span>米老爸 Daddy Mi</span></a></div>
+<div class="langbar" role="group" aria-label="Language"><a href="/music/mx002/">简体</a><span class="langsep">|</span><a href="/music/mx002/tc/">繁體</a><span class="langsep">|</span><a href="/music/mx002/en/">English</a><span class="langsep">|</span><a href="/music/mx002/ja/">日本語</a><span class="langsep">|</span><a href="/music/mx002/ko/" class="active" aria-current="true">한국어</a></div>
+<div class="backbar"><a href="/music/ko/">← 전체 곡</a></div>
+<div class="wrap">
+  <header>
+    <div class="kicker">米曦 Mi Xi · 영어 주제가</div>
+    <h1>A Little More Like Light
+      <span class="sub">米曦 Mi Xi 노래 · 앨범 《光，慢慢成為路》 두 번째 곡</span>
+    </h1>
+    <p class="tagline">영어 노래 · 정식 발매 · 2026-12-26</p>
+    <img class="heroimg" src="/music/mx002/poster.jpg" alt="A Little More Like Light · 米曦 Mi Xi">
+  </header>
+  <section>
+    <h2>노래 뒤에 있는 이야기</h2>
+    <p>이 노래는 米曦의 앨범 《光，慢慢成為路》의 두 번째 곡이자 Gospel Wisdom의 영어 주제가입니다. 아침 창가, 컵 하나와 아직 읽지 못한 한 페이지 — 노래 속 사람은 쉬운 답을 구하지 않고, 잠시의 고요와 무릎 꿇을 은혜만을 구합니다. 하루하루, 조금 더 온유하게, 조금 더 인내하며, 조금 더 빛처럼 되기 위해서. 평범한 날들 속에서 빛을 향해 걸어가는 당신과 이 노래가 함께하기를 바랍니다.</p>
+    <p class="muted">제작 과정(역사 기록): <a href="/music/mx002/preview-trial-v3/ko/">Trial v3</a></p>
+  </section>
+  <section id="listen">
+    <h2>듣기 · 가사 전문</h2>
+    <p class="playerline"><strong>米曦 Mi Xi 노래 🎶</strong></p>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">소스:</span><button type="button" class="srcbtn" data-setregion="overseas">해외</button><button type="button" class="srcbtn" data-setregion="china">중국</button></div>
+<audio class="song" id="film" controls preload="metadata" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/gospel-wisdom/theme-en/song.mp3" data-overseas="/gospel-wisdom/theme-en/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/gospel-wisdom/theme-en/song.mp3" controlsList="nodownload"></audio>
+    <p class="muted">가사 전문(영어 원문) · 재생하며 함께 보실 수 있습니다.</p>
+    <div class="lyrics">
+        <p class="seg">Verse 1</p>
+        <p>There’s a cup beside the window</p>
+        <p>And a page I haven’t read</p>
+        <p>All the things I couldn’t settle</p>
+        <p>Still are running through my head</p>
+        <p>I don’t need another answer</p>
+        <p>Wrapped in promises of ease</p>
+        <p>I just need a little silence</p>
+        <p>And the grace to bend my knees</p>
+        <p class="seg">Refrain</p>
+        <p>One word to carry</p>
+        <p>One truth to keep</p>
+        <p>A seed of heaven</p>
+        <p>Planted deep</p>
+        <p class="seg">Verse 2</p>
+        <p>I have hurried past the hurting</p>
+        <p>I have answered fear with fear</p>
+        <p>I have filled the room with talking</p>
+        <p>When I needed just to hear</p>
+        <p>So I open up the Scriptures</p>
+        <p>Let the hurried moments slow</p>
+        <p>And I ask You, Lord, to show me</p>
+        <p>What my heart still needs to know</p>
+        <p class="seg">Chorus</p>
+        <p>Make me a little more like light</p>
+        <p>A little more gentle, a little more kind</p>
+        <p>Teach me to love when the road gets hard</p>
+        <p>To see with mercy, to speak with heart</p>
+        <p>I don’t have to change the world tonight</p>
+        <p>Just let Your word reshape my life</p>
+        <p>One faithful step, one day at a time</p>
+        <p>Make me a little more like light</p>
+        <p class="seg">Verse 3</p>
+        <p>When the day is full of questions</p>
+        <p>And the good is hard to see</p>
+        <p>Let the words I read this morning</p>
+        <p>Find their living place in me</p>
+        <p>Not a feeling I must hold on to</p>
+        <p>Not a moment I must chase</p>
+        <p>But a quiet, growing courage</p>
+        <p>To walk forward in Your grace</p>
+        <p class="seg">Bridge</p>
+        <p>In the work I leave unfinished</p>
+        <p>In the words I choose to say</p>
+        <p>In the hands I offer freely</p>
+        <p>In the love I give away</p>
+        <p>Let the truth become my practice</p>
+        <p>Let compassion be my song</p>
+        <p>And when I forget the way, Lord</p>
+        <p>Turn my wandering heart toward home</p>
+        <p class="seg">Final Chorus</p>
+        <p>Make me a little more like light</p>
+        <p>A little more patient, a little more kind</p>
+        <p>When I cannot see the road ahead</p>
+        <p>Let Your promise guide the steps I tread</p>
+        <p>I don’t have to change the world tonight</p>
+        <p>Just let Your word reshape my life</p>
+        <p>One faithful step, one day at a time</p>
+        <p>Make me a little more like light</p>
+        <p class="seg">Tag</p>
+        <p>One word to carry</p>
+        <p>One day to live</p>
+        <p>A little more like light</p>
+        <p>In the love I give</p>
+    </div>
+  </section>
+  <section id="mv">
+    <h2>뮤직비디오 · MV</h2>
+    <p>이 노래의 이야기를 영상으로 담았습니다 — 25개 세그먼트를 조립한 전편, 가사가 노래와 함께 한 줄씩 나타납니다.</p>
+    <p class="mvlabel">YouTube에서 보기</p>
+    <div class="videowrap"><iframe src="https://www.youtube.com/embed/7rPUn7N5a98" title="YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <p class="mvlabel">이 페이지에서 바로 재생</p>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">소스:</span><button type="button" class="srcbtn" data-setregion="overseas">해외</button><button type="button" class="srcbtn" data-setregion="china">중국</button></div>
+<video id="mvvideo" class="mv" controls preload="metadata" playsinline poster="/music/mx002/poster.jpg" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/music/mx002/mtv.mp4" data-overseas="/music/mx002/mtv.mp4" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mx002/mtv.mp4" controlsList="nodownload" disablePictureInPicture></video>
+    <p class="srcnote">사이트 플레이어 · 접속 지역에 따라 소스 자동 전환: 중국 본토는 광저우 미러, 그 외 지역은 해외 소스 (상단 ‘소스’에서 전환 가능)</p>
+  </section>
+  <section>
+    <h2>제작 노트</h2>
+    <p>이 MV는 25개의 생성 세그먼트를 조립한 전편(720p)으로, 마스터 트랙 전체를 입히고 움직이는 가사 자막과 엔딩 크레딧 카드를 담았습니다. 2026-12-24에 완성되어 2026-12-26 boss의 결정으로 정식 공개되었습니다.</p>
+    <div class="credit">제작 총괄：米老爸 Daddy Mi
+작사：君喜
+작곡：Amani Chen
+노래：米曦 Mi Xi</div>
+  </section>
+  <section class="aj-zone">
+      <div class="aj-rule" aria-hidden="true"></div>
+      <h2>앨범의 여정 · The Album Journey</h2>
+      <p class="aj-progress">공개 완료 1–11번 곡 · Songs 1–11 released</p>
+      <div class="aj-grid">
+      <a class="aj-card" href="/gospel-wisdom/theme-zh/">
+<img src="/gospel-wisdom/album-thumbs/song1-mixi.webp" alt="米曦 Mi Xi" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 01</span>
+        <span class="aj-title">《在你话语里，天亮了》</span>
+        <span class="aj-kind">중국어 테마송</span>
+      </a>
+      <div class="aj-card aj-current" aria-current="page">
+<img src="/gospel-wisdom/album-thumbs/song2-mixi.webp" alt="米曦 Mi Xi" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 02</span>
+        <span class="aj-title">A Little More Like Light</span>
+        <span class="aj-kind">영어 테마송</span>
+      
+        <span class="aj-here">이 페이지 · This page</span>
+      </div>
+      <a class="aj-card" href="/gospel-wisdom/dian-deng/">
+<img src="/gospel-wisdom/album-thumbs/song3-mixi.webp" alt="米曦 Mi Xi" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 03</span>
+        <span class="aj-title">《换我们为妳点灯》</span>
+        <span class="aj-kind">감사의 싱글</span>
+      </a>
+      <a class="aj-card" href="/gospel-wisdom/birthday-light/">
+<img src="/gospel-wisdom/album-thumbs/song4-mixi.webp" alt="米曦 Mi Xi" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 04</span>
+        <span class="aj-title">《愿你心里有光》</span>
+        <span class="aj-kind">생일 축하곡</span>
+      </a>
+      <a class="aj-card" href="/music/mx005/ko/">
+<img src="/gospel-wisdom/album-thumbs/song5.jpg" alt="흰 드레스를 입은 Mi Xi 정면" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 05</span>
+        <span class="aj-title">《등불 아래 레이차》</span>
+        <span class="aj-kind">어머니께 드리는 감사의 노래</span>
+      </a>
+      <a class="aj-card" href="/music/mx011/ko/">
+<img src="/gospel-wisdom/album-thumbs/song6-mixi.webp" alt="米曦 · 새벽의 기도" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 06</span>
+        <span class="aj-title">《等你等到天光》</span>
+        <span class="aj-kind">광둥어 노래</span>
+      
+      </a>
+      <a class="aj-card" href="/music/mx012/">
+<img src="/gospel-wisdom/album-thumbs/song7-mixi.webp" alt="米曦 · 황혼의 빛" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 07</span>
+        <span class="aj-title">《你留下的光》</span>
+        <span class="aj-kind">추모의 노래</span>
+      </a>
+<a class="aj-card" href="/music/mx013/ko/">
+<img src="/gospel-wisdom/album-thumbs/song8-mixi.webp" alt="米曦 · 새벽의 창가" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 08</span>
+        <span class="aj-title">《未见，仍相信》</span>
+        <span class="aj-kind">믿음의 노래</span>
+      </a>
+<a class="aj-card" href="/music/mx014/ko/">
+<img src="/gospel-wisdom/album-thumbs/song9-mixi.webp" alt="米曦 · 깊은 밤의 등불" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 09</span>
+        <span class="aj-title">《留在心里的平安》</span>
+        <span class="aj-kind">평안의 노래</span>
+      </a>
+<a class="aj-card" href="/music/mx015/ko/">
+<img src="/gospel-wisdom/album-thumbs/song10-mixi.webp" alt="米曦 · 강물이 바다로" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 10</span>
+        <span class="aj-title">《心流》</span>
+        <span class="aj-kind">앨범 피날레</span>
+      </a>
+      <a class="aj-card" href="/music/mx016/ko/">
+<img src="/gospel-wisdom/album-thumbs/song11-mixi.jpg" alt="米曦 · 처음 만난 날의 미소" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 11</span>
+        <span class="aj-title">《先在心里相遇》</span>
+        <span class="aj-kind">사랑의 노래</span>
+      </a>
+      </div>
+      <div class="aj-utility">
+        <a class="btn secondary" href="/gospel-wisdom/mixi/">Mi Xi 만나기 · 아티스트 홈</a>
+        <a class="btn secondary" href="/gospel-wisdom/">Gospel Wisdom 매일 묵상</a>
+        <a class="btn secondary" href="/music/">전체 곡</a>
+        <a class="btn secondary" href="/album/gallery/ko/">앨범 화첩 · 갤러리</a>
+        <a class="btn secondary" href="https://daddymi777.com/">홈 · Home</a>
+      </div>
+    </section>
+  <footer>
+    <div class="footmark"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"></a></div>
+    <p>Gospel Wisdom 팀의 오리지널 기획·작사.<br>米曦 앨범 《光，慢慢成為路》 두 번째 영어 주제가 · 2026-12-26 정식 발매.<br>고객 지원: <a href="mailto:support@daddymi777.com">support@daddymi777.com</a></p>
+    <p><a href="https://daddymi777.com/">홈으로 돌아가기</a></p>
+    <p>© 2026 米老爸 Daddy Mi</p>
+  </footer>
+</div>
+<script>
+(function () {
+  var audio = document.getElementById('film');
+  if (!audio) { return; }
+  var cues = [13.08, 16.48, 19.8, 23.14, 25.8, 28.82, 32.12, 35.14, 42.36, 44.72, 47.88, 51.92, 56.88, 60.22, 63.46, 66.48, 69.5, 72.74, 75.52, 79.24, 83.34, 86.58, 89.66, 92.88, 95.86, 98.82, 102.22, 107.22, 116.1, 119.22, 122.22, 125.48, 128.22, 132.0, 135.04, 137.76, 143.86, 146.72, 149.9, 152.82, 155.54, 159.7, 162.28, 165.82, 169.54, 173.02, 175.88, 179.3, 181.96, 184.98, 188.32, 193.84, 199.96, 202.96, 206.64, 211.96];
+  var box = document.querySelector('.lyrics');
+  var lines = box.querySelectorAll('p:not(.seg)');
+  var cur = -2, holdUntil = 0;
+  ['wheel', 'touchstart', 'pointerdown'].forEach(function (ev) {
+    box.addEventListener(ev, function () { holdUntil = Date.now() + 4000; }, { passive: true });
+  });
+  lines.forEach(function (p, n) {
+    p.addEventListener('click', function () {
+      if (cues[n] != null) { audio.currentTime = cues[n]; if (audio.paused) { audio.play(); } }
+    });
+  });
+  function idxAt(t) {
+    var lo = 0, hi = cues.length - 1, ans = -1;
+    while (lo <= hi) { var mid = (lo + hi) >> 1; if (cues[mid] <= t) { ans = mid; lo = mid + 1; } else { hi = mid - 1; } }
+    return ans;
+  }
+  function sync() {
+    var i = idxAt(audio.currentTime);
+    if (i === cur) { return; }
+    cur = i;
+    for (var j = 0; j < lines.length; j++) {
+      lines[j].classList.toggle('past', j < i);
+      lines[j].classList.toggle('on', j === i);
+      lines[j].classList.toggle('next', j === i + 1);
+    }
+    if (i >= 0 && lines[i] && Date.now() > holdUntil) {
+      var boxRect = box.getBoundingClientRect();
+      var lineRect = lines[i].getBoundingClientRect();
+      var target = box.scrollTop + (lineRect.top - boxRect.top) - (box.clientHeight - lineRect.height) / 2;
+      box.scrollTo({ top: Math.max(0, target), behavior: 'smooth' });
+    }
+  }
+  audio.addEventListener('timeupdate', sync);
+  (function tick() { if (!audio.paused && !audio.ended) { sync(); } requestAnimationFrame(tick); })();
+  audio.addEventListener('seeked', sync);
+  audio.addEventListener('ended', function () { audio.currentTime = 0; sync(); });
+})();
+</script>
+<script src="/assets/loop-btn-v2.js" defer></script>
+<script src="/assets/region-media-v1.js" defer></script>
+<script src="/assets/site-config.js"></script>
+</body>
+</html>

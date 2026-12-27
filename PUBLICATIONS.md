@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**1015 public videos** · 167 replaced/private versions · At Your Command Podcast: 55 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 84 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**1016 public videos** · 167 replaced/private versions · At Your Command Podcast: 55 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 84 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 6 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -897,6 +897,12 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-19 | [你留下的光 | 米曦 Mi Xi](https://www.youtube.com/watch?v=P5Hy-CuWLgE) | MTV | 音樂錄影帶 MV | 待存档 | 已發布 | `P5Hy-CuWLgE` |
 | 2026-11-12 | [《燈下擂茶》米曦 Mi Xi 原創單曲 MTV｜謝謝你，媽媽](https://www.youtube.com/watch?v=gRbiXvJxEic) | MTV | 音樂錄影帶 MV | 待存档 | 已發布 | `gRbiXvJxEic` |
 | 2026-11-08 | [「換我們為妳點燈」米曦 Mi Xi 原創單曲 MTV](https://www.youtube.com/watch?v=w3UkV2G7Tl8) | MTV | 音樂錄影帶 MV | 待存档 | 已發布 | `w3UkV2G7Tl8` |
+
+## Music Videos — English (1)
+
+| 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
+|---|---|---|---|---|---|---|
+| 2026-12-26 | [A Little More Like Light | 米曦 Mi Xi](https://www.youtube.com/watch?v=7rPUn7N5a98) | MTV | 音樂錄影帶 MV | Not archived yet | Live | `7rPUn7N5a98` |
 
 ## 認識米曦 · 米曦介紹播客 — 中文（2）
 

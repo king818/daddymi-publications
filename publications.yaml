@@ -4311,6 +4311,21 @@ publications:
   note: Fixed version of the 2026-11-17 temp MV (lyric track rebuilt on the correct 42-line Cantonese V1 lyric set, credits card added, aspect verified; QC-REPORT-FIX.md in the production package). Uploaded via the YouTube Data API on 2026-11-19 and verified Public by API read-back (channel UCiXkX_gXe7QqSJpNC5ymfuA); custom thumbnail set and membership in the 音樂錄影帶 MV playlist (PLSxnHgZ_KCSI) verified by playlistItems listing. Supersedes ZhAhU4cGMI8 (set Private 2026-11-19, kept, not deleted) and the backup-channel copy giTWQBQO2jM (removed from playlist PLSxnHgZ_KCSI 2026-11-19, playlist item only).
 - platform: YouTube
   series: Music Videos
+  topic: A Little More Like Light — 米曦 Mi Xi 英文單曲 MTV（專輯《光，慢慢成為路》第二首 mx002）
+  language: en
+  type: MTV
+  title: A Little More Like Light | 米曦 Mi Xi
+  published: '2026-12-26'
+  url: https://www.youtube.com/watch?v=7rPUn7N5a98
+  native_id: 7rPUn7N5a98
+  playlist: 音樂錄影帶 MV
+  playlist_id: PLSxnHgZ_KCSI
+  playlist_url: https://www.youtube.com/playlist?list=PLSxnHgZ_KCSI
+  dedicated_page: https://daddymi777.com/music/mx002/
+  status: Public
+  note: 'Formal release of the trial v3 MV (25 generated segments assembled 2026-12-24, 720p, full master track, moving lyric subtitles, end credits card), released under the boss''s ruling of 2026-12-26. Uploaded via the YouTube Data API (Private -> verify -> Public); en captions, custom thumbnail and membership in the 音樂錄影帶 MV playlist (PLSxnHgZ_KCSI) verified. Formal song page https://daddymi777.com/music/mx002/ (5 locales) embeds this video and serves the same mp4 via COS (Silicon Valley + Guangzhou mirror).'
+- platform: YouTube
+  series: Music Videos
   topic: 你留下的光 — 米曦 Mi Xi 單曲 MTV（專輯《光，慢慢成為路》第七首 mx012）
   language: zh-Hant
   type: MTV
