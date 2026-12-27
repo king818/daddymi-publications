@@ -11434,6 +11434,120 @@ publications:
   - YouTube
   - Evernote archive ZIP
 - platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "Behold, Thy King Cometh (Matthew 21–23; Mark 11; Luke 19–20; John 12)"
+  language: zh-Hant
+  type: "Long episode"
+  title: "來跟隨我 2027 第20週（5月10日–16日）｜看哪，你的王來到 · 馬太福音 21–23章；馬可福音 11章；路加福音 19–20章；約翰福音 12章"
+  published: '2026-12-26'
+  url: https://youtu.be/qDJUKTCgZC4
+  native_id: qDJUKTCgZC4
+  playlist: PLT1wALp9gPAQ
+  archive_note: "37cb32ed-cf72-4559-872b-a8bd8354d115"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-26 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-25-cfm-2027-week-20/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "Behold, Thy King Cometh (Matthew 21–23; Mark 11; Luke 19–20; John 12)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第20週｜撒該，快下來！ #Shorts"
+  published: '2026-12-26'
+  url: https://youtu.be/Ahti4C-OZCc
+  native_id: Ahti4C-OZCc
+  playlist: PLT1wALp9gPAQ
+  archive_note: "5518904f-8641-4bd3-b629-935335ac400f"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-26 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-25-cfm-2027-week-20/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "Behold, Thy King Cometh (Matthew 21–23; Mark 11; Luke 19–20; John 12)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第20週｜看哪，你的王來到 #Shorts"
+  published: '2026-12-26'
+  url: https://youtu.be/_iM7s4T4EDY
+  native_id: _iM7s4T4EDY
+  playlist: PLT1wALp9gPAQ
+  archive_note: "193f1025-8f64-4a20-b607-05a4470f09b7"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-26 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-25-cfm-2027-week-20/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "Behold, Thy King Cometh (Matthew 21–23; Mark 11; Luke 19–20; John 12)"
+  language: en
+  type: "Long episode"
+  title: "CFM 2027 Week 20 (May 10–16) | Behold, Thy King Cometh — Matthew 21–23; Mark 11; Luke 19–20; John 12"
+  published: '2026-12-26'
+  url: https://youtu.be/yfyTu0AwmXk
+  native_id: yfyTu0AwmXk
+  playlist: PLab4LWeGLbrg
+  archive_note: "c4bb6fbc-fb3d-4b26-a58c-ac823ffe9058"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-26 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-25-cfm-2027-week-20/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "Behold, Thy King Cometh (Matthew 21–23; Mark 11; Luke 19–20; John 12)"
+  language: en
+  type: "Short"
+  title: "2027 Week 20 | Zacchaeus, Come Down #Shorts"
+  published: '2026-12-26'
+  url: https://youtu.be/3HHMjq8OJ2g
+  native_id: 3HHMjq8OJ2g
+  playlist: PLab4LWeGLbrg
+  archive_note: "9a150b0e-4ac1-43b3-aa1a-a3e543788561"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-26 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-25-cfm-2027-week-20/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "Behold, Thy King Cometh (Matthew 21–23; Mark 11; Luke 19–20; John 12)"
+  language: en
+  type: "Short"
+  title: "2027 Week 20 | Behold, Thy King Cometh #Shorts"
+  published: '2026-12-26'
+  url: https://youtu.be/TjOZ0vFo_YI
+  native_id: TjOZ0vFo_YI
+  playlist: PLab4LWeGLbrg
+  archive_note: "c54c5d24-6126-42bb-a1e9-b08e76424935"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-26 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-25-cfm-2027-week-20/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
   series: At Your Command Podcast
   topic: EP01 — Introducing the Book + Point 1 (The Effective Command Is Brief)
   language: zh

@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**1004 public videos** · 167 replaced/private versions · At Your Command Podcast: 50 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 78 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 5 · Neville Inner Reading Podcast: 7
+**1015 public videos** · 167 replaced/private versions · At Your Command Podcast: 55 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 84 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 5 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -976,10 +976,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## 來跟隨我 2027 — 中文（39）
+## 來跟隨我 2027 — 中文（42）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | [來跟隨我 2027 第20週（5月10日–16日）｜看哪，你的王來到 · 馬太福音 21–23章；馬可福音 11章；路加福音 19–20章；約翰福音 12章](https://youtu.be/qDJUKTCgZC4) | Long episode | PLT1wALp9gPAQ | 已存档 · 37cb32ed | published | `qDJUKTCgZC4` |
+| 2026-12-26 | [2027 第20週｜撒該，快下來！](https://youtu.be/Ahti4C-OZCc) | Short | PLT1wALp9gPAQ | 已存档 · 5518904f | published | `Ahti4C-OZCc` |
+| 2026-12-26 | [2027 第20週｜看哪，你的王來到](https://youtu.be/_iM7s4T4EDY) | Short | PLT1wALp9gPAQ | 已存档 · 193f1025 | published | `_iM7s4T4EDY` |
 | 2026-12-24 | [來跟隨我 2027 第19週（5月3日–9日）｜還缺少什麼呢？ · 馬太福音 19–20章；馬可福音 10章；路加福音 18章](https://youtu.be/5oKXVADIKh0) | Long episode | PLT1wALp9gPAQ | 已存档 · 6e4c05bc | published | `5oKXVADIKh0` |
 | 2026-12-24 | [2027 第19週｜還缺少什麼呢？](https://youtu.be/2YbsrQhjoxQ) | Short | PLT1wALp9gPAQ | 已存档 · e84f1bb6 | published | `2YbsrQhjoxQ` |
 | 2026-12-24 | [2027 第19週｜為晚進葡萄園的人感恩](https://youtu.be/XG5BTZb2xe8) | Short | PLT1wALp9gPAQ | 已存档 · 4c8c8e44 | published | `XG5BTZb2xe8` |
@@ -1020,10 +1023,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d8e22ea3 | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 22e70fa6 | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (39)
+## Come, Follow Me 2027 — English (42)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | [CFM 2027 Week 20 (May 10–16) | Behold, Thy King Cometh — Matthew 21–23; Mark 11; Luke 19–20; John 12](https://youtu.be/yfyTu0AwmXk) | Long episode | PLab4LWeGLbrg | Archived · c4bb6fbc | published | `yfyTu0AwmXk` |
+| 2026-12-26 | [2027 Week 20 | Zacchaeus, Come Down](https://youtu.be/3HHMjq8OJ2g) | Short | PLab4LWeGLbrg | Archived · 9a150b0e | published | `3HHMjq8OJ2g` |
+| 2026-12-26 | [2027 Week 20 | Behold, Thy King Cometh](https://youtu.be/TjOZ0vFo_YI) | Short | PLab4LWeGLbrg | Archived · c54c5d24 | published | `TjOZ0vFo_YI` |
 | 2026-12-24 | [Come, Follow Me 2027 Week 19 (May 3–9) | What Lack I Yet? — Matthew 19–20; Mark 10; Luke 18](https://youtu.be/VoQ8oAYzYME) | Long episode | PLab4LWeGLbrg | Archived · 5d663e58 | published | `VoQ8oAYzYME` |
 | 2026-12-24 | [2027 Week 19 | What Lack I Yet?](https://youtu.be/gFZlHnW5VF0) | Short | PLab4LWeGLbrg | Archived · ac896e17 | published | `gFZlHnW5VF0` |
 | 2026-12-24 | [2027 Week 19 | Celebrate Their Full Penny](https://youtu.be/Z0VsWJjwGBg) | Short | PLab4LWeGLbrg | Archived · 29b29aea | published | `Z0VsWJjwGBg` |
@@ -1064,11 +1070,12 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 98581128 | Live | `3fy28MYXJh4` |
 | 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 0b744cd5 | Live | `bC5PpC4utKY` |
 
-## At Your Command Podcast — 中文（10）
+## At Your Command Podcast — 中文（11）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
 | 2026-12-26 | [《听你号令》播客 第17集｜宽恕：释放仍然占据意识的旧冲突 · 《At Your Command》第十七点](https://youtu.be/NJE4T2KdFJo) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 60a03f51 | 已發布 | `NJE4T2KdFJo` |
+| 2026-12-26 | [《听你号令》播客 第18集｜十一奉献：你给予意识什么身份 · 《At Your Command》第十八点](https://youtu.be/6Fb_nNPrZcE) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · ebf9820a | 已發布 | `6Fb_nNPrZcE` |
 | 2026-12-24 | [《听你号令》播客 第15集｜感恩是已经接受的证明 · 《At Your Command》第十五点](https://youtu.be/QgOKaFXUxw4) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 68ed870f | 已發布 | `QgOKaFXUxw4` |
 | 2026-12-24 | [《听你号令》播客 第16集｜奉其名祈求：Name 就是 Nature · 《At Your Command》第十六点](https://youtu.be/rDDigSzihEM) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 8a0ff81c | 已發布 | `rDDigSzihEM` |
 | 2026-12-23 | [《听你号令》播客 第13集｜世界是镜子：重新评价自己 · 《At Your Command》第十三点](https://youtu.be/gIDKySQkvuA) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · c499c881 | 已發布 | `gIDKySQkvuA` |
@@ -1079,7 +1086,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-19 | [《听你号令》播客 第10集｜圣母马利亚：意识与愿望的结合 · 《At Your Command》第十点](https://youtu.be/YkYuxOL0xF4) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · a0536c1a | 已發布 | `YkYuxOL0xF4` |
 | 2026-12-12 | [《听你号令》播客 第1集｜有效的命令极其简短 · 《At Your Command》本书介绍 + 第一点](https://youtu.be/WxtNUpIzheY) | 長集 | 《听你号令》播客 · At Your Command Podcast | 已存档 · d0c44ec5 | 已發布 | `WxtNUpIzheY` |
 
-## At Your Command Podcast — English (40)
+## At Your Command Podcast — English (44)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
@@ -1087,6 +1094,10 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-26 | [At Your Command ポッドキャスト 第17話｜赦し――今も意識を占める過去の葛藤を手放す · 第17ポイント](https://youtu.be/P0tn9fNOcJA) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · 60a03f51 | Live | `P0tn9fNOcJA` |
 | 2026-12-26 | [At Your Command 팟캐스트 17화 | 용서, 아직도 의식을 차지하고 있는 지난날의 갈등을 내려놓기 · 17번 포인트](https://youtu.be/wZg9nT_B6MY) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · 60a03f51 | Live | `wZg9nT_B6MY` |
 | 2026-12-26 | [At Your Command EP17 | क्षमा — उन पुराने द्वंद्वों को छोड़ देना जो अब भी हमारी चेतना को घेरे हुए हैं](https://youtu.be/or8dAlB5Yt8) | Long | At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo) | Archived · 60a03f51 | Live | `or8dAlB5Yt8` |
+| 2026-12-26 | [At Your Command EP18 | Tithing: What Identity You Give to Consciousness](https://youtu.be/S3ZtgrtMzg4) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · ebf9820a | Live | `S3ZtgrtMzg4` |
+| 2026-12-26 | [At Your Command ポッドキャスト 第18話｜十分の一の献げ物――意識にどのような自己認識を与えるか · 第18ポイント](https://youtu.be/_mVNTDh6Ohs) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · ebf9820a | Live | `_mVNTDh6Ohs` |
+| 2026-12-26 | [At Your Command 팟캐스트 18화 | 십일조, 의식에 어떤 정체성을 부여하는가 · 18번 포인트](https://youtu.be/DmJ8Awgg0VM) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · ebf9820a | Live | `DmJ8Awgg0VM` |
+| 2026-12-26 | [At Your Command EP18 | दशमांश — आप चेतना को कौन-सी पहचान देते हैं](https://youtu.be/qTV0ivonb4A) | Long | At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo) | Archived · ebf9820a | Live | `qTV0ivonb4A` |
 | 2026-12-24 | [At Your Command Podcast EP15 | Gratitude Is the Proof of Having Already Received](https://youtu.be/x-tbBUIKQQw) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · 68ed870f | Live | `x-tbBUIKQQw` |
 | 2026-12-24 | [At Your Command ポッドキャスト 第15話｜感謝はすでに受けた証し · 第15ポイント](https://youtu.be/pg8FsMuld8A) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · 68ed870f | Live | `pg8FsMuld8A` |
 | 2026-12-24 | [At Your Command 팟캐스트 15화 | 감사는 이미 받았음의 증거 · 15번 포인트](https://youtu.be/UXr-YR0MPWs) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · 68ed870f | Live | `UXr-YR0MPWs` |
