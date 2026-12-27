@@ -12350,6 +12350,66 @@ publications:
   playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
   archive_note: 60a03f51-619d-468a-a0d1-011b49344aa6
   status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP18 — Point 18 (Tithing: What Identity You Give to Consciousness)"
+  language: zh
+  type: Long
+  title: 《听你号令》播客 第18集｜十一奉献：你给予意识什么身份 · 《At Your Command》第十八点
+  published: "2026-12-26"
+  url: https://youtu.be/6Fb_nNPrZcE
+  native_id: 6Fb_nNPrZcE
+  playlist: 《听你号令》播客 · 中文版 (PLRaG2rURxc_c)
+  archive_note: ebf9820a-80ef-404b-94aa-ffd5e4d0a8e0
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP18 — Point 18 (Tithing: What Identity You Give to Consciousness)"
+  language: en
+  type: Long
+  title: "At Your Command EP18 | Tithing: What Identity You Give to Consciousness"
+  published: "2026-12-26"
+  url: https://youtu.be/S3ZtgrtMzg4
+  native_id: S3ZtgrtMzg4
+  playlist: At Your Command Podcast — English (PLUZ_gMKp_ZUM)
+  archive_note: ebf9820a-80ef-404b-94aa-ffd5e4d0a8e0
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP18 — Point 18 (Tithing: What Identity You Give to Consciousness)"
+  language: ja
+  type: Long
+  title: At Your Command ポッドキャスト 第18話｜十分の一の献げ物――意識にどのような自己認識を与えるか · 第18ポイント
+  published: "2026-12-26"
+  url: https://youtu.be/_mVNTDh6Ohs
+  native_id: _mVNTDh6Ohs
+  playlist: At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM)
+  archive_note: ebf9820a-80ef-404b-94aa-ffd5e4d0a8e0
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP18 — Point 18 (Tithing: What Identity You Give to Consciousness)"
+  language: ko
+  type: Long
+  title: At Your Command 팟캐스트 18화 | 십일조, 의식에 어떤 정체성을 부여하는가 · 18번 포인트
+  published: "2026-12-26"
+  url: https://youtu.be/DmJ8Awgg0VM
+  native_id: DmJ8Awgg0VM
+  playlist: At Your Command Podcast — 한국어판 (PLWXhATNk44kU)
+  archive_note: ebf9820a-80ef-404b-94aa-ffd5e4d0a8e0
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP18 — Point 18 (Tithing: What Identity You Give to Consciousness)"
+  language: hi
+  type: Long
+  title: "At Your Command EP18 | दशमांश — आप चेतना को कौन-सी पहचान देते हैं"
+  published: "2026-12-26"
+  url: https://youtu.be/qTV0ivonb4A
+  native_id: qTV0ivonb4A
+  playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
+  archive_note: ebf9820a-80ef-404b-94aa-ffd5e4d0a8e0
+  status: Public
 
 - platform: YouTube
   series: Daily Verse · Neville Readings
