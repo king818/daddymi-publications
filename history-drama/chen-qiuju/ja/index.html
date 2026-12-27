@@ -77,6 +77,14 @@
   .stillgrid img{width:100%; display:block; border-radius:10px; border:1px solid var(--line);}
   @media (max-width:560px){.stillgrid{grid-template-columns:1fr;}}
   @media (max-width:560px){h1{font-size:27px;} section{padding:22px 18px 18px;} .langbar{gap:5px; padding:14px 12px 0;} .langbar a{font-size:12.5px; padding:4px 9px;} .langbar .langsep{display:none;} .backbar,.sitehead{padding-left:12px; padding-right:12px;} table.shots{font-size:13px;} table.shots th,table.shots td{padding:6px 6px;}}
+
+  .wph{display:block; margin-top:8px; white-space:normal;}
+  .wimg{width:180px; max-width:100%; display:block; border-radius:8px; border:1px solid var(--line);}
+  .wcap{display:block; font-weight:400; font-size:12.5px; color:var(--muted); margin-top:5px; line-height:1.55;}
+  .unigrid{display:grid; grid-template-columns:1fr 1fr 1fr; gap:18px; margin-top:16px;}
+  .unigrid figure{margin:0;}
+  .unigrid img{width:100%; display:block; border-radius:10px; border:1px solid var(--line);}
+  @media (max-width:560px){.unigrid{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
@@ -152,12 +160,17 @@
     </div>
     <p style="margin-top:18px"><strong>軍服規格（本作の衣装デザインの根拠）</strong></p>
     <p>下士卒の夏衣は白色木綿・立襟・鉤留めで、前面に見えるボタンの列はない。白い袴、白い帆布の脚絆、短靴。軍帽は黒革の庇を持つ濃紺の平頂帽で、黄銅の五芒星章。鉢巻（帽帯）は兵科色で、一般歩兵は黄色、近衛は緋色、近衛の帽章は星の周囲を桜葉が環ぐ。将校は台湾の戦地では多くが濃紺の巡邏外套を保ち、兵と同に白衣を着なかった。装具は棕色皮の腰帯に前二・後一の盒式弾薬盒、銃剣は左腰、外套は馬蹄巻にして片肩に斜め掛けする――胸にX形に交わる皮帯は存在しない。<br><span class="src">出典：Weblio『軍服 (日本軍)』明治十九年制式各項。Osprey Men-at-Arms 548『Armies of the First Sino-Japanese War 1894–95』図版解説。装具については同 362。</span></p>
+        <div class="unigrid">
+      <figure><img src="/history-drama/chen-qiuju/research-aodi-1895.jpg" alt="歴史写真：澳底上陸地の北白川宮能久親王と幕僚（深藍冬服）"><figcaption><strong>日本軍・深藍の冬服（1895年5月、澳底）</strong>：上陸時の近衛師団の冬服――上の図録の第一図を、規格との対照のためにここに再掲する。<br><span class="src">出典：Wikimedia Commons のパブリックドメイン画像、乙未戦争期の写真帖より。</span></figcaption></figure>
+      <figure><img src="/history-drama/chen-qiuju/research-fangliao-1895.jpg" alt="歴史写真：枋寮上陸後の行軍（白夏服）"><figcaption><strong>日本軍・白色の夏服（1895年10月、枋寮）</strong>：第二師団の行軍における白夏衣――合わせるのは深藍の軍帽であって、白帽ではない。<br><span class="src">出典：Wikimedia Commons のパブリックドメイン画像。</span></figcaption></figure>
+      <figure><img src="/history-drama/chen-qiuju/uniform-qing-jacket.jpg" alt="館蔵写真：清代兵士の号衣（胸の円章）"><figcaption><strong>守備側・清軍の号衣（円章の字号）</strong>：清代兵士の号衣の実物――紅衣の胸に円章を縫い付け字号を墨書する形制は、緑営の「兵」字号衣・勇営の「勇」字号褂と同一の制度である。本品は清代捻軍の号衣（19世紀中葉、香港海防博物館蔵）で、1895年台湾守備軍の原品ではない。台湾守備軍の号衣・号褂そのものの写真は、検証可能な公開蔵図をいまだ確認できておらず、他物で代用しない。<br><span class="src">出典：Wikimedia Commons 蔵図、BrokenSphere 撮影、CC BY-SA 3.0。香港海防博物館の展示品。</span></figcaption></figure>
+    </div>
     <p><strong>武器諸元（本作の戦場演出における距離の根拠）</strong></p>
     <div style="overflow-x:auto"><table class="shots"><tr><th>武器</th><th>諸元</th><th>出典</th></tr>
-    <tr><td class="no">村田二十二年式歩兵銃</td><td>1889年制式化の8mm無煙火薬連発銃。有効射程約500メートル、照尺は2,000メートルまで刻まれる。</td><td class="src">GunSpec.io「Murata Type 22」諸元表。Poulin Auctions 蔵品目録（照尺2,000メートル）</td></tr>
-    <tr><td class="no">大阪 7.5cm 野砲</td><td>クルップ式。1882年より大阪砲兵工廠で生産され、野砲と山砲は同口径・同弾。野砲の表尺6,200メートル、時限信管は4,800メートルまで設定可能。実戦射程は約3–5キロメートル。</td><td class="src">同時代の英文戦史『From the Yalu to Port Arthur』第44章「Japanese Guns and Horses」。Osprey Men-at-Arms 548</td></tr>
-    <tr><td class="no">大阪 7.5cm 山砲</td><td>短砲身、分解して駄載可能。表尺4,300メートル、最大射程は約3,000–4,300メートル。</td><td class="src">『From the Yalu to Port Arthur』第44章。Osprey Men-at-Arms 548</td></tr>
-    <tr><td class="no">Maxim 級機関銃</td><td>有効射程約1,000–2,000メートル――本作はこれに基づき、対峙構図では両軍を少なくとも一キロメートル隔てることを規則とし、会話の距離に置くことは決してない。</td><td class="src">本作制作調査（2026年）が同時代の機関銃諸元を総合して定めた演出基準</td></tr>
+    <tr><td class="no">村田二十二年式歩兵銃<span class="wph"><img class="wimg" src="/history-drama/chen-qiuju/weapon-murata-type22.jpg" alt="歴史写真：村田二十二年式連発銃"><span class="wcap">写真：二十二年式村田連発銃の実物。出典：Wikimedia Commons のパブリックドメイン画像（撮影 PHGCOM）。</span></span></td><td>1889年制式化の8mm無煙火薬連発銃。有効射程約500メートル、照尺は2,000メートルまで刻まれる。</td><td class="src">GunSpec.io「Murata Type 22」諸元表。Poulin Auctions 蔵品目録（照尺2,000メートル）</td></tr>
+    <tr><td class="no">大阪 7.5cm 野砲<span class="wph"><img class="wimg" src="/history-drama/chen-qiuju/weapon-field-gun-type31.jpg" alt="歴史写真：遼陽城外の斜面に布陣する三十一年式野砲連（1904年）"><span class="wcap">写真：遼陽城外の斜面で陣地に入る三十一年式 7.5cm 野砲連（1904年、日露戦争）。三十一年式（1898年制式）は、日清戦争で使われた大阪製クルップ式野砲の後継型で、同じ大阪造 7.5cm クルップ系に属する。出典：Wikimedia Commons のパブリックドメイン画像、同時代の戦地報道に原載。</span></span></td><td>クルップ式。1882年より大阪砲兵工廠で生産され、野砲と山砲は同口径・同弾。野砲の表尺6,200メートル、時限信管は4,800メートルまで設定可能。実戦射程は約3–5キロメートル。</td><td class="src">同時代の英文戦史『From the Yalu to Port Arthur』第44章「Japanese Guns and Horses」。Osprey Men-at-Arms 548</td></tr>
+    <tr><td class="no">大阪 7.5cm 山砲<span class="wph"><img class="wimg" src="/history-drama/chen-qiuju/weapon-mountain-gun-type31.jpg" alt="写真：三十一年式山砲（フィンランド・ハメーンリンナ砲兵博物館蔵）"><span class="wcap">写真：三十一年式 75mm 山砲（フィンランド砲兵博物館、ハメーンリンナ蔵）。野砲と同系の大阪造山砲で、その表尺4,300メートルは本表の引く諸元と一致する。出典：Wikimedia Commons のパブリックドメイン画像（撮影者 MKFI がパブリックドメインとして公開）。</span></span></td><td>短砲身、分解して駄載可能。表尺4,300メートル、最大射程は約3,000–4,300メートル。</td><td class="src">『From the Yalu to Port Arthur』第44章。Osprey Men-at-Arms 548</td></tr>
+    <tr><td class="no">Maxim 級機関銃<span class="wph"><img class="wimg" src="/history-drama/chen-qiuju/weapon-maxim-1898.jpg" alt="歴史写真：米海軍 USS Vixen 号の Maxim 機関銃（1898年）"><span class="wcap">写真：米海軍 USS Vixen 号艦上の Maxim 機関銃と射手（1898年撮影）――本作の演出基準が拠る同時代の Maxim 級機関銃と同型の実物。出典：Wikimedia Commons のパブリックドメイン画像（米海軍／Detroit Photographic Co.）。</span></span></td><td>有効射程約1,000–2,000メートル――本作はこれに基づき、対峙構図では両軍を少なくとも一キロメートル隔てることを規則とし、会話の距離に置くことは決してない。</td><td class="src">本作制作調査（2026年）が同時代の機関銃諸元を総合して定めた演出基準</td></tr>
     </table></div>
     <p><strong>「背中に文字」があったのは誰か。</strong>清軍・緑営の正規兵の号衣には、胸と背に白布が縫い付けられ、黒線で「兵」の字が刺繍された。勇営の号褂には前後に円章があり、部隊名と「勇」の字を載せた――1895年の台湾守備軍は多くが防営・勇営の系統であり、文字は守る側のものである。日本軍の明治十九年制式軍服には全身どこにも文字はない。兵士の背は背嚢と外套巻であり、軍服に漢字は存在しなかった。本作の先行スチルには誤って日本軍の背に円章の「勇」字を置いたものがあり、この考証に基づき修正済みである。<br><span class="src">出典：『清朝軍隊服飾指南』（優創雲観、2026年整理）。Warfare History Network の清軍号褂に関する記述「a circle on the front and back… a character that meant 'courage'」。日本軍の無文字については Weblio『軍服 (日本軍)』明治十九年制式各項。</span></p>
     <p><strong>関連アーカイブ（外部の所蔵と解読）</strong></p>
