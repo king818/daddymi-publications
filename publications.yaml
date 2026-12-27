@@ -12890,6 +12890,63 @@ publications:
   archive_note: '매일의 말씀 2026-12-24 · 시편 51:17 (한국어) · 상한 심령 — 하나님께서 구하시는 제사'
   status: public
 
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "The Son of Man Shall Come (Joseph Smith—Matthew 1; Matthew 24–25; Mark 12–13; Luke 21)"
+  language: zh-Hant
+  type: "Long episode"
+  title: "來跟隨我 2027 第21週（5月17日–23日）｜人子必降臨 · 約瑟·斯密——馬太福音 1；馬太福音 24–25章；馬可福音 12–13章；路加福音 21章"
+  published: '2026-12-27'
+  url: https://youtu.be/KwypdoZoz0Q
+  native_id: KwypdoZoz0Q
+  playlist: PLT1wALp9gPAQ
+  archive_note: "db6dcc24-2930-4c78-951c-465762afa7e5"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-27 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-27-cfm-2027-week-21/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "The Son of Man Shall Come (Joseph Smith—Matthew 1; Matthew 24–25; Mark 12–13; Luke 21)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第21週｜總不要驚慌 #Shorts"
+  published: '2026-12-27'
+  url: https://youtu.be/PiZ0pEbhDR0
+  native_id: PiZ0pEbhDR0
+  playlist: PLT1wALp9gPAQ
+  archive_note: "5cb63a12-3067-485d-8bf7-6e3d980b101d"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-27 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-27-cfm-2027-week-21/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "The Son of Man Shall Come (Joseph Smith—Matthew 1; Matthew 24–25; Mark 12–13; Luke 21)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第21週｜每天為燈加一滴油 #Shorts"
+  published: '2026-12-27'
+  url: https://youtu.be/4Gp6F3V3n_w
+  native_id: 4Gp6F3V3n_w
+  playlist: PLT1wALp9gPAQ
+  archive_note: "c1e4f42f-9873-4488-b687-c0f46ee3b4a9"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-27 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-27-cfm-2027-week-21/finals/
+  - YouTube
+  - Evernote archive ZIP
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026

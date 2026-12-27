@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**1021 public videos** · 167 replaced/private versions · At Your Command Podcast: 60 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 84 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 6 · Neville Inner Reading Podcast: 7
+**1024 public videos** · 167 replaced/private versions · At Your Command Podcast: 60 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 87 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 6 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -982,10 +982,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Not archived yet | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Not archived yet | Live | `MX1eAcTtqXQ` |
 
-## 來跟隨我 2027 — 中文（42）
+## 來跟隨我 2027 — 中文（45）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | [來跟隨我 2027 第21週（5月17日–23日）｜人子必降臨 · 約瑟·斯密——馬太福音 1；馬太福音 24–25章；馬可福音 12–13章；路加福音 21章](https://youtu.be/KwypdoZoz0Q) | Long episode | PLT1wALp9gPAQ | 已存档 · db6dcc24 | published | `KwypdoZoz0Q` |
+| 2026-12-27 | [2027 第21週｜總不要驚慌](https://youtu.be/PiZ0pEbhDR0) | Short | PLT1wALp9gPAQ | 已存档 · 5cb63a12 | published | `PiZ0pEbhDR0` |
+| 2026-12-27 | [2027 第21週｜每天為燈加一滴油](https://youtu.be/4Gp6F3V3n_w) | Short | PLT1wALp9gPAQ | 已存档 · c1e4f42f | published | `4Gp6F3V3n_w` |
 | 2026-12-26 | [來跟隨我 2027 第20週（5月10日–16日）｜看哪，你的王來到 · 馬太福音 21–23章；馬可福音 11章；路加福音 19–20章；約翰福音 12章](https://youtu.be/qDJUKTCgZC4) | Long episode | PLT1wALp9gPAQ | 已存档 · 37cb32ed | published | `qDJUKTCgZC4` |
 | 2026-12-26 | [2027 第20週｜撒該，快下來！](https://youtu.be/Ahti4C-OZCc) | Short | PLT1wALp9gPAQ | 已存档 · 5518904f | published | `Ahti4C-OZCc` |
 | 2026-12-26 | [2027 第20週｜看哪，你的王來到](https://youtu.be/_iM7s4T4EDY) | Short | PLT1wALp9gPAQ | 已存档 · 193f1025 | published | `_iM7s4T4EDY` |
