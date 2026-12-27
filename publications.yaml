@@ -12540,6 +12540,66 @@ publications:
   playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
   archive_note: ebf9820a-80ef-404b-94aa-ffd5e4d0a8e0
   status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP19 — Point 19 (The Vine and the Branches: Attention Is the Sap of Life)"
+  language: zh
+  type: Long
+  title: 《听你号令》播客 第19集｜葡萄树与枝子：注意力是生命的汁液 · 《At Your Command》第十九点
+  published: "2026-12-27"
+  url: https://youtu.be/m0Yq6biwTv8
+  native_id: m0Yq6biwTv8
+  playlist: 《听你号令》播客 · 中文版 (PLRaG2rURxc_c)
+  archive_note: f5d44fb8-bff0-43cf-a5a6-560506e02f60
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP19 — Point 19 (The Vine and the Branches: Attention Is the Sap of Life)"
+  language: en
+  type: Long
+  title: "At Your Command EP19 | The Vine and the Branches: Attention Is the Sap of Life"
+  published: "2026-12-27"
+  url: https://youtu.be/lA9kd5NxW6w
+  native_id: lA9kd5NxW6w
+  playlist: At Your Command Podcast — English (PLUZ_gMKp_ZUM)
+  archive_note: f5d44fb8-bff0-43cf-a5a6-560506e02f60
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP19 — Point 19 (The Vine and the Branches: Attention Is the Sap of Life)"
+  language: ja
+  type: Long
+  title: At Your Command ポッドキャスト 第19話｜ぶどうの木と枝――注意は命の樹液である · 第19ポイント
+  published: "2026-12-27"
+  url: https://youtu.be/pZha6oKyamw
+  native_id: pZha6oKyamw
+  playlist: At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM)
+  archive_note: f5d44fb8-bff0-43cf-a5a6-560506e02f60
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP19 — Point 19 (The Vine and the Branches: Attention Is the Sap of Life)"
+  language: ko
+  type: Long
+  title: At Your Command 팟캐스트 19화 | 포도나무와 가지: 주의는 생명의 수액이다 · 19번 포인트
+  published: "2026-12-27"
+  url: https://youtu.be/_WCxVbwDkkY
+  native_id: _WCxVbwDkkY
+  playlist: At Your Command Podcast — 한국어판 (PLWXhATNk44kU)
+  archive_note: f5d44fb8-bff0-43cf-a5a6-560506e02f60
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP19 — Point 19 (The Vine and the Branches: Attention Is the Sap of Life)"
+  language: hi
+  type: Long
+  title: "At Your Command EP19 | दाखलता और डालियाँ: ध्यान जीवन का रस है"
+  published: "2026-12-27"
+  url: https://youtu.be/I7GiQQUzCHc
+  native_id: I7GiQQUzCHc
+  playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
+  archive_note: f5d44fb8-bff0-43cf-a5a6-560506e02f60
+  status: Public
 
 - platform: YouTube
   series: Daily Verse · Neville Readings
