@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**1024 public videos** · 167 replaced/private versions · At Your Command Podcast: 60 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 87 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 6 · Neville Inner Reading Podcast: 7
+**1026 public videos** · 167 replaced/private versions · At Your Command Podcast: 60 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 89 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 6 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -1032,10 +1032,12 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short · 鉤子 | 來跟隨我 2027（中文） | 已存档 · d8e22ea3 | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short · 導入 | 來跟隨我 2027（中文） | 已存档 · 22e70fa6 | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (42)
+## Come, Follow Me 2027 — English (44)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | [2027 Week 21 | Be Not Troubled](https://youtu.be/r7bJI4QSca8) | Short | PLab4LWeGLbrg | Archived · 7d209bb6 | published | `r7bJI4QSca8` |
+| 2026-12-27 | [2027 Week 21 | One Drop of Oil a Day](https://youtu.be/hUJsCYTB6sM) | Short | PLab4LWeGLbrg | Archived · 3baf430b | published | `hUJsCYTB6sM` |
 | 2026-12-26 | [CFM 2027 Week 20 (May 10–16) | Behold, Thy King Cometh — Matthew 21–23; Mark 11; Luke 19–20; John 12](https://youtu.be/yfyTu0AwmXk) | Long episode | PLab4LWeGLbrg | Archived · c4bb6fbc | published | `yfyTu0AwmXk` |
 | 2026-12-26 | [2027 Week 20 | Zacchaeus, Come Down](https://youtu.be/3HHMjq8OJ2g) | Short | PLab4LWeGLbrg | Archived · 9a150b0e | published | `3HHMjq8OJ2g` |
 | 2026-12-26 | [2027 Week 20 | Behold, Thy King Cometh](https://youtu.be/TjOZ0vFo_YI) | Short | PLab4LWeGLbrg | Archived · c54c5d24 | published | `TjOZ0vFo_YI` |

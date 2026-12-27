@@ -12947,6 +12947,44 @@ publications:
   - VM podcast-runs/2026-12-27-cfm-2027-week-21/finals/
   - YouTube
   - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "The Son of Man Shall Come (Joseph Smith—Matthew 1; Matthew 24–25; Mark 12–13; Luke 21)"
+  language: en
+  type: "Short"
+  title: "2027 Week 21 | Be Not Troubled #Shorts"
+  published: '2026-12-27'
+  url: https://youtu.be/r7bJI4QSca8
+  native_id: r7bJI4QSca8
+  playlist: PLab4LWeGLbrg
+  archive_note: "7d209bb6-3a97-4f43-8a15-10becc78215c"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-27 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID); EN long held for boss title ruling — Short description gains its "Full episode:" line when the EN long publishes
+  locations:
+  - VM podcast-runs/2026-12-27-cfm-2027-week-21/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "The Son of Man Shall Come (Joseph Smith—Matthew 1; Matthew 24–25; Mark 12–13; Luke 21)"
+  language: en
+  type: "Short"
+  title: "2027 Week 21 | One Drop of Oil a Day #Shorts"
+  published: '2026-12-27'
+  url: https://youtu.be/hUJsCYTB6sM
+  native_id: hUJsCYTB6sM
+  playlist: PLab4LWeGLbrg
+  archive_note: "3baf430b-b462-45d4-9b7a-12183745d638"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-27 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID); EN long held for boss title ruling — Short description gains its "Full episode:" line when the EN long publishes
+  locations:
+  - VM podcast-runs/2026-12-27-cfm-2027-week-21/finals/
+  - YouTube
+  - Evernote archive ZIP
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026
