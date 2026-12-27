@@ -1436,3 +1436,15 @@ Same productions, kept for the record — not public.
 - **매일의 말씀 2026-12-26 · 네빌 해설｜골로새서 3:23 무슨 일을 하든지 마음을 다하여 주께 하듯 하라** — registered, pending verification. https://youtu.be/0AWT99d-cIw
 - **매일의 말씀 2026-12-26｜골로새서 3:23 무슨 일을 하든지 마음을 다하여 주께 하듯 하고 #Shorts** — registered, pending verification. https://youtu.be/F6RG50H0FKA
 - **매일의 말씀 2026-12-26｜골로새서 3:23 당신은 그 일을 누구의 눈을 위해 해 왔습니까 #Shorts** — registered, pending verification. https://youtu.be/hEIphMosl6A
+- **每日經文 2026-12-27 · Neville 解讀｜箴言 27:17 鐵磨鐵，磨出刃來；朋友相感也是如此** — registered, pending verification. https://youtu.be/OhH_ue8gkuQ
+- **每日經文 2026-12-27｜箴言 27:17 鐵磨鐵，磨出刃來；朋友相感也是如此 #Shorts** — registered, pending verification. https://youtu.be/OjK_3vUeuD0
+- **每日經文 2026-12-27｜箴言 27:17 你身邊的人，是在磨利你，還是磨鈍你？ #Shorts** — registered, pending verification. https://youtu.be/SeBIi69XcTM
+- **Daily Verse 2026-12-27 · Proverbs 27:17 | Iron Sharpeneth Iron** — registered, pending verification. https://youtu.be/ARz6oBoeQJ8
+- **Daily Verse 2026-12-27 | Prov. 27:17 Iron Sharpeneth Iron, So a Man Sharpeneth His Friend #Shorts** — registered, pending verification. https://youtu.be/qq4Z2F4qZ4w
+- **Daily Verse 2026-12-27 | Proverbs 27:17 Are Your Friends Sharpening You — or Dulling You? #Shorts** — registered, pending verification. https://youtu.be/2hQCmRg_NbU
+- **毎日の聖句 2026-12-27 · ネヴィル解読｜箴言 27:17 鉄は鉄をとぐ、そのように人はその友の顔をとぐ** — registered, pending verification. https://youtu.be/zlcZJ7tLmXs
+- **毎日の聖句 2026-12-27｜箴言 27:17 鉄は鉄をとぐ、そのように人はその友の顔をとぐ #Shorts** — registered, pending verification. https://youtu.be/cZv0nR2jFjk
+- **毎日の聖句 2026-12-27｜箴言 27:17 あなたのそばの人は、あなたを研いでいますか、鈍らせていますか #Shorts** — registered, pending verification. https://youtu.be/_dv-K3wvN0k
+- **매일의 말씀 2026-12-27 · 네빌 해설｜잠언 27:17 철이 철을 날카롭게 하는 것 같이** — registered, pending verification. https://youtu.be/IndifveQjK4
+- **매일의 말씀 2026-12-27｜잠언 27:17 철이 철을 날카롭게 하는 것 같이 사람이 그의 친구의 얼굴을 빛나게 하느니라 #Shorts** — registered, pending verification. https://youtu.be/6wDgao0uz0k
+- **매일의 말씀 2026-12-27｜잠언 27:17 당신 곁의 사람은 당신을 날카롭게 합니까, 무디게 합니까 #Shorts** — registered, pending verification. https://youtu.be/zI-VmoLrxWk
