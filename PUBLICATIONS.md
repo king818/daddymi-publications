@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**1016 public videos** · 167 replaced/private versions · At Your Command Podcast: 55 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 84 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 6 · Neville Inner Reading Podcast: 7
+**1021 public videos** · 167 replaced/private versions · At Your Command Podcast: 60 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 84 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 6 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -902,7 +902,7 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
-| 2026-12-26 | [A Little More Like Light | 米曦 Mi Xi](https://www.youtube.com/watch?v=7rPUn7N5a98) | MTV | 音樂錄影帶 MV | Not archived yet | Live | `7rPUn7N5a98` |
+| 2026-12-26 | [A Little More Like Light | 米曦 Mi Xi](https://www.youtube.com/watch?v=7rPUn7N5a98) | MTV | 音樂錄影帶 MV | Archived · 4814beb3 | Live | `7rPUn7N5a98` |
 
 ## 認識米曦 · 米曦介紹播客 — 中文（2）
 
@@ -1076,10 +1076,11 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short (hook) | Come, Follow Me 2027 (English) | Archived · 98581128 | Live | `3fy28MYXJh4` |
 | 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short (funnel) | Come, Follow Me 2027 (English) | Archived · 0b744cd5 | Live | `bC5PpC4utKY` |
 
-## At Your Command Podcast — 中文（11）
+## At Your Command Podcast — 中文（12）
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | [《听你号令》播客 第19集｜葡萄树与枝子：注意力是生命的汁液 · 《At Your Command》第十九点](https://youtu.be/m0Yq6biwTv8) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · f5d44fb8 | 已發布 | `m0Yq6biwTv8` |
 | 2026-12-26 | [《听你号令》播客 第17集｜宽恕：释放仍然占据意识的旧冲突 · 《At Your Command》第十七点](https://youtu.be/NJE4T2KdFJo) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 60a03f51 | 已發布 | `NJE4T2KdFJo` |
 | 2026-12-26 | [《听你号令》播客 第18集｜十一奉献：你给予意识什么身份 · 《At Your Command》第十八点](https://youtu.be/6Fb_nNPrZcE) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · ebf9820a | 已發布 | `6Fb_nNPrZcE` |
 | 2026-12-24 | [《听你号令》播客 第15集｜感恩是已经接受的证明 · 《At Your Command》第十五点](https://youtu.be/QgOKaFXUxw4) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · 68ed870f | 已發布 | `QgOKaFXUxw4` |
@@ -1092,10 +1093,14 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-19 | [《听你号令》播客 第10集｜圣母马利亚：意识与愿望的结合 · 《At Your Command》第十点](https://youtu.be/YkYuxOL0xF4) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已存档 · a0536c1a | 已發布 | `YkYuxOL0xF4` |
 | 2026-12-12 | [《听你号令》播客 第1集｜有效的命令极其简短 · 《At Your Command》本书介绍 + 第一点](https://youtu.be/WxtNUpIzheY) | 長集 | 《听你号令》播客 · At Your Command Podcast | 已存档 · d0c44ec5 | 已發布 | `WxtNUpIzheY` |
 
-## At Your Command Podcast — English (44)
+## At Your Command Podcast — English (48)
 
 | 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | [At Your Command EP19 | The Vine and the Branches: Attention Is the Sap of Life](https://youtu.be/lA9kd5NxW6w) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · f5d44fb8 | Live | `lA9kd5NxW6w` |
+| 2026-12-27 | [At Your Command ポッドキャスト 第19話｜ぶどうの木と枝――注意は命の樹液である · 第19ポイント](https://youtu.be/pZha6oKyamw) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · f5d44fb8 | Live | `pZha6oKyamw` |
+| 2026-12-27 | [At Your Command 팟캐스트 19화 | 포도나무와 가지: 주의는 생명의 수액이다 · 19번 포인트](https://youtu.be/_WCxVbwDkkY) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · f5d44fb8 | Live | `_WCxVbwDkkY` |
+| 2026-12-27 | [At Your Command EP19 | दाखलता और डालियाँ: ध्यान जीवन का रस है](https://youtu.be/I7GiQQUzCHc) | Long | At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo) | Archived · f5d44fb8 | Live | `I7GiQQUzCHc` |
 | 2026-12-26 | [At Your Command EP17 | Forgiveness: Releasing the Old Conflicts That Still Occupy Consciousness](https://youtu.be/cjIo4AR1rho) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Archived · 60a03f51 | Live | `cjIo4AR1rho` |
 | 2026-12-26 | [At Your Command ポッドキャスト 第17話｜赦し――今も意識を占める過去の葛藤を手放す · 第17ポイント](https://youtu.be/P0tn9fNOcJA) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Archived · 60a03f51 | Live | `P0tn9fNOcJA` |
 | 2026-12-26 | [At Your Command 팟캐스트 17화 | 용서, 아직도 의식을 차지하고 있는 지난날의 갈등을 내려놓기 · 17번 포인트](https://youtu.be/wZg9nT_B6MY) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Archived · 60a03f51 | Live | `wZg9nT_B6MY` |

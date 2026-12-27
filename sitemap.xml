@@ -1,62 +1,229 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  DRAFT — takes effect only at the gated root switch (joint recommendation §8).
-  Lists the post-switch URL layout: portal at /, /zh-hant/, /en/, /ja/, /ko/;
-  the publications index at /publications/.
--->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://daddymi777.com/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daddymi777.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daddymi777.com/zh-hant/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://daddymi777.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://daddymi777.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://daddymi777.com/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://daddymi777.com/"/>
-  </url>
-  <url>
-    <loc>https://daddymi777.com/zh-hant/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daddymi777.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daddymi777.com/zh-hant/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://daddymi777.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://daddymi777.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://daddymi777.com/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://daddymi777.com/"/>
-  </url>
-  <url>
-    <loc>https://daddymi777.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daddymi777.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daddymi777.com/zh-hant/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://daddymi777.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://daddymi777.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://daddymi777.com/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://daddymi777.com/"/>
-  </url>
-  <url>
-    <loc>https://daddymi777.com/ja/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daddymi777.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daddymi777.com/zh-hant/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://daddymi777.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://daddymi777.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://daddymi777.com/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://daddymi777.com/"/>
-  </url>
-  <url>
-    <loc>https://daddymi777.com/ko/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daddymi777.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daddymi777.com/zh-hant/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://daddymi777.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://daddymi777.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://daddymi777.com/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://daddymi777.com/"/>
-  </url>
-  <url><loc>https://daddymi777.com/publications/</loc></url>
-  <url><loc>https://daddymi777.com/gospel-wisdom/</loc></url>
-  <url><loc>https://daddymi777.com/gospel-wisdom/mixi/</loc></url>
-  <url><loc>https://daddymi777.com/gospel-wisdom/theme-zh/</loc></url>
-  <url><loc>https://daddymi777.com/gospel-wisdom/theme-en/</loc></url>
-  <url><loc>https://daddymi777.com/gospel-wisdom/dian-deng/</loc></url>
-  <url><loc>https://daddymi777.com/gospel-wisdom/birthday-light/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://daddymi777.com/</loc></url>
+  <url><loc>https://daddymi777.com/about/</loc></url>
+  <url><loc>https://daddymi777.com/album/gallery/</loc></url>
+  <url><loc>https://daddymi777.com/album/gallery/en/</loc></url>
+  <url><loc>https://daddymi777.com/album/gallery/ja/</loc></url>
+  <url><loc>https://daddymi777.com/album/gallery/ko/</loc></url>
+  <url><loc>https://daddymi777.com/album/gallery/tc/</loc></url>
+  <url><loc>https://daddymi777.com/books/</loc></url>
+  <url><loc>https://daddymi777.com/books/a-little-more-like-light/</loc></url>
+  <url><loc>https://daddymi777.com/books/a-little-more-like-light/en/</loc></url>
+  <url><loc>https://daddymi777.com/books/a-little-more-like-light/ja/</loc></url>
+  <url><loc>https://daddymi777.com/books/a-little-more-like-light/ko/</loc></url>
+  <url><loc>https://daddymi777.com/books/a-little-more-like-light/tc/</loc></url>
+  <url><loc>https://daddymi777.com/books/at-your-command/</loc></url>
+  <url><loc>https://daddymi777.com/books/at-your-command/en/</loc></url>
+  <url><loc>https://daddymi777.com/books/at-your-command/hi/</loc></url>
+  <url><loc>https://daddymi777.com/books/at-your-command/ja/</loc></url>
+  <url><loc>https://daddymi777.com/books/at-your-command/ko/</loc></url>
+  <url><loc>https://daddymi777.com/books/at-your-command/share/</loc></url>
+  <url><loc>https://daddymi777.com/books/at-your-command/share/en/</loc></url>
+  <url><loc>https://daddymi777.com/books/at-your-command/share/hi/</loc></url>
+  <url><loc>https://daddymi777.com/books/at-your-command/share/ja/</loc></url>
+  <url><loc>https://daddymi777.com/books/at-your-command/share/ko/</loc></url>
+  <url><loc>https://daddymi777.com/books/at-your-command/share/tc/</loc></url>
+  <url><loc>https://daddymi777.com/books/at-your-command/tc/</loc></url>
+  <url><loc>https://daddymi777.com/books/en/</loc></url>
+  <url><loc>https://daddymi777.com/books/ja/</loc></url>
+  <url><loc>https://daddymi777.com/books/ko/</loc></url>
+  <url><loc>https://daddymi777.com/books/tc/</loc></url>
   <url><loc>https://daddymi777.com/concordance/</loc></url>
+  <url><loc>https://daddymi777.com/daily-motivational/</loc></url>
+  <url><loc>https://daddymi777.com/daily-motivational/en/</loc></url>
+  <url><loc>https://daddymi777.com/daily-motivational/ja/</loc></url>
+  <url><loc>https://daddymi777.com/daily-motivational/ko/</loc></url>
+  <url><loc>https://daddymi777.com/daily-motivational/tc/</loc></url>
+  <url><loc>https://daddymi777.com/daily-verse/2026-12-24-psalm-51-17/</loc></url>
+  <url><loc>https://daddymi777.com/daily-verse/2026-12-25-matthew-1-21/</loc></url>
+  <url><loc>https://daddymi777.com/daily-verse/2026-12-26-colossians-3-23/</loc></url>
+  <url><loc>https://daddymi777.com/en/</loc></url>
+  <url><loc>https://daddymi777.com/en/about/</loc></url>
+  <url><loc>https://daddymi777.com/en/hotel/</loc></url>
+  <url><loc>https://daddymi777.com/en/investors/</loc></url>
+  <url><loc>https://daddymi777.com/en/medical/</loc></url>
+  <url><loc>https://daddymi777.com/en/voice-agent/</loc></url>
+  <url><loc>https://daddymi777.com/gospel-wisdom/</loc></url>
+  <url><loc>https://daddymi777.com/gospel-wisdom/birthday-light/</loc></url>
+  <url><loc>https://daddymi777.com/gospel-wisdom/dian-deng/</loc></url>
+  <url><loc>https://daddymi777.com/gospel-wisdom/mixi/</loc></url>
+  <url><loc>https://daddymi777.com/gospel-wisdom/theme-en/</loc></url>
+  <url><loc>https://daddymi777.com/gospel-wisdom/theme-zh/</loc></url>
+  <url><loc>https://daddymi777.com/history-drama/</loc></url>
+  <url><loc>https://daddymi777.com/history-drama/chen-qiuju/</loc></url>
+  <url><loc>https://daddymi777.com/history-drama/chen-qiuju/en/</loc></url>
+  <url><loc>https://daddymi777.com/history-drama/chen-qiuju/ja/</loc></url>
+  <url><loc>https://daddymi777.com/history-drama/chen-qiuju/ko/</loc></url>
+  <url><loc>https://daddymi777.com/history-drama/chen-qiuju/tc/</loc></url>
+  <url><loc>https://daddymi777.com/history-drama/en/</loc></url>
+  <url><loc>https://daddymi777.com/history-drama/ja/</loc></url>
+  <url><loc>https://daddymi777.com/history-drama/ko/</loc></url>
+  <url><loc>https://daddymi777.com/history-drama/tc/</loc></url>
+  <url><loc>https://daddymi777.com/hotel/</loc></url>
+  <url><loc>https://daddymi777.com/investors/</loc></url>
+  <url><loc>https://daddymi777.com/ja/</loc></url>
+  <url><loc>https://daddymi777.com/ja/about/</loc></url>
+  <url><loc>https://daddymi777.com/ja/hotel/</loc></url>
+  <url><loc>https://daddymi777.com/ja/investors/</loc></url>
+  <url><loc>https://daddymi777.com/ja/medical/</loc></url>
+  <url><loc>https://daddymi777.com/ja/voice-agent/</loc></url>
+  <url><loc>https://daddymi777.com/ko/</loc></url>
+  <url><loc>https://daddymi777.com/ko/about/</loc></url>
+  <url><loc>https://daddymi777.com/ko/hotel/</loc></url>
+  <url><loc>https://daddymi777.com/ko/investors/</loc></url>
+  <url><loc>https://daddymi777.com/ko/medical/</loc></url>
+  <url><loc>https://daddymi777.com/ko/voice-agent/</loc></url>
+  <url><loc>https://daddymi777.com/lives-of-light/</loc></url>
+  <url><loc>https://daddymi777.com/lives-of-light/arnold-schwarzenegger/</loc></url>
+  <url><loc>https://daddymi777.com/lives-of-light/arnold-schwarzenegger/en/</loc></url>
+  <url><loc>https://daddymi777.com/lives-of-light/arnold-schwarzenegger/ja/</loc></url>
+  <url><loc>https://daddymi777.com/lives-of-light/arnold-schwarzenegger/ko/</loc></url>
+  <url><loc>https://daddymi777.com/lives-of-light/arnold-schwarzenegger/tc/</loc></url>
+  <url><loc>https://daddymi777.com/lives-of-light/en/</loc></url>
+  <url><loc>https://daddymi777.com/lives-of-light/ja/</loc></url>
+  <url><loc>https://daddymi777.com/lives-of-light/ko/</loc></url>
+  <url><loc>https://daddymi777.com/lives-of-light/tc/</loc></url>
+  <url><loc>https://daddymi777.com/medical/</loc></url>
+  <url><loc>https://daddymi777.com/music/archive/</loc></url>
+  <url><loc>https://daddymi777.com/music/archive/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/archive/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/archive/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/archive/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/archive/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/archive/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/archive/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/archive/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/archive/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/gallery/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/gallery/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/gallery/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/gallery/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/gallery/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/michu/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/archive/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/archive/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/archive/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/archive/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/archive/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/gallery/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/gallery/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/gallery/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/gallery/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/gallery/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/rest-beneath-the-stars/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/rest-beneath-the-stars/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/rest-beneath-the-stars/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/rest-beneath-the-stars/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/rest-beneath-the-stars/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/starlit-night/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/starlit-night/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/starlit-night/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/starlit-night/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/starlit-night/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/miyo/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx002/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx002/archive/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx002/archive/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx002/archive/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx002/archive/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx002/archive/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx002/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx002/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx002/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx002/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx003/archive/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx003/archive/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx003/archive/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx003/archive/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx003/archive/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx005/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx005/archive/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx005/archive/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx005/archive/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx005/archive/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx005/archive/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx005/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx005/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx005/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx005/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx011/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx011/archive/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx011/archive/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx011/archive/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx011/archive/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx011/archive/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx011/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx011/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx011/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx011/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx012/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx012/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx012/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx012/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx012/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx013/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx013/archive/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx013/archive/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx013/archive/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx013/archive/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx013/archive/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx013/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx013/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx013/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx013/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx014/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx014/archive/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx014/archive/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx014/archive/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx014/archive/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx014/archive/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx014/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx014/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx014/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx014/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx015/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx015/archive/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx015/archive/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx015/archive/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx015/archive/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx015/archive/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx015/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx015/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx015/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx015/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx016/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx016/archive/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx016/archive/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx016/archive/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx016/archive/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx016/archive/tc/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx016/en/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx016/ja/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx016/ko/</loc></url>
+  <url><loc>https://daddymi777.com/music/mx016/tc/</loc></url>
+  <url><loc>https://daddymi777.com/preview-home-hero-fix/</loc></url>
+  <url><loc>https://daddymi777.com/privacy/</loc></url>
+  <url><loc>https://daddymi777.com/privacy/en/</loc></url>
+  <url><loc>https://daddymi777.com/privacy/ja/</loc></url>
+  <url><loc>https://daddymi777.com/privacy/ko/</loc></url>
+  <url><loc>https://daddymi777.com/privacy/tc/</loc></url>
+  <url><loc>https://daddymi777.com/publications/</loc></url>
+  <url><loc>https://daddymi777.com/voice-agent/</loc></url>
+  <url><loc>https://daddymi777.com/zh-hans/</loc></url>
+  <url><loc>https://daddymi777.com/zh-hans/voice-agent/</loc></url>
+  <url><loc>https://daddymi777.com/zh-hant/</loc></url>
+  <url><loc>https://daddymi777.com/zh-hant/about/</loc></url>
+  <url><loc>https://daddymi777.com/zh-hant/hotel/</loc></url>
+  <url><loc>https://daddymi777.com/zh-hant/investors/</loc></url>
+  <url><loc>https://daddymi777.com/zh-hant/medical/</loc></url>
+  <url><loc>https://daddymi777.com/zh-hant/voice-agent/</loc></url>
 </urlset>

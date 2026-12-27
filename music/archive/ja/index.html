@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta property="og:type" content="website">
+<meta property="og:title" content="試聴アーカイブ — 米老爸 Daddy Mi">
+<meta property="og:description" content="全曲の試聴アーカイブはここにあります——各曲の正式版とすべての試聴バージョンを開いて聴けます。">
+<meta property="og:url" content="https://daddymi777.com/music/archive/ja/">
+<meta property="og:image" content="https://daddymi777.com/music/mx005/share-s7b.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="試聴アーカイブ — 米老爸 Daddy Mi">
+<meta name="twitter:description" content="全曲の試聴アーカイブはここにあります——各曲の正式版とすべての試聴バージョンを開いて聴けます。">
+<meta name="twitter:image" content="https://daddymi777.com/music/mx005/share-s7b.jpg">
+<title>試聴アーカイブ — 米老爸 Daddy Mi</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<style>
+  :root{
+    /* Ink & Light palette, aligned with portal.css (boss 2026-11-11) */
+    --ink:#1E2A38; --ink-soft:#45536A; --muted:#7E8698; --gold:#C9A227;
+    --gold-deep:#8A6D1F; --gold-soft:#E9D48A; --rice:#F8F4EA; --rice-deep:#F3EDDD;
+    --hairline:#E0D7BE; --paper:#FFFDF6; --card:rgba(255,255,255,.66);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Hiragino Mincho ProN","Hiragino Mincho Pro","Yu Mincho","YuMincho","Noto Serif JP",Georgia,serif;
+    color:var(--ink);
+    background:
+      radial-gradient(120% 60% at 50% -6%, rgba(233,212,138,.55) 0%, rgba(233,212,138,0) 55%),
+      radial-gradient(90% 45% at 88% 22%, rgba(233,212,138,.30) 0%, rgba(233,212,138,0) 60%),
+      linear-gradient(180deg,#F8F4EA 0%,#F8F4EA 55%,#F3EDDD 100%);
+    min-height:100vh;
+  }
+  .brandmark{text-align:center;margin:0 0 6px}
+  .brandmark img{width:68px;height:68px}
+  .footmark{text-align:center;margin:0 0 10px}
+  .footmark img{width:46px;height:46px}
+  .wrap{max-width:640px;margin:0 auto;padding:34px 22px 30px;position:relative;z-index:1}
+  /* ————— hero ————— */
+  .hero{text-align:center;padding:8px 0 4px}
+  .hero svg{width:min(300px,76vw);height:auto;filter:drop-shadow(0 10px 24px rgba(201,162,39,.16))}
+  .pill{display:inline-block;margin-top:14px;padding:5px 16px;border:1.5px solid var(--gold);
+        color:var(--gold-deep);border-radius:999px;font-size:13.5px;letter-spacing:.28em;
+        background:rgba(255,255,255,.55)}
+  h1{font-size:41px;letter-spacing:.14em;font-weight:600;margin-top:16px;color:#1E2A38}
+  .subtitle{margin-top:9px;font-size:18.5px;letter-spacing:.34em;color:var(--gold-deep)}
+  .singer{margin-top:7px;font-size:13.5px;letter-spacing:.3em;color:var(--ink-soft)}
+  .story{margin:24px auto 4px;max-width:520px;font-size:15.5px;line-height:2.05;
+         color:#45536A;text-align:center}
+  .story b{color:var(--gold-deep);font-weight:600}
+  .rule{width:64px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);
+        margin:22px auto 0;border-radius:2px}
+  /* ————— player ————— */
+  .player{position:sticky;top:10px;z-index:40;margin:26px auto 6px;max-width:560px;
+          background:var(--card);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+          border:1px solid rgba(255,255,255,.85);border-radius:22px;
+          box-shadow:0 14px 34px rgba(30,42,56,.16);padding:16px 18px 13px}
+  .prow{display:flex;align-items:center;gap:15px}
+  #playBtn{flex:0 0 auto;width:58px;height:58px;border-radius:50%;border:none;cursor:pointer;
+    background:radial-gradient(circle at 32% 28%, #E9D48A, var(--gold) 58%, var(--gold-deep));
+    box-shadow:0 8px 20px rgba(201,162,39,.42), inset 0 1.5px 2px rgba(255,255,255,.55);
+    display:flex;align-items:center;justify-content:center;transition:transform .15s}
+  #playBtn:active{transform:scale(.94)}
+  #playBtn svg{width:24px;height:24px;fill:#fff}
+  .ptrack{flex:1}
+  .pbar{height:6px;border-radius:3px;background:rgba(201,162,39,.18);cursor:pointer;position:relative}
+  #pfill{height:100%;width:0%;border-radius:3px;background:linear-gradient(90deg,#E9D48A,var(--gold));position:relative}
+  #pfill::after{content:"";position:absolute;right:-6px;top:50%;transform:translateY(-50%);
+    width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--gold);
+    box-shadow:0 1px 5px rgba(30,42,56,.4)}
+  .ptime{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-soft);
+         margin-top:7px;letter-spacing:.12em;font-family:ui-monospace,Menlo,monospace}
+  .phint{text-align:center;font-size:12.5px;color:var(--ink-soft);letter-spacing:.22em;margin-top:9px}
+  /* ————— lyrics ————— */
+  .lyrics{max-width:560px;margin:14px auto 0;padding:6px 4px 10px}
+  .sec{text-align:center;font-size:12.5px;letter-spacing:.5em;color:var(--gold);
+       margin:30px 0 10px;font-weight:600}
+  .sec:first-child{margin-top:8px}
+  .line{font-size:18.5px;line-height:1.5;padding:7px 12px;margin:2px 0;border-radius:12px;
+        text-align:center;color:#7E8698;cursor:pointer;transition:all .45s ease}
+  .line.active{color:#8A6D1F;font-size:21.5px;font-weight:600;
+        background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.75),rgba(255,255,255,0));
+        text-shadow:0 1px 10px rgba(233,212,138,.55)}
+  .line.done{color:#45536A}
+  /* ————— making-of notes ————— */
+  .notes{max-width:560px;margin:38px auto 4px;background:var(--card);
+         backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+         border:1px solid rgba(255,255,255,.85);border-radius:22px;
+         box-shadow:0 14px 34px rgba(30,42,56,.13);padding:26px 26px 20px}
+  .notes h2{text-align:center;font-size:19px;letter-spacing:.5em;font-weight:600;color:#1E2A38}
+  .notes .nrule{width:52px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);
+         margin:13px auto 16px;border-radius:2px}
+  .notes p{font-size:14.5px;line-height:2.0;color:#45536A;margin-bottom:11px;text-align:justify}
+  .notes p b{color:var(--gold-deep);font-weight:600}
+  .credits{margin-top:15px;padding-top:13px;border-top:1px solid rgba(201,162,39,.22);
+         text-align:center;font-size:12.5px;line-height:2.0;letter-spacing:.14em;color:var(--ink-soft)}
+  /* ————— footer ————— */
+  footer{text-align:center;padding:34px 20px 40px;color:var(--ink-soft);position:relative;z-index:1}
+  .disclosure{font-size:12px;line-height:1.9;letter-spacing:.06em;max-width:520px;margin:0 auto}
+  .home{display:inline-block;margin-top:16px;color:var(--gold-deep);text-decoration:none;
+        font-size:14px;letter-spacing:.24em;border-bottom:1px solid rgba(201,162,39,.4);padding-bottom:2px}
+  .copy{margin-top:14px;font-size:12.5px;letter-spacing:.18em}
+  .langbar{display:flex;justify-content:flex-end;align-items:center;gap:7px;max-width:640px;margin:0 auto;padding:16px 22px 0;position:relative;z-index:30;flex-wrap:wrap}
+  .langbar a{font-size:13.5px;padding:5px 13px;border-radius:999px;color:var(--ink-soft);border:1px solid rgba(201,162,39,.35);text-decoration:none;background:rgba(255,255,255,.5)}
+  .langbar a.active{background:var(--gold);color:#fff;border-color:var(--gold);font-weight:700}
+  .langbar .langsep{color:rgba(30,42,56,.35);font-size:12px}
+/*mx005-nav-fix-2026-11-10*/
+.langbar a{white-space:nowrap}
+.backbar{max-width:640px;margin:0 auto;padding:10px 22px 0;position:relative;z-index:30}
+.backbar a{display:inline-block;font-size:13.5px;padding:5px 13px;border-radius:999px;color:var(--ink-soft);border:1px solid rgba(201,162,39,.35);text-decoration:none;background:rgba(255,255,255,.55)}
+@media (max-width:560px){.langbar{flex-wrap:nowrap;gap:4px;padding:14px 12px 0}.langbar a{font-size:12px;padding:4px 8px}.langbar .langsep{display:none}.backbar{padding:10px 12px 0}}
+
+  /* ——— versions archive (carried from the version-index page) ——— */
+  .versions{max-width:560px;margin:6px auto 0}
+  .verh{text-align:center;font-size:20px;letter-spacing:.4em;font-weight:600;color:#1E2A38;margin:26px 0 6px}
+  .verintro{text-align:center;font-size:13.5px;line-height:1.9;color:var(--ink-soft);margin:0 10px 8px}
+  .vcard{background:var(--card);border:1px solid rgba(201,162,39,.25);border-radius:16px;padding:18px 18px 14px;margin:18px 0;box-shadow:0 6px 22px rgba(30,42,56,.08);text-align:left}
+  .vhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;margin-bottom:6px}
+  .vname{font-size:19px;color:var(--gold-deep);font-weight:700;letter-spacing:.04em}
+  .vdate{font-size:13px;color:var(--ink-soft);letter-spacing:.12em}
+  .vdur{font-size:13px;color:var(--ink-soft)}
+  .badge{font-size:12px;color:#fff;background:var(--gold);border-radius:999px;padding:2.5px 10px;letter-spacing:.14em}
+  .badge.dim{background:#7E8698}
+  .vnote{font-size:14.5px;line-height:1.85;color:var(--ink);margin:4px 0 10px}
+  .vnote .warn{color:var(--gold-deep)}
+  .vcard audio{width:100%;height:40px}
+  .pagelink{display:inline-block;margin-top:10px;color:var(--gold-deep);font-size:14.5px;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:1px;letter-spacing:.08em}
+</style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
+</head>
+<body>
+<style>.w1663nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;align-items:center;padding:12px 16px 10px;max-width:1100px;margin:0 auto;font-size:14.5px;line-height:1.5}.w1663nav a{color:inherit;text-decoration:none;white-space:nowrap;opacity:.92}.w1663nav a:hover{text-decoration:underline}</style>
+<nav class="nav w1663nav">
+    <a href="/gospel-wisdom/?lang=ja">デボーション</a>
+    <a href="/gospel-wisdom/mixi/?lang=ja">Mi Xi</a>
+    <a href="/daily-motivational/ja/">デイリー・モチベーション</a>
+    <a href="/lives-of-light/ja/">Lives of Light</a>
+    <a href="/books/at-your-command/ja/">At Your Command</a>
+    <a href="/history-drama/ja/">歴史ドラマ</a>
+    <a href="/publications/">動画ライブラリ</a>
+    <a href="/music/archive/ja/">試聴アーカイブ</a>
+    <a href="/album/gallery/ja/">ギャラリー</a>
+    <a href="#community">コミュニティ</a>
+    <a href="/ja/hotel/">ホテルアパートメント</a>
+    <a href="/ja/investors/">ブランドと提携</a>
+    <a href="/ja/medical/">医療</a>
+    <a href="/ja/voice-agent/">音声エージェント</a>
+    <a href="/ja/about/">Daddy Miについて</a>
+  </nav>
+<div class="langbar" role="group" aria-label="Language"><a href="/music/archive/">简体</a><span class="langsep">|</span><a href="/music/archive/tc/">繁體</a><span class="langsep">|</span><a href="/music/archive/en/">English</a><span class="langsep">|</span><a href="/music/archive/ja/" class="active" aria-current="true">日本語</a><span class="langsep">|</span><a href="/music/archive/ko/">한국어</a></div>
+<div class="backbar"><a href="/music/ja/">← 全曲一覧</a></div>
+<div class="wrap">
+  <div class="brandmark"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"></a></div>
+  <div class="hero">
+    <h1>試聴アーカイブ</h1>
+    <p class="story">全曲の試聴アーカイブはここにあります——各曲の正式版とすべての試聴バージョンを開いて聴けます。</p>
+  </div>
+</div>
+
+<div class="wrap" style="padding-top:2px">
+  <section id="versions" class="versions">
+  <h2 class="verh">全曲 · 試聴アーカイブ</h2>
+  <p class="verintro">アルバム順に並んでいます——各曲の正式版ページ、または試聴アーカイブを開けます。</p>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">《在你话语里，天亮了》</span><span class="badge">公開中</span></div>
+    <p class="vnote">Gospel Wisdom の中国語テーマソング——あなたの言葉の中で、夜が明けます。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/gospel-wisdom/theme-zh/song.mp3" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/gospel-wisdom/theme-zh/">この曲のページを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">A Little More Like Light</span><span class="badge">公開中</span></div>
+    <p class="vnote">Gospel Wisdom の英語テーマソング——一日ごとに、少しずつ光に近づけますように。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/gospel-wisdom/theme-en/song.mp3" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/gospel-wisdom/theme-en/">この曲のページを開く →</a>
+    <a class="pagelink" href="/music/mx002/ja/">MV正式版ページを開く →</a>
+    <a class="pagelink" href="/music/mx002/archive/ja/">試聴アーカイブを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">《換我們為妳點燈》</span><span class="badge">公開中</span></div>
+    <p class="vnote">三姑に捧げる歌——幼い頃、私たちのために灯をともしてくれた人へ。今度は私たちが、彼女のために灯をともします。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/gospel-wisdom/dian-deng/song.mp3" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/gospel-wisdom/dian-deng/">この曲のページを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">《愿你心里有光》</span><span class="badge">公開中</span></div>
+    <p class="vnote">誕生日の歌——あなたの心に光がありますように。どれほど遠い道でも、光が寄り添いますように。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/gospel-wisdom/birthday-light/song.mp3" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/gospel-wisdom/birthday-light/">この曲のページを開く →</a>
+    <a class="pagelink" href="/music/mx003/archive/ja/">試聴アーカイブを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">『灯下擂茶』</span><span class="badge">第5曲 · 公開中</span></div>
+    <p class="vnote">副題「ありがとう、お母さん」——母に贈る感謝の歌。2026-11-11 に正式リリース。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/music/mx005/v4/song.mp3" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/music/mx005/ja/">この曲の正式版ページを開く →</a>
+    <a class="pagelink" href="/music/mx005/archive/ja/">試聴アーカイブを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">《等你等到天光》</span><span class="badge">公開中</span></div>
+    <p class="vnote">広東語の歌——深圳の夜の雨の中、彼女は灯りを守り、彼が夜明けまで歩くのを待ちます。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/music/mx011/v1/track6-take1.mp3" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/music/mx011/ja/">この曲のページを開く →</a>
+    <a class="pagelink" href="/music/mx011/archive/ja/">試聴アーカイブを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">《你留下的光》</span><span class="badge">公開中</span></div>
+    <p class="vnote">彼女はすべての光を持ち去らなかった——黄昏の光は、今も彼の肩に落ちています。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/music/mx012/song.mp3" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/music/mx012/ja/">この曲のページを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">《未见，仍相信》</span><span class="badge">公開中</span></div>
+    <p class="vnote">信仰の歌——まだ見ていなくても、信じている。谷の中にいても信仰を失わない人のために。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/music/mx013/song.mp3" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/music/mx013/ja/">この曲のページを開く →</a>
+    <a class="pagelink" href="/music/mx013/archive/ja/">試聴アーカイブを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">《留在心里的平安》</span><span class="badge">公開中</span></div>
+    <p class="vnote">平安の歌——イエスが残してくださった平安は、夜の中の灯火。世界が騒がしくても、心はさまよわなくていい。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/music/mx014/song.mp3" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/music/mx014/ja/">この曲のページを開く →</a>
+    <a class="pagelink" href="/music/mx014/archive/ja/">試聴アーカイブを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">《心流》</span><span class="badge">公開中</span></div>
+    <p class="vnote">アルバム最終曲——光を追わなくていい、私はすでに光の中にいる。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/music/mx015/song.mp3" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/music/mx015/ja/">この曲のページを開く →</a>
+    <a class="pagelink" href="/music/mx015/archive/ja/">試聴アーカイブを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">《先在心里相遇》</span><span class="badge">公開中</span></div>
+    <p class="vnote">愛の歌——海を隔て、画面を隔て、先に心の中で出会う。信じさえすれば、きっと叶う。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/music/mx016/song.mp3" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/music/mx016/ja/">この曲のページを開く →</a>
+    <a class="pagelink" href="/music/mx016/archive/ja/">試聴アーカイブを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">米悠 Mi Yo</span><span class="badge">新メンバー</span></div>
+    <p class="vnote">星明かりの奥で、心を休めよう。ミーシーが率いる音楽ファミリーの二人目の歌手。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/music/miyo/rest-beneath-the-stars/mv-v2.mp4" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/music/miyo/ja/">ミーヨーに会う →</a>
+    <a class="pagelink" href="/music/miyo/archive/ja/">試聴アーカイブを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">米初 Mi Chu</span><span class="badge">新メンバー</span></div>
+    <p class="vnote">「初」は初心——どの歌も、初めての出会い。音楽ファミリー三人目の歌手。デビューシングル『一緒に歩いてきた道』制作中。</p>
+    <audio controls preload="none" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/music/michu/voice/style-bright-soprano-v2.mp3" controlsList="nodownload"></audio>
+    <a class="pagelink" href="/music/michu/ja/">ミーチューに会う →</a>
+    <a class="pagelink" href="/music/michu/archive/ja/">試聴アーカイブを開く →</a>
+  </div>
+
+<div class="vcard">
+    <div class="vhead"><span class="vname">動画ライブラリ · 全動画</span></div>
+    <p class="vnote">サイト全動画のコレクション（YouTube）——毎日の聖句、ポッドキャスト、曲の動画は動画ライブラリにあります。</p>
+    <a class="pagelink" href="/publications/">動画ライブラリを開く →</a>
+  </div>
+</section>
+</div>
+
+<footer>
+  <div class="footmark"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"></a></div>
+  <a class="home" href="/music/ja/">全曲一覧</a><br>
+  <a class="home" href="https://daddymi777.com/">ホームへ戻る</a>
+  <p class="copy">© 2026 米老爸 Daddy Mi</p>
+</footer>
+
+<script src="/assets/region-media-v1.js" defer></script>
+<script src="/assets/site-config.js"></script>
+</body>
+</html>
