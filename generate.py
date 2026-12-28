@@ -166,10 +166,10 @@ def human_label(r):
     return _strip_shorts(title)
 
 TYPE_DISP = {
-    "zh": {"Long": "長集", "Short (hook)": "Short · 鉤子", "Short (funnel)": "Short · 導入", "Short (sister cut)": "Short · 加剪（sister cut）", "Short": "Short", "MTV": "MTV", "Prayer": "禱告", "Short (short-hook)": "Short · 短鉤子", "Short (short-funnel)": "Short · 短導入", "Official Audio": "官方音頻"},
-    "hans": {"Long": "长集", "Short (hook)": "Short · 钩子", "Short (funnel)": "Short · 导入", "Short (sister cut)": "Short · 加剪（sister cut）", "Short": "Short", "MTV": "MTV", "Prayer": "祷告", "Short (short-hook)": "Short · 短钩子", "Short (short-funnel)": "Short · 短导入", "Official Audio": "官方音频"},
-    "hant": {"Long": "長集", "Short (hook)": "Short · 鉤子", "Short (funnel)": "Short · 導入", "Short (sister cut)": "Short · 加剪（sister cut）", "Short": "Short", "MTV": "MTV", "Prayer": "禱告", "Short (short-hook)": "Short · 短鉤子", "Short (short-funnel)": "Short · 短導入", "Official Audio": "官方音頻"},
-    "en": {"Long": "Long", "Short (hook)": "Short (hook)", "Short (funnel)": "Short (funnel)", "Short (sister cut)": "Short · Extra cut (sister cut)", "Short": "Short", "MTV": "MTV", "Prayer": "Prayer", "Short (short-hook)": "Short (short-hook)", "Short (short-funnel)": "Short (short-funnel)", "Official Audio": "Official Audio"},
+    "zh": {"Long": "長集", "Short (hook)": "Short", "Short (funnel)": "Short", "Short (sister cut)": "Short", "Short": "Short", "MTV": "MTV", "Prayer": "禱告", "Short (short-hook)": "Short", "Short (short-funnel)": "Short", "Official Audio": "官方音頻"},
+    "hans": {"Long": "长集", "Short (hook)": "Short", "Short (funnel)": "Short", "Short (sister cut)": "Short", "Short": "Short", "MTV": "MTV", "Prayer": "祷告", "Short (short-hook)": "Short", "Short (short-funnel)": "Short", "Official Audio": "官方音频"},
+    "hant": {"Long": "長集", "Short (hook)": "Short", "Short (funnel)": "Short", "Short (sister cut)": "Short", "Short": "Short", "MTV": "MTV", "Prayer": "禱告", "Short (short-hook)": "Short", "Short (short-funnel)": "Short", "Official Audio": "官方音頻"},
+    "en": {"Long": "Long", "Short (hook)": "Short", "Short (funnel)": "Short", "Short (sister cut)": "Short", "Short": "Short", "MTV": "MTV", "Prayer": "Prayer", "Short (short-hook)": "Short", "Short (short-funnel)": "Short", "Official Audio": "Official Audio"},
 }
 
 def type_label(r, view=None):
@@ -250,25 +250,19 @@ def status_label(r, view=None):
     return s.split("—")[0].strip()[:30]
 
 def disp(r):
-    am, asub = archive_disp(r)
     return {
         "label": human_label(r),
         "sub": _strip_shorts(r.get("title") or ""),
         "type_label": type_label(r),
-        "archive_main": am,
-        "archive_sub": asub,
         "status_label": status_label(r),
     }
 
 def disp_view(r, view):
-    am, asub = archive_disp(r, view)
     base = human_label(r)
     return {
         "label": label_for_view(base, r.get("language"), view),
         "sub": _strip_shorts(r.get("title") or ""),
         "type_label": type_label(r, view),
-        "archive_main": am,
-        "archive_sub": asub,
         "status_label": status_label(r, view),
     }
 
@@ -312,6 +306,12 @@ def block_title(series, lg, n, private=False):
 
 def main():
     PUBS, PRIV, UNV = load()
+    # W1710: internal production type variants are not public labels.
+    TYPE_PUBLIC = {"Short (hook)": "Short", "Short (funnel)": "Short",
+                   "Short (short-hook)": "Short", "Short (short-funnel)": "Short",
+                   "Short (sister cut)": "Short"}
+    for _r in PUBS:
+        _r["type"] = TYPE_PUBLIC.get(_r.get("type") or "", _r.get("type") or "")
     from collections import Counter
     plat_counts = Counter(r["platform"] for r in PUBS)
     series_counts = Counter(r["series"] for r in PUBS)
@@ -323,41 +323,27 @@ def main():
 
     # ---------------- PUBLICATIONS.md ----------------
     def md_table(rows):
-        out = ["| 發布 | 標題 | 類型 | 播放清單 | 存檔 | 狀態 | ID |",
-               "|---|---|---|---|---|---|---|"]
+        out = ["| 發布 | 標題 | 類型 | 播放清單 | 狀態 | ID |",
+               "|---|---|---|---|---|---|"]
         for r in rows:
             d = disp(r)
             title_cell = f"[{d['label']}]({r['url']})" if r.get("url") else d["label"]
             if d["sub"] and d["sub"] != d["label"]:
                 title_cell += f"<br><sub>{d['sub']}</sub>"
-            arch = d["archive_main"] + (f" · {d['archive_sub']}" if d["archive_sub"] else "")
-            out.append("| {published} | {title} | {typ} | {playlist} | {arch} | {status} | `{nid}` |".format(
+            out.append("| {published} | {title} | {typ} | {playlist} | {status} | `{nid}` |".format(
                 published=r["published"], title=title_cell, typ=d["type_label"],
-                playlist=r["playlist"] or "—", arch=arch, status=d["status_label"], nid=r["native_id"]))
+                playlist=r["playlist"] or "—", status=d["status_label"], nid=r["native_id"]))
         return "\n".join(out)
 
     md = []
     md.append("# Publications — full tables (no-JS fallback)\n")
     md.append("Generated from `publications.yaml` by `generate.py` — do not hand-edit. "
               f"Live, filterable version: {BASE}\n")
-    md.append(f"**{len(PUBS)} public videos** · {len(PRIV)} replaced/private versions · "
+    md.append(f"**{len(PUBS)} public videos** · "
               + " · ".join(f"{s}: {series_counts[s]}" for s in series_list) + "\n")
     for s, lg, rows in group_blocks(PUBS):
         md.append(f"\n## {block_title(s, lg, len(rows))}\n")
         md.append(md_table(rows))
-    if PRIV:
-        md.append(f"\n## Replaced / Private versions ({len(PRIV)})\n")
-        md.append("Same productions, kept for the record — not public.\n")
-        for s, lg, rows in group_blocks(PRIV):
-            md.append(f"\n### {block_title(s, lg, len(rows), private=True)}\n")
-            md.append(md_table(rows))
-    if UNV:
-        md.append("\n## Unverified / pending\n")
-        for u in UNV:
-            if 'item' in u:
-                md.append(f"- **{u['item']}** — {u['reason']} Next: {u['action']}")
-            else:
-                md.append(f"- **{u.get('title', u.get('native_id', 'untitled'))}** — registered, pending verification. {u.get('url', '')}")
     md.append("")
     open("PUBLICATIONS.md", "w", encoding="utf-8").write("\n".join(md))
 
@@ -424,22 +410,22 @@ def main():
 <style>
   :root { --ink:#1c2430; --mut:#5b6675; --line:#dfe3ea; --gold:#C9A764; --bg:#f7f4ec; }
   * { box-sizing: border-box; }
-  body { margin:0; font-family:-apple-system, "Helvetica Neue", Arial, "PingFang TC", "Microsoft JhengHei", sans-serif; color:var(--ink); background:#fff; }
-  header { background:#0B1220; color:#F7F4EC; padding:20px 16px 16px; }
+  body { margin:0; color:var(--ink); background:var(--bg); }
+  header { background:var(--bg); color:var(--ink); padding:20px 16px 16px; border-bottom:1px solid var(--line); }
   header h1 { margin:0 0 4px; font-size:22px; }
-  header p { margin:0; color:#cdbf9f; font-size:13px; }
+  header p { margin:0; color:var(--mut); font-size:13px; }
   .langbar { display:flex; gap:8px; align-items:center; margin-top:12px; }
-  .langbar button { font:inherit; font-size:13px; padding:4px 13px; border-radius:999px; cursor:pointer; background:transparent; color:#cdbf9f; border:1px solid #2c3c5f; }
-  .langbar button.active { background:#C9A764; color:#0B1220; border-color:#C9A764; font-weight:700; }
+  .langbar button { font:inherit; font-size:13px; padding:4px 13px; border-radius:999px; cursor:pointer; background:#fff; color:var(--ink); border:1px solid var(--line); }
+  .langbar button.active { background:#C9A764; color:#1c2430; border-color:#C9A764; font-weight:700; }
   .langbar a.langlink { font-size:13px; padding:4px 13px; border-radius:999px; color:#cdbf9f; border:1px solid #2c3c5f; text-decoration:none; }
   .langbar { flex-wrap:wrap; }
   .langbar button, .langbar a.langlink { white-space:nowrap; flex:none; }
   @media (max-width:560px) { .langbar { gap:5px; } .langbar button, .langbar a.langlink { font-size:12px; padding:4px 9px; } .langbar .langsep { display:none; } }
   .langsep { color:#5b6675; font-size:13px; }
   .counts { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
-  .chip { background:#16213a; border:1px solid #2c3c5f; border-radius:999px; padding:4px 10px; font-size:12.5px; }
-  .chip b { color:var(--gold); }
-  .controls { position:sticky; top:0; background:#fff; border-bottom:1px solid var(--line); padding:10px 12px; display:flex; flex-wrap:wrap; gap:8px; z-index:5; }
+  .chip { background:#fff; border:1px solid var(--line); border-radius:999px; padding:4px 10px; font-size:12.5px; }
+  .chip b { color:#8a6d1f; }
+  .controls { position:sticky; top:0; background:var(--bg); border-bottom:1px solid var(--line); padding:10px 12px; display:flex; flex-wrap:wrap; gap:8px; z-index:5; }
   .controls select, .controls input { font-size:14px; padding:7px 8px; border:1px solid var(--line); border-radius:8px; }
   .controls input { flex:1 1 160px; }
   main { padding:6px 12px 30px; }
@@ -447,7 +433,7 @@ def main():
   table { width:100%; border-collapse:collapse; font-size:13.5px; table-layout:fixed; }
   th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; overflow-wrap:break-word; }
   th { color:var(--mut); font-weight:600; font-size:12px; }
-  td a { color:#1757a8; text-decoration:none; }
+  td a { color:#8a6d1f; text-decoration:none; }
   td a:hover { text-decoration:underline; }
   .lbl { font-size:14.5px; font-weight:600; line-height:1.35; }
   .sub { color:var(--mut); font-size:12px; margin-top:2px; line-height:1.4; }
@@ -458,7 +444,7 @@ def main():
   .status { font-size:12.5px; }
   .priv { background:var(--bg); }
   footer.sitefoot { text-align:center; color:var(--mut); font-size:12.5px; padding:16px 12px 26px; border-top:1px solid var(--line); }
-  footer.sitefoot a { color:#1757a8; text-decoration:none; }
+  footer.sitefoot a { color:#8a6d1f; text-decoration:none; }
   footer.sitefoot a:hover { text-decoration:underline; }
   .unv { background:#fdf6e3; border:1px solid #eadfc0; border-radius:10px; padding:10px 14px; margin-top:10px; font-size:13.5px; }
   col.c-title { width:auto; } col.c-date { width:96px; } col.c-type { width:104px; }
@@ -478,17 +464,13 @@ def main():
 <body>
 <header>
   <h1>米老爸 Daddy Mi — Publications Index</h1>
-  <p><span data-ui="tagline">Every video our production has published, in one place.</span> Data: publications.yaml · Updated __TODAY__</p>
+  <p><span data-ui="tagline">Every video our production has published, in one place.</span> · Updated __TODAY__</p>
   <div class="langbar" role="group" aria-label="Language">
     <button type="button" id="btn-zh-hans" onclick="gwSetLang('zh-hans')">简体</button>
     <span class="langsep">|</span>
     <button type="button" id="btn-zh-hant" onclick="gwSetLang('zh-hant')">繁體</button>
     <span class="langsep">|</span>
     <button type="button" id="btn-en" onclick="gwSetLang('en')">English</button>
-    <span class="langsep">|</span>
-    <a class="langlink" href="https://daddymi777.com/ja/">日本語</a>
-    <span class="langsep">|</span>
-    <a class="langlink" href="https://daddymi777.com/ko/">한국어</a>
   </div>
   <div class="counts">__CHIPS__</div>
   <div class="counts" style="margin-top:8px;"><span data-ui="musicLine">🎵 Mi Xi · Gospel Wisdom theme songs:</span>
@@ -556,18 +538,16 @@ function row(r, priv) {
   const d = r.disp[dispKey()] || r.disp.en;
   const labelHtml = r.url ? '<a href="'+r.url+'" target="_blank" rel="noopener">'+escapeHtml(d.label)+'</a>' : escapeHtml(d.label);
   const subHtml = (d.sub && d.sub !== d.label) ? '<div class="sub">'+escapeHtml(d.sub)+'</div>' : '';
-  const pendCls = (/待存|Not archived/.test(d.archive_main)) ? ' class="pend"' : '';
   return '<tr'+(priv?' class="priv"':'')+'>'
     + '<td><div class="lbl">'+labelHtml+'</div>'+subHtml+'<div class="vid">ID '+escapeHtml(r.native_id)+'</div></td>'
     + '<td>'+r.published+'</td>'
     + '<td>'+escapeHtml(d.type_label)+'</td>'
     + '<td class="meta">'+escapeHtml(r.playlist||'—')+'</td>'
-    + '<td><span'+pendCls+'>'+escapeHtml(d.archive_main)+'</span>'+(d.archive_sub?'<div class="arch-sub">'+escapeHtml(d.archive_sub)+'</div>':'')+'</td>'
     + '<td class="status">'+escapeHtml(d.status_label)+'</td></tr>';
 }
 function tableHtml(rows, priv) {
-  return '<table><colgroup><col class="c-title"><col class="c-date"><col class="c-type"><col class="c-pl"><col class="c-arch"><col class="c-status"></colgroup>'
-    + '<thead><tr><th>'+curUI().thTitle+'</th><th>'+curUI().thPublished+'</th><th>'+curUI().thType+'</th><th>'+curUI().thPlaylist+'</th><th>'+curUI().thArchive+'</th><th>'+curUI().thStatus+'</th></tr></thead><tbody>'
+  return '<table><colgroup><col class="c-title"><col class="c-date"><col class="c-type"><col class="c-pl"><col class="c-status"></colgroup>'
+    + '<thead><tr><th>'+curUI().thTitle+'</th><th>'+curUI().thPublished+'</th><th>'+curUI().thType+'</th><th>'+curUI().thPlaylist+'</th><th>'+curUI().thStatus+'</th></tr></thead><tbody>'
     + rows.map(r=>row(r,priv)).join('') + '</tbody></table>';
 }
 function groupsOf(rows) {
@@ -583,13 +563,6 @@ function render() {
   groupsOf(PUBS.filter(match)).forEach(g=>{
     ["zh","en"].forEach(lg=>{ const rows = g[lg]; if(rows.length){ h += '<h2>'+escapeHtml(blockTitle(g.series, lg, rows.length, false))+'</h2>' + tableHtml(rows, false); } });
   });
-  const priv = PRIV.filter(match);
-  if (priv.length) {
-    h += '<h2>'+escapeHtml(curUI().privHead)+' ('+priv.length+')</h2>';
-    groupsOf(priv).forEach(g=>{
-      ["zh","en"].forEach(lg=>{ const rows = g[lg]; if(rows.length){ h += '<h2>'+escapeHtml(blockTitle(g.series, lg, rows.length, true))+'</h2>' + tableHtml(rows, true); } });
-    });
-  }
   if (!h) h = '<p class="meta">'+escapeHtml(curUI().noMatch)+'</p>';
   $('list').innerHTML = h;
 }
@@ -645,16 +618,8 @@ window.gwApplyLang();
     chips = [f"<span class='chip'><b>{len(PUBS)}</b> <span data-ui='publicVideos'>public videos</span></span>"]
     chips += [f"<span class='chip'><span data-chip-plat='{html.escape(p)}'>{html.escape(p)}</span>: <b>{plat_counts[p]}</b></span>" for p in platforms]
     chips += [f"<span class='chip'><span data-chip-series='{html.escape(s)}'>{html.escape(s)}</span>: <b>{series_counts[s]}</b></span>" for s in series_list]
-    chips.append(f"<span class='chip'><b>{len(PRIV)}</b> <span data-ui='replacedPrivate'>replaced/private</span></span>")
 
     unv_html = ""
-    if UNV:
-        def _unv_item(u):
-            if 'item' in u:
-                return f"<p><b>{html.escape(u['item'])}</b> — {html.escape(u['reason'])} Next: {html.escape(u['action'])}</p>"
-            return f"<p><b>{html.escape(u.get('title', u.get('native_id', 'untitled')))}</b> — registered, pending verification. {html.escape(u.get('url', ''))}</p>"
-        items = "".join(_unv_item(u) for u in UNV)
-        unv_html = f"<h2 id='unvTitle'>Unverified / pending</h2><div class='unv'>{items}</div>"
 
     html_doc = (html_doc
         .replace("__TODAY__", today)
@@ -669,14 +634,14 @@ window.gwApplyLang();
         .replace("__PLAT_DISP__", json.dumps(PLAT_DISP, ensure_ascii=False))
         .replace("__LANG_DISP__", json.dumps(LANG_DISP, ensure_ascii=False))
         .replace("__PUBS_JSON__", embed(PUBS))
-        .replace("__PRIV_JSON__", embed(PRIV)))
+        .replace("__PRIV_JSON__", "[]"))
     # /publications/ variant: the same document with a back-link bar
     # after <body>. All internal references are root-absolute (site
     # standard, docs/SITE-STANDARDS.md), so no path patching is needed.
     pubs_doc = html_doc.replace(
         "<body>",
         "<body>\n"
-        '<div class="site-chrome">\n<div class="wrap">\n  <div class="topbar">\n    <div class="brand">米老爸 Daddy Mi</div>\n    <div class="langswitch"><span class="cur" aria-current="true">简体</span><a href="/zh-hant/">繁體</a><a href="/en/">English</a><a href="/ja/">日本語</a><a href="/ko/">한국어</a></div>\n  </div>\n  <nav class="nav">\n    <a href="/gospel-wisdom/?lang=zh-hans">灵修</a>\n    <a href="/gospel-wisdom/mixi/?lang=zh-hans">米曦</a>\n    <a href="/daily-motivational/">每日激励</a>\n    <a href="/lives-of-light/">人生有望</a>\n    <a href="/books/at-your-command/">听你号令</a>\n    <a href="/history-drama/">历史人物短剧</a>\n    <a href="/publications/">视频库</a>\n    <a href="/music/archive/">试听存档</a>\n    <a href="/album/gallery/">画册</a>\n    <a href="/#community">社区</a>\n    <a href="/hotel/">酒店公寓</a>\n    <a href="/investors/">品牌与合作</a>\n    <a href="/medical/">医疗体系</a>\n    <a href="/voice-agent/">智能语音</a>\n    <a href="/about/">关于米老爸</a>\n  </nav>\n</div>\n</div>'
+        '<div class="site-chrome">\n<div class="wrap">\n  <div class="topbar">\n    <a class="brand" href="/">米老爸 Daddy Mi</a>\n    <div class="langswitch"><span class="cur" aria-current="true">简体</span><a href="/zh-hant/">繁體</a><a href="/en/">English</a><a href="/ja/">日本語</a><a href="/ko/">한국어</a></div>\n  </div>\n  <nav class="nav">\n    <a href="/gospel-wisdom/?lang=zh-hans">灵修</a>\n    <a href="/gospel-wisdom/mixi/?lang=zh-hans">米曦</a>\n    <a href="/daily-motivational/">每日激励</a>\n    <a href="/lives-of-light/">人生有望</a>\n    <a href="/books/at-your-command/">听你号令</a>\n    <a href="/history-drama/">历史人物短剧</a>\n    <a href="/publications/">视频库</a>\n    <a href="/music/archive/">试听存档</a>\n    <a href="/album/gallery/">画册</a>\n    <a href="/community/">社区</a>\n    <a href="/hotel/">酒店公寓</a>\n    <a href="/investors/">品牌与合作</a>\n    <a href="/medical/">医疗体系</a>\n    <a href="/voice-agent/">智能语音</a>\n    <a href="/about/">关于米老爸</a>\n  </nav>\n</div>\n</div>'
         '<div style="max-width:1100px;margin:0 auto;padding:12px 16px 0;">'
         '<a href="/" style="color:#8a6d1f;text-decoration:none;font-size:14px;">'
         "← 返回米老爸首页</a></div>",
