@@ -90,6 +90,24 @@
     .backbar{padding:10px 12px 0;}
     .sitehead{padding:10px 12px 0;}
   }
+
+.aj-rule{height:2px; background:linear-gradient(90deg,transparent,var(--accent),transparent); opacity:.55; margin:4px 0 18px;}
+.aj-progress{color:var(--muted); font-size:14.5px; margin:-2px 0 14px;}
+.aj-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+.aj-card{display:block; text-decoration:none; color:var(--ink); border-radius:10px; padding:8px 8px 10px;}
+.aj-card img{width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; display:block; border-radius:6px; border:1px solid var(--line); transition:transform .25s ease, filter .25s ease;}
+a.aj-card:hover img{filter:brightness(1.07); transform:translateY(-2px);}
+a.aj-card:hover .aj-title{text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:3px;}
+.aj-card:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
+.aj-num{display:block; margin-top:10px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:700;}
+.aj-title{display:block; font-size:16.5px; line-height:1.45; margin-top:2px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;}
+.aj-kind{display:block; color:var(--muted); font-size:13.5px; margin-top:2px;}
+.aj-current{background:var(--badge-bg); border:1px solid var(--accent);}
+.aj-current img{border-color:var(--accent);}
+.aj-here{display:inline-block; margin-top:6px; font-size:12.5px; letter-spacing:.08em; color:var(--accent-dark); font-weight:700;}
+.aj-utility{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:26px;}
+@media (max-width:719px){ .aj-grid{grid-template-columns:repeat(2,1fr); gap:16px;} }
+@media (prefers-reduced-motion:reduce){ .aj-card img{transition:none;} a.aj-card:hover img{transform:none;} }
 </style>
 <link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
@@ -225,11 +243,88 @@
 노래 米曦 Mi Xi
 제작 Amani Team</div>
   </section>
-  <div class="aj-utility">
-    <a class="btn secondary" href="/gospel-wisdom/mixi/">米曦 만나기 · 가수 페이지</a>
-    <a class="btn secondary" href="/music/">전체 곡 · All Songs</a>
-    <a class="btn secondary" href="https://daddymi777.com/">홈 · Home</a>
-  </div>
+  <section class="aj-zone">
+      <div class="aj-rule" aria-hidden="true"></div>
+      <h2>앨범의 여정 · The Album Journey</h2>
+      <p class="aj-progress">공개 완료 1–11번 곡 · Songs 1–11 released</p>
+      <div class="aj-grid">
+      <a class="aj-card" href="/gospel-wisdom/theme-zh/">
+<img src="/gospel-wisdom/album-thumbs/song1-mixi.webp" alt="米曦 Mi Xi" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 01</span>
+        <span class="aj-title">《在你话语里，天亮了》</span>
+        <span class="aj-kind">중국어 테마송</span>
+      </a>
+      <a class="aj-card" href="/gospel-wisdom/theme-en/">
+<img src="/gospel-wisdom/album-thumbs/song2-mixi.webp" alt="米曦 Mi Xi" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 02</span>
+        <span class="aj-title">A Little More Like Light</span>
+        <span class="aj-kind">영어 테마송</span>
+      </a>
+      <a class="aj-card" href="/gospel-wisdom/dian-deng/">
+<img src="/gospel-wisdom/album-thumbs/song3-mixi.webp" alt="米曦 Mi Xi" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 03</span>
+        <span class="aj-title">《换我们为妳点灯》</span>
+        <span class="aj-kind">감사의 싱글</span>
+      </a>
+      <a class="aj-card" href="/gospel-wisdom/birthday-light/">
+<img src="/gospel-wisdom/album-thumbs/song4-mixi.webp" alt="米曦 Mi Xi" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 04</span>
+        <span class="aj-title">《愿你心里有光》</span>
+        <span class="aj-kind">생일 축하곡</span>
+      </a>
+      <a class="aj-card" href="/music/mx005/ko/">
+<img src="/gospel-wisdom/album-thumbs/song5.jpg" alt="흰 드레스를 입은 Mi Xi 정면" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 05</span>
+        <span class="aj-title">《등불 아래 레이차》</span>
+        <span class="aj-kind">어머니께 드리는 감사의 노래</span>
+      </a>
+      <a class="aj-card" href="/music/mx011/ko/">
+<img src="/gospel-wisdom/album-thumbs/song6-mixi.webp" alt="米曦 · 새벽의 기도" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 06</span>
+        <span class="aj-title">《等你等到天光》</span>
+        <span class="aj-kind">광둥어 노래</span>
+      
+      </a>
+      <a class="aj-card" href="/music/mx012/">
+<img src="/gospel-wisdom/album-thumbs/song7-mixi.webp" alt="米曦 · 황혼의 빛" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 07</span>
+        <span class="aj-title">《你留下的光》</span>
+        <span class="aj-kind">추모의 노래</span>
+      </a>
+<div class="aj-card aj-current" aria-current="page">
+<img src="/gospel-wisdom/album-thumbs/song8-mixi.webp" alt="米曦 · 새벽의 창가" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 08</span>
+        <span class="aj-title">《未见，仍相信》</span>
+        <span class="aj-kind">믿음의 노래</span>
+        <span class="aj-here">이 페이지 · This page</span>
+      </div>
+<a class="aj-card" href="/music/mx014/ko/">
+<img src="/gospel-wisdom/album-thumbs/song9-mixi.webp" alt="米曦 · 깊은 밤의 등불" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 09</span>
+        <span class="aj-title">《留在心里的平安》</span>
+        <span class="aj-kind">평안의 노래</span>
+      </a>
+<a class="aj-card" href="/music/mx015/ko/">
+<img src="/gospel-wisdom/album-thumbs/song10-mixi.webp" alt="米曦 · 강물이 바다로" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 10</span>
+        <span class="aj-title">《心流》</span>
+        <span class="aj-kind">앨범 피날레</span>
+      </a>
+      <a class="aj-card" href="/music/mx016/ko/">
+<img src="/gospel-wisdom/album-thumbs/song11-mixi.jpg" alt="米曦 · 처음 만난 날의 미소" width="480" height="480" loading="lazy">
+        <span class="aj-num">SONG 11</span>
+        <span class="aj-title">《先在心里相遇》</span>
+        <span class="aj-kind">사랑의 노래</span>
+      </a>
+      </div>
+      <div class="aj-utility">
+        <a class="btn secondary" href="/gospel-wisdom/mixi/">Mi Xi 만나기 · 아티스트 홈</a>
+        <a class="btn secondary" href="/gospel-wisdom/">Gospel Wisdom 매일 묵상</a>
+        <a class="btn secondary" href="/music/">전체 곡</a>
+        <a class="btn secondary" href="/album/gallery/ko/">앨범 화첩 · 갤러리</a>
+        <a class="btn secondary" href="https://daddymi777.com/">홈 · Home</a>
+      </div>
+    </section>
   <footer>
     <div class="footmark"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"></a></div>
     <p>믿음을 노래하는 곡 · 2026년 12월 15일 정식 발매.<br>문의:<a href="mailto:support@daddymi777.com">support@daddymi777.com</a></p>
