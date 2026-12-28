@@ -34,6 +34,7 @@ html[lang="ko"] { --serif-zh: "Noto Serif KR", "Nanum Myeongjo", "Batang", serif
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 96px; }
 body {
   margin: 0; background: var(--rice); color: var(--ink);
   font-family: var(--serif-latin); font-size: 18px; line-height: 1.8;
