@@ -303,3 +303,7 @@ footer a { color: var(--gold-text); }
 @media (max-width: 720px) {
   .pv-grid { grid-template-columns: 1fr; gap: 14px; }
 }
+
+/* ---------- standalone site chrome for content pages (W1704, 2026-12-27) ---------- */
+.site-chrome { background: var(--rice); border-bottom: 1px solid var(--hairline); }
+.site-chrome .wrap { padding-bottom: 14px; }
