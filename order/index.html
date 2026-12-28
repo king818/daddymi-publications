@@ -17,6 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png">
 <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="/portal.css">
 <style>
   /* ============================================================
      Color system — Ink & Light （水墨之光）, aligned with the main site.
@@ -117,6 +118,9 @@
   .langbar .langsep{color:rgba(69,83,106,.35);font-size:12px}
 .langbar a{white-space:nowrap}
 @media (max-width:560px){.langbar{flex-wrap:nowrap;gap:4px;padding:14px 12px 0}.langbar a{font-size:12px;padding:4px 8px}.langbar .langsep{display:none}h1{font-size:26px}.price{min-width:60px;font-size:21px}}
+
+/* W1710: chrome wrap follows portal.css, not the 640px content column */
+.site-chrome .wrap{max-width:var(--wrap-max,900px);padding:0 28px 14px}
 </style>
 <link rel="stylesheet" href="/assets/region-media-v1.css">
 </head>
