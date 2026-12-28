@@ -16,6 +16,10 @@
 <meta name="twitter:description" content="A free bilingual index of the verses Neville Goddard cites in his books and lectures, and where he cites them — every record verified against the primary text. 免费双语索引：内维尔引用过哪些经文、在哪本书/哪场讲座引用，逐条对原典核实。免費雙語索引：內維爾引用過哪些經文、在哪本書／哪場講座引用，逐條對原典核實。">
 <meta name="twitter:image" content="https://daddymi777.com/assets/share-home.jpg">
 <script>
+/* W1710: honor ?lang= — seed gw-lang before this page's detect() runs. */
+(function(){try{var q=new URLSearchParams(location.search).get('lang');var m={'zh':'zh-hans','zh-hans':'zh-hans','zh-hant':'zh-hant','en':'en','ja':'ja','ko':'ko'};if(q&&m[q]){localStorage.setItem('gw-lang',m[q]);}}catch(e){}})();
+</script>
+<script>
 (function () {
   var HTML_LANG = { 'zh-hans': 'zh-Hans', 'zh-hant': 'zh-Hant', 'en': 'en' };
   function detect() {
@@ -513,5 +517,43 @@
 </div>
 <script src="/assets/region-media-v1.js" defer></script>
 <script src="/assets/site-config.js"></script>
+
+<script>
+/* W1710: localize the portal chrome to this page's active language. */
+(function(){
+  var NAV = {"zh-hans": [["/gospel-wisdom/?lang=zh-hans", "灵修"], ["/gospel-wisdom/mixi/?lang=zh-hans", "米曦"], ["/daily-motivational/", "每日激励"], ["/lives-of-light/", "人生有望"], ["/books/at-your-command/", "听你号令"], ["/history-drama/", "历史人物短剧"], ["/publications/", "视频库"], ["/music/archive/", "试听存档"], ["/album/gallery/", "画册"], ["/community/", "社区"], ["/hotel/", "酒店公寓"], ["/investors/", "品牌与合作"], ["/medical/", "医疗体系"], ["/voice-agent/", "智能语音"], ["/about/", "关于米老爸"]], "zh-hant": [["/gospel-wisdom/?lang=zh-hant", "靈修"], ["/gospel-wisdom/mixi/?lang=zh-hant", "米曦"], ["/daily-motivational/tc/", "每日激勵"], ["/lives-of-light/tc/", "人生有望"], ["/books/at-your-command/tc/", "聽你號令"], ["/history-drama/tc/", "歷史人物短劇"], ["/publications/", "影片庫"], ["/music/archive/tc/", "試聽存檔"], ["/album/gallery/tc/", "畫冊"], ["/zh-hant/community/", "社區"], ["/zh-hant/hotel/", "酒店公寓"], ["/zh-hant/investors/", "品牌與合作"], ["/zh-hant/medical/", "醫療體系"], ["/zh-hant/voice-agent/", "智能語音"], ["/zh-hant/about/", "關於米老爸"]], "en": [["/gospel-wisdom/?lang=en", "Devotionals"], ["/gospel-wisdom/mixi/?lang=en", "Mi Xi"], ["/daily-motivational/en/", "Daily Motivational"], ["/lives-of-light/en/", "Lives of Light"], ["/books/at-your-command/en/", "At Your Command"], ["/history-drama/en/", "Historical Drama"], ["/publications/", "Video Library"], ["/music/archive/en/", "Preview Archive"], ["/album/gallery/en/", "Gallery"], ["/en/community/", "Community"], ["/en/hotel/", "Hotel Apartments"], ["/en/investors/", "Brand & Partnerships"], ["/en/medical/", "Medical System"], ["/en/voice-agent/", "Voice Agent"], ["/en/about/", "About Daddy Mi"]], "ja": [["/gospel-wisdom/?lang=ja", "デボーション"], ["/gospel-wisdom/mixi/?lang=ja", "Mi Xi"], ["/daily-motivational/ja/", "デイリー・モチベーション"], ["/lives-of-light/ja/", "Lives of Light"], ["/books/at-your-command/ja/", "At Your Command"], ["/history-drama/ja/", "歴史ドラマ"], ["/publications/", "動画ライブラリ"], ["/music/archive/ja/", "試聴アーカイブ"], ["/album/gallery/ja/", "ギャラリー"], ["/ja/community/", "コミュニティ"], ["/ja/hotel/", "ホテルアパートメント"], ["/ja/investors/", "ブランドと提携"], ["/ja/medical/", "医療"], ["/ja/voice-agent/", "音声エージェント"], ["/ja/about/", "Daddy Miについて"]], "ko": [["/gospel-wisdom/?lang=ko", "묵상"], ["/gospel-wisdom/mixi/?lang=ko", "Mi Xi"], ["/daily-motivational/ko/", "데일리 모티베이션"], ["/lives-of-light/ko/", "Lives of Light"], ["/books/at-your-command/ko/", "At Your Command"], ["/history-drama/ko/", "역사 드라마"], ["/publications/", "영상 라이브러리"], ["/music/archive/ko/", "미리듣기 아카이브"], ["/album/gallery/ko/", "갤러리"], ["/ko/community/", "커뮤니티"], ["/ko/hotel/", "호텔 아파트먼트"], ["/ko/investors/", "브랜드 및 협력"], ["/ko/medical/", "의료"], ["/ko/voice-agent/", "음성 에이전트"], ["/ko/about/", "Daddy Mi 소개"]]}, HOME = {"zh-hans": "/", "zh-hant": "/zh-hant/", "en": "/en/", "ja": "/ja/", "ko": "/ko/"};
+  var ORDER = ['zh-hans','zh-hant','en','ja','ko'];
+  var NAME = {'zh-hans':'\u7b80\u4f53','zh-hant':'\u7e41\u9ad4','en':'English','ja':'\u65e5\u672c\u8a9e','ko':'\ud55c\uad6d\uc5b4'};
+  function cur(){
+    var l = document.documentElement.getAttribute('data-lang');
+    if (l && NAV[l]) return l;
+    try { var q = new URLSearchParams(location.search).get('lang');
+      var m = {'zh':'zh-hans','zh-hans':'zh-hans','zh-hant':'zh-hant','en':'en','ja':'ja','ko':'ko'};
+      if (q && m[q]) return m[q];
+      var s = localStorage.getItem('gw-lang'); if (s && NAV[s]) return s;
+    } catch(e){}
+    return 'zh-hans';
+  }
+  function apply(){
+    var l = cur(), items = NAV[l];
+    var nav = document.querySelector('nav.nav');
+    if (nav) { var as = nav.querySelectorAll('a');
+      for (var i = 0; i < as.length && i < items.length; i++) {
+        as[i].setAttribute('href', items[i][0]); as[i].textContent = items[i][1];
+      } }
+    var brand = document.querySelector('.topbar .brand');
+    if (brand && brand.tagName === 'A') brand.setAttribute('href', HOME[l]);
+    var ls = document.querySelector('.topbar .langswitch');
+    if (ls) { var out = '';
+      ORDER.forEach(function(x){
+        if (x === l) out += '<span class="cur" aria-current="true">' + NAME[x] + '</span>';
+        else out += '<a href="' + location.pathname + '?lang=' + x + '">' + NAME[x] + '</a>';
+      });
+      ls.innerHTML = out; }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply);
+  else apply();
+})();
+</script>
 </body>
 </html>
