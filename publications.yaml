@@ -12600,6 +12600,66 @@ publications:
   playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
   archive_note: f5d44fb8-bff0-43cf-a5a6-560506e02f60
   status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP20 — Point 20 (The Prodigal Son: No Longer Letting the Past Decide Your Worth)"
+  language: zh
+  type: Long
+  title: 《听你号令》播客 第20集｜浪子回头：不再以过去决定自己的资格 · 《At Your Command》第二十点
+  published: "2026-12-28"
+  url: https://youtu.be/jhFnbV7YI6Y
+  native_id: jhFnbV7YI6Y
+  playlist: 《听你号令》播客 · 中文版 (PLRaG2rURxc_c)
+  archive_note: 029b65f5-668f-4049-bcc0-f09110b61179
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP20 — Point 20 (The Prodigal Son: No Longer Letting the Past Decide Your Worth)"
+  language: en
+  type: Long
+  title: "At Your Command EP20 | The Prodigal Son: No Longer Letting the Past Decide Your Worth"
+  published: "2026-12-28"
+  url: https://youtu.be/1HXGcVQb9v8
+  native_id: 1HXGcVQb9v8
+  playlist: At Your Command Podcast — English (PLUZ_gMKp_ZUM)
+  archive_note: 029b65f5-668f-4049-bcc0-f09110b61179
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP20 — Point 20 (The Prodigal Son: No Longer Letting the Past Decide Your Worth)"
+  language: ja
+  type: Long
+  title: At Your Command ポッドキャスト 第20話｜放蕩息子の帰還――自分の価値を、もう過去に決めさせない · 第20ポイント
+  published: "2026-12-28"
+  url: https://youtu.be/lSsV4UqAI2Q
+  native_id: lSsV4UqAI2Q
+  playlist: At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM)
+  archive_note: 029b65f5-668f-4049-bcc0-f09110b61179
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP20 — Point 20 (The Prodigal Son: No Longer Letting the Past Decide Your Worth)"
+  language: ko
+  type: Long
+  title: "At Your Command 팟캐스트 20화 | 돌아온 탕자: 더 이상 과거가 나의 가치를 결정하게 두지 않기 · 20번 포인트"
+  published: "2026-12-28"
+  url: https://youtu.be/pHpIIDS-meU
+  native_id: pHpIIDS-meU
+  playlist: At Your Command Podcast — 한국어판 (PLWXhATNk44kU)
+  archive_note: 029b65f5-668f-4049-bcc0-f09110b61179
+  status: Public
+- platform: YouTube
+  series: At Your Command Podcast
+  topic: "EP20 — Point 20 (The Prodigal Son: No Longer Letting the Past Decide Your Worth)"
+  language: hi
+  type: Long
+  title: "At Your Command EP20 | उड़ाऊ पुत्र की वापसी: अब अपने अतीत को अपनी योग्यता तय न करने दें"
+  published: "2026-12-28"
+  url: https://youtu.be/mONVw30FUv8
+  native_id: mONVw30FUv8
+  playlist: At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo)
+  archive_note: 029b65f5-668f-4049-bcc0-f09110b61179
+  status: Public
 
 - platform: YouTube
   series: Daily Verse · Neville Readings
