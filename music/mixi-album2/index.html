@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="/portal.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Space Between Amen and Morning — Mi Xi · 米曦第二张专辑">
+<meta property="og:description" content="米曦 Mi Xi 的第二张专辑：两首英文歌。主打歌《The Space Between Amen and Morning》——一首在「阿们」与清晨之间的深夜祷告歌，2026 年 11 月制作完成、从未发行；第二首《A Little More Like Light》来自首张专辑《光，慢慢成为路》。｜Available in English, Traditional Chinese, Simplified Chinese, Japanese and Korean.">
+<meta property="og:url" content="https://daddymi777.com/music/mixi-album2/">
+<meta property="og:image" content="https://daddymi777.com/music/mixi-album2/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Space Between Amen and Morning — Mi Xi · 米曦第二张专辑">
+<meta name="twitter:description" content="米曦 Mi Xi 的第二张专辑：两首英文歌。主打歌《The Space Between Amen and Morning》——一首在「阿们」与清晨之间的深夜祷告歌，2026 年 11 月制作完成、从未发行；第二首《A Little More Like Light》来自首张专辑《光，慢慢成为路》。｜Available in English, Traditional Chinese, Simplified Chinese, Japanese and Korean.">
+<meta name="twitter:image" content="https://daddymi777.com/music/mixi-album2/share.jpg">
+<title>The Space Between Amen and Morning — Mi Xi · 米曦第二张专辑</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<style>
+  :root{
+    --ink:#1E2A38; --muted:#7E8698; --paper:#F8F4EA; --card:#FFFDF6;
+    --accent:#C9A227; --accent-dark:#8A6D1F; --line:#E0D7BE;
+    --badge-bg:#F3EDDD; --radius:14px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family:"Noto Serif SC","Songti SC","STSong",Georgia,"Times New Roman",serif;
+    background:linear-gradient(180deg,#F3EDDD 0%,#F8F4EA 460px); color:var(--ink); line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 20px 64px;}
+  .langbar{display:flex; justify-content:flex-end; align-items:center; gap:8px; max-width:760px; margin:0 auto; padding:18px 20px 0; flex-wrap:wrap;}
+  .langbar a{font-size:14.5px; padding:5px 14px; border-radius:999px; color:var(--muted); border:1px solid var(--line); text-decoration:none; background:transparent; white-space:nowrap;}
+  .langbar a.active{background:var(--accent); color:#fff; border-color:var(--accent); font-weight:700;}
+  .langbar .langsep{color:var(--muted); font-size:14px;}
+  .backbar{max-width:760px; margin:0 auto; padding:12px 20px 0;}
+  .backbar a{color:var(--accent-dark); text-decoration:none; font-size:15px;}
+  .sitehead{max-width:760px; margin:0 auto; padding:14px 20px 0;}
+  .sitehead a{display:inline-flex; align-items:center; gap:8px; text-decoration:none; color:var(--muted);}
+  .sitehead img{width:28px; height:28px;}
+  .sitehead span{font-size:13px; letter-spacing:.22em;}
+  .footmark{text-align:center; margin:0 0 10px;}
+  .footmark img{width:46px; height:46px;}
+  header{padding:22px 0 8px; text-align:center;}
+  .kicker{letter-spacing:.3em; font-size:13px; color:var(--accent); text-transform:uppercase;}
+  h1{font-size:34px; line-height:1.35; margin:14px 0 6px; font-weight:700;}
+  h1 .sub{display:block; font-size:19px; font-weight:400; color:var(--muted); letter-spacing:.06em; margin-top:6px;}
+  .tagline{color:var(--muted); font-size:16px; margin-top:10px;}
+  .heroimg{width:100%; border-radius:12px; display:block; border:1px solid var(--line); margin-top:14px; height:auto; aspect-ratio:auto; object-fit:contain;}
+  section{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:28px 28px 24px; margin-top:26px;}
+  h2{font-size:22px; margin-bottom:10px; color:var(--accent-dark);}
+  p{margin:8px 0;}
+  .muted{color:var(--muted); font-size:15px;}
+  .playerline{font-size:16.5px; margin-top:4px;}
+  audio.song{width:100%; margin-top:8px;}
+  .lyrics{max-height:46vh; overflow-y:auto; padding:6px 2px; scroll-behavior:smooth;}
+  .lyrics p{margin:0; padding:5px 10px; font-size:17.5px; line-height:1.55; color:var(--muted); text-align:center; border-radius:8px; transition:color .35s ease, background .35s ease, font-size .35s ease, opacity .35s ease; cursor:pointer;}
+  .lyrics p.past{opacity:.48;}
+  .lyrics p.next{color:var(--ink); font-weight:600; opacity:.82;}
+  .lyrics p.on{color:var(--accent-dark); font-weight:700; background:var(--line); font-size:21px; opacity:1;}
+  .lyrics p.seg{font-size:13px; letter-spacing:.3em; color:var(--accent); text-align:center; padding:0 10px 2px; cursor:default; margin-top:14px;}
+  .lyrics p.seg:first-child{margin-top:0;}
+  .credit{background:rgba(127,110,80,.07); border:1px solid var(--line); border-radius:10px; padding:12px 16px; font-size:15px; margin-top:14px; white-space:pre-line; text-align:center;}
+  footer{text-align:center; color:var(--muted); font-size:13.5px; margin-top:36px;}
+  footer a{color:var(--accent-dark);}
+  .btn{display:inline-block; padding:12px 26px; border-radius:999px; text-decoration:none; font-size:16px; font-weight:700; background:var(--accent); color:#fff; box-shadow:0 2px 8px rgba(30,42,56,.25);}
+  .btn.secondary{background:transparent; color:var(--accent-dark); border:2px solid var(--accent); box-shadow:none;}
+  .aj-rule{height:2px; background:linear-gradient(90deg,transparent,var(--accent),transparent); opacity:.55; margin:4px 0 18px;}
+  .aj-progress{color:var(--muted); font-size:14.5px; margin:-2px 0 14px;}
+  .aj-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+  .aj-card{display:block; text-decoration:none; color:var(--ink); border-radius:10px; padding:8px 8px 10px;}
+  .aj-card img{width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; display:block; border-radius:6px; border:1px solid var(--line); transition:transform .25s ease, filter .25s ease;}
+  a.aj-card:hover img{filter:brightness(1.07); transform:translateY(-2px);}
+  a.aj-card:hover .aj-title{text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:3px;}
+  .aj-card:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
+  .aj-num{display:block; margin-top:10px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:700;}
+  .aj-title{display:block; font-size:16.5px; line-height:1.45; margin-top:2px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;}
+  .aj-kind{display:block; color:var(--muted); font-size:13.5px; margin-top:2px;}
+  .aj-current{background:var(--badge-bg); border:1px solid var(--accent);}
+  .aj-current img{border-color:var(--accent);}
+  .aj-here{display:inline-block; margin-top:6px; font-size:12.5px; letter-spacing:.08em; color:var(--accent-dark); font-weight:700;}
+  .aj-utility{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:26px;}
+  @media (max-width:719px){ .aj-grid{grid-template-columns:repeat(2,1fr); gap:16px;} }
+  @media (prefers-reduced-motion:reduce){ .aj-card img{transition:none;} a.aj-card:hover img{transform:none;} }
+  @media (max-width:560px){
+    h1{font-size:27px;}
+    section{padding:22px 18px 18px;}
+    .lyrics p{font-size:16.5px;}
+    .lyrics p.on{font-size:19.5px;}
+    .langbar{gap:5px; padding:14px 12px 0;}
+    .langbar a{font-size:12.5px; padding:4px 9px;}
+    .langbar .langsep{display:none;}
+    .backbar{padding:10px 12px 0;}
+    .sitehead{padding:10px 12px 0;}
+  }
+
+  .videowrap{position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;border:1px solid var(--line);margin-top:12px;background:#000;}
+  .videowrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  video.mv{width:100%;display:block;border-radius:12px;border:1px solid var(--line);margin-top:12px;background:#000;}
+  .mvlabel{font-size:15.5px;font-weight:700;color:var(--accent-dark);margin-top:18px;}
+
+  .gallery{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px;}
+  .gallery figure{margin:0;}
+  .gallery img{width:100%; border-radius:12px; display:block; border:1px solid var(--line);}
+  .gallery figcaption{font-size:13.5px; color:var(--muted); text-align:center; margin-top:4px;}
+  .dedication{font-size:17.5px; color:var(--accent-dark); margin-top:12px; line-height:1.9;}
+</style>
+<link rel="stylesheet" href="/assets/region-media-v1.css">
+</head>
+<body>
+<div class="site-chrome">
+<div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="/">米老爸 Daddy Mi</a>
+    <div class="langswitch"><span class="cur" aria-current="true">简体</span><a href="/music/mixi-album2/tc/">繁體</a><a href="/music/mixi-album2/en/">English</a><a href="/music/mixi-album2/ja/">日本語</a><a href="/music/mixi-album2/ko/">한국어</a></div>
+  </div>
+  <nav class="nav">
+    <a href="/gospel-wisdom/?lang=zh-hans">灵修</a>
+    <a href="/gospel-wisdom/mixi/?lang=zh-hans">米曦</a>
+    <a href="/daily-motivational/">每日激励</a>
+    <a href="/lives-of-light/">人生有望</a>
+    <a href="/books/at-your-command/">听你号令</a>
+    <a href="/history-drama/">历史人物短剧</a>
+    <a href="/publications/">视频库</a>
+    <a href="/music/archive/">试听存档</a>
+    <a href="/album/gallery/">画册</a>
+    <a href="/community/">社区</a>
+    <a href="/hotel/">酒店公寓</a>
+    <a href="/investors/">品牌与合作</a>
+    <a href="/medical/">医疗体系</a>
+    <a href="/voice-agent/">智能语音</a>
+    <a href="/about/">关于米老爸</a>
+  </nav>
+</div>
+</div>
+
+<div class="backbar"><a href="/music/">← 全部歌曲</a></div>
+<div class="wrap">
+  <header>
+    <div class="kicker">米曦 Mi Xi · 第二张专辑</div>
+    <h1>The Space Between Amen and Morning
+      <span class="sub">米曦 Mi Xi 演唱 · 第二张专辑 · 主打歌</span>
+    </h1>
+    <p class="tagline">两首英文歌 · 发行前审听页 · 正式发行准备中</p>
+    <img class="heroimg" src="/gospel-wisdom/mixi/mx002-c007.jpg" alt="米曦 Mi Xi 在晨光窗前祷告">
+    <p class="muted" style="text-align:center;">米曦在晨光窗前祷告——说完「阿们」之后、天亮之前的那一段安静。</p>
+  </header>
+  <section>
+    <h2>关于这张专辑</h2>
+    <p>这是米曦的第二张专辑，一共两首英文歌。主打歌《The Space Between Amen and Morning》在首张专辑《光，慢慢成为路》的制作期完成（2026 年 11 月），当时没有收进专辑，也从未发行。它唱的是一个深夜祷告之后的故事：话都说完了，房间安静下来，天还没亮——人就在「阿们」和清晨之间，学着安静，学着信靠。</p>
+    <p>第二首《A Little More Like Light》是首张专辑的英文主题歌，这次与主打歌一起组成这张专辑：一首在夜里等天亮，一首在日子里学着更像光。两首歌，一夜一昼，都在同一条慢慢成为路的路上。</p>
+  </section>
+  <section id="listen">
+    <h2>第一首 · The Space Between Amen and Morning</h2>
+    <p class="playerline"><strong>米曦 Mi Xi 演唱 🎶</strong></p>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio class="song" id="film" controls preload="metadata" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/music/mixi-album2/amen-and-morning.mp3" data-overseas="/music/mixi-album2/amen-and-morning.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/music/mixi-album2/amen-and-morning.mp3" controlsList="nodownload"></audio>
+    <p class="muted">完整歌词（英文原文）· 播放时歌词随歌声滚动，点击任意一句可跳到那一句。</p>
+    <div class="lyrics lyrics-t04">
+        <p class="seg">Verse 1</p>
+        <p>The last word leaves the room</p>
+        <p>Amen...</p>
+        <p>And nothing moves</p>
+        <p>The clock goes on</p>
+        <p>The walls stay still</p>
+        <p>The night is longer</p>
+        <p>Than I thought it would feel</p>
+        <p>I said what I could say</p>
+        <p>I laid it down</p>
+        <p>But part of me</p>
+        <p>Is reaching for it now</p>
+        <p class="seg">Pre-Chorus</p>
+        <p>I thought that peace</p>
+        <p>Would feel like knowing</p>
+        <p>But maybe peace</p>
+        <p>Is staying... without knowing</p>
+        <p class="seg">Chorus</p>
+        <p>In the silence</p>
+        <p>I will trust</p>
+        <p>Morning hasn&#x27;t come</p>
+        <p>But You are enough</p>
+        <p>Between amen</p>
+        <p>And the light</p>
+        <p>Teach my restless heart</p>
+        <p>To be still tonight</p>
+        <p class="seg">Verse 2</p>
+        <p>There&#x27;s no clear sign</p>
+        <p>Upon the wall</p>
+        <p>No sudden voice</p>
+        <p>To settle it all</p>
+        <p>The questions wait</p>
+        <p>Beside my bed</p>
+        <p>And every answer</p>
+        <p>Lives somewhere ahead</p>
+        <p>I want a map</p>
+        <p>I want to see</p>
+        <p>The road beyond</p>
+        <p>What&#x27;s given me</p>
+        <p>But I can take</p>
+        <p>This little step</p>
+        <p>Without pretending</p>
+        <p>I know the rest</p>
+        <p class="seg">Pre-Chorus</p>
+        <p>I cannot lean</p>
+        <p>On what I understand</p>
+        <p>So I will place</p>
+        <p>Tomorrow in Your hands</p>
+        <p class="seg">Chorus</p>
+        <p>In the silence</p>
+        <p>I will trust</p>
+        <p>Morning hasn&#x27;t come</p>
+        <p>But You are enough</p>
+        <p>Between amen</p>
+        <p>And the light</p>
+        <p>Teach my restless heart</p>
+        <p>To be still tonight</p>
+        <p class="seg">Interlude</p>
+        <p class="seg">Bridge</p>
+        <p>And if the door stays closed</p>
+        <p>If the answer isn&#x27;t yes</p>
+        <p>If the road I wanted</p>
+        <p>Isn&#x27;t where You lead my steps</p>
+        <p>Let me grieve what I had hoped</p>
+        <p>Let me ask You why</p>
+        <p>I don&#x27;t have to call it easy</p>
+        <p>I don&#x27;t have to hide</p>
+        <p>Still...</p>
+        <p>I can bring an open heart</p>
+        <p>With nothing left to prove</p>
+        <p>Not because I know the ending</p>
+        <p>But because I trust in You</p>
+        <p class="seg">Final Chorus</p>
+        <p>In the silence</p>
+        <p>I will trust</p>
+        <p>Morning hasn&#x27;t come</p>
+        <p>But You are enough</p>
+        <p>Between amen</p>
+        <p>And the light</p>
+        <p>Teach my restless heart</p>
+        <p>To be still tonight</p>
+        <p class="seg">Outro</p>
+        <p>The room is quiet</p>
+        <p>The questions stay</p>
+        <p>I do not know</p>
+        <p>What morning brings</p>
+        <p>Amen...</p>
+        <p>And here I am</p>
+    </div>
+    <p class="muted">发行状态：正式发行准备中——本页是发行前审听页，音频为最终母带版本。</p>
+  </section>
+  <section id="track2">
+    <h2>第二首 · A Little More Like Light</h2>
+    <p>首张专辑《光，慢慢成为路》第二首 · 英文主题歌 · 2026-12-26 正式发行。在本页同样可以完整聆听（动态歌词）。</p>
+    <p class="playerline"><strong>米曦 Mi Xi 演唱 🎶</strong></p>
+    <div class="srcsel" role="group" aria-label="Source"><span class="sl">来源：</span><button type="button" class="srcbtn" data-setregion="overseas">海外</button><button type="button" class="srcbtn" data-setregion="china">中国</button></div>
+<audio class="song" id="track2" controls preload="metadata" src="https://daddymi-stage-1542185912.cos.accelerate.myqcloud.com/gospel-wisdom/theme-en/song.mp3" data-overseas="/gospel-wisdom/theme-en/song.mp3" data-china="https://daddymi-media-1542185912.cos.ap-guangzhou.myqcloud.com/gospel-wisdom/theme-en/song.mp3" controlsList="nodownload"></audio>
+    <p class="muted">完整歌词（英文原文）· 播放时歌词随歌声滚动，点击任意一句可跳到那一句。</p>
+    <div class="lyrics lyrics-mx002">
+        <p class="seg">Verse 1</p>
+        <p>There’s a cup beside the window</p>
+        <p>And a page I haven’t read</p>
+        <p>All the things I couldn’t settle</p>
+        <p>Still are running through my head</p>
+        <p>I don’t need another answer</p>
+        <p>Wrapped in promises of ease</p>
+        <p>I just need a little silence</p>
+        <p>And the grace to bend my knees</p>
+        <p class="seg">Refrain</p>
+        <p>One word to carry</p>
+        <p>One truth to keep</p>
+        <p>A seed of heaven</p>
+        <p>Planted deep</p>
+        <p class="seg">Verse 2</p>
+        <p>I have hurried past the hurting</p>
+        <p>I have answered fear with fear</p>
+        <p>I have filled the room with talking</p>
+        <p>When I needed just to hear</p>
+        <p>So I open up the Scriptures</p>
+        <p>Let the hurried moments slow</p>
+        <p>And I ask You, Lord, to show me</p>
+        <p>What my heart still needs to know</p>
+        <p class="seg">Chorus</p>
+        <p>Make me a little more like light</p>
+        <p>A little more gentle, a little more kind</p>
+        <p>Teach me to love when the road gets hard</p>
+        <p>To see with mercy, to speak with heart</p>
+        <p>I don’t have to change the world tonight</p>
+        <p>Just let Your word reshape my life</p>
+        <p>One faithful step, one day at a time</p>
+        <p>Make me a little more like light</p>
+        <p class="seg">Verse 3</p>
+        <p>When the day is full of questions</p>
+        <p>And the good is hard to see</p>
+        <p>Let the words I read this morning</p>
+        <p>Find their living place in me</p>
+        <p>Not a feeling I must hold on to</p>
+        <p>Not a moment I must chase</p>
+        <p>But a quiet, growing courage</p>
+        <p>To walk forward in Your grace</p>
+        <p class="seg">Bridge</p>
+        <p>In the work I leave unfinished</p>
+        <p>In the words I choose to say</p>
+        <p>In the hands I offer freely</p>
+        <p>In the love I give away</p>
+        <p>Let the truth become my practice</p>
+        <p>Let compassion be my song</p>
+        <p>And when I forget the way, Lord</p>
+        <p>Turn my wandering heart toward home</p>
+        <p class="seg">Final Chorus</p>
+        <p>Make me a little more like light</p>
+        <p>A little more patient, a little more kind</p>
+        <p>When I cannot see the road ahead</p>
+        <p>Let Your promise guide the steps I tread</p>
+        <p>I don’t have to change the world tonight</p>
+        <p>Just let Your word reshape my life</p>
+        <p>One faithful step, one day at a time</p>
+        <p>Make me a little more like light</p>
+        <p class="seg">Tag</p>
+        <p>One word to carry</p>
+        <p>One day to live</p>
+        <p>A little more like light</p>
+        <p>In the love I give</p>
+    
+    </div>
+    <p style="margin-top:14px;">在各大平台收听专辑《光，慢慢成为路》：<br>
+    <a href="https://open.spotify.com/album/6CtyJalK8b7lIXYkyetsVR">Spotify</a> · <a href="https://www.deezer.com/album/1172127262">Deezer</a> · <a href="https://music.amazon.ca/albums/B0HWKXD28K">Amazon Music</a> · <a href="https://music.youtube.com/browse/MPREb_Eah0EizK3Yx">YouTube Music</a></p>
+    <p><a href="/music/mx002/">这首歌的专页（含 MV）→</a></p>
+  </section>
+  <section>
+    <h2>制作手记</h2>
+    <p>主打歌于 2026 年 11 月完成制作并通过 QC，存档至今，从未发行；这次作为第二张专辑的主打歌正式推出。第二首为已发行版本，母带与专辑版完全一致。</p>
+    <div class="credit">监制：米老爸 Daddy Mi
+作词：君喜
+作曲：Amani Chen
+演唱：米曦 Mi Xi</div>
+    <div class="aj-utility">
+        <a class="btn secondary" href="/gospel-wisdom/mixi/">认识米曦 · 歌手主页</a>
+        <a class="btn secondary" href="/gospel-wisdom/">Gospel Wisdom 每日灵修</a>
+        <a class="btn secondary" href="/music/">全部歌曲 · All Songs</a>
+        <a class="btn secondary" href="/album/gallery/">专辑画册 · 视觉画册</a>
+        <a class="btn secondary" href="https://daddymi777.com/">回首页 · Home</a>
+    </div>
+  </section>
+  <footer>
+    <div class="footmark"><a href="https://daddymi777.com/" aria-label="米老爸 Daddy Mi"><img src="/brand/mark-transparent.png" alt="米老爸 Daddy Mi"></a></div>
+    <p>本专辑由 Gospel Wisdom 团队原创策划与撰词。<br>米曦第二张专辑 · 两首英文歌 · 主打歌正式发行准备中。<br>客服邮箱：<a href="mailto:support@daddymi777.com">support@daddymi777.com</a></p>
+    <p><a href="https://daddymi777.com/">回 到 首 页</a></p>
+    <p>© 2026 米老爸 Daddy Mi</p>
+  </footer>
+</div>
+
+<script>
+function bindLyrics(audioId, boxSel, cues) {
+  var audio = document.getElementById(audioId);
+  var box = document.querySelector(boxSel);
+  if (!audio || !box) { return; }
+  var lines = box.querySelectorAll('p:not(.seg)');
+  var cur = -2, holdUntil = 0;
+  ['wheel', 'touchstart', 'pointerdown'].forEach(function (ev) {
+    box.addEventListener(ev, function () { holdUntil = Date.now() + 4000; }, { passive: true });
+  });
+  lines.forEach(function (p, n) {
+    p.addEventListener('click', function () {
+      if (cues[n] != null) { audio.currentTime = cues[n]; if (audio.paused) { audio.play(); } }
+    });
+  });
+  function idxAt(t) {
+    var lo = 0, hi = cues.length - 1, ans = -1;
+    while (lo <= hi) { var mid = (lo + hi) >> 1; if (cues[mid] <= t) { ans = mid; lo = mid + 1; } else { hi = mid - 1; } }
+    return ans;
+  }
+  function sync() {
+    var i = idxAt(audio.currentTime);
+    if (i === cur) { return; }
+    cur = i;
+    for (var j = 0; j < lines.length; j++) {
+      lines[j].classList.toggle('past', j < i);
+      lines[j].classList.toggle('on', j === i);
+      lines[j].classList.toggle('next', j === i + 1);
+    }
+    if (i >= 0 && lines[i] && Date.now() > holdUntil) {
+      var boxRect = box.getBoundingClientRect();
+      var lineRect = lines[i].getBoundingClientRect();
+      var target = box.scrollTop + (lineRect.top - boxRect.top) - (box.clientHeight - lineRect.height) / 2;
+      box.scrollTo({ top: Math.max(0, target), behavior: 'smooth' });
+    }
+  }
+  audio.addEventListener('timeupdate', sync);
+  (function tick() { if (!audio.paused && !audio.ended) { sync(); } requestAnimationFrame(tick); })();
+  audio.addEventListener('seeked', sync);
+  audio.addEventListener('ended', function () { audio.currentTime = 0; sync(); });
+  return audio;
+}
+(function () {
+  var a1 = bindLyrics('film', '.lyrics-t04', [14.3, 18.55, 19.4, 21.94, 25.55, 29.33, 31.73, 38.48, 42.41, 45.04, 47.66, 51.94, 55.71, 60.41, 62.77, 66.06, 69.53, 73.01, 76.48, 79.24, 80.61, 84.5, 88.32, 95.28, 97.26, 98.74, 100.22, 102.2, 103.91, 105.61, 107.31, 109.02, 110.64, 112.27, 113.89, 115.52, 117.67, 119.29, 120.37, 122.52, 124.92, 128.11, 131.31, 134.5, 137.47, 140.45, 143.42, 145.93, 147.18, 150.82, 154.85, 174.4, 178.4, 181.74, 184.55, 187.92, 191.86, 194.57, 198.37, 203.1, 203.81, 208.1, 211.68, 215.44, 219.2, 222.83, 226.47, 230.1, 232.68, 233.97, 237.82, 241.65, 248.52, 251.62, 253.94, 257.04, 263.08, 263.57]);
+  var a2 = bindLyrics('track2', '.lyrics-mx002', [13.08, 16.48, 19.8, 23.14, 25.8, 28.82, 32.12, 35.14, 42.36, 44.72, 47.88, 51.92, 56.88, 60.22, 63.46, 66.48, 69.5, 72.74, 75.52, 79.24, 83.34, 86.58, 89.66, 92.88, 95.86, 98.82, 102.22, 107.22, 116.1, 119.22, 122.22, 125.48, 128.22, 132.0, 135.04, 137.76, 143.86, 146.72, 149.9, 152.82, 155.54, 159.7, 162.28, 165.82, 169.54, 173.02, 175.88, 179.3, 181.96, 184.98, 188.32, 193.84, 199.96, 202.96, 206.64, 211.96]);
+  if (a1 && a2) {
+    a1.addEventListener('play', function () { if (!a2.paused) { a2.pause(); } });
+    a2.addEventListener('play', function () { if (!a1.paused) { a1.pause(); } });
+  }
+})();
+</script>
+<script src="/assets/loop-btn-v2.js" defer></script>
+<script src="/assets/region-media-v1.js" defer></script>
+<script src="/assets/site-config.js"></script>
+</body>
+</html>
