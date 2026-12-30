@@ -13045,6 +13045,25 @@ publications:
   - VM podcast-runs/2026-12-27-cfm-2027-week-21/finals/
   - YouTube
   - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "The Son of Man Shall Come (Joseph Smith—Matthew 1; Matthew 24–25; Mark 12–13; Luke 21)"
+  language: en
+  type: "Long"
+  title: "CFM 2027 Week 21 (May 17–23) | The Son of Man Shall Come — JS—Matthew 1 & 24–25; Mark 12–13; Luke 21"
+  published: '2026-12-30'
+  url: https://youtu.be/QOlETtYRKwY
+  native_id: QOlETtYRKwY
+  playlist: PLab4LWeGLbrg
+  archive_note: "03abfec6-e7ca-4f7f-b9a9-b9e19bf7a828"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + YouTube API
+  qc: API read-back verify ALL-OK 2026-12-30 (title exact — boss-ruled Candidate 2, 100 chars, topic and all scripture refs untruncated; public, in playlist, en caption, first comment, AI disclosure set at upload); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID); EN Shorts desc-fix applied same round ("Full episode:" first line, read-back verified)
+  locations:
+  - VM podcast-runs/2026-12-27-cfm-2027-week-21/finals/
+  - YouTube
+  - Evernote archive ZIP
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026

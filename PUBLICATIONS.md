@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**1026 public videos** · At Your Command Podcast: 60 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 89 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 6 · Neville Inner Reading Podcast: 7
+**1032 public videos** · At Your Command Podcast: 65 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 90 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 6 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -1032,10 +1032,11 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short | 來跟隨我 2027（中文） | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short | 來跟隨我 2027（中文） | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (44)
+## Come, Follow Me 2027 — English (45)
 
 | 發布 | 標題 | 類型 | 播放清單 | 狀態 | ID |
 |---|---|---|---|---|---|
+| 2026-12-30 | [CFM 2027 Week 21 (May 17–23) | The Son of Man Shall Come — JS—Matthew 1 & 24–25; Mark 12–13; Luke 21](https://youtu.be/QOlETtYRKwY) | Long | PLab4LWeGLbrg | published | `QOlETtYRKwY` |
 | 2026-12-27 | [2027 Week 21 | Be Not Troubled](https://youtu.be/r7bJI4QSca8) | Short | PLab4LWeGLbrg | published | `r7bJI4QSca8` |
 | 2026-12-27 | [2027 Week 21 | One Drop of Oil a Day](https://youtu.be/hUJsCYTB6sM) | Short | PLab4LWeGLbrg | published | `hUJsCYTB6sM` |
 | 2026-12-26 | [CFM 2027 Week 20 (May 10–16) | Behold, Thy King Cometh — Matthew 21–23; Mark 11; Luke 19–20; John 12](https://youtu.be/yfyTu0AwmXk) | Long episode | PLab4LWeGLbrg | published | `yfyTu0AwmXk` |
@@ -1081,10 +1082,11 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 Week 1 | With God Nothing Shall Be Impossible](https://youtu.be/3fy28MYXJh4) | Short | Come, Follow Me 2027 (English) | Live | `3fy28MYXJh4` |
 | 2026-12-01 | [2027 Week 1 | When the Answer Takes a Lifetime](https://youtu.be/bC5PpC4utKY) | Short | Come, Follow Me 2027 (English) | Live | `bC5PpC4utKY` |
 
-## At Your Command Podcast — 中文（12）
+## At Your Command Podcast — 中文（13）
 
 | 發布 | 標題 | 類型 | 播放清單 | 狀態 | ID |
 |---|---|---|---|---|---|
+| 2026-12-28 | [《听你号令》播客 第20集｜浪子回头：不再以过去决定自己的资格 · 《At Your Command》第二十点](https://youtu.be/jhFnbV7YI6Y) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已發布 | `jhFnbV7YI6Y` |
 | 2026-12-27 | [《听你号令》播客 第19集｜葡萄树与枝子：注意力是生命的汁液 · 《At Your Command》第十九点](https://youtu.be/m0Yq6biwTv8) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已發布 | `m0Yq6biwTv8` |
 | 2026-12-26 | [《听你号令》播客 第17集｜宽恕：释放仍然占据意识的旧冲突 · 《At Your Command》第十七点](https://youtu.be/NJE4T2KdFJo) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已發布 | `NJE4T2KdFJo` |
 | 2026-12-26 | [《听你号令》播客 第18集｜十一奉献：你给予意识什么身份 · 《At Your Command》第十八点](https://youtu.be/6Fb_nNPrZcE) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已發布 | `6Fb_nNPrZcE` |
@@ -1098,10 +1100,14 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-19 | [《听你号令》播客 第10集｜圣母马利亚：意识与愿望的结合 · 《At Your Command》第十点](https://youtu.be/YkYuxOL0xF4) | 長集 | 《听你号令》播客 · 中文版 (PLRaG2rURxc_c) | 已發布 | `YkYuxOL0xF4` |
 | 2026-12-12 | [《听你号令》播客 第1集｜有效的命令极其简短 · 《At Your Command》本书介绍 + 第一点](https://youtu.be/WxtNUpIzheY) | 長集 | 《听你号令》播客 · At Your Command Podcast | 已發布 | `WxtNUpIzheY` |
 
-## At Your Command Podcast — English (48)
+## At Your Command Podcast — English (52)
 
 | 發布 | 標題 | 類型 | 播放清單 | 狀態 | ID |
 |---|---|---|---|---|---|
+| 2026-12-28 | [At Your Command EP20 | The Prodigal Son: No Longer Letting the Past Decide Your Worth](https://youtu.be/1HXGcVQb9v8) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Live | `1HXGcVQb9v8` |
+| 2026-12-28 | [At Your Command ポッドキャスト 第20話｜放蕩息子の帰還――自分の価値を、もう過去に決めさせない · 第20ポイント](https://youtu.be/lSsV4UqAI2Q) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Live | `lSsV4UqAI2Q` |
+| 2026-12-28 | [At Your Command 팟캐스트 20화 | 돌아온 탕자: 더 이상 과거가 나의 가치를 결정하게 두지 않기 · 20번 포인트](https://youtu.be/pHpIIDS-meU) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Live | `pHpIIDS-meU` |
+| 2026-12-28 | [At Your Command EP20 | उड़ाऊ पुत्र की वापसी: अब अपने अतीत को अपनी योग्यता तय न करने दें](https://youtu.be/mONVw30FUv8) | Long | At Your Command Podcast — हिन्दी संस्करण (PLJNYH6vHedCo) | Live | `mONVw30FUv8` |
 | 2026-12-27 | [At Your Command EP19 | The Vine and the Branches: Attention Is the Sap of Life](https://youtu.be/lA9kd5NxW6w) | Long | At Your Command Podcast — English (PLUZ_gMKp_ZUM) | Live | `lA9kd5NxW6w` |
 | 2026-12-27 | [At Your Command ポッドキャスト 第19話｜ぶどうの木と枝――注意は命の樹液である · 第19ポイント](https://youtu.be/pZha6oKyamw) | Long | At Your Command Podcast — 日本語版 (PLOIPgHWCfDpM) | Live | `pZha6oKyamw` |
 | 2026-12-27 | [At Your Command 팟캐스트 19화 | 포도나무와 가지: 주의는 생명의 수액이다 · 19번 포인트](https://youtu.be/_WCxVbwDkkY) | Long | At Your Command Podcast — 한국어판 (PLWXhATNk44kU) | Live | `_WCxVbwDkkY` |
