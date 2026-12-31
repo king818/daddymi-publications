@@ -98,3 +98,13 @@ window.SITE_CONFIG = {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
+
+/* ---------- media save guard (W2061C, boss order 2026-12-31): no context
+   menu ("Save video as…") on ANY <audio>/<video> on the page — routed or
+   plain. Routed players also get this from region-media-v1.js; this covers
+   every other media tag. Markup carries controlsList="nodownload" (+
+   disablePictureInPicture on video). Playback is untouched. ------------- */
+document.addEventListener('contextmenu', function (e) {
+  var t = e.target;
+  if (t && t.closest && t.closest('audio, video')) e.preventDefault();
+}, true);
