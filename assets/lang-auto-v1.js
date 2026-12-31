@@ -25,15 +25,51 @@
     return 'zh-hans';
   }
 
+  // W2073: share-card hardening. Crawlers and share-preview renderers must
+  // never be bounced to another locale: a preview that lands on /en/ would
+  // capture the English share card for a link that was shared in Chinese.
+  const isBot = /facebookexternalhit|facebot|twitterbot|linkedinbot|whatsapp|slackbot|telegrambot|discordbot|pinterest|google-structured-data|lighthouse|inspection|bot|crawler|spider|preview|headless/i
+    .test(navigator.userAgent || '');
+
   const current = localeFor(location.pathname) || 'zh-hans';
   let saved;
   try {
     saved = localStorage.getItem(key);
   } catch {}
-  const target = locales.includes(saved) ? saved : detect();
-  if (target !== current) {
-    location.replace(paths[target]);
-    return;
+  const hasSaved = locales.includes(saved);
+  const target = hasSaved ? saved : detect();
+
+  if (!isBot && target !== current) {
+    if (hasSaved) {
+      // A saved manual choice wins instantly, exactly as before.
+      location.replace(paths[target]);
+      return;
+    }
+    // First-visit detection: redirect only once the page is genuinely
+    // being viewed — visibilityState 'visible' sustained for ~700ms.
+    // Hidden/background snapshot renders (share previews) never fire,
+    // and hiding the page before the delay elapses cancels the redirect.
+    let timer = null;
+    const arm = () => {
+      if (timer !== null || document.visibilityState !== 'visible') return;
+      timer = setTimeout(() => {
+        timer = null;
+        if (document.visibilityState === 'visible') {
+          location.replace(paths[target]);
+        }
+      }, 700);
+    };
+    const disarm = () => {
+      if (timer !== null) {
+        clearTimeout(timer);
+        timer = null;
+      }
+    };
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') arm();
+      else disarm();
+    });
+    arm();
   }
 
   document.addEventListener('DOMContentLoaded', () => {
