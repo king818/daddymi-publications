@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**1032 public videos** · At Your Command Podcast: 65 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 90 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 3 · Music Videos: 6 · Neville Inner Reading Podcast: 7
+**1033 public videos** · At Your Command Podcast: 65 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 90 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 4 · Music Videos: 6 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -929,10 +929,11 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 |---|---|---|---|---|---|
 | 2026-12-19 | [《認識米悠：兩首歌，一片星空》](https://youtu.be/vgIFaEPneSo) | 長集 | 认识米悠 · 米悠介绍播客（中文） | 已發布 | `vgIFaEPneSo` |
 
-## Mi Yo Intro Podcast — English (2)
+## Mi Yo Intro Podcast — English (3)
 
 | 發布 | 標題 | 類型 | 播放清單 | 狀態 | ID |
 |---|---|---|---|---|---|
+| 2026-12-31 | [ミーヨーを知る：二つの歌、一つの星空](https://youtu.be/G1ZXcrXN97M) | Long | ミーヨーを知る · Mi Yo Intro Podcast（日本語） | Live | `G1ZXcrXN97M` |
 | 2026-12-20 | [Getting to Know Mi Yo: Two Songs, One Starry Sky](https://youtu.be/rGautYbCdO0) | Long | Getting to Know Mi Yo · Mi Yo Intro Podcast (English) | Live | `rGautYbCdO0` |
 | 2026-12-20 | [미요를 만나다: 두 곡, 하나의 별하늘](https://youtu.be/DfYT3775_7E) | Long | 미요를 만나다 · Mi Yo Intro Podcast (한국어) | Live | `DfYT3775_7E` |
 

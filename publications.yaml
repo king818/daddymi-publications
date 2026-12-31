@@ -3788,6 +3788,21 @@ publications:
   status: Public
   note: 'Mi Yo intro podcast, Korean episode introducing both debut singles (Rest Beneath the Stars EN + 별빛이 남은 밤 KO) in one episode: podcast-style video built from the finished episode audio (4:37) - Mi Yo portrait cards and each song segment carries its own cover art; Korean captions and a custom thumbnail attached. Uploaded via the YouTube Data API on 2026-12-20 and published Public the same day (API-verified), after both singles went live on streaming platforms (Spotify, Apple Music, YouTube Music, Deezer, 2026-12-18); the description links the Mi Yo artist page first, then the two song pages. AI-content disclosure submitted via API (containsSyntheticMedia=True accepted). Host narration passed the segment gate on the regenerated v3 take (Worker 1076); full-episode re-transcription QC passed (Worker 1077). Korean twin of the Chinese episode vgIFaEPneSo.'
 - platform: YouTube
+  series: Mi Yo Intro Podcast
+  topic: 'ミーヨーを知る：二つの歌、一つの星空'
+  language: ja
+  type: Long
+  title: 'ミーヨーを知る：二つの歌、一つの星空'
+  published: '2026-12-31'
+  url: https://youtu.be/G1ZXcrXN97M
+  native_id: G1ZXcrXN97M
+  playlist: ミーヨーを知る · Mi Yo Intro Podcast（日本語）
+  playlist_id: PLG5E-WD6O7vw
+  playlist_url: https://www.youtube.com/playlist?list=PLG5E-WD6O7vw
+  dedicated_page: https://daddymi777.com/music/miyo/
+  status: Public
+  note: 'Mi Yo intro podcast, Japanese episode introducing both debut singles (Rest Beneath the Stars EN + 별빛이 남은 밤 KO) in one episode: podcast-style video built from the finished episode audio (4:48) - Mi Yo portrait cards and each song segment carries its own cover art; Japanese captions and a custom thumbnail attached. Uploaded via the YouTube Data API on 2026-12-31 and published Public the same day (API-verified), after both singles went live on streaming platforms (Spotify, Apple Music, YouTube Music, Deezer, 2026-12-18); the description links the Mi Yo artist page first, then the two song pages. AI-content disclosure submitted via API (containsSyntheticMedia=True accepted). Host narration passed the segment gate on the regenerated v5 take (Worker 2080); full-episode re-transcription QC passed (Worker 2083). Japanese twin of the Chinese episode vgIFaEPneSo.'
+- platform: YouTube
   series: Mi Xi Intro Podcast
   topic: Meet Mi Xi - Five Songs, One Voice
   language: en
