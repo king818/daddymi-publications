@@ -211,7 +211,7 @@ TEMPLATE = """<!DOCTYPE html>
     <div><a href="%%DISCORD_INVITE%%" target="_blank" rel="noopener">%%COMMUNITY_FOOTER%%</a></div>
     <div>%%FOOTER_PRIVACY%%</div>
     <div><a href="%%PRIVACY_LINK%%">%%PRIVACY_LABEL%%</a></div>
-    <div>© 2026 米老爸 Daddy Mi</div>
+    <div>© 2027 米老爸 Daddy Mi</div>
   </footer>
 </div>
 <script>

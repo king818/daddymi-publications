@@ -490,7 +490,7 @@ def main():
   <div id="list"></div>
   __UNV_HTML__
 </main>
-<footer class="sitefoot"><div class="brandmark" style="text-align:center;margin:0 0 8px;"><a href="https://daddymi777.com/" aria-label="回首页 Home"><img src="/brand/mark-transparent.png" alt="Daddy Mi" style="height:28px;width:auto;"></a></div><span data-ui="csLabel">Customer service: </span><a href="mailto:support@daddymi777.com">support@daddymi777.com</a> · <span data-ui="copyright">© 2026 Daddy Mi. All rights reserved.</span><div style="margin-top:8px;"><a class="homelink" href="https://daddymi777.com/" style="font-size:12.5px;color:inherit;opacity:.72;">回首页 · Home</a></div></footer>
+<footer class="sitefoot"><div class="brandmark" style="text-align:center;margin:0 0 8px;"><a href="https://daddymi777.com/" aria-label="回首页 Home"><img src="/brand/mark-transparent.png" alt="Daddy Mi" style="height:28px;width:auto;"></a></div><span data-ui="csLabel">Customer service: </span><a href="mailto:support@daddymi777.com">support@daddymi777.com</a> · <span data-ui="copyright">© 2027 Daddy Mi. All rights reserved.</span><div style="margin-top:8px;"><a class="homelink" href="https://daddymi777.com/" style="font-size:12.5px;color:inherit;opacity:.72;">回首页 · Home</a></div></footer>
 <script>
 const PUBS = __PUBS_JSON__;
 const PRIV = __PRIV_JSON__;
@@ -505,21 +505,21 @@ const UI = {
     thTitle: "标题", thPublished: "发布", thType: "类型", thPlaylist: "播放清单", thArchive: "存档", thStatus: "状态",
     noMatch: "没有符合的结果。", unv: "未核实 / 待处理", privHead: "已取代 / Private 版本",
     publicVideos: "支公开发布视频", replacedPrivate: "支已取代/Private 版本",
-    csLabel: "客服邮箱：", copyright: "© 2026 米老爸 Daddy Mi，版权所有。",
+    csLabel: "客服邮箱：", copyright: "© 2027 米老爸 Daddy Mi，版权所有。",
     langName: { zh: "中文", en: "English" }, musicLine: "🎵 米曦 Mi Xi · Gospel Wisdom 主题歌：", musicZh: "《在你话语里，天亮了》（中文）", musicEn: "A Little More Like Light（英文）", musicHub: "认识米曦" },
   "zh-hant": { tagline: "我們製作並發布的每一部影片，都在這裡。", search: "搜尋標題 / 主題 / 影片 ID…",
     allPlatforms: "全部平台", allSeries: "全部系列", allLanguages: "全部語言", allTypes: "全部類型",
     thTitle: "標題", thPublished: "發布", thType: "類型", thPlaylist: "播放清單", thArchive: "存檔", thStatus: "狀態",
     noMatch: "沒有符合的結果。", unv: "未核實 / 待處理", privHead: "已取代 / Private 版本",
     publicVideos: "部公開發布影片", replacedPrivate: "部已取代/Private 版本",
-    csLabel: "客服信箱：", copyright: "© 2026 米老爸 Daddy Mi，版權所有。",
+    csLabel: "客服信箱：", copyright: "© 2027 米老爸 Daddy Mi，版權所有。",
     langName: { zh: "中文", en: "English" }, musicLine: "🎵 米曦 Mi Xi · Gospel Wisdom 主題歌：", musicZh: "《在你話語裡，天亮了》（中文）", musicEn: "A Little More Like Light（英文）", musicHub: "認識米曦" },
   "en": { tagline: "Every video our production has published, in one place.", search: "Search title / topic / video ID…",
     allPlatforms: "All platforms", allSeries: "All series", allLanguages: "All languages", allTypes: "All types",
     thTitle: "Title", thPublished: "Published", thType: "Type", thPlaylist: "Playlist", thArchive: "Archive", thStatus: "Status",
     noMatch: "No matches.", unv: "Unverified / pending", privHead: "Replaced / Private versions",
     publicVideos: "public videos", replacedPrivate: "replaced/private",
-    csLabel: "Customer service: ", copyright: "© 2026 Daddy Mi. All rights reserved.",
+    csLabel: "Customer service: ", copyright: "© 2027 Daddy Mi. All rights reserved.",
     langName: { zh: "Chinese", en: "English" } }
 };
 function curUI(){ return UI[window.GW_LANG] || UI.en; }
