@@ -13079,6 +13079,120 @@ publications:
   - VM podcast-runs/2026-12-27-cfm-2027-week-21/finals/
   - YouTube
   - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "In Remembrance (Matthew 26; Mark 14; John 13)"
+  language: zh-Hant
+  type: "Long episode"
+  title: "來跟隨我 2027 第22週（5月24日–30日）｜記念 · 馬太福音 26章；馬可福音 14章；約翰福音 13章"
+  published: '2027-01-01'
+  url: https://youtu.be/11M8nqB_-Tc
+  native_id: 11M8nqB_-Tc
+  playlist: PLT1wALp9gPAQ
+  archive_note: "bd403c32-eec5-44f2-92d3-7bc8c5b8958d"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2027-01-01 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-31-cfm-2027-week-22/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "In Remembrance (Matthew 26; Mark 14; John 13)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第22週｜主，是我嗎？ #Shorts"
+  published: '2027-01-01'
+  url: https://youtu.be/mbZAO9uUnzw
+  native_id: mbZAO9uUnzw
+  playlist: PLT1wALp9gPAQ
+  archive_note: "216e73fc-64a2-4078-87db-379ecf884f4f"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2027-01-01 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-31-cfm-2027-week-22/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "In Remembrance (Matthew 26; Mark 14; John 13)"
+  language: zh-Hant
+  type: "Short"
+  title: "2027 第22週｜帶著記念去領聖餐 #Shorts"
+  published: '2027-01-01'
+  url: https://youtu.be/BwZYnqFFB-Y
+  native_id: BwZYnqFFB-Y
+  playlist: PLT1wALp9gPAQ
+  archive_note: "850a5049-9657-44da-be02-40afe7b77c9c"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2027-01-01 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-31-cfm-2027-week-22/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "In Remembrance (Matthew 26; Mark 14; John 13)"
+  language: en
+  type: "Long episode"
+  title: "Come, Follow Me 2027 Week 22 (May 24–30) | In Remembrance — Matthew 26; Mark 14; John 13"
+  published: '2027-01-01'
+  url: https://youtu.be/8UjfqQ_yoWE
+  native_id: 8UjfqQ_yoWE
+  playlist: PLab4LWeGLbrg
+  archive_note: "157e8300-9bfa-48cb-a8b4-dff7bf480fa8"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2027-01-01 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-31-cfm-2027-week-22/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "In Remembrance (Matthew 26; Mark 14; John 13)"
+  language: en
+  type: "Short"
+  title: "2027 Week 22 | Lord, Is It I? #Shorts"
+  published: '2027-01-01'
+  url: https://youtu.be/Cqckf45hCms
+  native_id: Cqckf45hCms
+  playlist: PLab4LWeGLbrg
+  archive_note: "58207087-a7db-43e3-af5b-b45029e297ee"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2027-01-01 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-31-cfm-2027-week-22/finals/
+  - YouTube
+  - Evernote archive ZIP
+- platform: YouTube
+  series: "Come, Follow Me 2027"
+  topic: "In Remembrance (Matthew 26; Mark 14; John 13)"
+  language: en
+  type: "Short"
+  title: "2027 Week 22 | Bring a Remembrance #Shorts"
+  published: '2027-01-01'
+  url: https://youtu.be/8uK8wgSt974
+  native_id: 8uK8wgSt974
+  playlist: PLab4LWeGLbrg
+  archive_note: "03457ff7-ff3e-46b1-9495-f6ff258c7b6e"
+  status: published
+  machine: M1 mini + VM
+  toolset: NotebookLM podcast + Remotion assembly + Muse dynamic video (Shorts) + YouTube API
+  qc: API read-back verify ALL-OK 2027-01-01 (title exact, public, in playlist, captions per language, first comment, AI disclosure set); Evernote archive note verified by get_note (notebook/tags/ZIP hash+size/video ID)
+  locations:
+  - VM podcast-runs/2026-12-31-cfm-2027-week-22/finals/
+  - YouTube
+  - Evernote archive ZIP
 replaced_or_private:
 - platform: YouTube
   series: Come, Follow Me 2026

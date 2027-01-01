@@ -2,7 +2,7 @@
 
 Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, filterable version: https://king818.github.io/daddymi-publications/
 
-**1033 public videos** · At Your Command Podcast: 65 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 90 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 4 · Music Videos: 6 · Neville Inner Reading Podcast: 7
+**1039 public videos** · At Your Command Podcast: 65 · Come, Follow Me 2026: 310 · Come, Follow Me 2027: 96 · Daily Motivational: 13 · Daily Verse · Neville Readings: 478 · Finance Basics: 6 · General Conference Talks (Elders Quorum): 32 · Lives of Light: 13 · Mi Xi Intro Podcast: 9 · Mi Yo Intro Podcast: 4 · Music Videos: 6 · Neville Inner Reading Podcast: 7
 
 
 ## 來跟隨我 2026 — 中文（156）
@@ -983,10 +983,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-11-26 | [넘어지면 일어나세요. 그것이 승자입니다. | Lives of Light Ep.1](https://www.youtube.com/shorts/3aCK6Du2sQs) | Short | Daily Motivational | Live | `3aCK6Du2sQs` |
 | 2026-11-22 | [Arnold Schwarzenegger Arrived With Empty Pockets — and a Plan at 14 | Lives of Light Ep.1](https://youtu.be/MX1eAcTtqXQ) | Long | — | Live | `MX1eAcTtqXQ` |
 
-## 來跟隨我 2027 — 中文（45）
+## 來跟隨我 2027 — 中文（48）
 
 | 發布 | 標題 | 類型 | 播放清單 | 狀態 | ID |
 |---|---|---|---|---|---|
+| 2027-01-01 | [來跟隨我 2027 第22週（5月24日–30日）｜記念 · 馬太福音 26章；馬可福音 14章；約翰福音 13章](https://youtu.be/11M8nqB_-Tc) | Long episode | PLT1wALp9gPAQ | published | `11M8nqB_-Tc` |
+| 2027-01-01 | [2027 第22週｜主，是我嗎？](https://youtu.be/mbZAO9uUnzw) | Short | PLT1wALp9gPAQ | published | `mbZAO9uUnzw` |
+| 2027-01-01 | [2027 第22週｜帶著記念去領聖餐](https://youtu.be/BwZYnqFFB-Y) | Short | PLT1wALp9gPAQ | published | `BwZYnqFFB-Y` |
 | 2026-12-27 | [來跟隨我 2027 第21週（5月17日–23日）｜人子必降臨 · 約瑟·斯密——馬太福音 1；馬太福音 24–25章；馬可福音 12–13章；路加福音 21章](https://youtu.be/KwypdoZoz0Q) | Long episode | PLT1wALp9gPAQ | published | `KwypdoZoz0Q` |
 | 2026-12-27 | [2027 第21週｜總不要驚慌](https://youtu.be/PiZ0pEbhDR0) | Short | PLT1wALp9gPAQ | published | `PiZ0pEbhDR0` |
 | 2026-12-27 | [2027 第21週｜每天為燈加一滴油](https://youtu.be/4Gp6F3V3n_w) | Short | PLT1wALp9gPAQ | published | `4Gp6F3V3n_w` |
@@ -1033,10 +1036,13 @@ Generated from `publications.yaml` by `generate.py` — do not hand-edit. Live, 
 | 2026-12-01 | [2027 第1週｜在神凡事都能——馬利亞的那句回應](https://youtu.be/1eZ8GVTDUx0) | Short | 來跟隨我 2027（中文） | 已發布 | `1eZ8GVTDUx0` |
 | 2026-12-01 | [2027 第1週｜等了那麼久，神真的聽見了嗎？](https://youtu.be/pewC5CwTBhI) | Short | 來跟隨我 2027（中文） | 已發布 | `pewC5CwTBhI` |
 
-## Come, Follow Me 2027 — English (45)
+## Come, Follow Me 2027 — English (48)
 
 | 發布 | 標題 | 類型 | 播放清單 | 狀態 | ID |
 |---|---|---|---|---|---|
+| 2027-01-01 | [Come, Follow Me 2027 Week 22 (May 24–30) | In Remembrance — Matthew 26; Mark 14; John 13](https://youtu.be/8UjfqQ_yoWE) | Long episode | PLab4LWeGLbrg | published | `8UjfqQ_yoWE` |
+| 2027-01-01 | [2027 Week 22 | Lord, Is It I?](https://youtu.be/Cqckf45hCms) | Short | PLab4LWeGLbrg | published | `Cqckf45hCms` |
+| 2027-01-01 | [2027 Week 22 | Bring a Remembrance](https://youtu.be/8uK8wgSt974) | Short | PLab4LWeGLbrg | published | `8uK8wgSt974` |
 | 2026-12-30 | [CFM 2027 Week 21 (May 17–23) | The Son of Man Shall Come — JS—Matthew 1 & 24–25; Mark 12–13; Luke 21](https://youtu.be/QOlETtYRKwY) | Long | PLab4LWeGLbrg | published | `QOlETtYRKwY` |
 | 2026-12-27 | [2027 Week 21 | Be Not Troubled](https://youtu.be/r7bJI4QSca8) | Short | PLab4LWeGLbrg | published | `r7bJI4QSca8` |
 | 2026-12-27 | [2027 Week 21 | One Drop of Oil a Day](https://youtu.be/hUJsCYTB6sM) | Short | PLab4LWeGLbrg | published | `hUJsCYTB6sM` |
